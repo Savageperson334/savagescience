@@ -1,0 +1,35 @@
+id,upstream,relation,inputs,output,status,condition_or_information_cost
+01,,N_n = A - Z,A Z,N_n,identity,Specified nuclide; choose two independent counts.
+02,,N_e = sum_a Z_a - q,Z_a q,N_e,identity,Specified total charge in elementary-charge units.
+03,01,B_nuc = (Z*m_p + N_n*m_n - M_nuc)*c^2,Z N_n M_nuc,B_nuc,mass balance,Use nuclear masses throughout; binding energy alone does not supply a nuclear interaction model.
+04,03,M_atom = M_nuc + Z*m_e - B_el_total/c^2,M_nuc Z B_el_total,M_atom,mass balance,Neutral atom; B_el_total is the positive total electronic binding energy.
+05,04,Q_beta_minus = (M_parent_atom - M_daughter_atom)*c^2,M_parent_atom M_daughter_atom,Q_beta_minus,energy release convention,Ground-state neutral-atom mass convention; atomic excitation and recoil matter for specific endpoints. Decay rates need weak matrix elements.
+06,,alpha_fs = e^2/(4*pi*eps0*hbar*c),e eps0 hbar c,alpha_fs,identity,Dimensionless electromagnetic coupling in SI.
+07,06,a0 = hbar/(m_e*c*alpha_fs),m_e hbar c alpha_fs,a0,unit scale,Length scale for electronic Coulomb systems.
+08,06,Eh = m_e*c^2*alpha_fs^2,m_e c alpha_fs,Eh,unit scale,Energy scale; converting units alone does not remove a material-specific input.
+09,01 02 03,H_C = sum_i p_i^2/(2*m_i) + sum_(i<j) q_i*q_j/(4*pi*eps0*r_ij),m_i q_i r_ij p_i,H_C,generator,Electrons and intact point nuclei; residual strong interaction enters through nuclear masses. Impose electronic antisymmetry.
+10,07 08 09,H_C/Eh = -sum_i (m_e/m_i)*laplacian_xi/2 + sum_(i<j) z_i*z_j/x_ij,x_i=r_i/a0 z_i=q_i/e m_i/m_e,H_scaled,exact rescaling of 09,"Removes dimensional constants from this Hamiltonian; charges, mass ratios, state and boundary conditions survive."
+11,09,H_el(R) psi_j = U_j(R) psi_j,H_C R electronic symmetry,U_j psi_j,clamped-nuclei problem,Includes internuclear repulsion in U; using one such surface for nuclear motion is the Born–Oppenheimer approximation.
+12,11,I = E(N_e-1)-E(N_e); EA = E(N_e)-E(N_e+1),ground-state energies in adjacent charge sectors,I EA,energy differences,Same isolated nucleus and zero for the free electron; specify a bound anion where a bound-state EA is used.
+13,11,Delta_j = U_j-U_0 = h*nu_j,U_j U_0,Delta_j nu_j,energy difference,Fixed geometry for vertical transitions; a line intensity requires a matrix element.
+14,11 13,"f_j = (2/3)*Delta_j*sum_xyz abs(matrix_element(0,D_xyz,j))^2",Delta_j psi_j dipole operator,f_j,electric-dipole relation,"Atomic units, isotropic average, ground-state absorption."
+15,02 14,sum_j f_j = N_e,all dipole oscillator strengths,N_e,sum rule,"Nonrelativistic local electronic Hamiltonian, fixed nuclei; continuum included."
+16,13 14,alpha(iu) = sum_j f_j/(Delta_j^2+u^2),Delta_j f_j u,alpha(iu),spectral response,"Atomic units; includes continuum, isotropic ground-state response; u=0 gives static alpha."
+17,16,C6_AB = (3/pi)*integral_0^inf alpha_A(iu)*alpha_B(iu) du,alpha_A(iu) alpha_B(iu),C6_AB,response integral,Nonretarded dipole dispersion between separated isotropic ground-state species; atomic units.
+18,15 16 17,C6_AA <= (3/4)*sqrt(N_e*alpha(0)^3),N_e alpha(0),upper bound on C6_AA,bound after elimination,Retains a ceiling after discarding the full spectrum; the coefficient itself needs more information.
+19,17,U_disp(R) ~ -C6_AB/R^6,C6_AB R,U_disp,large-separation expansion,"Neutral ground-state atoms; higher multipoles, retardation and overlap limit this term's domain."
+20,11,grad_R U(R_e) = 0; K = Hessian_R U(R_e),U near a stable minimum,R_e K,stationarity and curvature,Internal displacement coordinates; remove translations and rotations. K is bond curvature in a diatomic stretch.
+21,11 20,D = -dU/dF; f_R = -dU/dR; dD/dR = df_R/dF,"U(R,F)",D f_R g,response identity,One field component and one internal coordinate at fixed orientation; requires continuous mixed derivatives.
+22,20 21,"U(x,F) = U0 + k*x^2/2 - g*x*F - alpha_cl*F^2/2 - D0*F",k g alpha_cl D0 x F,local field energy,quadratic truncation,"Expand about equilibrium; x is an internal displacement. Translational, rotational and thermal response are outside this model."
+23,22,x_eq = g*F/k; alpha_rel = alpha_cl + g^2/k,k g alpha_cl F,x_eq alpha_rel,static coordinate elimination,Minimize the local energy over x at fixed field; k>0. No nuclear mass is required in this approximation.
+24,03 04,mu = m1*m2/(m1+m2),m1 m2,mu,relative-coordinate reduction,Two-body kinetic energy separates into center-of-mass and internal motion; state the mass convention used in spectroscopy.
+25,20 24,w_e = sqrt(k/mu)/(2*pi*c),k mu,w_e,harmonic approximation,Spectroscopic wavenumber; use consistent length units for c and w_e.
+26,20 24,B_e = h/(8*pi^2*c*mu*r_e^2),r_e mu,B_e,rigid rotor at equilibrium,"Use equilibrium B_e, not a thermally averaged or ground-vibrational-state B_0."
+27,25 26,w_e^2/B_e = 2*k*r_e^2/(h*c),w_e B_e,bond-scale combination,variable elimination,Eliminates reduced mass; across isotopes assumes the same local electronic potential. k and r_e cannot be separately inferred from this ratio alone.
+28,11 20 24,"E(v,J)/(h*c) = sum_kl Y_kl*(v+1/2)^k*[J*(J+1)]^l",Y_kl v J,rovibrational term value,Dunham expansion,Relative to an energy zero; low-lying levels of one electronic state; include spin structure separately where needed.
+29,26 28,Y_kl ~= U_kl*mu^(-k/2-l),mu U_kl,Y_kl,leading isotope scaling,U_kl is shared only within the same molecular electronic potential. Corrections from Born–Oppenheimer breakdown and spectroscopic conventions matter.
+30,26 29,Y_kl(child) ~= Y_kl(parent)*s^(k+2*l); s=sqrt(B_e(child)/B_e(parent)),parent Y_kl both B_e,child Y_kl,isotope-transfer reduction,Use the target rotational constant as one independent input; withhold the target coefficients being scored.
+31,11 28,Z_th = sum_s exp(-E_s/(k_B*T)); F_H = -k_B*T*ln Z_th,spectrum T volume composition,F_H,statistical boundary,"Canonical equilibrium at specified volume and particle numbers. Nuclear, rotational and other allowed states matter when populated."
+32,31,P = -(dF_H/dV)_T; C_V = -T*(d^2 F_H/dT^2)_V,"F_H(V,T)",P C_V,downstream boundary,"Fixed particle numbers. Detailed phases, defects, transport and reaction networks are deferred in this pass."
+33,22 23 24 25,alpha_vib(Omega) = g^2/(k-mu*Omega^2),g k mu Omega,alpha_vib(Omega),single-mode linear response,Fixed orientation; undamped harmonic stretch. Static limit is 23. Damping is necessary for a physical response at resonance.
+34,23 27,(h*c/2)*(w_e^2/B_e)*(alpha_rel-alpha_cl) = (g*r_e)^2,w_e B_e alpha_rel alpha_cl,squared dipole change scale,cross-branch elimination,"Same component, bond coordinate, field and units. Independent dipole derivative and relaxation data needed for a noncircular test."
