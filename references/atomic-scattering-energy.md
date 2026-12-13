@@ -55,6 +55,23 @@ The contraction reduced the absolute error in all 26 better-resolved cases and 8
 
 The values in this table are calculated **coverage fractions**, with $g$ in the convention above. A large high-angle correction limits any experimental application to the heavier atoms. A published Advanced Photon Source gas-target experiment compares He and Ne at four photon energies from 11 to 22 keV and a 90° scattering angle. The continuous interval between those endpoints contains only 10.68% of the He moment and 15.23% of the Ne moment in the reference calculation. The experiment samples four points in that interval and reports scattering ratios with elastic and inelastic channels. Those measurements cannot determine the whole integral independently. Young et al. also determined corrections to standard form-factor scattering in these gases. A stronger empirical target is the **light-atom integrated elastic amplitude**, using low-angle normalization, energy-dependent corrections, and a quantified high-angle remainder. [APS experiment and geometry](https://www.aps.anl.gov/files/download/APS-Science/1999/youngl1.pdf) · [Young et al., experimental and theoretical analysis](https://doi.org/10.1103/PhysRevA.63.052718)
 
+## How much rearrangement does one scale capture?
+
+Use the frozen-cloud shortfall as the denominator. For each parent, divide the predicted contraction correction by the difference between the NIST binding gain and the frozen prediction. The median of these per-step fractions is 92.57% for H–Fe (26 steps) and 93.11% for H–P (15 steps). These are descriptive scores against mixed-source estimates. The reference shortfall includes discrepancies between the input models as well as actual electronic relaxation.
+
+The same energy-derived scale predicts a different observable. If every electron distance shrinks by the factor $1/t$, the form factor obeys $f_{\rm ion}(s)=f_{\rm parent}(s/t)$. For Ne → Na⁺ the energy calculation gives $t=1.120786$. Using Waasmaier–Kirfel's neutral Ne form factor as the parent curve and their separately tabulated Na⁺ form factor as the target, the following are in electrons. Here $s=\sin\theta_B/\lambda=g/2$ in Å⁻¹. The scale was held fixed.
+
+| $s$ | Frozen Ne | Scaled Ne | Na⁺ reference | Relative error of scaled Ne |
+|---:|---:|---:|---:|---:|
+| 0.10 | 9.3522 | 9.4779 | 9.5463 | −0.72% |
+| 0.25 | 6.9266 | 7.3996 | 7.6460 | −3.22% |
+| 0.50 | 3.5342 | 4.0718 | 4.2904 | −5.09% |
+| 1.00 | 1.6084 | 1.7716 | 1.7852 | −0.76% |
+| 2.00 | 0.9291 | 1.0511 | 1.0318 | +1.87% |
+| 3.00 | 0.4822 | 0.6014 | 0.5911 | +1.74% |
+
+These calculated scattering references permit a test of shape across momentum transfer. The reversal in the sign of the residual shows why a good energy alone gives limited evidence for uniform contraction of the density. A follow-up could test whether a second independently determined scale improves the signed residual across multiple ions. [Waasmaier and Kirfel](https://journals.iucr.org/paper?buy=yes&cnor=sh0059) · [Coefficient rows Ne and Na1+ in DABAX](https://github.com/oasys-kit/DabaxFiles/blob/main/f0_WaasKirf.dat)
+
 ## Reproduction
 
 [Script](../analysis/atomic-scattering-energy.py) · [92 neutral moments and 91 energy comparisons](../data/atomic-scattering-energy.csv). The CSV retains both parent and target binding energies, NIST qualifiers and uncertainties. There is no U → Np⁺ step in the selected set. HDF5 arrays and energies are used without refitting. Run with Python, NumPy, SciPy and h5py:
