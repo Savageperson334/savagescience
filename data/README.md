@@ -9,8 +9,8 @@ This is a consistent starting dataset for examining how elemental values relate.
 ## Sources and scope
 
 - **Atomic identity and standard atomic weights:** CIAAW, [Abridged Standard Atomic Weights 2024](https://ciaaw.org/abridged-atomic-weights.htm). The current page says its values are based on the Atomic Weights 2021 report, with 2024 revisions for Gd, Lu, and Zr.
-- **Neutral-atom configurations and first ionization energies:** NIST Atomic Spectra Database (ASD), version 5.12, bulk neutral-atom query for H–Og I. The output returns 108 rows (H through Hs) with cited reference codes and ionization-energy uncertainties.
-- **Period, group, and display block:** derived from the conventional long-form 18-column table with period spans 2, 8, 8, 18, 18, 32, 32. These are layout classifications, not independent measurements.
+- **Neutral-atom configurations and first ionization energies:** [NIST Atomic Spectra Database (ASD)](https://physics.nist.gov/asd), version 5.12, bulk neutral-atom query for H–Og I. The output returns 108 rows (H through Hs) with cited reference codes and ionization-energy uncertainties.
+- **Period, group, and display block:** derived from the conventional long-form 18-column table with period spans 2, 8, 8, 18, 18, 32, 32. These are layout classifications, not independent measurements. The display block follows the electron-configuration block convention, so helium is s-block despite its group-18 position.
 
 Accessed 2026-12-13. The two source datasets do not necessarily share the same update schedule.
 
@@ -21,7 +21,7 @@ Accessed 2026-12-13. The two source datasets do not necessarily share the same u
 | `Z`, `symbol`, `element_name` | Element identity. Names use CIAAW spellings. |
 | `period` | Conventional long-form period, 1–7. |
 | `group_iupac_display` | Conventional IUPAC group number, 1–18. Blank for the lanthanoid and actinoid rows because their group-3 membership/placement is not settled by the row layout. H is assigned to 1 and He to 18 in this layout. |
-| `display_block` | Block implied by the conventional chart position (s/p/d/f). It is not a claim about a unique “last electron” for every element. Use NIST configuration fields to inspect the actual listed ground state. |
+| `display_block` | Conventional electron-configuration block (s/p/d/f); helium is s-block despite being placed in group 18. For the lanthanoid and actinoid rows, f denotes their conventional displayed series. Use NIST configuration fields to inspect the actual listed ground state. |
 | `nist_ground_state_shells` | NIST ASD “Ground Shells” field, including the noble-gas core and occupied subshells. |
 | `nist_ground_state_configuration` | NIST ASD “Ground Configuration” field. This is a spectroscopic configuration field and can include term notation. |
 | `nist_ground_state_term` | NIST ASD spectroscopic ground-state term as displayed. |
