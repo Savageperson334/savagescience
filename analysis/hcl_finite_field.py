@@ -8,6 +8,7 @@ from functools import lru_cache
 
 from pyscf import gto, lib, mp, scf
 from pyscf.data.nist import BOHR
+from scipy.constants import physical_constants
 from scipy.optimize import minimize_scalar
 
 
@@ -39,6 +40,20 @@ def calculate(basis):
 
     distance0 = equilibrium(0.0)
     print(f"Basis {basis}, MP2 equilibrium {distance0 * BOHR:.7f} angstrom", flush=True)
+    # Diagnose the direct relaxation prediction with local, independent derivatives.
+    displacement = 0.005
+    probe = 0.0005
+    left, right = distance0 - displacement, distance0 + displacement
+    stiffness = (energy(right, 0) + energy(left, 0)
+                 - 2 * energy(distance0, 0)) / displacement**2
+    coupling = -(energy(right, probe) - energy(right, -probe)
+                 - energy(left, probe) + energy(left, -probe)) / (4 * displacement * probe)
+    hartree = physical_constants["Hartree energy"][0]
+    charge = physical_constants["elementary charge"][0]
+    print(f"Stiffness {stiffness * hartree / (BOHR * 1e-10)**2:.2f} N/m, "
+          f"absolute dipole slope {abs(coupling) * charge / 3.33564e-20:.4f} D/angstrom, "
+          f"derivative prediction {coupling**2 / stiffness * BOHR**3:.7f} angstrom^3",
+          flush=True)
     for field in (0.002, 0.001):
         stabilization = 0.0
         for signed_field in (-field, field):
