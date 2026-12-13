@@ -59,6 +59,8 @@ $$ f(Q)=N-\tfrac16 Q^2\int r^2n\,d^3r+O(Q^4),\qquad
 \frac{2}{\pi}\int_0^\infty f(Q)\,dQ=S=-\partial_Z E|_N.$$
 The area identity follows by integrating the sinc kernel ($\int_0^\infty\sin t/t\,dt=\pi/2$; an exponential convergence factor can be used). It links total-energy changes to an integrated scattering amplitude. For an exact analytic check, a hydrogenic 1s density gives $f(Q)=[1+(Q/2Z)^2]^{-2}$ and $2\int f\,dQ/\pi=Z$, equal to $-\partial_Z(-Z^2/2)$. An independent multielectron check would need a separately determined form factor, conversion to the same $Q$ convention, and control of the high-$Q$ tail. Measured intensities scale with squared amplitudes. This benchmark used NIST energy components; it did not measure form factors. [NIST on coherent scattering and form factors](https://physics.nist.gov/PhysRefData/XrayMassCoef/chap2.html)
 
+The [scattering and binding-energy test](atomic-scattering-energy.md) follows this connection across 92 elements and tests a one-parent prediction against 91 independently compiled binding-energy differences.
+
 ## Reproduction
 
 The [92-row CSV](../data/atomic-energy-map.csv) includes the NIST nonrelativistic component energies, relativistic totals, inverse-distance moments, and all 91 neutral-to-cation comparisons. Energy values use hartree and distances use bohr. The [analysis script](../analysis/atomic-energy-map.py) takes the [original NIST archive](https://www.nist.gov/document/dftdata-targz) as its first argument and an output CSV path as its second. The archive SHA-256 used here is c41129c906ab30bbcb80cedbc0c14d29901ac47448debc48d2f2f5302bb230fc. The uranium row has no next-ion comparison because NIST's set ends there.
