@@ -7,7 +7,7 @@ Do not score a model only on how smoothly it draws these elements. Score whether
 
 | ID | Elements/data | Challenge | What the model should make easy to see |
 |---|---|---|---|
-| T01 | H, He | Hydrogen's dual relationships; helium has 1s² but sits with noble gases in the conventional chart | Atomic-number start, one-electron simplicity, and the difference between configuration resemblance and chemical grouping |
+| T01 | H, He | Hydrogen's dual relationships; helium has 1s² and is s-block by configuration, but sits with noble gases in the conventional chart | Atomic-number start, one-electron simplicity, and the difference between configuration resemblance and chemical grouping |
 | T02 | Li–Ne and Na–Ar | Main-group recurrence across periods | Similar outer-shell patterns recur while shell depth increases; period widths and shell capacity are not conflated |
 | T03 | Be–B and Mg–Al | Local ionization-energy reversals at s-to-p entry | A broad across-period trend can have a sharp local dip; the representation does not force a monotonic rule |
 | T04 | N–O and P–S | Ionization-energy reversals within p-block filling | Half-filled subshell and electron-pairing effects can create local structure beyond a simple left-to-right gradient |
