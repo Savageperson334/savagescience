@@ -1,0 +1,21 @@
+id,domain,source,year,url,contents,access_status,priority
+D01,crater,Collins et al.,2020,https://doi.org/10.5281/zenodo.3667833,"iSALE simulation inputs, five time steps per simulation, plotting scripts",catalogued_not_downloaded,1
+D02,tsunami,Range et al.,2022,https://doi.org/10.7910/DVN/GWOFIO,"global model outputs, bathymetry, initial conditions",catalogued_not_downloaded,1
+D03,climate,Senel et al.,2023,https://doi.org/10.17605/OSF.IO/2CDQG,"PlanetWRF outputs and Tanis silicate dust grain size measurements",catalogued_not_downloaded,1
+D04,climate,Senel et al.,2023,https://github.com/cem-berk-senel/naturegeoscience-chicxulub,"Python and MATLAB plotting scripts",catalogued_not_downloaded,1
+D05,geology,IODP ICDP Expedition 364,2017,https://publications.iodp.org/proceedings/364/364title.html,"core descriptions, logging, petrophysical and stratigraphic records",catalogued_not_downloaded,1
+D06,sulfur,Rodiouchkina et al.,2025,https://doi.org/10.6084/m9.figshare.27088147,"supporting sulfur concentration and isotope data",catalogued_not_downloaded,1
+D07,paleogeography,Scotese and Wright,2018,https://zenodo.org/records/5460860,"paleo elevation and bathymetry grids; confirm exact age and license",catalogued_not_downloaded,2
+D08,crater,Rae et al.,2019,https://doi.org/10.5281/zenodo.1406165,"peak ring stress strain supporting materials",catalogued_not_downloaded,2
+D09,climate,Latest Cretaceous temperature reconstruction,2017,https://doi.org/10.1594/PANGAEA.879763,"proxy-based temperature reconstruction cited by Senel 2023",catalogued_not_downloaded,2
+D10,seismic,Meschede et al.,2011,https://doi.org/10.1111/j.1365-246X.2011.05170.x,"published benchmark for ground displacement stress strain; raw simulation availability unconfirmed",paper_identified,1
+D11,seismic,SPECFEM community,,https://github.com/SPECFEM/specfem3d_globe,"open global seismic solver; not event-specific output",software_identified,2
+D12,thermal,Morgan et al.,2013,https://doi.org/10.1002/2013JG002428,"ejecta reentry flux models; check supplements and figure data",paper_identified,1
+D13,ejecta,Artemieva and Morgan,2020,https://doi.org/10.1029/2019GL086562,"ejecta curtain and atmosphere interaction; check supplements",paper_identified,2
+D14,tsunami,NOAA Science On a Sphere,2022,https://sos.noaa.gov/catalog/datasets/tsunami-asteroid-impact-66-million-years-ago/,"derived visualization of tsunami; not independent validation",catalogued_not_downloaded,3
+D15,tsunami,GeoClaw community,,https://www.clawpack.org/,"open shallow-water solver; not event-specific output",software_identified,2
+D16,atmosphere,Toon et al.,2016,https://acp.copernicus.org/articles/16/13185/2016/,"atmospheric chemistry scenario inputs and synthesis",paper_identified,2
+D17,geology,Gulick et al.,2019,https://doi.org/10.1073/pnas.1909479116,"first-day core interpretation and supporting data",paper_identified,1
+D18,degassing,Artemieva and Morgan,2017,https://doi.org/10.1002/2017GL074879,"SOVA degassing scenario outputs; check supporting files",paper_identified,1
+D19,climate,Tabor et al.,2020,https://doi.org/10.1029/2019GL085572,"aerosol scenario outputs and refugia; check data availability",paper_identified,2
+D20,hydrothermal,2026 hydrothermal study,2026,https://doi.org/10.1038/s43247-026-03618-5,"thermal evolution and thermochronometry; check data availability",paper_identified,3
