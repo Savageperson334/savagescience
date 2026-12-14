@@ -1,0 +1,299 @@
+{
+  "epoch_Ma": 0,
+  "origin": {
+    "lat": 21.29,
+    "lon": -89.53,
+    "source": "https://doi.org/10.1038/s41467-020-15269-x"
+  },
+  "vertical_datum": "modern sea surface; positive depth downward; borehole depths separately mbsf",
+  "anchors": [
+    {
+      "name": "gravity_center",
+      "lat": 21.24,
+      "lon": -89.58,
+      "kind": "gravity interpretation",
+      "source": "https://doi.org/10.1038/s41467-020-15269-x"
+    },
+    {
+      "name": "mantle_uplift_max",
+      "lat": 21.38,
+      "lon": -89.52,
+      "kind": "seismic inversion",
+      "source": "https://doi.org/10.1038/s41467-020-15269-x"
+    },
+    {
+      "name": "M0077A",
+      "lat": 21.45015,
+      "lon": -89.949367,
+      "seafloor_depth_m": 19.8,
+      "kind": "surveyed borehole",
+      "source": "https://doi.org/10.1594/PANGAEA.883308"
+    }
+  ],
+  "borehole": {
+    "source": "IODP Expedition 364 Scientists (2017), Lithostratigraphic units of IODP Hole 364-M0077A, https://doi.org/10.1594/PANGAEA.883308 (CC BY 3.0); depth boundaries transcribed from HTML",
+    "units": [
+      [
+        "1A",
+        505.7,
+        530.18
+      ],
+      [
+        "1B",
+        530.18,
+        537.8
+      ],
+      [
+        "1C",
+        537.8,
+        559.75
+      ],
+      [
+        "1D",
+        559.75,
+        580.89
+      ],
+      [
+        "1E",
+        580.89,
+        607.27
+      ],
+      [
+        "1F",
+        607.27,
+        616.58
+      ],
+      [
+        "1G",
+        616.58,
+        617.33
+      ],
+      [
+        "2A",
+        617.33,
+        664.52
+      ],
+      [
+        "2B",
+        664.52,
+        712.84
+      ],
+      [
+        "2C",
+        712.84,
+        721.61
+      ],
+      [
+        "3A",
+        721.61,
+        737.56
+      ],
+      [
+        "3B",
+        737.56,
+        747.02
+      ],
+      [
+        "4",
+        747.02,
+        1334.69
+      ]
+    ],
+    "note": "0–505.7 m not continuously cored; Unit 1G transitional; Unit 4 includes other lithologies. Not a whole-crater column."
+  },
+  "materials": {
+    "source": "https://doi.org/10.1016/j.epsl.2018.05.013",
+    "scope": "M0077A published typical ranges, not confidence intervals or global properties",
+    "rows": [
+      {
+        "name": "suevite",
+        "density_kg_m3": [
+          2060,
+          2370
+        ],
+        "Vp_m_s": [
+          2900,
+          3700
+        ],
+        "porosity_fraction": [
+          0.2,
+          0.35
+        ]
+      },
+      {
+        "name": "upper_melt_rock",
+        "density_kg_m3": [
+          2260,
+          2370
+        ],
+        "Vp_m_s": [
+          3650,
+          4350
+        ],
+        "porosity_fraction": [
+          0.19,
+          0.22
+        ]
+      },
+      {
+        "name": "peak_ring_granite",
+        "density_kg_m3": [
+          2390,
+          2440
+        ],
+        "Vp_m_s": [
+          4000,
+          4200
+        ],
+        "porosity_fraction": [
+          0.08,
+          0.13
+        ]
+      }
+    ]
+  },
+  "melt_annuli": {
+    "source": "https://doi.org/10.1029/2021JE006938 Table 1",
+    "scope": "published effective thicknesses for volume calculation; NOT continuous measured layers; peak ring melt intermittent",
+    "rows": [
+      {
+        "name": "central_basin",
+        "r_inner_km": 0,
+        "r_outer_km": 32.5,
+        "thickness_km": [
+          2,
+          3
+        ]
+      },
+      {
+        "name": "peak_ring",
+        "r_inner_km": 32.5,
+        "r_outer_km": 55,
+        "thickness_km": [
+          0.05,
+          0.05
+        ]
+      },
+      {
+        "name": "inner_annular_trough",
+        "r_inner_km": 55,
+        "r_outer_km": 70,
+        "thickness_km": [
+          0.3,
+          0.5
+        ]
+      },
+      {
+        "name": "outer_annular_trough",
+        "r_inner_km": 70,
+        "r_outer_km": 95,
+        "thickness_km": [
+          0.05,
+          0.1
+        ]
+      }
+    ]
+  },
+  "geometry": [
+    {
+      "feature": "west peak ring near M0077",
+      "depth_below_seafloor_m": [
+        600,
+        700
+      ],
+      "width_km": 10,
+      "source": "https://doi.org/10.1029/2021JE006938"
+    },
+    {
+      "feature": "north/east peak ring",
+      "depth_below_seafloor_m": [
+        1000,
+        1200
+      ],
+      "width_km": 15,
+      "source": "https://doi.org/10.1029/2021JE006938"
+    },
+    {
+      "feature": "mapped low velocity deposit",
+      "thickness_mean_m": 187,
+      "reported_spread_m": 58,
+      "source": "https://doi.org/10.1029/2021JE006938",
+      "note": "resurge deposit, not identical to all suevite"
+    },
+    {
+      "feature": "peak ring crest mean radius",
+      "radius_km": [
+        39,
+        40
+      ],
+      "source": "https://doi.org/10.1002/rog.20007"
+    },
+    {
+      "feature": "inner rim",
+      "radius_km": [
+        70,
+        85
+      ],
+      "source": "https://doi.org/10.1002/rog.20007"
+    },
+    {
+      "feature": "outer ring faults",
+      "radius_km": [
+        70,
+        130
+      ],
+      "source": "https://doi.org/10.1002/rog.20007"
+    },
+    {
+      "feature": "Moho uplift",
+      "displacement_km": [
+        1,
+        2
+      ],
+      "source": "https://doi.org/10.1002/rog.20007"
+    },
+    {
+      "feature": "low Vp body below peak ring quadrant",
+      "radius_km": [
+        30,
+        50
+      ],
+      "depth_km": [
+        2,
+        8
+      ],
+      "width_km": [
+        15,
+        25
+      ],
+      "maximum_velocity_deficit_m_s": 600,
+      "source": "https://doi.org/10.1093/gji/ggag152",
+      "note": "depth range limited by survey penetration; not global"
+    }
+  ],
+  "datasets": [
+    {
+      "name": "velocity grids 2005",
+      "doi": "10.26022/IEDA/330206",
+      "units": "x profile km; y depth below sea surface km; z Vp m/s"
+    },
+    {
+      "name": "velocity navigation 2005",
+      "doi": "10.26022/IEDA/330207"
+    },
+    {
+      "name": "reflection sections 2005",
+      "doi": "10.26022/IEDA/330208"
+    },
+    {
+      "name": "reflection navigation 2005",
+      "doi": "10.26022/IEDA/330209"
+    },
+    {
+      "name": "velocity grids 1996",
+      "doi": "10.60521/331986",
+      "units": "x profile km; y depth below sea surface km; z Vp km/s"
+    }
+  ],
+  "limitations": "No raw seismic arrays ingested. No absolute melt top surface beyond borehole inferred from annular thickness. No palaeogeographic coordinates, interpolation, or inferred fresh crater shape. Range endpoints are scenario bounds, not probability distributions."
+}
