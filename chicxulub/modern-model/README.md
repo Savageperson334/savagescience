@@ -1,4 +1,10 @@
-# Modern Chicxulub physical reference model v0.1
+# Modern Chicxulub physical reference model
+
+## v0.2: first executed 3D scenarios (2026-12-15)
+
+[volume.py](volume.py) builds provisional 3D material fractions, density and vertical slowness, calculates rectangular-prism gravity contrasts and vertical two-way travel times. Three scenarios and two grid resolutions were executed. See [v0.2-results.md](v0.2-results.md) and [radial gravity outputs](v0.2-gravity-radial.csv). The synthetic gravity morphology fails the published relative central high constraint; these are not validated modern crater models. All cell observation masks are false. Raw seismic data remain unacquired.
+
+## v0.1 reference constraints
 
 This directory is a present-day (0 Ma) model only. No assumptions about 66 Ma paleolocation or initial crater geometry are embedded in it.
 
