@@ -1,0 +1,25 @@
+name: Acquire small Collins 2020 assets
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/collins-small-assets.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and verify original tiny files
+        run: python3 chicxulub/collins-2020/fetch-small.py
+      - name: Commit only verified source assets
+        run: |
+          git add -- chicxulub/collins-2020/inputfiles.tgz chicxulub/collins-2020/postprocessing.tgz chicxulub/collins-2020/plot_frame.py
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Acquire original checksum-verified Collins 2020 small assets"
+          git push origin HEAD:main
