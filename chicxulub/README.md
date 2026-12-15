@@ -4,7 +4,19 @@ Started 2026-12-14. Independent SavageScience side project. Research and reprodu
 
 ## Objective
 
-Reconstruct the 66 Ma event as a set of coupled, time-dependent physical fields on the actual Late Cretaceous Earth. Ask what conditions existed at any paleolocation from seconds to decades after impact, with particular attention to the first day, far field and antipode. Separate measurable ground motion, air overpressure, radiative flux, near-surface air temperature, ocean waves, aerosol opacity and ecological stress: these are not interchangeable. Longer-term crater hydrothermal evolution is a separate optional extension.
+Reconstruct the 66 Ma event as a set of coupled, time-dependent physical fields on the actual Late Cretaceous Earth. Ask what conditions existed at any paleolocation from seconds to decades after impact, with particular attention to the first day, far field and antipode. Separate measurable ground motion, air overpressure, radiative flux, near-surface air temperature, ocean waves, aerosol opacity and ecological stress: these are not interchangeable. The present-day crater and its 66 Myr geological evolution are now core components of the reconstruction, not optional extensions. Global aftermath modeling is downstream of the two-stage reconstruction.
+
+## Current master plan (2026-12-15)
+
+**Start here: [MASTER-PLAN.md](MASTER-PLAN.md)** — nine work packages with data requirements, model specifications, validation gates, uncertainty propagation and an immediate execution queue.
+
+- [additional-data.csv](additional-data.csv): prioritized 30-entry acquisition backlog covering boreholes, geophysics, preimpact geology, plate kinematics, material physics and independent constraints. Includes existing entries for cross-reference; not 30 newly acquired datasets.
+- [two-stage-reconstruction.md](two-stage-reconstruction.md): collision A and 66 Myr geological evolution B, compared with modern measurements through observation operators.
+- [collision-reconstruction.md](collision-reconstruction.md) and [collision-parameters.csv](collision-parameters.csv): physical equations and evidence behind initial conditions.
+- [modern-model/](modern-model/): existing numerical constraints, reduced melt-volume model, selected core observations and seismic importer; [acquisition status](modern-model/acquisition.md).
+- [quantities.csv](quantities.csv) and [cross-references.csv](cross-references.csv): source-linked quantitative records and model dependencies.
+
+The first deliverable is a provisional modern crater volume with provenance masks and testable gravity/seismic forward operators. Real seismic binaries are still unacquired. The modern model is not yet a measured 3D reconstruction; neither full simulation has run. The master plan supersedes the earlier ordering below, which remains as historical context and a downstream research inventory.
 
 ## Initial source survey
 
@@ -39,7 +51,7 @@ See [data-sources.csv](data-sources.csv). Prioritize original output, inputs and
 ## Initial physical anchors
 
 - Impact age ~66 Ma; final crater diameter ~180–200 km (definition dependent); transient cavity diameter ~80–100 km (Gulick 2019, not the final crater).
-- Impactor diameter generally estimated ~10–15 km. Carbonaceous affinity is supported by isotope measurements, but actual bulk density/porosity and velocity remain uncertain. Do not infer unique velocity from crater diameter.
+- Impactor diameter is model-dependent; published reference cases include diameters of 12.2, 13, 14 and 17 km (see collision-reconstruction.md). Carbonaceous affinity is supported by isotope measurements, but actual bulk density/porosity and velocity remain uncertain. Do not infer unique velocity from crater diameter.
 - Collins 2020 favors 45–60 degrees from horizontal, arriving from NE. Use paleogeographic coordinates and distinguish source azimuth from travel azimuth.
 - Range 2022 fiducial tsunami simulation uses D=14 km, density=2650 kg/m3, v=12 km/s, vertical axisymmetry. This is a published reference case, not proof of true geometry. Sphere mass ~3.81e15 kg; kinetic energy ~2.74e23 J (derived); tsunami energy efficiency 0.19% of kinetic energy in that model.
 - Meschede 2011 finds that distributed source and realistic Earth structure reduce antipodal displacement versus ideal point-source/spherical models by about a factor of four. Use published displacement, velocity, strain and stress as separate metrics.
@@ -79,7 +91,7 @@ Common output schema: scenario_id, model_id, variable, t_since_impact_s, paleola
 
 Start with Python NumPy/SciPy/xarray/netCDF4/pandas/matplotlib. GeoClaw and SPECFEM3D_GLOBE are candidate open solvers for later stages; iSALE is restricted and PlanetWRF available by request, so first reproduce public outputs, not proprietary solvers. Use the published tsunami initial-condition files rather than inventing a source from impact energy. Reduced physical tests: sphere mass and kinetic energy; great-circle distances; shallow-water speed sqrt(g*h) in constant depth; diffusion and energy balance for prescribed flux; conservation checks. These are sanity checks, not event simulations. For temperature, distinguish thermal radiation absorbed by the surface from atmospheric sensible heat, latent heat, convection and subsurface diffusion. For seismic waves do not estimate ground acceleration from total impact energy alone.
 
-First milestone: ingest dataset manifests, reproduce plots and build a cross-model timeline at locations in a shared paleogeographic frame. Second: implement independent reduced models and compare with data before coupling. Third: test uncertainty and whether coupling yields genuinely new constraints.
+Current milestone order is in the master plan: modern geometry and forward geophysics, geological evolution and preimpact target, collision reproduction, joint inversion, and finally global consequences.
 
 ## Scientific standards
 
