@@ -70,3 +70,7 @@ Verified starting literature: Morgan et al. 2022 review (https://doi.org/10.1038
 ## Stop conditions
 
 Do not deepen one facet indefinitely before first-pass coverage elsewhere. Do not download the complete 10.1 GB Collins archive by default; choose small data, metadata or reduced fields. Do not claim an integrated simulation until actual compatible modules run and pass conservation, verification, uncertainty and validation checks. Reassess coverage after each acquisition pass rather than counting files as scientific completeness.
+
+## Integrated source reference v0.1
+
+[reference/README.md](reference/README.md) and [reference/reference-index.csv](reference/reference-index.csv) now link acquired native data to physical facets. Includes all 719 MAD rows and 13 stratigraphic intervals, mineralogy/fossil/isotope indices with sample-pairing limits, native 65/70 Ma grid metadata (age-label discrepancy flagged), Maastrichtian climate variable metadata, and nine distinct original impact scenarios. Original data preserved; no exact 66 Ma coupled field yet.

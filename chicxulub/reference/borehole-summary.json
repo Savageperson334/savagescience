@@ -1,0 +1,399 @@
+{
+  "site": {
+    "id": "364-M0077A",
+    "latitude": 21.45015,
+    "longitude": -89.949367,
+    "coordinate_epoch": "modern",
+    "seafloor_elevation_m": -19.8
+  },
+  "rows": {
+    "mad": 719,
+    "mineralogy": 183,
+    "foraminifera": 106,
+    "isotopes": 43,
+    "units": 13
+  },
+  "unit_stats": [
+    {
+      "unit": "1A",
+      "top": 505.7,
+      "bottom": 530.18,
+      "description": "Top of core",
+      "mad_rows": 21,
+      "mad_pass": 21,
+      "bulk_density": {
+        "n": 21,
+        "min": 1815,
+        "median": 2045.9999999999998,
+        "max": 2152,
+        "mean": 2018.2380952380952
+      },
+      "porosity": {
+        "n": 21,
+        "min": 0.084,
+        "median": 0.296,
+        "max": 0.38,
+        "mean": 0.27699999999999997
+      },
+      "mineralogy_rows": 0,
+      "foraminifera_rows": 19
+    },
+    {
+      "unit": "1B",
+      "top": 530.18,
+      "bottom": 537.8,
+      "description": "Sharp erosional contact that truncates underlying thin grainstone",
+      "mad_rows": 6,
+      "mad_pass": 5,
+      "bulk_density": {
+        "n": 5,
+        "min": 1829,
+        "median": 1939,
+        "max": 2113,
+        "mean": 1956
+      },
+      "porosity": {
+        "n": 5,
+        "min": 0.227,
+        "median": 0.284,
+        "max": 0.352,
+        "mean": 0.29219999999999996
+      },
+      "mineralogy_rows": 0,
+      "foraminifera_rows": 5
+    },
+    {
+      "unit": "1C",
+      "top": 537.8,
+      "bottom": 559.75,
+      "description": "Erosional contact that truncates underlying dark marlstone/claystone",
+      "mad_rows": 16,
+      "mad_pass": 16,
+      "bulk_density": {
+        "n": 16,
+        "min": 1937,
+        "median": 2037.5,
+        "max": 2286,
+        "mean": 2048.8125
+      },
+      "porosity": {
+        "n": 16,
+        "min": 0.198,
+        "median": 0.28,
+        "max": 0.354,
+        "mean": 0.27725
+      },
+      "mineralogy_rows": 0,
+      "foraminifera_rows": 13
+    },
+    {
+      "unit": "1D",
+      "top": 559.75,
+      "bottom": 580.89,
+      "description": "Gradational contact designated as the last dark millimeter-scale marlstone/limestone",
+      "mad_rows": 15,
+      "mad_pass": 15,
+      "bulk_density": {
+        "n": 15,
+        "min": 1844,
+        "median": 2065,
+        "max": 2346,
+        "mean": 2044.4666666666667
+      },
+      "porosity": {
+        "n": 15,
+        "min": 0.158,
+        "median": 0.269,
+        "max": 0.327,
+        "mean": 0.26006666666666667
+      },
+      "mineralogy_rows": 0,
+      "foraminifera_rows": 7
+    },
+    {
+      "unit": "1E",
+      "top": 580.89,
+      "bottom": 607.27,
+      "description": "Change to bluish colored marlstones at the top",
+      "mad_rows": 22,
+      "mad_pass": 22,
+      "bulk_density": {
+        "n": 22,
+        "min": 2021,
+        "median": 2320.5,
+        "max": 2604,
+        "mean": 2281
+      },
+      "porosity": {
+        "n": 22,
+        "min": 0.053,
+        "median": 0.1905,
+        "max": 0.353,
+        "mean": 0.21277272727272728
+      },
+      "mineralogy_rows": 0,
+      "foraminifera_rows": 21
+    },
+    {
+      "unit": "1F",
+      "top": 607.27,
+      "bottom": 616.58,
+      "description": "Top of a prominent carbonate cemented surface",
+      "mad_rows": 3,
+      "mad_pass": 3,
+      "bulk_density": {
+        "n": 3,
+        "min": 2441,
+        "median": 2469,
+        "max": 2496,
+        "mean": 2468.6666666666665
+      },
+      "porosity": {
+        "n": 3,
+        "min": 0.115,
+        "median": 0.142,
+        "max": 0.154,
+        "mean": 0.137
+      },
+      "mineralogy_rows": 0,
+      "foraminifera_rows": 38
+    },
+    {
+      "unit": "1G",
+      "top": 616.58,
+      "bottom": 617.33,
+      "description": "Contact between light green claystone and underlying brown siltstone",
+      "mad_rows": 0,
+      "mad_pass": 0,
+      "bulk_density": null,
+      "porosity": null,
+      "mineralogy_rows": 0,
+      "foraminifera_rows": 2
+    },
+    {
+      "unit": "2A",
+      "top": 617.33,
+      "bottom": 664.52,
+      "description": "Sharp stylolitized contact at top of suevite",
+      "mad_rows": 40,
+      "mad_pass": 40,
+      "bulk_density": {
+        "n": 40,
+        "min": 2004,
+        "median": 2057,
+        "max": 2148,
+        "mean": 2064
+      },
+      "porosity": {
+        "n": 40,
+        "min": 0.309,
+        "median": 0.3475,
+        "max": 0.378,
+        "mean": 0.3479250000000001
+      },
+      "mineralogy_rows": 0,
+      "foraminifera_rows": 0
+    },
+    {
+      "unit": "2B",
+      "top": 664.52,
+      "bottom": 712.84,
+      "description": "Erosional contact at Section 55R-3, 6-16 cm",
+      "mad_rows": 40,
+      "mad_pass": 40,
+      "bulk_density": {
+        "n": 40,
+        "min": 1877,
+        "median": 2177,
+        "max": 2674,
+        "mean": 2178.975
+      },
+      "porosity": {
+        "n": 40,
+        "min": 0.027,
+        "median": 0.294,
+        "max": 0.396,
+        "mean": 0.2865500000000001
+      },
+      "mineralogy_rows": 0,
+      "foraminifera_rows": 0
+    },
+    {
+      "unit": "2C",
+      "top": 712.84,
+      "bottom": 721.61,
+      "description": "Gradational change from mid-brown suevite matrix with subangular to subrounded clasts to dark-brown suevite matrix with angular to subangular clasts",
+      "mad_rows": 7,
+      "mad_pass": 7,
+      "bulk_density": {
+        "n": 7,
+        "min": 2270,
+        "median": 2348,
+        "max": 2475,
+        "mean": 2362.8571428571427
+      },
+      "porosity": {
+        "n": 7,
+        "min": 0.16,
+        "median": 0.202,
+        "max": 0.251,
+        "mean": 0.20485714285714288
+      },
+      "mineralogy_rows": 0,
+      "foraminifera_rows": 0
+    },
+    {
+      "unit": "3A",
+      "top": 721.61,
+      "bottom": 737.56,
+      "description": "First occurrence of massive black melt rock with green schlieren",
+      "mad_rows": 13,
+      "mad_pass": 13,
+      "bulk_density": {
+        "n": 13,
+        "min": 2272,
+        "median": 2384,
+        "max": 2447,
+        "mean": 2374.769230769231
+      },
+      "porosity": {
+        "n": 13,
+        "min": 0.141,
+        "median": 0.196,
+        "max": 0.24,
+        "mean": 0.19292307692307692
+      },
+      "mineralogy_rows": 0,
+      "foraminifera_rows": 0
+    },
+    {
+      "unit": "3B",
+      "top": 737.56,
+      "bottom": 747.02,
+      "description": "Last occurrence of massive black melt rock with green schlieren",
+      "mad_rows": 9,
+      "mad_pass": 9,
+      "bulk_density": {
+        "n": 9,
+        "min": 2244,
+        "median": 2264,
+        "max": 2388,
+        "mean": 2291.5555555555557
+      },
+      "porosity": {
+        "n": 9,
+        "min": 0.133,
+        "median": 0.223,
+        "max": 0.264,
+        "mean": 0.22066666666666668
+      },
+      "mineralogy_rows": 0,
+      "foraminifera_rows": 0
+    },
+    {
+      "unit": "4",
+      "top": 747.02,
+      "bottom": 1334.69,
+      "description": "First occurrence of granitoid larger than 1 m",
+      "mad_rows": 527,
+      "mad_pass": 526,
+      "bulk_density": {
+        "n": 526,
+        "min": 1978,
+        "median": 2458,
+        "max": 2668,
+        "mean": 2442.1425855513307
+      },
+      "porosity": {
+        "n": 526,
+        "min": 0.061,
+        "median": 0.101,
+        "max": 0.416,
+        "mean": 0.11338783269961976
+      },
+      "mineralogy_rows": 183,
+      "foraminifera_rows": 0
+    }
+  ],
+  "outside": {
+    "mad": 0,
+    "mineralogy": 0,
+    "foraminifera": 1
+  },
+  "flagged": [
+    {
+      "row": 23,
+      "label": "364-M0077A-12R-3,67-69",
+      "depth_mbsf": 533.72,
+      "unit": "1B",
+      "rho_bulk_kg_m3": 776,
+      "rho_dry_kg_m3": -459,
+      "rho_grain_kg_m3": 2229,
+      "porosity_fraction": 1.206,
+      "void_ratio": -5.857,
+      "status": "flag",
+      "comment": "Broke beaker"
+    },
+    {
+      "row": 305,
+      "label": "364-M0077A-147R-3,2-4",
+      "depth_mbsf": 876.97,
+      "unit": "4",
+      "rho_bulk_kg_m3": 2682,
+      "rho_dry_kg_m3": 2702,
+      "rho_grain_kg_m3": 2652,
+      "porosity_fraction": -0.019,
+      "void_ratio": -0.018,
+      "status": "flag",
+      "comment": ""
+    }
+  ],
+  "mineral_sum": {
+    "n": 182,
+    "min": 99,
+    "median": 100,
+    "max": 101,
+    "mean": 99.96703296703296
+  },
+  "mineral_missing": 1,
+  "mineral_negative": 0,
+  "foram_cuttings": 1,
+  "foram_duplicate_headers": [
+    "Chiloguembelina spp.",
+    "P. pseudoinconstans"
+  ],
+  "isotope_gt100": 5,
+  "isotope_missing_carbonate": 1,
+  "exact_label_matches": {
+    "mad_mineralogy": [
+      {
+        "left_row": 189,
+        "right_row": 1,
+        "label": "364-M0077A-96R-1,89-91",
+        "depth_difference_m": 0
+      }
+    ],
+    "mad_foram": [],
+    "mad_isotope": [],
+    "foram_isotope": [
+      {
+        "left_row": 102,
+        "right_row": 6,
+        "label": "364-M0077A-40R-1,10-11",
+        "depth_difference_m": null
+      },
+      {
+        "left_row": 106,
+        "right_row": 40,
+        "label": "364-M0077A-40R-1,97-98",
+        "depth_difference_m": null
+      }
+    ]
+  },
+  "checks": {
+    "counts": true,
+    "contiguous_units": true,
+    "mad_partition": true,
+    "mad_flags": true
+  }
+}
