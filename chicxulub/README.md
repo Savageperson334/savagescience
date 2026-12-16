@@ -4,11 +4,15 @@ Started 2026-12-14. Independent SavageScience side project. Research and reprodu
 
 ## Objective
 
-Reconstruct the 66 Ma event as a set of coupled, time-dependent physical fields on the actual Late Cretaceous Earth. Ask what conditions existed at any paleolocation from seconds to decades after impact, with particular attention to the first day, far field and antipode. Separate measurable ground motion, air overpressure, radiative flux, near-surface air temperature, ocean waves, aerosol opacity and ecological stress: these are not interchangeable. The present-day crater and its 66 Myr geological evolution are now core components of the reconstruction, not optional extensions. Global aftermath modeling is downstream of the two-stage reconstruction.
+Reconstruct the 66 Ma event as a set of coupled, time-dependent physical fields on the actual Late Cretaceous Earth. Ask what conditions existed at any paleolocation from seconds to decades after impact, with particular attention to the first day, far field and antipode. Separate measurable ground motion, air overpressure, radiative flux, near-surface air temperature, ocean waves, aerosol opacity and ecological stress: these are not interchangeable. The present-day crater and its 66 Myr geological evolution are now core components of the reconstruction, not optional extensions. Global aftermath modeling now proceeds in parallel using distinct published reference scenarios.
 
-## Current master plan (2026-12-15)
+## Current development sequence (2026-12-16)
 
-**Start here: [MASTER-PLAN.md](MASTER-PLAN.md)** — nine work packages with data requirements, model specifications, validation gates, uncertainty propagation and an immediate execution queue.
+**Start here: [BREADTH-FIRST.md](BREADTH-FIRST.md).** We now pursue five parallel programs: ancient Earth, collision, first-day propagation, environmental aftermath and surviving evidence. [facet-inventory.csv](facet-inventory.csv) tracks 40 facets, their evidence stages, required variables and next actions. Prioritize broad acquisition and model interfaces before deeper crater tuning. The earlier master plan remains the detailed crater branch roadmap.
+
+## Detailed crater branch plan (2026-12-15)
+
+**[MASTER-PLAN.md](MASTER-PLAN.md)** — nine work packages with data requirements, model specifications, validation gates, uncertainty propagation and an immediate execution queue.
 
 - [additional-data.csv](additional-data.csv): prioritized 30-entry acquisition backlog covering boreholes, geophysics, preimpact geology, plate kinematics, material physics and independent constraints. Includes existing entries for cross-reference; not 30 newly acquired datasets.
 - [two-stage-reconstruction.md](two-stage-reconstruction.md): collision A and 66 Myr geological evolution B, compared with modern measurements through observation operators.
