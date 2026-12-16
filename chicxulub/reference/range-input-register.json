@@ -1,0 +1,499 @@
+{
+  "source": "https://doi.org/10.7910/DVN/GWOFIO",
+  "license": "CC0 1.0",
+  "asteroid_input": {
+    "VERSION": {
+      "description": "__DO NOT MODIFY__",
+      "values": [
+        "4.1"
+      ]
+    },
+    "DIMENSION": {
+      "description": "dimension of input file",
+      "values": [
+        "2"
+      ]
+    },
+    "PATH": {
+      "description": "Data file path",
+      "values": [
+        "./"
+      ]
+    },
+    "MODEL": {
+      "description": "Modelname",
+      "values": [
+        "Chicxulub_1km_hr"
+      ]
+    },
+    "GRIDH": {
+      "description": "horizontal cells",
+      "values": [
+        "0",
+        "2500",
+        "150"
+      ]
+    },
+    "GRIDV": {
+      "description": "vertical cells",
+      "values": [
+        "260",
+        "600",
+        "150"
+      ]
+    },
+    "GRIDEXT": {
+      "description": "ext. factor",
+      "values": [
+        "1.02d0"
+      ]
+    },
+    "GRIDSPC": {
+      "description": "grid spacing",
+      "values": [
+        "1.0D2"
+      ]
+    },
+    "CYL": {
+      "description": "Cylind. geometry",
+      "values": [
+        "1.0D0"
+      ]
+    },
+    "GRIDSPCM": {
+      "description": "max. grid spacing",
+      "values": [
+        "-40.D0"
+      ]
+    },
+    "S_TYPE": {
+      "description": "setup type",
+      "values": [
+        "DEFAULT"
+      ]
+    },
+    "T_SURF": {
+      "description": "Surface temp",
+      "values": [
+        "293.D0"
+      ]
+    },
+    "GRAV_V": {
+      "description": "gravity",
+      "values": [
+        "-9.81D0"
+      ]
+    },
+    "OBJNUM": {
+      "description": "number of objects",
+      "values": [
+        "1"
+      ]
+    },
+    "OBJRESH": {
+      "description": "CPPR horizontal",
+      "values": [
+        "70"
+      ]
+    },
+    "OBJVEL": {
+      "description": "object velocity",
+      "values": [
+        "-1.2D4"
+      ]
+    },
+    "OBJMAT": {
+      "description": "object material",
+      "values": [
+        "granite"
+      ]
+    },
+    "OBJDAM": {
+      "description": "object damage",
+      "values": [
+        "1.D0"
+      ]
+    },
+    "OBJTYPE": {
+      "description": "object type",
+      "values": [
+        "SPHEROID"
+      ]
+    },
+    "LAYNUM": {
+      "description": "layers number",
+      "values": [
+        "3"
+      ]
+    },
+    "LAYPOS": {
+      "description": "layer position",
+      "values": [
+        "325",
+        "365",
+        "375"
+      ]
+    },
+    "LAYMAT": {
+      "description": "layer material",
+      "values": [
+        "granite",
+        "calcite",
+        "water"
+      ]
+    },
+    "LAYTPROF": {
+      "description": "thermal profile",
+      "values": [
+        "CONST",
+        "CONST",
+        "CONST"
+      ]
+    },
+    "DT": {
+      "description": "initial time increment",
+      "values": [
+        "5.0D-3"
+      ]
+    },
+    "DTMAX": {
+      "description": "maximum timestep",
+      "values": [
+        "5.D-2"
+      ]
+    },
+    "TEND": {
+      "description": "end time",
+      "values": [
+        "6.001D2"
+      ]
+    },
+    "DTSAVE": {
+      "description": "save interval",
+      "values": [
+        "5.D0"
+      ]
+    },
+    "TOFF": {
+      "description": "toff",
+      "values": [
+        "16.D0"
+      ]
+    },
+    "CVIB": {
+      "description": "c_vib",
+      "values": [
+        "0.1D0"
+      ]
+    },
+    "VIB_MAX": {
+      "description": "Max. vib.vel.",
+      "values": [
+        "200."
+      ]
+    },
+    "BND_L": {
+      "description": "left",
+      "values": [
+        "FREESLIP"
+      ]
+    },
+    "BND_R": {
+      "description": "right",
+      "values": [
+        "FREESLIP"
+      ]
+    },
+    "BND_B": {
+      "description": "bottom",
+      "values": [
+        "NOSLIP"
+      ]
+    },
+    "BND_T": {
+      "description": "top",
+      "values": [
+        "OUTFLOW"
+      ]
+    },
+    "AVIS": {
+      "description": "art. visc. linear",
+      "values": [
+        "0.24D0"
+      ]
+    },
+    "AVIS2": {
+      "description": "art. visc. quad.",
+      "values": [
+        "1.20D0"
+      ]
+    },
+    "ROCUTOFF": {
+      "description": "denstiy cuttoff",
+      "values": [
+        "10.D0"
+      ]
+    },
+    "TR_QUAL": {
+      "description": "integration qual.",
+      "values": [
+        "1"
+      ]
+    },
+    "TR_SPCH": {
+      "description": "tracer spacing X",
+      "values": [
+        "-2.D0",
+        "-2.D0",
+        "-2.D0"
+      ]
+    },
+    "TR_SPCV": {
+      "description": "tracer spacing Y",
+      "values": [
+        "-2.D0",
+        "-2.D0",
+        "-2.D0"
+      ]
+    },
+    "TR_VAR": {
+      "description": "add. tracer fiels",
+      "values": [
+        "#TrP-TrT#"
+      ]
+    },
+    "STRESS": {
+      "description": "Consider stress",
+      "values": [
+        "1"
+      ]
+    },
+    "QUALITY": {
+      "description": "Compression rate",
+      "values": [
+        "-50"
+      ]
+    },
+    "VARLIST": {
+      "description": "List of variables",
+      "values": [
+        "#Den-Tmp-Pre-Sie-Yld-YAc-Dam-VEL#"
+      ]
+    }
+  },
+  "material_input": {
+    "MATNAME": {
+      "description": "Material name",
+      "values": [
+        "granite",
+        "calcite",
+        "water"
+      ]
+    },
+    "EOSNAME": {
+      "description": "EOS name",
+      "values": [
+        "granit2",
+        "calcite",
+        "water__"
+      ]
+    },
+    "EOSTYPE": {
+      "description": "EOS type",
+      "values": [
+        "aneos",
+        "aneos",
+        "tillo"
+      ]
+    },
+    "STRMOD": {
+      "description": "Strength model",
+      "values": [
+        "ROCK",
+        "ROCK",
+        "HYDRO"
+      ]
+    },
+    "DAMMOD": {
+      "description": "Damage model",
+      "values": [
+        "IVANOV",
+        "IVANOV",
+        "NONE"
+      ]
+    },
+    "ACFL": {
+      "description": "Acoustic fluidisation",
+      "values": [
+        "BLOCK",
+        "BLOCK",
+        "NONE"
+      ]
+    },
+    "PORMOD": {
+      "description": "Porosity model",
+      "values": [
+        "NONE",
+        "NONE",
+        "NONE"
+      ]
+    },
+    "THSOFT": {
+      "description": "Thermal softening",
+      "values": [
+        "OHNAKA",
+        "OHNAKA",
+        "NONE"
+      ]
+    },
+    "LDWEAK": {
+      "description": "Low density weakening",
+      "values": [
+        "POLY",
+        "POLY",
+        "NONE"
+      ]
+    },
+    "POIS": {
+      "description": "pois",
+      "values": [
+        "3.0000D-01",
+        "3.0000D-01",
+        "5.00000D-1"
+      ]
+    },
+    "TMELT0": {
+      "description": "tmelt0",
+      "values": [
+        "1.6730D+03",
+        "1.5000D+03",
+        "273.D0"
+      ]
+    },
+    "TFRAC": {
+      "description": "tfrac",
+      "values": [
+        "1.2000D+00",
+        "1.2000D+00",
+        "2.1D3"
+      ]
+    },
+    "ASIMON": {
+      "description": "a_simon",
+      "values": [
+        "6.0000D+09",
+        "6.0000D+09",
+        "1.84D0"
+      ]
+    },
+    "CSIMON": {
+      "description": "c_simon",
+      "values": [
+        "3.0000D+00",
+        "3.0000D+00",
+        "3.00D0"
+      ]
+    },
+    "YDAM0": {
+      "description": "ydam0 (ycoh)",
+      "values": [
+        "1.0000D+04",
+        "1.0000D+04",
+        "XXXXX"
+      ]
+    },
+    "FRICDAM": {
+      "description": "fricdam",
+      "values": [
+        "6.0000D-01",
+        "4.0000D-01",
+        "XXXXX"
+      ]
+    },
+    "YLIMDAM": {
+      "description": "ylimdam",
+      "values": [
+        "2.5000D+09",
+        "5.0000D+08",
+        "XXXXX"
+      ]
+    },
+    "YINT0": {
+      "description": "yint0",
+      "values": [
+        "1.0000D+07",
+        "5.0000D+06",
+        "XXXXX"
+      ]
+    },
+    "FRICINT": {
+      "description": "fricint",
+      "values": [
+        "2.0000D+00",
+        "1.0000D+00",
+        "XXXXX"
+      ]
+    },
+    "YLIMINT": {
+      "description": "ylimint",
+      "values": [
+        "2.5000D+09",
+        "5.0000D+08",
+        "XXXXX"
+      ]
+    },
+    "IVANOV_A": {
+      "description": "Damage parameter",
+      "values": [
+        "1.0000D-04",
+        "1.0000D-04",
+        "XXXXX"
+      ]
+    },
+    "IVANOV_B": {
+      "description": "Damage parameter",
+      "values": [
+        "1.0000D-11",
+        "1.0000D-11",
+        "XXXXX"
+      ]
+    },
+    "IVANOV_C": {
+      "description": "Damage parameter",
+      "values": [
+        "3.0000D+08",
+        "3.0000D+08",
+        "XXXXX"
+      ]
+    },
+    "GAMETA": {
+      "description": "gam_eta",
+      "values": [
+        "8.0000D-03",
+        "0.0000D-03",
+        "XXXXX"
+      ]
+    },
+    "GAMBETA": {
+      "description": "gam_beta",
+      "values": [
+        "1.1500D+02",
+        "0.0000D+02",
+        "XXXXX"
+      ]
+    }
+  },
+  "scenario": {
+    "id": "R22_1km",
+    "source": "Range2022",
+    "dimension": 2,
+    "angle_deg": 90,
+    "speed_km_s": 12,
+    "diameter_km": 14,
+    "grid_m": 100,
+    "target_layers": "granite;calcite;water",
+    "end_s": 600.1,
+    "projectile": "granite",
+    "note": "axisymmetric vertical; 1km ocean from MODEL and README; MOM6 handoff at 600s, no output grid"
+  }
+}
