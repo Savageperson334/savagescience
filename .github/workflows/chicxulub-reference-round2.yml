@@ -1,0 +1,26 @@
+name: Acquire selected cross-domain reference assets
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/chicxulub-reference-round2.yml']
+permissions:
+  contents: write
+concurrency:
+  group: chicxulub-reference-data
+  cancel-in-progress: false
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 chicxulub/data-acquisition/fetch-round2.py
+      - name: Commit verified assets
+        run: |
+          git add -- chicxulub/data-acquisition/original/
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Acquire small tsunami and ecosystem reference assets"
+          git push origin HEAD:main
