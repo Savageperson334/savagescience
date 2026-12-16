@@ -1,5 +1,7 @@
 # General physical consistency experiments v0.1
 
+For a concise research summary and interpretation, see [Report 01](REPORT-01.md).
+
 2026-12-16. Four reduced, scenario-conditional experiments. Run `node general-tests.js` from this folder; outputs JSON to stdout. [general-results.json](general-results.json) records the executed result. The exact calculate function was executed in the connector JS runtime, not independently via Node CLI. All six assertions passed; not a validation of an integrated physical reconstruction.
 
 ## GEX01: impact and material budget
