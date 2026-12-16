@@ -1,0 +1,27 @@
+name: Acquire bounded Chicxulub reference data
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/chicxulub-reference-data.yml']
+permissions:
+  contents: write
+concurrency:
+  group: chicxulub-reference-data
+  cancel-in-progress: false
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch and verify public sources
+        run: python3 chicxulub/data-acquisition/fetch.py
+      - name: Commit verified assets and per-source results
+        run: |
+          git add -- chicxulub/data-acquisition/original/
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Acquire bounded Chicxulub original datasets and source manifests"
+          git push origin HEAD:main
