@@ -2,6 +2,8 @@
 
 2026-12-16. Parallel work package on branch chatgpt/ocean-chemistry-reference, deliberately isolated from claude/round-02-checks. No changes to shared convergence registers or Claude's files. Proposed facet links F25/F26/F32/F34; interfaces I12/I14/I15. See [script](carbonate-box.js) and [results](carbonate-box-results.json). AI-assisted preliminary calculation, not peer reviewed.
 
+**Follow-up v0.2:** [Time-resolved model and reference comparison](TRANSIENT.md) now tests finite gas exchange, rainout, upper/deep mixing and a conditional NOx addition. It includes 72 rate scenarios, an independent numerical equilibrium cross-check, and terrestrial CO2 proxy provenance. The original equilibrium results below remain unchanged.
+
 ## Independent anchors and dependencies
 
 - Henehan et al. (2019), https://doi.org/10.1073/pnas.1905989116: boron isotope proxy at Geulhemmerberg boundary clay indicates about -0.25 surface pH within ~100–1000 years. Earliest deposits may be eroded. Their ~900 to ~1600 ppm CO2 inference uses the same pH proxy and model-derived alkalinity, NOT independent CO2 evidence.
@@ -18,7 +20,7 @@ Sulfur as effective fully oxidized unneutralized H2SO4 removes 2 mol alkalinity 
 
 ## Main results
 
-56 reference scenarios and 18 alkalinity sensitivity cases. All five assertions passed (zero perturbation, carbon and alkalinity conservation, acid and added carbon lower pH). Exact JS function executed in connector runtime; Node CLI not independently executed. An initial trial including 10 m and high S exceeded the root bracket; excluded rather than extending an approximate chemistry model into strong acid conditions. Domain 50–750 m is a modeling choice, not evidence against shallower/local effects.
+56 reference scenarios and 18 alkalinity sensitivity cases. All five assertions passed (zero perturbation, carbon and alkalinity conservation, acid and added carbon lower pH). The original JS function executed in connector runtime; a subsequent independent Node CLI run produced exactly the committed JSON (see v0.2). An initial trial including 10 m and high S exceeded the root bracket; excluded rather than extending an approximate chemistry model into strong acid conditions. Domain 50–750 m is a modeling choice, not evidence against shallower/local effects.
 
 For 425 Gt CO2 and complete effective acid delivery:
 
@@ -42,4 +44,4 @@ At fixed modern dry atmosphere mass, 425 Gt CO2 would raise concentration by ~54
 | OC02 | cross-domain constraint | Sulfur-source scenarios and pH proxy can be connected through conserved alkalinity and carbon, but net delivery and effective volume are strongly degenerate. |
 | OC03 | model sensitivity | Shallow effective ocean volume gives much stronger acidification than deep mixed volume; deposition timescale and buffering must be modeled before inferring S. |
 
-Do not assign shared R IDs until after Claude's merge. Next steps: acquire Henehan site-level boron isotope supplement (check license), extract explicit GENIE TA and temperature at sites, run PyCO2SYS independent equilibrium verification, implement time-dependent rainout/gas exchange and vertical mixing, add NOx and carbonate dissolution, compare against Tyrrell 2015 published benchmark and independent carbon-cycle evidence. No new original data acquired here.
+Do not assign shared R IDs until after Claude's merge. Next steps: acquire Henehan site-level boron isotope supplement (check license), extract explicit GENIE TA and temperature at sites, run PyCO2SYS independent equilibrium verification, extend the v0.2 time-dependent rainout/gas exchange and vertical mixing model with carbonate dissolution, compare against Tyrrell 2015 published benchmark and independent carbon-cycle evidence. No new original data acquired here.
