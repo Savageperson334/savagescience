@@ -73,6 +73,8 @@ For the one-proton step ($d=1$), the repository reports:
 | 26 better-resolved H–Fe parent–ion pairs | 4.56% | **0.385%** | 4.93% |
 | All 91 available parent–ion pairs | 1.56% | **0.278%** | 4.22% |
 
+> **Better baseline:** adding a shell count from the electron number, $S+A$, gives **0.119%** and **0.135%** on the same two sets, without needing $B$. Contraction remains useful as a lower bound. See the [comparison](references/shell-gain-comparison.md).
+
 Values are median absolute percentage errors in the **binding gain**, not the full binding energy. The 26-pair subset has a summed endpoint uncertainty scale below 1% of the gain. The contraction recovers a median 92.57% of the frozen-model shortfall in that subset and uses no coefficients fitted to target energies. The counts-only comparator has different information requirements.
 
 | Isoelectronic comparison | Prediction (eV) | Evaluated reference (eV) |

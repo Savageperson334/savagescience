@@ -1,0 +1,105 @@
+{
+ "source_map_names": {
+  "modern": "Holocene_0.0Ma",
+  "66Ma": "KT_Boundary_66Ma",
+  "69Ma": "Late_Cretaceous_69Ma"
+ },
+ "flat_ocean_error": {
+  "median": 0.0123,
+  "worst": 0.0396
+ },
+ "maps": {
+  "66Ma": {
+   "alignment_misfit": 0.0017,
+   "misfit_without_alignment": 0.244,
+   "paleo_lat_lon": {
+    "Chicxulub": [
+     25.2,
+     -71.6
+    ],
+    "Tanis": [
+     51.9,
+     -79.0
+    ]
+   },
+   "map_elevation_at_site_m": {
+    "Chicxulub": 983,
+    "Tanis": 321
+   },
+   "nearest_gulf_water_to_tanis": {
+    "lat_lon": [
+     33.75,
+     -74.25
+    ],
+    "distance_km": 2057,
+    "arrival_h": 3.0
+   },
+   "tanis_if_a_seaway_filled_the_gap_h": {
+    "50m": 28.8,
+    "100m": 21.2,
+    "200m": 15.9
+   },
+   "antipode": {
+    "lat_lon": [
+     -25.2,
+     108.4
+    ],
+    "nearest_sea_km": 11,
+    "arrival_h": 28.7
+   },
+   "ocean_area_reached_pct": {
+    "1h": 0.2,
+    "4h": 2.4,
+    "12h": 25.7,
+    "24h": 82.0,
+    "48h": 99.6
+   }
+  },
+  "69Ma": {
+   "alignment_misfit": 0.0019,
+   "misfit_without_alignment": 0.29,
+   "paleo_lat_lon": {
+    "Chicxulub": [
+     25.7,
+     -69.7
+    ],
+    "Tanis": [
+     52.5,
+     -76.3
+    ]
+   },
+   "map_elevation_at_site_m": {
+    "Chicxulub": 1197,
+    "Tanis": 228
+   },
+   "nearest_gulf_water_to_tanis": {
+    "lat_lon": [
+     33.75,
+     -75.25
+    ],
+    "distance_km": 2086,
+    "arrival_h": 2.5
+   },
+   "tanis_if_a_seaway_filled_the_gap_h": {
+    "50m": 28.6,
+    "100m": 21.0,
+    "200m": 15.5
+   },
+   "antipode": {
+    "lat_lon": [
+     -25.7,
+     110.3
+    ],
+    "nearest_sea_km": 14,
+    "arrival_h": 29.2
+   },
+   "ocean_area_reached_pct": {
+    "1h": 0.2,
+    "4h": 2.3,
+    "12h": 23.9,
+    "24h": 80.7,
+    "48h": 99.2
+   }
+  }
+ }
+}

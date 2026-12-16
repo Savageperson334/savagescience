@@ -37,7 +37,7 @@ Most Tanis spherules are 0.3–1.4 mm. Compared with published seismic arrivals 
 - A 1 mm grain lands at 59–71 minutes, at the start of the 1–2 hour window that LeVeque et al. infer.
 - Single grains smaller than about 0.46–0.50 mm (45° and 60° launches) are still in the air at 2 hours. Finding 0.3 mm grains in a deposit laid down within 2 hours would need collective fall, a longer deposition time, or a different source for those grains.
 
-**Limits.** [Goldin's simulations](https://repository.arizona.edu/handle/10150/195889) found that spherules sink through the lower atmosphere as plumes, faster than single grains, so these fall times are closer to upper limits. Hollow or lighter grains fall more slowly: at 2,000 kg/m³, a 1 mm grain takes 56 minutes. The atmosphere is modern. Modern rotation shortens the 30–60° flights by 0.3–1.3 minutes. DePalma et al. say their trajectories include drag, so how they define arrival should be checked in their supplement before this is called a disagreement.
+**Limits.** [Goldin's simulations](https://repository.arizona.edu/handle/10150/195889) found that spherules sink through the lower atmosphere as plumes, faster than single grains, so these fall times are closer to upper limits. Hollow or lighter grains fall more slowly: at 2,000 kg/m³, a 1 mm grain takes 56 minutes. The atmosphere is modern. Modern rotation shortens the 30–60° flights by 0.3–1.3 minutes. DePalma et al. define arrival as reaching the top of the atmosphere above Tanis, so the fall time is additional ([Report 03](REPORT-03.md)).
 
 **Test.** Grain size through the Tanis deposit should separate the two cases. Single-grain fall predicts coarse grains first and fine grains later. Collective fall predicts mixed sizes from the start.
 
@@ -96,6 +96,6 @@ The +10.7 result is not a validated model. It is one of nine cases, it leaves ou
 
 ## Next
 
-1. Read the DePalma supplement for the definition of arrival and for grain size by height in the deposit.
+1. Read the DePalma supplement for grain size by height in the deposit.
 2. Get the flux curve from Johnson et al. 2026 and rerun GEX06 with it.
 3. Find density or porosity measurements of the central melt sheet (wells C-1 and S-1) before changing the crater model again.

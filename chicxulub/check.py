@@ -1,5 +1,5 @@
 """Re-run every Chicxulub calculation and compare with the committed results.
-Run from anywhere: python chicxulub/check.py   (numpy, scipy; node for the .js files)
+Run from anywhere: python chicxulub/check.py   (numpy, scipy, h5py; node for the .js files)
 Covers scripts whose inputs are in the repo; fetches nothing, changes no files.
 """
 import json
@@ -25,6 +25,7 @@ JOBS = [  # command, script, committed results (None: rely on the script's own a
     (NODE, 'experiments/general-tests.js', 'experiments/general-results.json'),
     (PY, 'experiments/ejecta-arrival.py', 'experiments/ejecta-arrival-results.json'),
     (PY, 'experiments/soil-heating.py', 'experiments/soil-heating-results.json'),
+    (PY, 'experiments/tsunami-travel.py', 'experiments/tsunami-travel-results.json'),
 ]
 
 

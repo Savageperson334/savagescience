@@ -14,7 +14,7 @@ Both bounded GitHub Actions runs completed successfully. See [run 1](https://git
 | range-asteroid.inp, range-material.inp, range-README_MOM6_RESULTS, range-SI_Fig4_data.mat | 4 original files; 12,112 bytes | Range et al. (2022), https://doi.org/10.7910/DVN/GWOFIO, CC0 1.0 |
 | ying-README.md | 9,965 bytes, model-output documentation | Ying et al., https://doi.org/10.5281/zenodo.17742290 (resolved version 18700674), CC BY 4.0 |
 
-Total table rows 1,064, not 1,064 independent samples. The 21-row isotope preview overlaps the full isotope table; do not double count. The PaleoDEM archive contains Map16_PALEOMAP_1deg_KT_Boundary_65Ma.nc and Map17_PALEOMAP_1deg_Late_Cretaceous_70Ma.nc. They bracket 66 Ma; no exact 66 Ma grid produced. Range documentation explicitly references a 70 Ma Scotese PaleoDEM and a second Muller et al. bathymetry source: these are shared inputs, not independent geographic validation.
+Total table rows 1,064, not 1,064 independent samples. The 21-row isotope preview overlaps the full isotope table; do not double count. The PaleoDEM archive contains Map16_PALEOMAP_1deg_KT_Boundary_65Ma.nc and Map17_PALEOMAP_1deg_Late_Cretaceous_70Ma.nc. Correction: their history attributes show they were resampled from maps named KT_Boundary_66Ma and Late_Cretaceous_69Ma, so Map16 is the 66 Ma map ([Report 03](../experiments/REPORT-03.md)). Range documentation explicitly references a 70 Ma Scotese PaleoDEM and a second Muller et al. bathymetry source: these are shared inputs, not independent geographic validation.
 
 ## Preliminary full MAD QA
 
