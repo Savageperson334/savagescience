@@ -1,0 +1,63 @@
+{
+  "range_small": {
+    "status": "acquired",
+    "files": [
+      {
+        "file": "range-asteroid.inp",
+        "bytes": 4098,
+        "sha256": "06fd6121275f865147833b8a7e2011bf29d2c891146b2a82a583796c53673e9e",
+        "source": "https://dataverse.harvard.edu/api/access/datafile/4946803"
+      },
+      {
+        "file": "range-material.inp",
+        "bytes": 2635,
+        "sha256": "45e23141ad33db5cbf199d40aa5b2a8cf21127a95cba7897ad9fa5ef77dc266d",
+        "source": "https://dataverse.harvard.edu/api/access/datafile/4946807"
+      },
+      {
+        "file": "range-README_MOM6_RESULTS",
+        "bytes": 4621,
+        "sha256": "ac4f9dfcd6f81d895759c659b2d25c9828655a53b1f9b3855be8a2ed800688bf",
+        "source": "https://dataverse.harvard.edu/api/access/datafile/5245657"
+      },
+      {
+        "file": "range-SI_Fig4_data.mat",
+        "bytes": 758,
+        "sha256": "cc0ee73a341e66b711eec7088e65aa46a0caac82a5add3c84e1d2f7120ab6e93",
+        "source": "https://dataverse.harvard.edu/api/access/datafile/5245654"
+      }
+    ],
+    "doi": "10.7910/DVN/GWOFIO",
+    "license": "CC0 1.0",
+    "title": "Range et al. 2022 original tsunami input and supplemental files"
+  },
+  "ying_readme": {
+    "file": "ying-README.md",
+    "bytes": 9965,
+    "sha256": "099e89388bbc5f607971cc9e0d5666fb611f3ebe428c9424f9caea95dc954b82",
+    "status": "acquired",
+    "source": "https://zenodo.org/api/records/18700674/files/README.md/content",
+    "license": "CC BY 4.0",
+    "doi": "10.5281/zenodo.17742290"
+  },
+  "sulfur_retry": {
+    "file": "sulfur-figshare-manifest.json",
+    "bytes": 6260,
+    "sha256": "0601d80be96136baaa324e1272d860a6c5b41382f7634597c7d9db668cfb32e5",
+    "status": "metadata_only",
+    "source": "https://api.figshare.com/v2/articles/27088147",
+    "reason": "explicit permissive license not verified",
+    "license": {
+      "value": null,
+      "name": null,
+      "url": null
+    }
+  },
+  "senel_files": {
+    "file": "senel-osf-files.json",
+    "bytes": 33619,
+    "sha256": "ac185c676b17fd51c8da1bdb09c1388a3083d392be05d7a256ac9d9d7ea736bd",
+    "status": "metadata_only",
+    "source": "https://api.osf.io/v2/nodes/2cdqg/files/osfstorage/"
+  }
+}

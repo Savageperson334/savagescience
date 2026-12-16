@@ -1,0 +1,35 @@
+#ISMAT
+-----------------------------------------------------------------------------
+MATNAME       Material name                 : granite     : calcite     : water
+EOSNAME       EOS name                      : granit2     : calcite     : water__
+EOSTYPE       EOS type                      : aneos       : aneos       : tillo
+STRMOD        Strength model                : ROCK        : ROCK        : HYDRO
+DAMMOD        Damage model                  : IVANOV      : IVANOV      : NONE
+ACFL          Acoustic fluidisation         : BLOCK       : BLOCK       : NONE
+PORMOD        Porosity model                : NONE        : NONE        : NONE
+THSOFT        Thermal softening             : OHNAKA      : OHNAKA      : NONE
+LDWEAK        Low density weakening         : POLY        : POLY        : NONE
+----------------------------------------------------------------------------
+POIS          pois                          : 3.0000D-01  : 3.0000D-01  : 5.00000D-1
+----------------------------------------------------------------------------
+TMELT0        tmelt0                        : 1.6730D+03  : 1.5000D+03  : 273.D0
+TFRAC         tfrac                         : 1.2000D+00  : 1.2000D+00  : 2.1D3
+ASIMON        a_simon                       : 6.0000D+09  : 6.0000D+09  : 1.84D0
+CSIMON        c_simon                       : 3.0000D+00  : 3.0000D+00  : 3.00D0
+----------------------------------------------------------------------------
+YDAM0         ydam0 (ycoh)                  : 1.0000D+04  : 1.0000D+04  : XXXXX
+FRICDAM       fricdam                       : 6.0000D-01  : 4.0000D-01  : XXXXX
+YLIMDAM       ylimdam                       : 2.5000D+09  : 5.0000D+08  : XXXXX
+----------------------------------------------------------------------------
+YINT0         yint0                         : 1.0000D+07  : 5.0000D+06  : XXXXX
+FRICINT       fricint                       : 2.0000D+00  : 1.0000D+00  : XXXXX
+YLIMINT       ylimint                       : 2.5000D+09  : 5.0000D+08  : XXXXX
+----------------------------------------------------------------------------
+IVANOV_A      Damage parameter              : 1.0000D-04  : 1.0000D-04  : XXXXX
+IVANOV_B      Damage parameter              : 1.0000D-11  : 1.0000D-11  : XXXXX
+IVANOV_C      Damage parameter              : 3.0000D+08  : 3.0000D+08  : XXXXX
+----------------------------------------------------------------------------
+GAMETA        gam_eta                       : 8.0000D-03  : 0.0000D-03  : XXXXX
+GAMBETA       gam_beta                      : 1.1500D+02  : 0.0000D+02  : XXXXX
+----------------------------------------------------------------------------
+<<END

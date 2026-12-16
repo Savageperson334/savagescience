@@ -1,0 +1,1047 @@
+{
+  "data": [
+    {
+      "id": "63d3183819ae2c0111820242",
+      "type": "files",
+      "attributes": {
+        "guid": "nfjzy",
+        "checkout": null,
+        "name": "data_extended_figure1_Tanis_grainsize.xlsx",
+        "kind": "file",
+        "path": "/63d3183819ae2c0111820242",
+        "size": 32308,
+        "provider": "osfstorage",
+        "materialized_path": "/data_extended_figure1_Tanis_grainsize.xlsx",
+        "last_touched": null,
+        "date_modified": "2023-01-27T00:18:00.996271",
+        "date_created": "2023-01-27T00:18:00.996271Z",
+        "extra": {
+          "hashes": {
+            "md5": "503407bd9bae8574db4f9dc2a08a6015",
+            "sha256": "f39ef3a3e66b1c8464a6aacc15ca87208155ab4b718c6b06e83a8bea1967a4fe"
+          },
+          "downloads": 2
+        },
+        "tags": [],
+        "current_user_can_comment": false,
+        "current_version": 1,
+        "show_as_unviewed": false
+      },
+      "relationships": {
+        "parent_folder": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d2eccac66f1300a31579a3/",
+              "meta": {}
+            }
+          },
+          "data": {
+            "id": "63d2eccac66f1300a31579a3",
+            "type": "files"
+          }
+        },
+        "versions": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d3183819ae2c0111820242/versions/",
+              "meta": {}
+            }
+          }
+        },
+        "comments": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/comments/?filter%5Btarget%5D=nfjzy",
+              "meta": {}
+            }
+          }
+        },
+        "node": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/",
+              "meta": {}
+            }
+          },
+          "data": {
+            "id": "2cdqg",
+            "type": "nodes"
+          }
+        },
+        "target": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/",
+              "meta": {
+                "type": "nodes"
+              }
+            }
+          },
+          "data": {
+            "type": "nodes",
+            "id": "2cdqg"
+          }
+        },
+        "cedar_metadata_records": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d3183819ae2c0111820242/cedar_metadata_records/",
+              "meta": {}
+            }
+          }
+        }
+      },
+      "links": {
+        "info": "https://api.osf.io/v2/files/63d3183819ae2c0111820242/",
+        "move": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d3183819ae2c0111820242",
+        "upload": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d3183819ae2c0111820242",
+        "delete": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d3183819ae2c0111820242",
+        "download": "https://osf.io/download/nfjzy/",
+        "render": "https://mfr.de-1.osf.io/render?url=https%3A%2F%2Fosf.io%2Fdownload%2Fnfjzy%2F%3Fdirect%26mode%3Drender",
+        "html": "https://osf.io/2cdqg/files/osfstorage/63d3183819ae2c0111820242",
+        "self": "https://api.osf.io/v2/files/63d3183819ae2c0111820242/",
+        "iri": "https://osf.io/nfjzy"
+      }
+    },
+    {
+      "id": "63d31839ed76c901080d5860",
+      "type": "files",
+      "attributes": {
+        "guid": "cb2f5",
+        "checkout": null,
+        "name": "data_extended_figure2.mat",
+        "kind": "file",
+        "path": "/63d31839ed76c901080d5860",
+        "size": 1359,
+        "provider": "osfstorage",
+        "materialized_path": "/data_extended_figure2.mat",
+        "last_touched": null,
+        "date_modified": "2023-01-27T00:18:01.076219",
+        "date_created": "2023-01-27T00:18:01.076219Z",
+        "extra": {
+          "hashes": {
+            "md5": "649c5971f2b83309f290e7ff77e3fac0",
+            "sha256": "07d34f67c8dcfa13e6012af420381693b57263a2a47a7b81ba7d67e5dfb66136"
+          },
+          "downloads": 5
+        },
+        "tags": [],
+        "current_user_can_comment": false,
+        "current_version": 1,
+        "show_as_unviewed": false
+      },
+      "relationships": {
+        "parent_folder": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d2eccac66f1300a31579a3/",
+              "meta": {}
+            }
+          },
+          "data": {
+            "id": "63d2eccac66f1300a31579a3",
+            "type": "files"
+          }
+        },
+        "versions": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d31839ed76c901080d5860/versions/",
+              "meta": {}
+            }
+          }
+        },
+        "comments": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/comments/?filter%5Btarget%5D=cb2f5",
+              "meta": {}
+            }
+          }
+        },
+        "node": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/",
+              "meta": {}
+            }
+          },
+          "data": {
+            "id": "2cdqg",
+            "type": "nodes"
+          }
+        },
+        "target": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/",
+              "meta": {
+                "type": "nodes"
+              }
+            }
+          },
+          "data": {
+            "type": "nodes",
+            "id": "2cdqg"
+          }
+        },
+        "cedar_metadata_records": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d31839ed76c901080d5860/cedar_metadata_records/",
+              "meta": {}
+            }
+          }
+        }
+      },
+      "links": {
+        "info": "https://api.osf.io/v2/files/63d31839ed76c901080d5860/",
+        "move": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d31839ed76c901080d5860",
+        "upload": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d31839ed76c901080d5860",
+        "delete": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d31839ed76c901080d5860",
+        "download": "https://osf.io/download/cb2f5/",
+        "render": "https://mfr.de-1.osf.io/render?url=https%3A%2F%2Fosf.io%2Fdownload%2Fcb2f5%2F%3Fdirect%26mode%3Drender",
+        "html": "https://osf.io/2cdqg/files/osfstorage/63d31839ed76c901080d5860",
+        "self": "https://api.osf.io/v2/files/63d31839ed76c901080d5860/",
+        "iri": "https://osf.io/cb2f5"
+      }
+    },
+    {
+      "id": "63d3183aa580df00f8d05734",
+      "type": "files",
+      "attributes": {
+        "guid": "y5jxg",
+        "checkout": null,
+        "name": "data_extended_figure3.mat",
+        "kind": "file",
+        "path": "/63d3183aa580df00f8d05734",
+        "size": 45811,
+        "provider": "osfstorage",
+        "materialized_path": "/data_extended_figure3.mat",
+        "last_touched": null,
+        "date_modified": "2023-01-27T00:18:02.324433",
+        "date_created": "2023-01-27T00:18:02.324433Z",
+        "extra": {
+          "hashes": {
+            "md5": "c857157b9bed5f0fbebbf44b760494a1",
+            "sha256": "ba9f0184bcd1ebab3d38923c4f70c7ff61fa7568ece78d9b1da02ef9d24bcffe"
+          },
+          "downloads": 2
+        },
+        "tags": [],
+        "current_user_can_comment": false,
+        "current_version": 1,
+        "show_as_unviewed": false
+      },
+      "relationships": {
+        "parent_folder": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d2eccac66f1300a31579a3/",
+              "meta": {}
+            }
+          },
+          "data": {
+            "id": "63d2eccac66f1300a31579a3",
+            "type": "files"
+          }
+        },
+        "versions": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d3183aa580df00f8d05734/versions/",
+              "meta": {}
+            }
+          }
+        },
+        "comments": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/comments/?filter%5Btarget%5D=y5jxg",
+              "meta": {}
+            }
+          }
+        },
+        "node": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/",
+              "meta": {}
+            }
+          },
+          "data": {
+            "id": "2cdqg",
+            "type": "nodes"
+          }
+        },
+        "target": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/",
+              "meta": {
+                "type": "nodes"
+              }
+            }
+          },
+          "data": {
+            "type": "nodes",
+            "id": "2cdqg"
+          }
+        },
+        "cedar_metadata_records": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d3183aa580df00f8d05734/cedar_metadata_records/",
+              "meta": {}
+            }
+          }
+        }
+      },
+      "links": {
+        "info": "https://api.osf.io/v2/files/63d3183aa580df00f8d05734/",
+        "move": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d3183aa580df00f8d05734",
+        "upload": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d3183aa580df00f8d05734",
+        "delete": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d3183aa580df00f8d05734",
+        "download": "https://osf.io/download/y5jxg/",
+        "render": "https://mfr.de-1.osf.io/render?url=https%3A%2F%2Fosf.io%2Fdownload%2Fy5jxg%2F%3Fdirect%26mode%3Drender",
+        "html": "https://osf.io/2cdqg/files/osfstorage/63d3183aa580df00f8d05734",
+        "self": "https://api.osf.io/v2/files/63d3183aa580df00f8d05734/",
+        "iri": "https://osf.io/y5jxg"
+      }
+    },
+    {
+      "id": "63d3183a8a2ec201136339bb",
+      "type": "files",
+      "attributes": {
+        "guid": "g8enw",
+        "checkout": null,
+        "name": "data_extended_figure6.mat",
+        "kind": "file",
+        "path": "/63d3183a8a2ec201136339bb",
+        "size": 343968,
+        "provider": "osfstorage",
+        "materialized_path": "/data_extended_figure6.mat",
+        "last_touched": null,
+        "date_modified": "2023-01-27T00:18:02.342859",
+        "date_created": "2023-01-27T00:18:02.342859Z",
+        "extra": {
+          "hashes": {
+            "md5": "33565967d9b90606f8ca363d4a039e7c",
+            "sha256": "4e8563d8cc1c613e7051685db6e13438f2abf469aadba0db59532925dffbf791"
+          },
+          "downloads": 3
+        },
+        "tags": [],
+        "current_user_can_comment": false,
+        "current_version": 1,
+        "show_as_unviewed": false
+      },
+      "relationships": {
+        "parent_folder": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d2eccac66f1300a31579a3/",
+              "meta": {}
+            }
+          },
+          "data": {
+            "id": "63d2eccac66f1300a31579a3",
+            "type": "files"
+          }
+        },
+        "versions": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d3183a8a2ec201136339bb/versions/",
+              "meta": {}
+            }
+          }
+        },
+        "comments": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/comments/?filter%5Btarget%5D=g8enw",
+              "meta": {}
+            }
+          }
+        },
+        "node": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/",
+              "meta": {}
+            }
+          },
+          "data": {
+            "id": "2cdqg",
+            "type": "nodes"
+          }
+        },
+        "target": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/",
+              "meta": {
+                "type": "nodes"
+              }
+            }
+          },
+          "data": {
+            "type": "nodes",
+            "id": "2cdqg"
+          }
+        },
+        "cedar_metadata_records": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d3183a8a2ec201136339bb/cedar_metadata_records/",
+              "meta": {}
+            }
+          }
+        }
+      },
+      "links": {
+        "info": "https://api.osf.io/v2/files/63d3183a8a2ec201136339bb/",
+        "move": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d3183a8a2ec201136339bb",
+        "upload": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d3183a8a2ec201136339bb",
+        "delete": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d3183a8a2ec201136339bb",
+        "download": "https://osf.io/download/g8enw/",
+        "render": "https://mfr.de-1.osf.io/render?url=https%3A%2F%2Fosf.io%2Fdownload%2Fg8enw%2F%3Fdirect%26mode%3Drender",
+        "html": "https://osf.io/2cdqg/files/osfstorage/63d3183a8a2ec201136339bb",
+        "self": "https://api.osf.io/v2/files/63d3183a8a2ec201136339bb/",
+        "iri": "https://osf.io/g8enw"
+      }
+    },
+    {
+      "id": "63d3183ba580df00fcd04f84",
+      "type": "files",
+      "attributes": {
+        "guid": "zm4kw",
+        "checkout": null,
+        "name": "data_extended_figure4.mat",
+        "kind": "file",
+        "path": "/63d3183ba580df00fcd04f84",
+        "size": 63683202,
+        "provider": "osfstorage",
+        "materialized_path": "/data_extended_figure4.mat",
+        "last_touched": null,
+        "date_modified": "2023-01-27T00:18:03.422288",
+        "date_created": "2023-01-27T00:18:03.422288Z",
+        "extra": {
+          "hashes": {
+            "md5": "e11f2816faade015a5288a9121f137ef",
+            "sha256": "a159bc3139f128fffdd8c00195080d5a00478d6bfa5981fc1ece7423ee45d9e6"
+          },
+          "downloads": 6
+        },
+        "tags": [],
+        "current_user_can_comment": false,
+        "current_version": 1,
+        "show_as_unviewed": false
+      },
+      "relationships": {
+        "parent_folder": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d2eccac66f1300a31579a3/",
+              "meta": {}
+            }
+          },
+          "data": {
+            "id": "63d2eccac66f1300a31579a3",
+            "type": "files"
+          }
+        },
+        "versions": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d3183ba580df00fcd04f84/versions/",
+              "meta": {}
+            }
+          }
+        },
+        "comments": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/comments/?filter%5Btarget%5D=zm4kw",
+              "meta": {}
+            }
+          }
+        },
+        "node": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/",
+              "meta": {}
+            }
+          },
+          "data": {
+            "id": "2cdqg",
+            "type": "nodes"
+          }
+        },
+        "target": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/",
+              "meta": {
+                "type": "nodes"
+              }
+            }
+          },
+          "data": {
+            "type": "nodes",
+            "id": "2cdqg"
+          }
+        },
+        "cedar_metadata_records": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d3183ba580df00fcd04f84/cedar_metadata_records/",
+              "meta": {}
+            }
+          }
+        }
+      },
+      "links": {
+        "info": "https://api.osf.io/v2/files/63d3183ba580df00fcd04f84/",
+        "move": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d3183ba580df00fcd04f84",
+        "upload": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d3183ba580df00fcd04f84",
+        "delete": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d3183ba580df00fcd04f84",
+        "download": "https://osf.io/download/zm4kw/",
+        "render": "https://mfr.de-1.osf.io/render?url=https%3A%2F%2Fosf.io%2Fdownload%2Fzm4kw%2F%3Fdirect%26mode%3Drender",
+        "html": "https://osf.io/2cdqg/files/osfstorage/63d3183ba580df00fcd04f84",
+        "self": "https://api.osf.io/v2/files/63d3183ba580df00fcd04f84/",
+        "iri": "https://osf.io/zm4kw"
+      }
+    },
+    {
+      "id": "63d3183cffdd8d0127b808ed",
+      "type": "files",
+      "attributes": {
+        "guid": "4hp3r",
+        "checkout": null,
+        "name": "data_figure2a.xlsx",
+        "kind": "file",
+        "path": "/63d3183cffdd8d0127b808ed",
+        "size": 7989,
+        "provider": "osfstorage",
+        "materialized_path": "/data_figure2a.xlsx",
+        "last_touched": null,
+        "date_modified": "2023-01-27T00:18:04.702539",
+        "date_created": "2023-01-27T00:18:04.702539Z",
+        "extra": {
+          "hashes": {
+            "md5": "b60f0bb8f8ccbbffa8f75a0519d9c5b1",
+            "sha256": "0a9f3db9977c9cd3b5f316d3ad108133243ea93c7a261d8f1714038f9d90e12e"
+          },
+          "downloads": 5
+        },
+        "tags": [],
+        "current_user_can_comment": false,
+        "current_version": 1,
+        "show_as_unviewed": false
+      },
+      "relationships": {
+        "parent_folder": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d2eccac66f1300a31579a3/",
+              "meta": {}
+            }
+          },
+          "data": {
+            "id": "63d2eccac66f1300a31579a3",
+            "type": "files"
+          }
+        },
+        "versions": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d3183cffdd8d0127b808ed/versions/",
+              "meta": {}
+            }
+          }
+        },
+        "comments": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/comments/?filter%5Btarget%5D=4hp3r",
+              "meta": {}
+            }
+          }
+        },
+        "node": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/",
+              "meta": {}
+            }
+          },
+          "data": {
+            "id": "2cdqg",
+            "type": "nodes"
+          }
+        },
+        "target": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/",
+              "meta": {
+                "type": "nodes"
+              }
+            }
+          },
+          "data": {
+            "type": "nodes",
+            "id": "2cdqg"
+          }
+        },
+        "cedar_metadata_records": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d3183cffdd8d0127b808ed/cedar_metadata_records/",
+              "meta": {}
+            }
+          }
+        }
+      },
+      "links": {
+        "info": "https://api.osf.io/v2/files/63d3183cffdd8d0127b808ed/",
+        "move": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d3183cffdd8d0127b808ed",
+        "upload": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d3183cffdd8d0127b808ed",
+        "delete": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d3183cffdd8d0127b808ed",
+        "download": "https://osf.io/download/4hp3r/",
+        "render": "https://mfr.de-1.osf.io/render?url=https%3A%2F%2Fosf.io%2Fdownload%2F4hp3r%2F%3Fdirect%26mode%3Drender",
+        "html": "https://osf.io/2cdqg/files/osfstorage/63d3183cffdd8d0127b808ed",
+        "self": "https://api.osf.io/v2/files/63d3183cffdd8d0127b808ed/",
+        "iri": "https://osf.io/4hp3r"
+      }
+    },
+    {
+      "id": "63d3183c8a2ec201136339c5",
+      "type": "files",
+      "attributes": {
+        "guid": "9xzn2",
+        "checkout": null,
+        "name": "data_figure3.mat",
+        "kind": "file",
+        "path": "/63d3183c8a2ec201136339c5",
+        "size": 598119,
+        "provider": "osfstorage",
+        "materialized_path": "/data_figure3.mat",
+        "last_touched": null,
+        "date_modified": "2023-01-27T00:18:04.849501",
+        "date_created": "2023-01-27T00:18:04.849501Z",
+        "extra": {
+          "hashes": {
+            "md5": "9605e515ebdba0b062d475a3c3e8e16c",
+            "sha256": "0bf2bc70abd82828fe32ff29c7bf77596ed3a8ce329fab42963874e5fe62a58e"
+          },
+          "downloads": 5
+        },
+        "tags": [],
+        "current_user_can_comment": false,
+        "current_version": 1,
+        "show_as_unviewed": false
+      },
+      "relationships": {
+        "parent_folder": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d2eccac66f1300a31579a3/",
+              "meta": {}
+            }
+          },
+          "data": {
+            "id": "63d2eccac66f1300a31579a3",
+            "type": "files"
+          }
+        },
+        "versions": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d3183c8a2ec201136339c5/versions/",
+              "meta": {}
+            }
+          }
+        },
+        "comments": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/comments/?filter%5Btarget%5D=9xzn2",
+              "meta": {}
+            }
+          }
+        },
+        "node": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/",
+              "meta": {}
+            }
+          },
+          "data": {
+            "id": "2cdqg",
+            "type": "nodes"
+          }
+        },
+        "target": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/",
+              "meta": {
+                "type": "nodes"
+              }
+            }
+          },
+          "data": {
+            "type": "nodes",
+            "id": "2cdqg"
+          }
+        },
+        "cedar_metadata_records": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d3183c8a2ec201136339c5/cedar_metadata_records/",
+              "meta": {}
+            }
+          }
+        }
+      },
+      "links": {
+        "info": "https://api.osf.io/v2/files/63d3183c8a2ec201136339c5/",
+        "move": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d3183c8a2ec201136339c5",
+        "upload": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d3183c8a2ec201136339c5",
+        "delete": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d3183c8a2ec201136339c5",
+        "download": "https://osf.io/download/9xzn2/",
+        "render": "https://mfr.de-1.osf.io/render?url=https%3A%2F%2Fosf.io%2Fdownload%2F9xzn2%2F%3Fdirect%26mode%3Drender",
+        "html": "https://osf.io/2cdqg/files/osfstorage/63d3183c8a2ec201136339c5",
+        "self": "https://api.osf.io/v2/files/63d3183c8a2ec201136339c5/",
+        "iri": "https://osf.io/9xzn2"
+      }
+    },
+    {
+      "id": "63d3196aa580df00fcd051a4",
+      "type": "files",
+      "attributes": {
+        "guid": "4dftr",
+        "checkout": null,
+        "name": "data_figure4.zip",
+        "kind": "file",
+        "path": "/63d3196aa580df00fcd051a4",
+        "size": 267026,
+        "provider": "osfstorage",
+        "materialized_path": "/data_figure4.zip",
+        "last_touched": null,
+        "date_modified": "2023-01-27T00:23:06.552148",
+        "date_created": "2023-01-27T00:23:06.552148Z",
+        "extra": {
+          "hashes": {
+            "md5": "d3698836bfdb36029b974869d41c5354",
+            "sha256": "a6d5a89177bd2ecd0562067d5c90f05cf4eeb7d4b5eefe1888708618496701d0"
+          },
+          "downloads": 5
+        },
+        "tags": [],
+        "current_user_can_comment": false,
+        "current_version": 1,
+        "show_as_unviewed": false
+      },
+      "relationships": {
+        "parent_folder": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d2eccac66f1300a31579a3/",
+              "meta": {}
+            }
+          },
+          "data": {
+            "id": "63d2eccac66f1300a31579a3",
+            "type": "files"
+          }
+        },
+        "versions": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d3196aa580df00fcd051a4/versions/",
+              "meta": {}
+            }
+          }
+        },
+        "comments": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/comments/?filter%5Btarget%5D=4dftr",
+              "meta": {}
+            }
+          }
+        },
+        "node": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/",
+              "meta": {}
+            }
+          },
+          "data": {
+            "id": "2cdqg",
+            "type": "nodes"
+          }
+        },
+        "target": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/",
+              "meta": {
+                "type": "nodes"
+              }
+            }
+          },
+          "data": {
+            "type": "nodes",
+            "id": "2cdqg"
+          }
+        },
+        "cedar_metadata_records": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d3196aa580df00fcd051a4/cedar_metadata_records/",
+              "meta": {}
+            }
+          }
+        }
+      },
+      "links": {
+        "info": "https://api.osf.io/v2/files/63d3196aa580df00fcd051a4/",
+        "move": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d3196aa580df00fcd051a4",
+        "upload": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d3196aa580df00fcd051a4",
+        "delete": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d3196aa580df00fcd051a4",
+        "download": "https://osf.io/download/4dftr/",
+        "render": "https://mfr.de-1.osf.io/render?url=https%3A%2F%2Fosf.io%2Fdownload%2F4dftr%2F%3Fdirect%26mode%3Drender",
+        "html": "https://osf.io/2cdqg/files/osfstorage/63d3196aa580df00fcd051a4",
+        "self": "https://api.osf.io/v2/files/63d3196aa580df00fcd051a4/",
+        "iri": "https://osf.io/4dftr"
+      }
+    },
+    {
+      "id": "63d3196a8a2ec20113633c05",
+      "type": "files",
+      "attributes": {
+        "guid": "kdyjw",
+        "checkout": null,
+        "name": "data_extended_figure8.zip",
+        "kind": "file",
+        "path": "/63d3196a8a2ec20113633c05",
+        "size": 267746,
+        "provider": "osfstorage",
+        "materialized_path": "/data_extended_figure8.zip",
+        "last_touched": null,
+        "date_modified": "2023-01-27T00:23:06.581271",
+        "date_created": "2023-01-27T00:23:06.581271Z",
+        "extra": {
+          "hashes": {
+            "md5": "c7cc0edeef161866a08a3086caaded40",
+            "sha256": "205cb6aef5183b63a8c24cf48fe60c959dc2eba24052bda70baa797a5b115973"
+          },
+          "downloads": 2
+        },
+        "tags": [],
+        "current_user_can_comment": false,
+        "current_version": 1,
+        "show_as_unviewed": false
+      },
+      "relationships": {
+        "parent_folder": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d2eccac66f1300a31579a3/",
+              "meta": {}
+            }
+          },
+          "data": {
+            "id": "63d2eccac66f1300a31579a3",
+            "type": "files"
+          }
+        },
+        "versions": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d3196a8a2ec20113633c05/versions/",
+              "meta": {}
+            }
+          }
+        },
+        "comments": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/comments/?filter%5Btarget%5D=kdyjw",
+              "meta": {}
+            }
+          }
+        },
+        "node": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/",
+              "meta": {}
+            }
+          },
+          "data": {
+            "id": "2cdqg",
+            "type": "nodes"
+          }
+        },
+        "target": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/",
+              "meta": {
+                "type": "nodes"
+              }
+            }
+          },
+          "data": {
+            "type": "nodes",
+            "id": "2cdqg"
+          }
+        },
+        "cedar_metadata_records": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d3196a8a2ec20113633c05/cedar_metadata_records/",
+              "meta": {}
+            }
+          }
+        }
+      },
+      "links": {
+        "info": "https://api.osf.io/v2/files/63d3196a8a2ec20113633c05/",
+        "move": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d3196a8a2ec20113633c05",
+        "upload": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d3196a8a2ec20113633c05",
+        "delete": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d3196a8a2ec20113633c05",
+        "download": "https://osf.io/download/kdyjw/",
+        "render": "https://mfr.de-1.osf.io/render?url=https%3A%2F%2Fosf.io%2Fdownload%2Fkdyjw%2F%3Fdirect%26mode%3Drender",
+        "html": "https://osf.io/2cdqg/files/osfstorage/63d3196a8a2ec20113633c05",
+        "self": "https://api.osf.io/v2/files/63d3196a8a2ec20113633c05/",
+        "iri": "https://osf.io/kdyjw"
+      }
+    },
+    {
+      "id": "63d3196aa580df00f1d067e9",
+      "type": "files",
+      "attributes": {
+        "guid": "v7gw6",
+        "checkout": null,
+        "name": "data_extended_figure5.zip",
+        "kind": "file",
+        "path": "/63d3196aa580df00f1d067e9",
+        "size": 55543,
+        "provider": "osfstorage",
+        "materialized_path": "/data_extended_figure5.zip",
+        "last_touched": null,
+        "date_modified": "2023-01-27T00:23:06.592499",
+        "date_created": "2023-01-27T00:23:06.592499Z",
+        "extra": {
+          "hashes": {
+            "md5": "1819bb17e24ad60a3e896c713b86b98f",
+            "sha256": "35870f7e7b2380f368885c7fd5b66d9b0347023ee597194f6b537f56e14c2bd9"
+          },
+          "downloads": 3
+        },
+        "tags": [],
+        "current_user_can_comment": false,
+        "current_version": 1,
+        "show_as_unviewed": false
+      },
+      "relationships": {
+        "parent_folder": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d2eccac66f1300a31579a3/",
+              "meta": {}
+            }
+          },
+          "data": {
+            "id": "63d2eccac66f1300a31579a3",
+            "type": "files"
+          }
+        },
+        "versions": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d3196aa580df00f1d067e9/versions/",
+              "meta": {}
+            }
+          }
+        },
+        "comments": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/comments/?filter%5Btarget%5D=v7gw6",
+              "meta": {}
+            }
+          }
+        },
+        "node": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/",
+              "meta": {}
+            }
+          },
+          "data": {
+            "id": "2cdqg",
+            "type": "nodes"
+          }
+        },
+        "target": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/nodes/2cdqg/",
+              "meta": {
+                "type": "nodes"
+              }
+            }
+          },
+          "data": {
+            "type": "nodes",
+            "id": "2cdqg"
+          }
+        },
+        "cedar_metadata_records": {
+          "links": {
+            "related": {
+              "href": "https://api.osf.io/v2/files/63d3196aa580df00f1d067e9/cedar_metadata_records/",
+              "meta": {}
+            }
+          }
+        }
+      },
+      "links": {
+        "info": "https://api.osf.io/v2/files/63d3196aa580df00f1d067e9/",
+        "move": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d3196aa580df00f1d067e9",
+        "upload": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d3196aa580df00f1d067e9",
+        "delete": "https://files.de-1.osf.io/v1/resources/2cdqg/providers/osfstorage/63d3196aa580df00f1d067e9",
+        "download": "https://osf.io/download/v7gw6/",
+        "render": "https://mfr.de-1.osf.io/render?url=https%3A%2F%2Fosf.io%2Fdownload%2Fv7gw6%2F%3Fdirect%26mode%3Drender",
+        "html": "https://osf.io/2cdqg/files/osfstorage/63d3196aa580df00f1d067e9",
+        "self": "https://api.osf.io/v2/files/63d3196aa580df00f1d067e9/",
+        "iri": "https://osf.io/v7gw6"
+      }
+    }
+  ],
+  "links": {
+    "first": null,
+    "last": "https://api.osf.io/v2/nodes/2cdqg/files/osfstorage/?page=2",
+    "prev": null,
+    "next": "https://api.osf.io/v2/nodes/2cdqg/files/osfstorage/?page=2",
+    "meta": {
+      "total": 11,
+      "per_page": 10
+    }
+  },
+  "meta": {
+    "version": "2.0"
+  }
+}

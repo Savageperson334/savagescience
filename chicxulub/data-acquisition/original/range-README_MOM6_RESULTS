@@ -1,0 +1,102 @@
+The directory pre_impact_bathymetry contains "pre-impact" bathymetries,
+i.e. bathymetries that are unaffected by the crater impact.
+
+070Ma_PaleoDEM.txt:  this is the bathymetry from co-author Scotese's 
+database.  It is one of two paleobathymetry databases used to create
+the bathymetries that we used in our study.  
+
+The other paleobathymetry dataset used is from
+Muller et al. 2008; 
+https://www.earthbyte.org/webdav/ftp/earthbyte/agegrid/Palaeo/2008/Data/age_depth_bath_65.xyadb.bz2
+
+bathymetry_1_10th.nc:  1/10th degree pre-impact bathymetry, formed by merging 
+the Scotese and Muller datasets as described in our SI file
+
+bathymetry_1_5th.nc:  1/5th degree pre-impact bathymetry, formed by merging 
+the Scotese and Muller datasets as described in our SI file
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The directory 
+"inputs_for_MOM6_runs" 
+contains the bathymetry and initial conditions required for the MOM6 runs
+
+There are nine sub-directories within this directory.  The sub-directory
+1_10th_1kmOcean_SmallMesh_NoSedRim_Fiducial 
+contains the files needed for the fiducial run
+  --run on a 1/10th degree grid 
+  --using output from an iSALE simulation with a 1 km thick ocean 
+                 and a smaller mesh, that hands off results to MOM6 at 600s
+  --there is no sediment rim in this run, either.  In fact, only one of 
+                 the runs has a sediment run; all others do not.
+
+The sub-directory 
+1_10th_1kmOcean_SmallMesh_SedRim contains files for a run that is identical 
+     to the fiducial run except that there is a sediment rim
+
+The sub-directory 
+1_10th_1kmOcean_SmallMesh_CraterOnly contains files for a run that is identical
+     to the fiducial run except that it is "Crater Only" (see text)
+
+The sub-directory 
+1_10th_1km_SmallMesh_Crater360 contains files for a run that is identical to the fiducial run except that it is "Full Crater" (see text)
+
+The sub-directory
+1_10th_2kmOcean_SmallMesh contains files for a run that is identical to 
+     the fiducial run except that the iSALE simulation has a 2 km deep ocean
+
+The sub-directory
+1_10th_3kmOcean_SmallMesh contains files for a run that is identical to 
+     the fiducial run except that the iSALE simulation has a 3 km deep ocean
+
+The sub-directory
+1_10th_1kmOcean_LargerMesh_600s contains files for a run that is identical to
+     the fiducial run except that the iSALE simulation has a larger mesh 
+
+The sub-directory
+1_10th_1kmOcean_LargerMesh_850s contains files for a run that is identical to
+     the fiducial run except that the iSALE simulation has a larger mesh and
+     iSALE is run for 850 s (not 600 s) before the handoff to MOM6 occurs
+
+The sub-directory
+1_5th_1kmOcean_SmallerMesh contains files for a run that is identical to
+     the fiducial run except that the MOM6 grid is 1/5th degree rather than
+     1/10th degree
+
+
+In each of the nine directories, there are two files:
+
+"tsunami<X>.nc" where "X" contains a short descriptor, often containing 
+  the word "bath":  this file contains the latitude, longitude, and 
+  bathymetry of the ocean model grid.  The bathymetry is "post-impact", 
+  i.e. includes the effects of crater formation and other crustal deformation
+
+"init_wave<X>.nc" contains latitudes, longitudes, u (east-west) and v 
+(north-south) components of velocity, and perturbations h to the sea 
+surface height, arising from the handoff of iSALE results
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+xaa, xab, xac, xad:  These files were created with the UNIX command
+"split"; when assembled, these files will create 
+"SSH_MOM6_2days_hourlyoutput.nc", a file of snapshots of perturbation
+sea surface heights, at ten minute intervals, from the fiducial run of MOM6
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+SI_Fig3_data.mat:
+
+Matlab file with energies (potential + kinetic) of various runs, in Joules, starting one hour into the ocean simulation
+
+These runs correspond to runs in SI Figure 3
+
+--energy_fiducial:  energy in fiducial run (1/10th degree bathymetry, with handoff at 600 s from smaller mesh iSALE run)
+--energy_handoff_600s_largermesh: energy in run with 1/10th degree bathymetry, 
+with handoff at 600 s from larger mesh iSALE run 
+--energy_handoff_850s_largermesh: energy in run with 1/10th degree bathymetry, 
+with handoff at 850 s from larger mesh iSALE run 
+--energy_onefifth:  energy in run with 1/5th degree bathymetry, with handoff at 600 s from smaller mesh iSALE run
+--energy_indianocean:  energy in Indian Ocean run of HIM in Smith et al. (2005)
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+

@@ -1,0 +1,168 @@
+{
+  "files": [
+    {
+      "id": 49361209,
+      "name": "Data_Reduced contribution of sulfur to the mass extinction associated with the Chicxulub impact event.xlsx",
+      "size": 47990,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/49361209",
+      "supplied_md5": "57f4087fd4b7b3836951946bbd46a87c",
+      "computed_md5": "57f4087fd4b7b3836951946bbd46a87c",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    }
+  ],
+  "folder_structure": {},
+  "authors": [
+    {
+      "id": 19725655,
+      "full_name": "Katerina Rodiouchkina",
+      "first_name": "Katerina",
+      "last_name": "Rodiouchkina",
+      "is_active": true,
+      "url_name": "Katerina_Rodiouchkina",
+      "orcid_id": ""
+    },
+    {
+      "id": 17072742,
+      "full_name": "Steven Goderis",
+      "first_name": "Steven",
+      "last_name": "Goderis",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 19725694,
+      "full_name": "Cem Senel",
+      "first_name": "Cem",
+      "last_name": "Senel",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0000-0002-7677-9597"
+    },
+    {
+      "id": 10893236,
+      "full_name": "Pim Kaskes",
+      "first_name": "Pim",
+      "last_name": "Kaskes",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0000-0002-2605-6366"
+    },
+    {
+      "id": 19725697,
+      "full_name": "\u00d6zg\u00fcr Karatekin",
+      "first_name": "\u00d6zg\u00fcr",
+      "last_name": "Karatekin",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0000-0003-0153-7291"
+    },
+    {
+      "id": 6958676,
+      "full_name": "Michael E B\u00f6ttcher",
+      "first_name": "Michael E",
+      "last_name": "B\u00f6ttcher",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 58833,
+      "full_name": "Ilia Rodushkin",
+      "first_name": "Ilia",
+      "last_name": "Rodushkin",
+      "is_active": false,
+      "url_name": "Ilia_Rodushkin",
+      "orcid_id": ""
+    },
+    {
+      "id": 7825409,
+      "full_name": "Johan Vellekoop",
+      "first_name": "Johan",
+      "last_name": "Vellekoop",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0000-0001-6977-693X"
+    },
+    {
+      "id": 6959036,
+      "full_name": "Philippe Claeys",
+      "first_name": "Philippe",
+      "last_name": "Claeys",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0000-0002-4585-7687"
+    },
+    {
+      "id": 7970609,
+      "full_name": "Frank Vanhaecke",
+      "first_name": "Frank",
+      "last_name": "Vanhaecke",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0000-0002-1884-3853"
+    }
+  ],
+  "custom_fields": [],
+  "figshare_url": "https://figshare.com/articles/dataset/Data_for_Nature_Communications_manucript_Reduced_contribution_of_sulfur_to_the_mass_extinction_associated_with_the_Chicxulub_impact_event_xlsx/27088147",
+  "download_disabled": false,
+  "description": "<p dir=\"ltr\"><a href=\"\" target=\"_blank\">The Chicxulub asteroid impact event at the Cretaceous-Paleogene (K-Pg) boundary ~66 Myr ago is widely considered responsible for the mass extinction event leading to the demise of the non-avian dinosaurs. Short-term cooling due to massive release of climate-active agents is hypothesized to have been crucial, with S-bearing gases originating from the target rock vaporization considered an important driving force. Yet, the magnitude of the S release remains poorly constrained. Here we empirically estimate the amount of impact-released S relying on the concentration of S and its isotopic composition within the impact structure and a set of terrestrial K-Pg boundary ejecta sites. The average value of 67 \u00b1 39 Gt obtained is ~5-fold lower than previous numerical estimate. The lower mass of S-released may indicate a less prominent role for S emission leading to a milder impact winter with key implications for species survival during the first years following the impact.</a></p>",
+  "funding": null,
+  "funding_list": [],
+  "version": 1,
+  "status": "public",
+  "size": 47990,
+  "created_date": "2024-09-23T11:02:59Z",
+  "modified_date": "2024-09-23T11:02:59Z",
+  "is_public": true,
+  "is_confidential": false,
+  "is_metadata_record": false,
+  "confidential_reason": "",
+  "metadata_reason": "",
+  "license": {
+    "value": null,
+    "name": null,
+    "url": null
+  },
+  "tags": [
+    "Chicxulub impact event",
+    "S isotope ratio measurements",
+    "MC-ICP-MS",
+    "K-Pg mass extinction event"
+  ],
+  "keywords": [
+    "Chicxulub impact event",
+    "S isotope ratio measurements",
+    "MC-ICP-MS",
+    "K-Pg mass extinction event"
+  ],
+  "categories": [],
+  "references": [],
+  "has_linked_file": false,
+  "citation": "Rodiouchkina, Katerina; Goderis, Steven; Senel, Cem; Kaskes, Pim; Karatekin, \u00d6zg\u00fcr; B\u00f6ttcher, Michael E; et al. (2024). Data for Nature Communications manucript_Reduced contribution of sulfur to the mass extinction associated with the Chicxulub impact event.xlsx. figshare. Dataset. https://doi.org/10.6084/m9.figshare.27088147.v1",
+  "related_materials": [],
+  "is_embargoed": false,
+  "embargo_date": null,
+  "embargo_type": null,
+  "embargo_title": "",
+  "embargo_reason": "",
+  "embargo_options": [],
+  "id": 27088147,
+  "title": "Data for Nature Communications manucript_Reduced contribution of sulfur to the mass extinction associated with the Chicxulub impact event.xlsx",
+  "doi": "10.6084/m9.figshare.27088147.v1",
+  "handle": "",
+  "url": "https://api.figshare.com/v2/articles/27088147",
+  "published_date": "2024-09-23T11:02:59Z",
+  "thumb": "",
+  "defined_type": 3,
+  "defined_type_name": "dataset",
+  "group_id": null,
+  "url_private_api": "https://api.figshare.com/v2/account/articles/27088147",
+  "url_public_api": "https://api.figshare.com/v2/articles/27088147",
+  "url_private_html": "https://figshare.com/account/articles/27088147",
+  "url_public_html": "https://figshare.com/articles/dataset/Data_for_Nature_Communications_manucript_Reduced_contribution_of_sulfur_to_the_mass_extinction_associated_with_the_Chicxulub_impact_event_xlsx/27088147",
+  "timeline": {},
+  "resource_title": null,
+  "resource_doi": null
+}
