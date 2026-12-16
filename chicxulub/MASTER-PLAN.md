@@ -1,5 +1,7 @@
 # Chicxulub reconstruction: master research and implementation plan
 
+> **2026-12-16 sequencing update:** [BREADTH-FIRST.md](BREADTH-FIRST.md) is now the governing project-wide development sequence; [facet-inventory.csv](facet-inventory.csv) tracks 40 facets across five parallel programs. This document remains the detailed technical plan for the crater/collision reconstruction branch. Global aftermath and ancient Earth research no longer wait on crater validation. The older immediate queue below is retained as a branch backlog.
+
 Revision 2026-12-15. This is the governing roadmap for the Chicxulub side project; it supersedes the sequencing in the initial README while retaining prior surveys and experiment ideas. All work is exploratory. No new collision or 66 Myr simulation has been completed.
 
 ## 1. Scientific objective and boundaries
