@@ -8,7 +8,7 @@ Reconstruct the 66 Ma event as a set of coupled, time-dependent physical fields 
 
 ## Current development sequence (2026-12-16)
 
-**Start here: [BREADTH-FIRST.md](BREADTH-FIRST.md).** Results so far: [Report 01](experiments/REPORT-01.md), [Report 02](experiments/REPORT-02.md), [Report 03](experiments/REPORT-03.md). Rerun every calculation with `python chicxulub/check.py`. We now pursue five parallel programs: ancient Earth, collision, first-day propagation, environmental aftermath and surviving evidence. [facet-inventory.csv](facet-inventory.csv) tracks 40 facets, their evidence stages, required variables and next actions. Prioritize broad acquisition and model interfaces before deeper crater tuning. The earlier master plan remains the detailed crater branch roadmap.
+**Start here: [BREADTH-FIRST.md](BREADTH-FIRST.md).** Results so far: [Report 01](experiments/REPORT-01.md), [Report 02](experiments/REPORT-02.md), [Report 03](experiments/REPORT-03.md), [Report 04](experiments/REPORT-04.md). Rerun every calculation with `python chicxulub/check.py`. We now pursue five parallel programs: ancient Earth, collision, first-day propagation, environmental aftermath and surviving evidence. [facet-inventory.csv](facet-inventory.csv) tracks 40 facets, their evidence stages, required variables and next actions. Prioritize broad acquisition and model interfaces before deeper crater tuning. The earlier master plan remains the detailed crater branch roadmap.
 
 ## Detailed crater branch plan (2026-12-15)
 

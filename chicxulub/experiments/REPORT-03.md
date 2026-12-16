@@ -69,4 +69,4 @@ Report 02 asked how DePalma et al. define ejecta arrival. The paper's main text 
 
 1. Get Range et al.'s merged 1/10° sea-floor map (62 MB, public domain) for coastal arrivals.
 2. Find a published 66 Ma shoreline for the Western Interior Seaway. Its depth and extent decide how a local surge at Tanis could work.
-3. Read the Tanis grain-size workbook (32 kB) listed in the Senel archive, and compare it with the fall times in Report 02.
+3. Compare Tanis spherule sizes with the fall times in Report 02. Done in [Report 04](REPORT-04.md); the Senel workbook named here earlier holds fine dust, not spherules.

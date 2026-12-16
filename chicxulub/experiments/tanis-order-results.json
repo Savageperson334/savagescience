@@ -1,0 +1,75 @@
+{
+ "cases": {
+  "2700_kg_m3": {
+   "curtain_3mm_landing_min": [
+    31.9,
+    43.9
+   ],
+   "if_this_size_is_in_unit_1": {
+    "0.3": {
+     "earliest_landing_min": 187.8,
+     "within_2_h": false,
+     "launch_angle_needed_for_3mm_at_contact_deg": null,
+     "that_angle_is_in_ejecta_curtain": false
+    },
+    "0.5": {
+     "earliest_landing_min": 107.4,
+     "within_2_h": true,
+     "launch_angle_needed_for_3mm_at_contact_deg": 77.9,
+     "that_angle_is_in_ejecta_curtain": false
+    },
+    "1.0": {
+     "earliest_landing_min": 59.3,
+     "within_2_h": true,
+     "launch_angle_needed_for_3mm_at_contact_deg": 70.7,
+     "that_angle_is_in_ejecta_curtain": false
+    },
+    "1.4": {
+     "earliest_landing_min": 47.1,
+     "within_2_h": true,
+     "launch_angle_needed_for_3mm_at_contact_deg": 63.4,
+     "that_angle_is_in_ejecta_curtain": false
+    }
+   }
+  },
+  "2000_kg_m3": {
+   "curtain_3mm_landing_min": [
+    35.4,
+    47.4
+   ],
+   "if_this_size_is_in_unit_1": {
+    "0.3": {
+     "earliest_landing_min": 235.2,
+     "within_2_h": false,
+     "launch_angle_needed_for_3mm_at_contact_deg": null,
+     "that_angle_is_in_ejecta_curtain": false
+    },
+    "0.5": {
+     "earliest_landing_min": 130.6,
+     "within_2_h": false,
+     "launch_angle_needed_for_3mm_at_contact_deg": 78.8,
+     "that_angle_is_in_ejecta_curtain": false
+    },
+    "1.0": {
+     "earliest_landing_min": 69.4,
+     "within_2_h": true,
+     "launch_angle_needed_for_3mm_at_contact_deg": 72.8,
+     "that_angle_is_in_ejecta_curtain": false
+    },
+    "1.4": {
+     "earliest_landing_min": 54.3,
+     "within_2_h": true,
+     "launch_angle_needed_for_3mm_at_contact_deg": 66.3,
+     "that_angle_is_in_ejecta_curtain": false
+    }
+   }
+  }
+ },
+ "pit": {
+  "impact_speed_m_s": 15.0,
+  "mud_resistance_Pa_for_depth": {
+   "3cm": 1500.0,
+   "8cm": 1.9
+  }
+ }
+}

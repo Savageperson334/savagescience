@@ -1,6 +1,6 @@
 # General physical consistency experiments v0.1
 
-For a concise research summary and interpretation, see [Report 01](REPORT-01.md). [Report 02](REPORT-02.md) adds GEX05 (ejecta arrival) and GEX06 (conducting ground, which supersedes the GEX03 slabs). [Report 03](REPORT-03.md) adds GEX07 (tsunami arrival on the 66 Ma map). The Node command line was run on 2026-12-16 and reproduces general-results.json.
+For a concise research summary and interpretation, see [Report 01](REPORT-01.md). [Report 02](REPORT-02.md) adds GEX05 (ejecta arrival) and GEX06 (conducting ground, which supersedes the GEX03 slabs). [Report 03](REPORT-03.md) adds GEX07 (tsunami arrival on the 66 Ma map). [Report 04](REPORT-04.md) adds GEX08 (spherule size against layer order at Tanis). The Node command line was run on 2026-12-16 and reproduces general-results.json.
 
 2026-12-16. Four reduced, scenario-conditional experiments. Run `node general-tests.js` from this folder; outputs JSON to stdout. [general-results.json](general-results.json) records the executed result. The exact calculate function was executed in the connector JS runtime, not independently via Node CLI. All six assertions passed; not a validation of an integrated physical reconstruction.
 

@@ -24,6 +24,7 @@ JOBS = [  # command, script, committed results (None: rely on the script's own a
     (NODE, 'modern-model/regional-crust.js', 'modern-model/regional-crust-results.json'),
     (NODE, 'experiments/general-tests.js', 'experiments/general-results.json'),
     (PY, 'experiments/ejecta-arrival.py', 'experiments/ejecta-arrival-results.json'),
+    (PY, 'experiments/tanis-order.py', 'experiments/tanis-order-results.json'),
     (PY, 'experiments/soil-heating.py', 'experiments/soil-heating-results.json'),
     (PY, 'experiments/tsunami-travel.py', 'experiments/tsunami-travel-results.json'),
 ]
