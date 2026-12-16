@@ -1,0 +1,5485 @@
+{
+  "source": "Collins et al. (2020), https://doi.org/10.5281/zenodo.3667833, CC BY 4.0",
+  "archive": "inputfiles.tgz",
+  "archive_git_blob": "f1ccb07647da908bf5fcef9541b71835446907b0",
+  "gzip_crc_and_length_verified": true,
+  "interpretation": "Raw colon-delimited parameter strings retained; derived diameter assumes CPPR times nominal grid spacing times 2; TEND is configured end not confirmed final snapshot time; LAYPOS indices not physical depths without solver conventions. EOS tables not present.",
+  "cases": [
+    {
+      "case": "A60_v12",
+      "angle_deg": 60,
+      "speed_km_s": 12,
+      "diameter_km": 17,
+      "grid_m": 500,
+      "end_s": 1001,
+      "layers": [
+        "dunite_",
+        "granite"
+      ],
+      "layer_positions": [
+        "55",
+        "121"
+      ],
+      "gridv": [
+        "50",
+        "114",
+        "40"
+      ],
+      "gamma_eta": [
+        "7.5000D-03",
+        "7.5000D-03",
+        "0.0000D-03"
+      ],
+      "gamma_beta": [
+        "1.0800D+02",
+        "1.0800D+02",
+        "0.0000D+02"
+      ]
+    },
+    {
+      "case": "A45_v12",
+      "angle_deg": 45,
+      "speed_km_s": 12,
+      "diameter_km": 18,
+      "grid_m": 500,
+      "end_s": 600.1,
+      "layers": [
+        "dunite_",
+        "granite"
+      ],
+      "layer_positions": [
+        "51",
+        "117"
+      ],
+      "gridv": [
+        "50",
+        "110",
+        "40"
+      ],
+      "gamma_eta": [
+        "7.1100D-03",
+        "7.1100D-03",
+        "0.0000D-03"
+      ],
+      "gamma_beta": [
+        "1.0200D+02",
+        "1.0200D+02",
+        "0.0000D+02"
+      ]
+    },
+    {
+      "case": "A60_v20",
+      "angle_deg": 60,
+      "speed_km_s": 20,
+      "diameter_km": 13,
+      "grid_m": 500,
+      "end_s": 1001,
+      "layers": [
+        "dunite_",
+        "granite"
+      ],
+      "layer_positions": [
+        "55",
+        "121"
+      ],
+      "gridv": [
+        "50",
+        "114",
+        "40"
+      ],
+      "gamma_eta": [
+        "9.8000D-03",
+        "9.8000D-03",
+        "0.0000D-03"
+      ],
+      "gamma_beta": [
+        "1.4200D+01",
+        "1.4200D+01",
+        "0.0000D+02"
+      ]
+    },
+    {
+      "case": "A30_v20",
+      "angle_deg": 30,
+      "speed_km_s": 20,
+      "diameter_km": 16,
+      "grid_m": 500,
+      "end_s": 1001,
+      "layers": [
+        "dunite_",
+        "granite"
+      ],
+      "layer_positions": [
+        "55",
+        "121"
+      ],
+      "gridv": [
+        "50",
+        "114",
+        "40"
+      ],
+      "gamma_eta": [
+        "8.0000D-03",
+        "8.0000D-03",
+        "0.0000D-03"
+      ],
+      "gamma_beta": [
+        "1.1500D+01",
+        "1.1500D+01",
+        "0.0000D+02"
+      ]
+    },
+    {
+      "case": "A45_v20",
+      "angle_deg": 45,
+      "speed_km_s": 20,
+      "diameter_km": 14,
+      "grid_m": 500,
+      "end_s": 1001,
+      "layers": [
+        "dunite_",
+        "granite"
+      ],
+      "layer_positions": [
+        "55",
+        "121"
+      ],
+      "gridv": [
+        "50",
+        "114",
+        "40"
+      ],
+      "gamma_eta": [
+        "9.1000D-03",
+        "9.1000D-03",
+        "0.0000D-03"
+      ],
+      "gamma_beta": [
+        "1.3100D+01",
+        "1.3100D+01",
+        "0.0000D+02"
+      ]
+    },
+    {
+      "case": "A90_v12",
+      "angle_deg": 90,
+      "speed_km_s": 12,
+      "diameter_km": 16,
+      "grid_m": 500,
+      "end_s": 1001,
+      "layers": [
+        "dunite_",
+        "granite"
+      ],
+      "layer_positions": [
+        "51",
+        "117"
+      ],
+      "gridv": [
+        "50",
+        "110",
+        "40"
+      ],
+      "gamma_eta": [
+        "8.0000D-03",
+        "8.0000D-03",
+        "0.0000D-03"
+      ],
+      "gamma_beta": [
+        "1.1500D+02",
+        "1.1500D+02",
+        "0.0000D+02"
+      ]
+    },
+    {
+      "case": "A30_v12",
+      "angle_deg": 30,
+      "speed_km_s": 12,
+      "diameter_km": 21,
+      "grid_m": 500,
+      "end_s": 1001,
+      "layers": [
+        "dunite_",
+        "granite"
+      ],
+      "layer_positions": [
+        "55",
+        "121"
+      ],
+      "gridv": [
+        "50",
+        "114",
+        "40"
+      ],
+      "gamma_eta": [
+        "6.1000D-03",
+        "6.1000D-03",
+        "0.0000D-03"
+      ],
+      "gamma_beta": [
+        "8.8000D+01",
+        "8.8000D+01",
+        "0.0000D+02"
+      ]
+    },
+    {
+      "case": "A90_v20",
+      "angle_deg": 90,
+      "speed_km_s": 20,
+      "diameter_km": 12,
+      "grid_m": 500,
+      "end_s": 1001,
+      "layers": [
+        "dunite_",
+        "granite"
+      ],
+      "layer_positions": [
+        "55",
+        "121"
+      ],
+      "gridv": [
+        "50",
+        "114",
+        "40"
+      ],
+      "gamma_eta": [
+        "1.1000D-02",
+        "1.1000D-02",
+        "0.0000D-03"
+      ],
+      "gamma_beta": [
+        "1.5300D+01",
+        "1.5300D+01",
+        "0.0000D+02"
+      ]
+    }
+  ],
+  "files": {
+    "inputfiles/A60_v12.inp": {
+      "VERSION": {
+        "description": "__DO NOT MODIFY__",
+        "raw": [
+          "4.1"
+        ]
+      },
+      "DIMENSION": {
+        "description": "dimension of input file",
+        "raw": [
+          "3"
+        ]
+      },
+      "PATH": {
+        "description": "Data file path",
+        "raw": [
+          "./"
+        ]
+      },
+      "MODEL": {
+        "description": "Modelname",
+        "raw": [
+          "A60_v12"
+        ]
+      },
+      "DUMP": {
+        "description": "Restart Filename",
+        "raw": [
+          "NONE"
+        ]
+      },
+      "GRIDH": {
+        "description": "horizontal cells",
+        "raw": [
+          "60",
+          "384",
+          "60"
+        ]
+      },
+      "GRIDV": {
+        "description": "vertical cells",
+        "raw": [
+          "50",
+          "114",
+          "40"
+        ]
+      },
+      "GRIDD": {
+        "description": "depth cells",
+        "raw": [
+          "0",
+          "192",
+          "58"
+        ]
+      },
+      "GRIDEXT": {
+        "description": "ext. factor",
+        "raw": [
+          "1.04d0"
+        ]
+      },
+      "GRIDSPC": {
+        "description": "grid spacing",
+        "raw": [
+          "500.D0"
+        ]
+      },
+      "GRIDSPCM": {
+        "description": "max. grid spacing",
+        "raw": [
+          "-20.D0"
+        ]
+      },
+      "S_TYPE": {
+        "description": "setup type",
+        "raw": [
+          "DEFAULT"
+        ]
+      },
+      "ALE_MODE": {
+        "description": "ALE modus",
+        "raw": [
+          "EULER"
+        ]
+      },
+      "T_SURF": {
+        "description": "Surface temp",
+        "raw": [
+          "293.D0"
+        ]
+      },
+      "GRAV_V": {
+        "description": "gravity",
+        "raw": [
+          "-9.81D0"
+        ]
+      },
+      "GRAD_TYPE": {
+        "description": "gradient type",
+        "raw": [
+          "DEFAULT"
+        ]
+      },
+      "GRAD_DIM": {
+        "description": "gradient dimension",
+        "raw": [
+          "1"
+        ]
+      },
+      "GRAD_OBJ": {
+        "description": "gradient in obj.",
+        "raw": [
+          "0"
+        ]
+      },
+      "ROCUTOFF": {
+        "description": "density cutoff",
+        "raw": [
+          "5.D0"
+        ]
+      },
+      "OBJNUM": {
+        "description": "number of proj.",
+        "raw": [
+          "1"
+        ]
+      },
+      "PR_TRACE": {
+        "description": "collision tracers",
+        "raw": [
+          "0"
+        ]
+      },
+      "OBJRESH": {
+        "description": "CPPR horizontal",
+        "raw": [
+          "17"
+        ]
+      },
+      "OBJRESV": {
+        "description": "CPPR vertical",
+        "raw": [
+          "17"
+        ]
+      },
+      "OBJRESD": {
+        "description": "CPPR depth",
+        "raw": [
+          "17"
+        ]
+      },
+      "OBJVEL": {
+        "description": "object velocity",
+        "raw": [
+          "-1.2D4"
+        ]
+      },
+      "ANGLE": {
+        "description": "inc. angle (X-Z)",
+        "raw": [
+          "60.d0"
+        ]
+      },
+      "ANGLE2": {
+        "description": "inc. angle (Y-Z)",
+        "raw": [
+          "0.D0"
+        ]
+      },
+      "OBJMAT": {
+        "description": "object material",
+        "raw": [
+          "granite"
+        ]
+      },
+      "OBJTYPE": {
+        "description": "object type",
+        "raw": [
+          "SPHEROID"
+        ]
+      },
+      "OBJTPROF": {
+        "description": "object temp prof",
+        "raw": [
+          "CONDCONV"
+        ]
+      },
+      "OBJENER": {
+        "description": "object energy",
+        "raw": [
+          "0.D0"
+        ]
+      },
+      "OBJTEMP": {
+        "description": "object temp",
+        "raw": [
+          "293.D0"
+        ]
+      },
+      "OBJOFF_H": {
+        "description": "object shift hor",
+        "raw": [
+          "32"
+        ]
+      },
+      "OBJOFF_V": {
+        "description": "object shift ver",
+        "raw": [
+          "0"
+        ]
+      },
+      "OBJOFF_D": {
+        "description": "object shift dpth",
+        "raw": [
+          "0"
+        ]
+      },
+      "OBJDAM": {
+        "description": "object damage",
+        "raw": [
+          "1.D0"
+        ]
+      },
+      "LAYNUM": {
+        "description": "number of layers",
+        "raw": [
+          "2"
+        ]
+      },
+      "LAYTYPE": {
+        "description": "layer type",
+        "raw": [
+          "0"
+        ]
+      },
+      "LAYPOS": {
+        "description": "layer position",
+        "raw": [
+          "55",
+          "121"
+        ]
+      },
+      "LAYMAT": {
+        "description": "layer material",
+        "raw": [
+          "dunite_",
+          "granite"
+        ]
+      },
+      "LAYTPROF": {
+        "description": "layer therm. prof",
+        "raw": [
+          "CONDCONV",
+          "CONDCONV"
+        ]
+      },
+      "DT": {
+        "description": "initial time increment",
+        "raw": [
+          "5.0D-3"
+        ]
+      },
+      "DTMAX": {
+        "description": "maximum timestep",
+        "raw": [
+          "5.D-2"
+        ]
+      },
+      "TEND": {
+        "description": "end time",
+        "raw": [
+          "1.001D3"
+        ]
+      },
+      "DTSAVE": {
+        "description": "save interval",
+        "raw": [
+          "5.0D0"
+        ]
+      },
+      "TDUMP": {
+        "description": "dump interval",
+        "raw": [
+          "0.d0"
+        ]
+      },
+      "TLIM": {
+        "description": "wall clock limit (seconds)",
+        "raw": [
+          "4.25D5"
+        ]
+      },
+      "BND_L": {
+        "description": "left",
+        "raw": [
+          "FREESLIP"
+        ]
+      },
+      "BND_R": {
+        "description": "right",
+        "raw": [
+          "FREESLIP"
+        ]
+      },
+      "BND_B": {
+        "description": "bottom",
+        "raw": [
+          "NOSLIP"
+        ]
+      },
+      "BND_T": {
+        "description": "top",
+        "raw": [
+          "OUTFLOW"
+        ]
+      },
+      "BND_F": {
+        "description": "front",
+        "raw": [
+          "FREESLIP"
+        ]
+      },
+      "BND_BK": {
+        "description": "back",
+        "raw": [
+          "FREESLIP"
+        ]
+      },
+      "AVIS": {
+        "description": "art. visc. linear",
+        "raw": [
+          "0.24D0"
+        ]
+      },
+      "AVIS2": {
+        "description": "art. visc. quad.",
+        "raw": [
+          "1.2D0"
+        ]
+      },
+      "ANC": {
+        "description": "alt. node coupl.",
+        "raw": [
+          "0.0D0"
+        ]
+      },
+      "EPS_MIN": {
+        "description": "vol. frac. cutoff",
+        "raw": [
+          "1.D-5"
+        ]
+      },
+      "TR_QUAL": {
+        "description": "tracer quality",
+        "raw": [
+          "1"
+        ]
+      },
+      "TR_SPCH": {
+        "description": "spacing horiz.",
+        "raw": [
+          "-1.D0",
+          "-1.D0",
+          "-1.D0"
+        ]
+      },
+      "TR_SPCV": {
+        "description": "spacing vertical",
+        "raw": [
+          "-1.D0",
+          "-1.D0",
+          "-1.D0"
+        ]
+      },
+      "TR_SPCD": {
+        "description": "spacing depth",
+        "raw": [
+          "-1.D0",
+          "-1.D0",
+          "-1.D0"
+        ]
+      },
+      "TR_VAR": {
+        "description": "add. tracer fiels",
+        "raw": [
+          "#TrP-TrT#"
+        ]
+      },
+      "CVIB": {
+        "description": "c_vib",
+        "raw": [
+          "0.1D0"
+        ]
+      },
+      "TOFF": {
+        "description": "toff",
+        "raw": [
+          "16.D0"
+        ]
+      },
+      "VIB_MAX": {
+        "description": "Max. vib.vel.",
+        "raw": [
+          "200.D0"
+        ]
+      },
+      "QUALITY": {
+        "description": "Compression rate",
+        "raw": [
+          "-50"
+        ]
+      },
+      "VARLIST": {
+        "description": "List of variables",
+        "raw": [
+          "#Den-Pre-Tmp-Yld-Dam-YAc-VEL-Vib-Sie-ICx-ICy-ICz-PMx#"
+        ]
+      },
+      "RANGE": {
+        "description": "write range",
+        "raw": [
+          "1"
+        ]
+      },
+      "RANGEH": {
+        "description": "write range hor.",
+        "raw": [
+          "0",
+          "0"
+        ]
+      },
+      "RANGEV": {
+        "description": "write range ver.",
+        "raw": [
+          "0",
+          "0"
+        ]
+      },
+      "RANGED": {
+        "description": "write range dpth",
+        "raw": [
+          "0",
+          "0"
+        ]
+      },
+      "STRESS": {
+        "description": "calc_stress",
+        "raw": [
+          "1"
+        ]
+      }
+    },
+    "inputfiles/A45_v12.mat": {
+      "MATNAME": {
+        "description": "Material name",
+        "raw": [
+          "granite",
+          "dunite_",
+          "calcite"
+        ]
+      },
+      "EOSNAME": {
+        "description": "EOS name",
+        "raw": [
+          "granit2",
+          "dunite_",
+          "calcite"
+        ]
+      },
+      "EOSTYPE": {
+        "description": "EOS type",
+        "raw": [
+          "aneos",
+          "aneos",
+          "aneos"
+        ]
+      },
+      "STRMOD": {
+        "description": "Strength model",
+        "raw": [
+          "ROCK",
+          "ROCK",
+          "ROCK"
+        ]
+      },
+      "DAMMOD": {
+        "description": "Damage model",
+        "raw": [
+          "IVANOV",
+          "IVANOV",
+          "IVANOV"
+        ]
+      },
+      "ACFL": {
+        "description": "Acoustic fluidisation",
+        "raw": [
+          "BLOCK",
+          "BLOCK",
+          "BLOCK"
+        ]
+      },
+      "PORMOD": {
+        "description": "Porosity model",
+        "raw": [
+          "NONE",
+          "NONE",
+          "NONE"
+        ]
+      },
+      "THSOFT": {
+        "description": "Thermal softening",
+        "raw": [
+          "OHNAKA",
+          "OHNAKA",
+          "OHNAKA"
+        ]
+      },
+      "LDWEAK": {
+        "description": "Low density weakening",
+        "raw": [
+          "POLY",
+          "POLY",
+          "POLY"
+        ]
+      },
+      "POIS": {
+        "description": "pois",
+        "raw": [
+          "3.0000D-01",
+          "2.5000D-01",
+          "3.0000D-01"
+        ]
+      },
+      "TMELT0": {
+        "description": "tmelt0",
+        "raw": [
+          "1.6730D+03",
+          "1.3730D+03",
+          "1.5000D+03"
+        ]
+      },
+      "TFRAC": {
+        "description": "tfrac",
+        "raw": [
+          "1.2000D+00",
+          "1.2000D+00",
+          "1.2000D+00"
+        ]
+      },
+      "ASIMON": {
+        "description": "a_simon",
+        "raw": [
+          "6.0000D+09",
+          "1.5200D+09",
+          "6.0000D+09"
+        ]
+      },
+      "CSIMON": {
+        "description": "c_simon",
+        "raw": [
+          "3.0000D+00",
+          "4.0500D+00",
+          "3.0000D+00"
+        ]
+      },
+      "YDAM0": {
+        "description": "ydam0 (ycoh)",
+        "raw": [
+          "1.0000D+04",
+          "1.0000D+04",
+          "1.0000D+04"
+        ]
+      },
+      "FRICDAM": {
+        "description": "fricdam",
+        "raw": [
+          "6.0000D-01",
+          "6.0000D-01",
+          "4.0000D-01"
+        ]
+      },
+      "YLIMDAM": {
+        "description": "ylimdam",
+        "raw": [
+          "2.5000D+09",
+          "3.5000D+09",
+          "5.0000D+08"
+        ]
+      },
+      "YINT0": {
+        "description": "yint0",
+        "raw": [
+          "1.0000D+07",
+          "1.0000D+07",
+          "5.0000D+06"
+        ]
+      },
+      "FRICINT": {
+        "description": "fricint",
+        "raw": [
+          "2.0000D+00",
+          "1.2000D+00",
+          "1.0000D+00"
+        ]
+      },
+      "YLIMINT": {
+        "description": "ylimint",
+        "raw": [
+          "2.5000D+09",
+          "3.5000D+09",
+          "5.0000D+08"
+        ]
+      },
+      "IVANOV_A": {
+        "description": "Damage parameter",
+        "raw": [
+          "1.0000D-04",
+          "1.0000D-04",
+          "1.0000D-04"
+        ]
+      },
+      "IVANOV_B": {
+        "description": "Damage parameter",
+        "raw": [
+          "1.0000D-11",
+          "1.0000D-11",
+          "1.0000D-11"
+        ]
+      },
+      "IVANOV_C": {
+        "description": "Damage parameter",
+        "raw": [
+          "3.0000D+08",
+          "3.0000D+08",
+          "3.0000D+08"
+        ]
+      },
+      "GAMETA": {
+        "description": "gam_eta",
+        "raw": [
+          "7.1100D-03",
+          "7.1100D-03",
+          "0.0000D-03"
+        ]
+      },
+      "GAMBETA": {
+        "description": "gam_beta",
+        "raw": [
+          "1.0200D+02",
+          "1.0200D+02",
+          "0.0000D+02"
+        ]
+      }
+    },
+    "inputfiles/A45_v12.inp": {
+      "VERSION": {
+        "description": "__DO NOT MODIFY__",
+        "raw": [
+          "4.1"
+        ]
+      },
+      "DIMENSION": {
+        "description": "dimension of input file",
+        "raw": [
+          "3"
+        ]
+      },
+      "PATH": {
+        "description": "Data file path",
+        "raw": [
+          "./"
+        ]
+      },
+      "MODEL": {
+        "description": "Modelname",
+        "raw": [
+          "A45_v12"
+        ]
+      },
+      "DUMP": {
+        "description": "Restart Filename",
+        "raw": [
+          "NONE"
+        ]
+      },
+      "GRIDH": {
+        "description": "horizontal cells",
+        "raw": [
+          "60",
+          "384",
+          "60"
+        ]
+      },
+      "GRIDV": {
+        "description": "vertical cells",
+        "raw": [
+          "50",
+          "110",
+          "40"
+        ]
+      },
+      "GRIDD": {
+        "description": "depth cells",
+        "raw": [
+          "0",
+          "192",
+          "58"
+        ]
+      },
+      "GRIDEXT": {
+        "description": "ext. factor",
+        "raw": [
+          "1.04d0"
+        ]
+      },
+      "GRIDSPC": {
+        "description": "grid spacing",
+        "raw": [
+          "500.D0"
+        ]
+      },
+      "GRIDSPCM": {
+        "description": "max. grid spacing",
+        "raw": [
+          "-20.D0"
+        ]
+      },
+      "S_TYPE": {
+        "description": "setup type",
+        "raw": [
+          "DEFAULT"
+        ]
+      },
+      "ALE_MODE": {
+        "description": "ALE modus",
+        "raw": [
+          "EULER"
+        ]
+      },
+      "T_SURF": {
+        "description": "Surface temp",
+        "raw": [
+          "293.D0"
+        ]
+      },
+      "GRAV_V": {
+        "description": "gravity",
+        "raw": [
+          "-9.81D0"
+        ]
+      },
+      "GRAD_TYPE": {
+        "description": "gradient type",
+        "raw": [
+          "DEFAULT"
+        ]
+      },
+      "GRAD_DIM": {
+        "description": "gradient dimension",
+        "raw": [
+          "1"
+        ]
+      },
+      "GRAD_OBJ": {
+        "description": "gradient in obj.",
+        "raw": [
+          "0"
+        ]
+      },
+      "ROCUTOFF": {
+        "description": "density cutoff",
+        "raw": [
+          "5.D0"
+        ]
+      },
+      "OBJNUM": {
+        "description": "number of proj.",
+        "raw": [
+          "1"
+        ]
+      },
+      "PR_TRACE": {
+        "description": "collision tracers",
+        "raw": [
+          "0"
+        ]
+      },
+      "OBJRESH": {
+        "description": "CPPR horizontal",
+        "raw": [
+          "18"
+        ]
+      },
+      "OBJRESV": {
+        "description": "CPPR vertical",
+        "raw": [
+          "18"
+        ]
+      },
+      "OBJRESD": {
+        "description": "CPPR depth",
+        "raw": [
+          "18"
+        ]
+      },
+      "OBJVEL": {
+        "description": "object velocity",
+        "raw": [
+          "-1.2D4"
+        ]
+      },
+      "ANGLE": {
+        "description": "inc. angle (X-Z)",
+        "raw": [
+          "45.d0"
+        ]
+      },
+      "ANGLE2": {
+        "description": "inc. angle (Y-Z)",
+        "raw": [
+          "0.D0"
+        ]
+      },
+      "OBJMAT": {
+        "description": "object material",
+        "raw": [
+          "granite"
+        ]
+      },
+      "OBJTYPE": {
+        "description": "object type",
+        "raw": [
+          "SPHEROID"
+        ]
+      },
+      "OBJTPROF": {
+        "description": "object temp prof",
+        "raw": [
+          "CONDCONV"
+        ]
+      },
+      "OBJENER": {
+        "description": "object energy",
+        "raw": [
+          "0.D0"
+        ]
+      },
+      "OBJTEMP": {
+        "description": "object temp",
+        "raw": [
+          "293.D0"
+        ]
+      },
+      "OBJOFF_H": {
+        "description": "object shift hor",
+        "raw": [
+          "48"
+        ]
+      },
+      "OBJOFF_V": {
+        "description": "object shift ver",
+        "raw": [
+          "0"
+        ]
+      },
+      "OBJOFF_D": {
+        "description": "object shift dpth",
+        "raw": [
+          "0"
+        ]
+      },
+      "OBJDAM": {
+        "description": "object damage",
+        "raw": [
+          "1.D0"
+        ]
+      },
+      "LAYNUM": {
+        "description": "number of layers",
+        "raw": [
+          "2"
+        ]
+      },
+      "LAYTYPE": {
+        "description": "layer type",
+        "raw": [
+          "0"
+        ]
+      },
+      "LAYPOS": {
+        "description": "layer position",
+        "raw": [
+          "51",
+          "117"
+        ]
+      },
+      "LAYMAT": {
+        "description": "layer material",
+        "raw": [
+          "dunite_",
+          "granite"
+        ]
+      },
+      "LAYTPROF": {
+        "description": "layer therm. prof",
+        "raw": [
+          "CONDCONV",
+          "CONDCONV"
+        ]
+      },
+      "DT": {
+        "description": "initial time increment",
+        "raw": [
+          "5.0D-3"
+        ]
+      },
+      "DTMAX": {
+        "description": "maximum timestep",
+        "raw": [
+          "5.D-2"
+        ]
+      },
+      "TEND": {
+        "description": "end time",
+        "raw": [
+          "6.001D2"
+        ]
+      },
+      "DTSAVE": {
+        "description": "save interval",
+        "raw": [
+          "5.0D0"
+        ]
+      },
+      "TDUMP": {
+        "description": "dump interval",
+        "raw": [
+          "-23.d0"
+        ]
+      },
+      "TLIM": {
+        "description": "wallclock limit",
+        "raw": [
+          "3.6D5"
+        ]
+      },
+      "BND_L": {
+        "description": "left",
+        "raw": [
+          "FSLIP_OUT"
+        ]
+      },
+      "BND_R": {
+        "description": "right",
+        "raw": [
+          "FSLIP_OUT"
+        ]
+      },
+      "BND_B": {
+        "description": "bottom",
+        "raw": [
+          "NOSLIP"
+        ]
+      },
+      "BND_T": {
+        "description": "top",
+        "raw": [
+          "OUTFLOW"
+        ]
+      },
+      "BND_F": {
+        "description": "front",
+        "raw": [
+          "FREESLIP"
+        ]
+      },
+      "BND_BK": {
+        "description": "back",
+        "raw": [
+          "FSLIP_OUT"
+        ]
+      },
+      "BND_HYB_V": {
+        "description": "hybrid switchover",
+        "raw": [
+          "117"
+        ]
+      },
+      "AVIS": {
+        "description": "art. visc. linear",
+        "raw": [
+          "0.24D0"
+        ]
+      },
+      "AVIS2": {
+        "description": "art. visc. quad.",
+        "raw": [
+          "1.2D0"
+        ]
+      },
+      "ANC": {
+        "description": "alt. node coupl.",
+        "raw": [
+          "0.0D0"
+        ]
+      },
+      "EPS_MIN": {
+        "description": "vol. frac. cutoff",
+        "raw": [
+          "1.D-6"
+        ]
+      },
+      "TR_QUAL": {
+        "description": "tracer quality",
+        "raw": [
+          "1"
+        ]
+      },
+      "TR_SPCH": {
+        "description": "spacing horiz.",
+        "raw": [
+          "-1.D0",
+          "-1.D0",
+          "-1.D0"
+        ]
+      },
+      "TR_SPCV": {
+        "description": "spacing vertical",
+        "raw": [
+          "-1.D0",
+          "-1.D0",
+          "-1.D0"
+        ]
+      },
+      "TR_SPCD": {
+        "description": "spacing depth",
+        "raw": [
+          "-1.D0",
+          "-1.D0",
+          "-1.D0"
+        ]
+      },
+      "TR_VAR": {
+        "description": "add. tracer fiels",
+        "raw": [
+          "#TrP-TrT#"
+        ]
+      },
+      "CVIB": {
+        "description": "c_vib",
+        "raw": [
+          "0.1D0"
+        ]
+      },
+      "TOFF": {
+        "description": "toff",
+        "raw": [
+          "16.D0"
+        ]
+      },
+      "VIB_MAX": {
+        "description": "Max. vib.vel.",
+        "raw": [
+          "200.D0"
+        ]
+      },
+      "QUALITY": {
+        "description": "Compression rate",
+        "raw": [
+          "-50"
+        ]
+      },
+      "VARLIST": {
+        "description": "List of variables",
+        "raw": [
+          "#Den-Pre-Tmp-Yld-Dam-YAc-VEL-Vib-Sie-ICx-ICy-ICz-PMx#"
+        ]
+      },
+      "RANGE": {
+        "description": "write range",
+        "raw": [
+          "1"
+        ]
+      },
+      "RANGEH": {
+        "description": "write range hor.",
+        "raw": [
+          "0",
+          "0"
+        ]
+      },
+      "RANGEV": {
+        "description": "write range ver.",
+        "raw": [
+          "0",
+          "0"
+        ]
+      },
+      "RANGED": {
+        "description": "write range dpth",
+        "raw": [
+          "0",
+          "0"
+        ]
+      },
+      "STRESS": {
+        "description": "calc_stress",
+        "raw": [
+          "1"
+        ]
+      }
+    },
+    "inputfiles/A60_v20.inp": {
+      "VERSION": {
+        "description": "__DO NOT MODIFY__",
+        "raw": [
+          "4.1"
+        ]
+      },
+      "DIMENSION": {
+        "description": "dimension of input file",
+        "raw": [
+          "3"
+        ]
+      },
+      "PATH": {
+        "description": "Data file path",
+        "raw": [
+          "./"
+        ]
+      },
+      "MODEL": {
+        "description": "Modelname",
+        "raw": [
+          "A60_v20"
+        ]
+      },
+      "DUMP": {
+        "description": "Restart Filename",
+        "raw": [
+          "NONE"
+        ]
+      },
+      "GRIDH": {
+        "description": "horizontal cells",
+        "raw": [
+          "60",
+          "360",
+          "60"
+        ]
+      },
+      "GRIDV": {
+        "description": "vertical cells",
+        "raw": [
+          "50",
+          "114",
+          "40"
+        ]
+      },
+      "GRIDD": {
+        "description": "depth cells",
+        "raw": [
+          "0",
+          "180",
+          "58"
+        ]
+      },
+      "GRIDEXT": {
+        "description": "ext. factor",
+        "raw": [
+          "1.04d0"
+        ]
+      },
+      "GRIDSPC": {
+        "description": "grid spacing",
+        "raw": [
+          "500.D0"
+        ]
+      },
+      "GRIDSPCM": {
+        "description": "max. grid spacing",
+        "raw": [
+          "-20.D0"
+        ]
+      },
+      "S_TYPE": {
+        "description": "setup type",
+        "raw": [
+          "DEFAULT"
+        ]
+      },
+      "ALE_MODE": {
+        "description": "ALE modus",
+        "raw": [
+          "EULER"
+        ]
+      },
+      "T_SURF": {
+        "description": "Surface temp",
+        "raw": [
+          "293.D0"
+        ]
+      },
+      "GRAV_V": {
+        "description": "gravity",
+        "raw": [
+          "-9.81D0"
+        ]
+      },
+      "GRAD_TYPE": {
+        "description": "gradient type",
+        "raw": [
+          "DEFAULT"
+        ]
+      },
+      "GRAD_DIM": {
+        "description": "gradient dimension",
+        "raw": [
+          "1"
+        ]
+      },
+      "GRAD_OBJ": {
+        "description": "gradient in obj.",
+        "raw": [
+          "0"
+        ]
+      },
+      "ROCUTOFF": {
+        "description": "density cutoff",
+        "raw": [
+          "5.D0"
+        ]
+      },
+      "OBJNUM": {
+        "description": "number of proj.",
+        "raw": [
+          "1"
+        ]
+      },
+      "PR_TRACE": {
+        "description": "collision tracers",
+        "raw": [
+          "0"
+        ]
+      },
+      "OBJRESH": {
+        "description": "CPPR horizontal",
+        "raw": [
+          "13"
+        ]
+      },
+      "OBJRESV": {
+        "description": "CPPR vertical",
+        "raw": [
+          "13"
+        ]
+      },
+      "OBJRESD": {
+        "description": "CPPR depth",
+        "raw": [
+          "13"
+        ]
+      },
+      "OBJVEL": {
+        "description": "object velocity",
+        "raw": [
+          "-2.0D4"
+        ]
+      },
+      "ANGLE": {
+        "description": "inc. angle (X-Z)",
+        "raw": [
+          "60.d0"
+        ]
+      },
+      "ANGLE2": {
+        "description": "inc. angle (Y-Z)",
+        "raw": [
+          "0.D0"
+        ]
+      },
+      "OBJMAT": {
+        "description": "object material",
+        "raw": [
+          "granite"
+        ]
+      },
+      "OBJTYPE": {
+        "description": "object type",
+        "raw": [
+          "SPHEROID"
+        ]
+      },
+      "OBJTPROF": {
+        "description": "object temp prof",
+        "raw": [
+          "CONDCONV"
+        ]
+      },
+      "OBJENER": {
+        "description": "object energy",
+        "raw": [
+          "0.D0"
+        ]
+      },
+      "OBJTEMP": {
+        "description": "object temp",
+        "raw": [
+          "293.D0"
+        ]
+      },
+      "OBJOFF_H": {
+        "description": "object shift hor",
+        "raw": [
+          "32"
+        ]
+      },
+      "OBJOFF_V": {
+        "description": "object shift ver",
+        "raw": [
+          "0"
+        ]
+      },
+      "OBJOFF_D": {
+        "description": "object shift dpth",
+        "raw": [
+          "0"
+        ]
+      },
+      "OBJDAM": {
+        "description": "object damage",
+        "raw": [
+          "1.D0"
+        ]
+      },
+      "LAYNUM": {
+        "description": "number of layers",
+        "raw": [
+          "2"
+        ]
+      },
+      "LAYTYPE": {
+        "description": "layer type",
+        "raw": [
+          "0"
+        ]
+      },
+      "LAYPOS": {
+        "description": "layer position",
+        "raw": [
+          "55",
+          "121"
+        ]
+      },
+      "LAYMAT": {
+        "description": "layer material",
+        "raw": [
+          "dunite_",
+          "granite"
+        ]
+      },
+      "LAYTPROF": {
+        "description": "layer therm. prof",
+        "raw": [
+          "CONDCONV",
+          "CONDCONV"
+        ]
+      },
+      "DT": {
+        "description": "initial time increment",
+        "raw": [
+          "5.0D-3"
+        ]
+      },
+      "DTMAX": {
+        "description": "maximum timestep",
+        "raw": [
+          "5.D-2"
+        ]
+      },
+      "TEND": {
+        "description": "end time",
+        "raw": [
+          "1.001D3"
+        ]
+      },
+      "DTSAVE": {
+        "description": "save interval",
+        "raw": [
+          "5.0D0"
+        ]
+      },
+      "TDUMP": {
+        "description": "dump interval",
+        "raw": [
+          "0.d0"
+        ]
+      },
+      "BND_L": {
+        "description": "left",
+        "raw": [
+          "FREESLIP"
+        ]
+      },
+      "BND_R": {
+        "description": "right",
+        "raw": [
+          "FREESLIP"
+        ]
+      },
+      "BND_B": {
+        "description": "bottom",
+        "raw": [
+          "NOSLIP"
+        ]
+      },
+      "BND_T": {
+        "description": "top",
+        "raw": [
+          "OUTFLOW"
+        ]
+      },
+      "BND_F": {
+        "description": "front",
+        "raw": [
+          "FREESLIP"
+        ]
+      },
+      "BND_BK": {
+        "description": "back",
+        "raw": [
+          "FREESLIP"
+        ]
+      },
+      "AVIS": {
+        "description": "art. visc. linear",
+        "raw": [
+          "0.24D0"
+        ]
+      },
+      "AVIS2": {
+        "description": "art. visc. quad.",
+        "raw": [
+          "1.2D0"
+        ]
+      },
+      "ANC": {
+        "description": "alt. node coupl.",
+        "raw": [
+          "0.0D0"
+        ]
+      },
+      "EPS_MIN": {
+        "description": "vol. frac. cutoff",
+        "raw": [
+          "1.D-5"
+        ]
+      },
+      "TR_QUAL": {
+        "description": "tracer quality",
+        "raw": [
+          "1"
+        ]
+      },
+      "TR_SPCH": {
+        "description": "spacing horiz.",
+        "raw": [
+          "-1.D0",
+          "-1.D0",
+          "-1.D0"
+        ]
+      },
+      "TR_SPCV": {
+        "description": "spacing vertical",
+        "raw": [
+          "-1.D0",
+          "-1.D0",
+          "-1.D0"
+        ]
+      },
+      "TR_SPCD": {
+        "description": "spacing depth",
+        "raw": [
+          "-1.D0",
+          "-1.D0",
+          "-1.D0"
+        ]
+      },
+      "TR_VAR": {
+        "description": "add. tracer fiels",
+        "raw": [
+          "#TrP-TrT#"
+        ]
+      },
+      "CVIB": {
+        "description": "c_vib",
+        "raw": [
+          "0.1D0"
+        ]
+      },
+      "TOFF": {
+        "description": "toff",
+        "raw": [
+          "16.D0"
+        ]
+      },
+      "VIB_MAX": {
+        "description": "Max. vib.vel.",
+        "raw": [
+          "200.D0"
+        ]
+      },
+      "QUALITY": {
+        "description": "Compression rate",
+        "raw": [
+          "-50"
+        ]
+      },
+      "VARLIST": {
+        "description": "List of variables",
+        "raw": [
+          "#Den-Pre-Tmp-Yld-Dam-YAc-VEL-Vib-Sie-ICx-ICy-ICz-PMx#"
+        ]
+      },
+      "RANGE": {
+        "description": "write range",
+        "raw": [
+          "1"
+        ]
+      },
+      "RANGEH": {
+        "description": "write range hor.",
+        "raw": [
+          "0",
+          "0"
+        ]
+      },
+      "RANGEV": {
+        "description": "write range ver.",
+        "raw": [
+          "0",
+          "0"
+        ]
+      },
+      "RANGED": {
+        "description": "write range dpth",
+        "raw": [
+          "0",
+          "0"
+        ]
+      },
+      "STRESS": {
+        "description": "calc_stress",
+        "raw": [
+          "1"
+        ]
+      }
+    },
+    "inputfiles/A45_v20.mat": {
+      "MATNAME": {
+        "description": "Material name",
+        "raw": [
+          "granite",
+          "dunite_",
+          "calcite"
+        ]
+      },
+      "EOSNAME": {
+        "description": "EOS name",
+        "raw": [
+          "granit2",
+          "dunite_",
+          "calcite"
+        ]
+      },
+      "EOSTYPE": {
+        "description": "EOS type",
+        "raw": [
+          "aneos",
+          "aneos",
+          "aneos"
+        ]
+      },
+      "STRMOD": {
+        "description": "Strength model",
+        "raw": [
+          "ROCK",
+          "ROCK",
+          "ROCK"
+        ]
+      },
+      "DAMMOD": {
+        "description": "Damage model",
+        "raw": [
+          "IVANOV",
+          "IVANOV",
+          "IVANOV"
+        ]
+      },
+      "ACFL": {
+        "description": "Acoustic fluidisation",
+        "raw": [
+          "BLOCK",
+          "BLOCK",
+          "BLOCK"
+        ]
+      },
+      "PORMOD": {
+        "description": "Porosity model",
+        "raw": [
+          "NONE",
+          "NONE",
+          "NONE"
+        ]
+      },
+      "THSOFT": {
+        "description": "Thermal softening",
+        "raw": [
+          "OHNAKA",
+          "OHNAKA",
+          "OHNAKA"
+        ]
+      },
+      "LDWEAK": {
+        "description": "Low density weakening",
+        "raw": [
+          "POLY",
+          "POLY",
+          "POLY"
+        ]
+      },
+      "POIS": {
+        "description": "pois",
+        "raw": [
+          "3.0000D-01",
+          "2.5000D-01",
+          "3.0000D-01"
+        ]
+      },
+      "TMELT0": {
+        "description": "tmelt0",
+        "raw": [
+          "1.6730D+03",
+          "1.3730D+03",
+          "1.5000D+03"
+        ]
+      },
+      "TFRAC": {
+        "description": "tfrac",
+        "raw": [
+          "1.2000D+00",
+          "1.2000D+00",
+          "1.2000D+00"
+        ]
+      },
+      "ASIMON": {
+        "description": "a_simon",
+        "raw": [
+          "6.0000D+09",
+          "1.5200D+09",
+          "6.0000D+09"
+        ]
+      },
+      "CSIMON": {
+        "description": "c_simon",
+        "raw": [
+          "3.0000D+00",
+          "4.0500D+00",
+          "3.0000D+00"
+        ]
+      },
+      "YDAM0": {
+        "description": "ydam0 (ycoh)",
+        "raw": [
+          "1.0000D+04",
+          "1.0000D+04",
+          "1.0000D+04"
+        ]
+      },
+      "FRICDAM": {
+        "description": "fricdam",
+        "raw": [
+          "6.0000D-01",
+          "6.0000D-01",
+          "4.0000D-01"
+        ]
+      },
+      "YLIMDAM": {
+        "description": "ylimdam",
+        "raw": [
+          "2.5000D+09",
+          "3.5000D+09",
+          "5.0000D+08"
+        ]
+      },
+      "YINT0": {
+        "description": "yint0",
+        "raw": [
+          "1.0000D+07",
+          "1.0000D+07",
+          "5.0000D+06"
+        ]
+      },
+      "FRICINT": {
+        "description": "fricint",
+        "raw": [
+          "2.0000D+00",
+          "1.2000D+00",
+          "1.0000D+00"
+        ]
+      },
+      "YLIMINT": {
+        "description": "ylimint",
+        "raw": [
+          "2.5000D+09",
+          "3.5000D+09",
+          "5.0000D+08"
+        ]
+      },
+      "IVANOV_A": {
+        "description": "Damage parameter",
+        "raw": [
+          "1.0000D-04",
+          "1.0000D-04",
+          "1.0000D-04"
+        ]
+      },
+      "IVANOV_B": {
+        "description": "Damage parameter",
+        "raw": [
+          "1.0000D-11",
+          "1.0000D-11",
+          "1.0000D-11"
+        ]
+      },
+      "IVANOV_C": {
+        "description": "Damage parameter",
+        "raw": [
+          "3.0000D+08",
+          "3.0000D+08",
+          "3.0000D+08"
+        ]
+      },
+      "GAMETA": {
+        "description": "gam_eta",
+        "raw": [
+          "9.1000D-03",
+          "9.1000D-03",
+          "0.0000D-03"
+        ]
+      },
+      "GAMBETA": {
+        "description": "gam_beta",
+        "raw": [
+          "1.3100D+01",
+          "1.3100D+01",
+          "0.0000D+02"
+        ]
+      }
+    },
+    "inputfiles/A30_v20.inp": {
+      "VERSION": {
+        "description": "__DO NOT MODIFY__",
+        "raw": [
+          "4.1"
+        ]
+      },
+      "DIMENSION": {
+        "description": "dimension of input file",
+        "raw": [
+          "3"
+        ]
+      },
+      "PATH": {
+        "description": "Data file path",
+        "raw": [
+          "./"
+        ]
+      },
+      "MODEL": {
+        "description": "Modelname",
+        "raw": [
+          "A30_v20"
+        ]
+      },
+      "DUMP": {
+        "description": "Restart Filename",
+        "raw": [
+          "NONE"
+        ]
+      },
+      "GRIDH": {
+        "description": "horizontal cells",
+        "raw": [
+          "60",
+          "360",
+          "60"
+        ]
+      },
+      "GRIDV": {
+        "description": "vertical cells",
+        "raw": [
+          "50",
+          "114",
+          "40"
+        ]
+      },
+      "GRIDD": {
+        "description": "depth cells",
+        "raw": [
+          "0",
+          "180",
+          "58"
+        ]
+      },
+      "GRIDEXT": {
+        "description": "ext. factor",
+        "raw": [
+          "1.04d0"
+        ]
+      },
+      "GRIDSPC": {
+        "description": "grid spacing",
+        "raw": [
+          "500.D0"
+        ]
+      },
+      "GRIDSPCM": {
+        "description": "max. grid spacing",
+        "raw": [
+          "-20.D0"
+        ]
+      },
+      "S_TYPE": {
+        "description": "setup type",
+        "raw": [
+          "DEFAULT"
+        ]
+      },
+      "ALE_MODE": {
+        "description": "ALE modus",
+        "raw": [
+          "EULER"
+        ]
+      },
+      "T_SURF": {
+        "description": "Surface temp",
+        "raw": [
+          "293.D0"
+        ]
+      },
+      "GRAV_V": {
+        "description": "gravity",
+        "raw": [
+          "-9.81D0"
+        ]
+      },
+      "GRAD_TYPE": {
+        "description": "gradient type",
+        "raw": [
+          "DEFAULT"
+        ]
+      },
+      "GRAD_DIM": {
+        "description": "gradient dimension",
+        "raw": [
+          "1"
+        ]
+      },
+      "GRAD_OBJ": {
+        "description": "gradient in obj.",
+        "raw": [
+          "0"
+        ]
+      },
+      "ROCUTOFF": {
+        "description": "density cutoff",
+        "raw": [
+          "5.D0"
+        ]
+      },
+      "OBJNUM": {
+        "description": "number of proj.",
+        "raw": [
+          "1"
+        ]
+      },
+      "PR_TRACE": {
+        "description": "collision tracers",
+        "raw": [
+          "0"
+        ]
+      },
+      "OBJRESH": {
+        "description": "CPPR horizontal",
+        "raw": [
+          "16"
+        ]
+      },
+      "OBJRESV": {
+        "description": "CPPR vertical",
+        "raw": [
+          "16"
+        ]
+      },
+      "OBJRESD": {
+        "description": "CPPR depth",
+        "raw": [
+          "16"
+        ]
+      },
+      "OBJVEL": {
+        "description": "object velocity",
+        "raw": [
+          "-2.0D4"
+        ]
+      },
+      "ANGLE": {
+        "description": "inc. angle (X-Z)",
+        "raw": [
+          "30.d0"
+        ]
+      },
+      "ANGLE2": {
+        "description": "inc. angle (Y-Z)",
+        "raw": [
+          "0.D0"
+        ]
+      },
+      "OBJMAT": {
+        "description": "object material",
+        "raw": [
+          "granite"
+        ]
+      },
+      "OBJTYPE": {
+        "description": "object type",
+        "raw": [
+          "SPHEROID"
+        ]
+      },
+      "OBJTPROF": {
+        "description": "object temp prof",
+        "raw": [
+          "CONDCONV"
+        ]
+      },
+      "OBJENER": {
+        "description": "object energy",
+        "raw": [
+          "0.D0"
+        ]
+      },
+      "OBJTEMP": {
+        "description": "object temp",
+        "raw": [
+          "293.D0"
+        ]
+      },
+      "OBJOFF_H": {
+        "description": "object shift hor",
+        "raw": [
+          "80"
+        ]
+      },
+      "OBJOFF_V": {
+        "description": "object shift ver",
+        "raw": [
+          "0"
+        ]
+      },
+      "OBJOFF_D": {
+        "description": "object shift dpth",
+        "raw": [
+          "0"
+        ]
+      },
+      "OBJDAM": {
+        "description": "object damage",
+        "raw": [
+          "1.D0"
+        ]
+      },
+      "LAYNUM": {
+        "description": "number of layers",
+        "raw": [
+          "2"
+        ]
+      },
+      "LAYTYPE": {
+        "description": "layer type",
+        "raw": [
+          "0"
+        ]
+      },
+      "LAYPOS": {
+        "description": "layer position",
+        "raw": [
+          "55",
+          "121"
+        ]
+      },
+      "LAYMAT": {
+        "description": "layer material",
+        "raw": [
+          "dunite_",
+          "granite"
+        ]
+      },
+      "LAYTPROF": {
+        "description": "layer therm. prof",
+        "raw": [
+          "CONDCONV",
+          "CONDCONV"
+        ]
+      },
+      "DT": {
+        "description": "initial time increment",
+        "raw": [
+          "5.0D-3"
+        ]
+      },
+      "DTMAX": {
+        "description": "maximum timestep",
+        "raw": [
+          "5.D-2"
+        ]
+      },
+      "TEND": {
+        "description": "end time",
+        "raw": [
+          "1.001D3"
+        ]
+      },
+      "DTSAVE": {
+        "description": "save interval",
+        "raw": [
+          "5.0D0"
+        ]
+      },
+      "TDUMP": {
+        "description": "dump interval",
+        "raw": [
+          "0.d0"
+        ]
+      },
+      "BND_L": {
+        "description": "left",
+        "raw": [
+          "FREESLIP"
+        ]
+      },
+      "BND_R": {
+        "description": "right",
+        "raw": [
+          "FREESLIP"
+        ]
+      },
+      "BND_B": {
+        "description": "bottom",
+        "raw": [
+          "NOSLIP"
+        ]
+      },
+      "BND_T": {
+        "description": "top",
+        "raw": [
+          "OUTFLOW"
+        ]
+      },
+      "BND_F": {
+        "description": "front",
+        "raw": [
+          "FREESLIP"
+        ]
+      },
+      "BND_BK": {
+        "description": "back",
+        "raw": [
+          "FREESLIP"
+        ]
+      },
+      "AVIS": {
+        "description": "art. visc. linear",
+        "raw": [
+          "0.24D0"
+        ]
+      },
+      "AVIS2": {
+        "description": "art. visc. quad.",
+        "raw": [
+          "1.2D0"
+        ]
+      },
+      "ANC": {
+        "description": "alt. node coupl.",
+        "raw": [
+          "0.0D0"
+        ]
+      },
+      "EPS_MIN": {
+        "description": "vol. frac. cutoff",
+        "raw": [
+          "1.D-5"
+        ]
+      },
+      "TR_QUAL": {
+        "description": "tracer quality",
+        "raw": [
+          "1"
+        ]
+      },
+      "TR_SPCH": {
+        "description": "spacing horiz.",
+        "raw": [
+          "-1.D0",
+          "-1.D0",
+          "-1.D0"
+        ]
+      },
+      "TR_SPCV": {
+        "description": "spacing vertical",
+        "raw": [
+          "-1.D0",
+          "-1.D0",
+          "-1.D0"
+        ]
+      },
+      "TR_SPCD": {
+        "description": "spacing depth",
+        "raw": [
+          "-1.D0",
+          "-1.D0",
+          "-1.D0"
+        ]
+      },
+      "TR_VAR": {
+        "description": "add. tracer fiels",
+        "raw": [
+          "#TrP-TrT#"
+        ]
+      },
+      "CVIB": {
+        "description": "c_vib",
+        "raw": [
+          "0.1D0"
+        ]
+      },
+      "TOFF": {
+        "description": "toff",
+        "raw": [
+          "16.D0"
+        ]
+      },
+      "VIB_MAX": {
+        "description": "Max. vib.vel.",
+        "raw": [
+          "200.D0"
+        ]
+      },
+      "QUALITY": {
+        "description": "Compression rate",
+        "raw": [
+          "-50"
+        ]
+      },
+      "VARLIST": {
+        "description": "List of variables",
+        "raw": [
+          "#Den-Pre-Tmp-Yld-Dam-YAc-VEL-Vib-Sie-ICx-ICy-ICz-PMx#"
+        ]
+      },
+      "RANGE": {
+        "description": "write range",
+        "raw": [
+          "1"
+        ]
+      },
+      "RANGEH": {
+        "description": "write range hor.",
+        "raw": [
+          "0",
+          "0"
+        ]
+      },
+      "RANGEV": {
+        "description": "write range ver.",
+        "raw": [
+          "0",
+          "0"
+        ]
+      },
+      "RANGED": {
+        "description": "write range dpth",
+        "raw": [
+          "0",
+          "0"
+        ]
+      },
+      "STRESS": {
+        "description": "calc_stress",
+        "raw": [
+          "1"
+        ]
+      }
+    },
+    "inputfiles/A90_v20.mat": {
+      "MATNAME": {
+        "description": "Material name",
+        "raw": [
+          "granite",
+          "dunite_",
+          "calcite"
+        ]
+      },
+      "EOSNAME": {
+        "description": "EOS name",
+        "raw": [
+          "granit2",
+          "dunite_",
+          "calcite"
+        ]
+      },
+      "EOSTYPE": {
+        "description": "EOS type",
+        "raw": [
+          "aneos",
+          "aneos",
+          "aneos"
+        ]
+      },
+      "STRMOD": {
+        "description": "Strength model",
+        "raw": [
+          "ROCK",
+          "ROCK",
+          "ROCK"
+        ]
+      },
+      "DAMMOD": {
+        "description": "Damage model",
+        "raw": [
+          "IVANOV",
+          "IVANOV",
+          "IVANOV"
+        ]
+      },
+      "ACFL": {
+        "description": "Acoustic fluidisation",
+        "raw": [
+          "BLOCK",
+          "BLOCK",
+          "BLOCK"
+        ]
+      },
+      "PORMOD": {
+        "description": "Porosity model",
+        "raw": [
+          "NONE",
+          "NONE",
+          "NONE"
+        ]
+      },
+      "THSOFT": {
+        "description": "Thermal softening",
+        "raw": [
+          "OHNAKA",
+          "OHNAKA",
+          "OHNAKA"
+        ]
+      },
+      "LDWEAK": {
+        "description": "Low density weakening",
+        "raw": [
+          "POLY",
+          "POLY",
+          "POLY"
+        ]
+      },
+      "POIS": {
+        "description": "pois",
+        "raw": [
+          "3.0000D-01",
+          "2.5000D-01",
+          "3.0000D-01"
+        ]
+      },
+      "TMELT0": {
+        "description": "tmelt0",
+        "raw": [
+          "1.6730D+03",
+          "1.3730D+03",
+          "1.5000D+03"
+        ]
+      },
+      "TFRAC": {
+        "description": "tfrac",
+        "raw": [
+          "1.2000D+00",
+          "1.2000D+00",
+          "1.2000D+00"
+        ]
+      },
+      "ASIMON": {
+        "description": "a_simon",
+        "raw": [
+          "6.0000D+09",
+          "1.5200D+09",
+          "6.0000D+09"
+        ]
+      },
+      "CSIMON": {
+        "description": "c_simon",
+        "raw": [
+          "3.0000D+00",
+          "4.0500D+00",
+          "3.0000D+00"
+        ]
+      },
+      "YDAM0": {
+        "description": "ydam0 (ycoh)",
+        "raw": [
+          "1.0000D+04",
+          "1.0000D+04",
+          "1.0000D+04"
+        ]
+      },
+      "FRICDAM": {
+        "description": "fricdam",
+        "raw": [
+          "6.0000D-01",
+          "6.0000D-01",
+          "4.0000D-01"
+        ]
+      },
+      "YLIMDAM": {
+        "description": "ylimdam",
+        "raw": [
+          "2.5000D+09",
+          "3.5000D+09",
+          "5.0000D+08"
+        ]
+      },
+      "YINT0": {
+        "description": "yint0",
+        "raw": [
+          "1.0000D+07",
+          "1.0000D+07",
+          "5.0000D+06"
+        ]
+      },
+      "FRICINT": {
+        "description": "fricint",
+        "raw": [
+          "2.0000D+00",
+          "1.2000D+00",
+          "1.0000D+00"
+        ]
+      },
+      "YLIMINT": {
+        "description": "ylimint",
+        "raw": [
+          "2.5000D+09",
+          "3.5000D+09",
+          "5.0000D+08"
+        ]
+      },
+      "IVANOV_A": {
+        "description": "Damage parameter",
+        "raw": [
+          "1.0000D-04",
+          "1.0000D-04",
+          "1.0000D-04"
+        ]
+      },
+      "IVANOV_B": {
+        "description": "Damage parameter",
+        "raw": [
+          "1.0000D-11",
+          "1.0000D-11",
+          "1.0000D-11"
+        ]
+      },
+      "IVANOV_C": {
+        "description": "Damage parameter",
+        "raw": [
+          "3.0000D+08",
+          "3.0000D+08",
+          "3.0000D+08"
+        ]
+      },
+      "GAMETA": {
+        "description": "gam_eta",
+        "raw": [
+          "1.1000D-02",
+          "1.1000D-02",
+          "0.0000D-03"
+        ]
+      },
+      "GAMBETA": {
+        "description": "gam_beta",
+        "raw": [
+          "1.5300D+01",
+          "1.5300D+01",
+          "0.0000D+02"
+        ]
+      }
+    },
+    "inputfiles/A45_v20.inp": {
+      "VERSION": {
+        "description": "__DO NOT MODIFY__",
+        "raw": [
+          "4.1"
+        ]
+      },
+      "DIMENSION": {
+        "description": "dimension of input file",
+        "raw": [
+          "3"
+        ]
+      },
+      "PATH": {
+        "description": "Data file path",
+        "raw": [
+          "./"
+        ]
+      },
+      "MODEL": {
+        "description": "Modelname",
+        "raw": [
+          "A45_v20"
+        ]
+      },
+      "DUMP": {
+        "description": "Restart Filename",
+        "raw": [
+          "NONE"
+        ]
+      },
+      "GRIDH": {
+        "description": "horizontal cells",
+        "raw": [
+          "60",
+          "360",
+          "60"
+        ]
+      },
+      "GRIDV": {
+        "description": "vertical cells",
+        "raw": [
+          "50",
+          "114",
+          "40"
+        ]
+      },
+      "GRIDD": {
+        "description": "depth cells",
+        "raw": [
+          "0",
+          "180",
+          "58"
+        ]
+      },
+      "GRIDEXT": {
+        "description": "ext. factor",
+        "raw": [
+          "1.04d0"
+        ]
+      },
+      "GRIDSPC": {
+        "description": "grid spacing",
+        "raw": [
+          "500.D0"
+        ]
+      },
+      "GRIDSPCM": {
+        "description": "max. grid spacing",
+        "raw": [
+          "-20.D0"
+        ]
+      },
+      "S_TYPE": {
+        "description": "setup type",
+        "raw": [
+          "DEFAULT"
+        ]
+      },
+      "ALE_MODE": {
+        "description": "ALE modus",
+        "raw": [
+          "EULER"
+        ]
+      },
+      "T_SURF": {
+        "description": "Surface temp",
+        "raw": [
+          "293.D0"
+        ]
+      },
+      "GRAV_V": {
+        "description": "gravity",
+        "raw": [
+          "-9.81D0"
+        ]
+      },
+      "GRAD_TYPE": {
+        "description": "gradient type",
+        "raw": [
+          "DEFAULT"
+        ]
+      },
+      "GRAD_DIM": {
+        "description": "gradient dimension",
+        "raw": [
+          "1"
+        ]
+      },
+      "GRAD_OBJ": {
+        "description": "gradient in obj.",
+        "raw": [
+          "0"
+        ]
+      },
+      "ROCUTOFF": {
+        "description": "density cutoff",
+        "raw": [
+          "5.D0"
+        ]
+      },
+      "OBJNUM": {
+        "description": "number of proj.",
+        "raw": [
+          "1"
+        ]
+      },
+      "PR_TRACE": {
+        "description": "collision tracers",
+        "raw": [
+          "0"
+        ]
+      },
+      "OBJRESH": {
+        "description": "CPPR horizontal",
+        "raw": [
+          "14"
+        ]
+      },
+      "OBJRESV": {
+        "description": "CPPR vertical",
+        "raw": [
+          "14"
+        ]
+      },
+      "OBJRESD": {
+        "description": "CPPR depth",
+        "raw": [
+          "14"
+        ]
+      },
+      "OBJVEL": {
+        "description": "object velocity",
+        "raw": [
+          "-2.0D4"
+        ]
+      },
+      "ANGLE": {
+        "description": "inc. angle (X-Z)",
+        "raw": [
+          "45.d0"
+        ]
+      },
+      "ANGLE2": {
+        "description": "inc. angle (Y-Z)",
+        "raw": [
+          "0.D0"
+        ]
+      },
+      "OBJMAT": {
+        "description": "object material",
+        "raw": [
+          "granite"
+        ]
+      },
+      "OBJTYPE": {
+        "description": "object type",
+        "raw": [
+          "SPHEROID"
+        ]
+      },
+      "OBJTPROF": {
+        "description": "object temp prof",
+        "raw": [
+          "CONDCONV"
+        ]
+      },
+      "OBJENER": {
+        "description": "object energy",
+        "raw": [
+          "0.D0"
+        ]
+      },
+      "OBJTEMP": {
+        "description": "object temp",
+        "raw": [
+          "293.D0"
+        ]
+      },
+      "OBJOFF_H": {
+        "description": "object shift hor",
+        "raw": [
+          "48"
+        ]
+      },
+      "OBJOFF_V": {
+        "description": "object shift ver",
+        "raw": [
+          "0"
+        ]
+      },
+      "OBJOFF_D": {
+        "description": "object shift dpth",
+        "raw": [
+          "0"
+        ]
+      },
+      "OBJDAM": {
+        "description": "object damage",
+        "raw": [
+          "1.D0"
+        ]
+      },
+      "LAYNUM": {
+        "description": "number of layers",
+        "raw": [
+          "2"
+        ]
+      },
+      "LAYTYPE": {
+        "description": "layer type",
+        "raw": [
+          "0"
+        ]
+      },
+      "LAYPOS": {
+        "description": "layer position",
+        "raw": [
+          "55",
+          "121"
+        ]
+      },
+      "LAYMAT": {
+        "description": "layer material",
+        "raw": [
+          "dunite_",
+          "granite"
+        ]
+      },
+      "LAYTPROF": {
+        "description": "layer therm. prof",
+        "raw": [
+          "CONDCONV",
+          "CONDCONV"
+        ]
+      },
+      "DT": {
+        "description": "initial time increment",
+        "raw": [
+          "5.0D-3"
+        ]
+      },
+      "DTMAX": {
+        "description": "maximum timestep",
+        "raw": [
+          "5.D-2"
+        ]
+      },
+      "TEND": {
+        "description": "end time",
+        "raw": [
+          "1.001D3"
+        ]
+      },
+      "DTSAVE": {
+        "description": "save interval",
+        "raw": [
+          "5.0D0"
+        ]
+      },
+      "TDUMP": {
+        "description": "dump interval",
+        "raw": [
+          "0.d0"
+        ]
+      },
+      "BND_L": {
+        "description": "left",
+        "raw": [
+          "FREESLIP"
+        ]
+      },
+      "BND_R": {
+        "description": "right",
+        "raw": [
+          "FREESLIP"
+        ]
+      },
+      "BND_B": {
+        "description": "bottom",
+        "raw": [
+          "NOSLIP"
+        ]
+      },
+      "BND_T": {
+        "description": "top",
+        "raw": [
+          "OUTFLOW"
+        ]
+      },
+      "BND_F": {
+        "description": "front",
+        "raw": [
+          "FREESLIP"
+        ]
+      },
+      "BND_BK": {
+        "description": "back",
+        "raw": [
+          "FREESLIP"
+        ]
+      },
+      "AVIS": {
+        "description": "art. visc. linear",
+        "raw": [
+          "0.24D0"
+        ]
+      },
+      "AVIS2": {
+        "description": "art. visc. quad.",
+        "raw": [
+          "1.2D0"
+        ]
+      },
+      "ANC": {
+        "description": "alt. node coupl.",
+        "raw": [
+          "0.0D0"
+        ]
+      },
+      "EPS_MIN": {
+        "description": "vol. frac. cutoff",
+        "raw": [
+          "1.D-5"
+        ]
+      },
+      "TR_QUAL": {
+        "description": "tracer quality",
+        "raw": [
+          "1"
+        ]
+      },
+      "TR_SPCH": {
+        "description": "spacing horiz.",
+        "raw": [
+          "-1.D0",
+          "-1.D0",
+          "-1.D0"
+        ]
+      },
+      "TR_SPCV": {
+        "description": "spacing vertical",
+        "raw": [
+          "-1.D0",
+          "-1.D0",
+          "-1.D0"
+        ]
+      },
+      "TR_SPCD": {
+        "description": "spacing depth",
+        "raw": [
+          "-1.D0",
+          "-1.D0",
+          "-1.D0"
+        ]
+      },
+      "TR_VAR": {
+        "description": "add. tracer fiels",
+        "raw": [
+          "#TrP-TrT#"
+        ]
+      },
+      "CVIB": {
+        "description": "c_vib",
+        "raw": [
+          "0.1D0"
+        ]
+      },
+      "TOFF": {
+        "description": "toff",
+        "raw": [
+          "16.D0"
+        ]
+      },
+      "VIB_MAX": {
+        "description": "Max. vib.vel.",
+        "raw": [
+          "200.D0"
+        ]
+      },
+      "QUALITY": {
+        "description": "Compression rate",
+        "raw": [
+          "-50"
+        ]
+      },
+      "VARLIST": {
+        "description": "List of variables",
+        "raw": [
+          "#Den-Pre-Tmp-Yld-Dam-YAc-VEL-Vib-Sie-ICx-ICy-ICz#"
+        ]
+      },
+      "RANGE": {
+        "description": "write range",
+        "raw": [
+          "1"
+        ]
+      },
+      "RANGEH": {
+        "description": "write range hor.",
+        "raw": [
+          "0",
+          "0"
+        ]
+      },
+      "RANGEV": {
+        "description": "write range ver.",
+        "raw": [
+          "0",
+          "0"
+        ]
+      },
+      "RANGED": {
+        "description": "write range dpth",
+        "raw": [
+          "0",
+          "0"
+        ]
+      },
+      "STRESS": {
+        "description": "calc_stress",
+        "raw": [
+          "1"
+        ]
+      }
+    },
+    "inputfiles/A90_v12.inp": {
+      "VERSION": {
+        "description": "__DO NOT MODIFY__",
+        "raw": [
+          "4.1"
+        ]
+      },
+      "DIMENSION": {
+        "description": "dimension of input file",
+        "raw": [
+          "3"
+        ]
+      },
+      "PATH": {
+        "description": "Data file path",
+        "raw": [
+          "./"
+        ]
+      },
+      "MODEL": {
+        "description": "Modelname",
+        "raw": [
+          "A90_v12"
+        ]
+      },
+      "DUMP": {
+        "description": "Restart Filename",
+        "raw": [
+          "NONE"
+        ]
+      },
+      "GRIDH": {
+        "description": "horizontal cells",
+        "raw": [
+          "60",
+          "384",
+          "60"
+        ]
+      },
+      "GRIDV": {
+        "description": "vertical cells",
+        "raw": [
+          "50",
+          "110",
+          "40"
+        ]
+      },
+      "GRIDD": {
+        "description": "depth cells",
+        "raw": [
+          "0",
+          "192",
+          "58"
+        ]
+      },
+      "GRIDEXT": {
+        "description": "ext. factor",
+        "raw": [
+          "1.04d0"
+        ]
+      },
+      "GRIDSPC": {
+        "description": "grid spacing",
+        "raw": [
+          "500.D0"
+        ]
+      },
+      "GRIDSPCM": {
+        "description": "max. grid spacing",
+        "raw": [
+          "-20.D0"
+        ]
+      },
+      "S_TYPE": {
+        "description": "setup type",
+        "raw": [
+          "DEFAULT"
+        ]
+      },
+      "ALE_MODE": {
+        "description": "ALE modus",
+        "raw": [
+          "EULER"
+        ]
+      },
+      "T_SURF": {
+        "description": "Surface temp",
+        "raw": [
+          "293.D0"
+        ]
+      },
+      "GRAV_V": {
+        "description": "gravity",
+        "raw": [
+          "-9.81D0"
+        ]
+      },
+      "GRAD_TYPE": {
+        "description": "gradient type",
+        "raw": [
+          "DEFAULT"
+        ]
+      },
+      "GRAD_DIM": {
+        "description": "gradient dimension",
+        "raw": [
+          "1"
+        ]
+      },
+      "GRAD_OBJ": {
+        "description": "gradient in obj.",
+        "raw": [
+          "0"
+        ]
+      },
+      "ROCUTOFF": {
+        "description": "density cutoff",
+        "raw": [
+          "5.D0"
+        ]
+      },
+      "OBJNUM": {
+        "description": "number of proj.",
+        "raw": [
+          "1"
+        ]
+      },
+      "PR_TRACE": {
+        "description": "collision tracers",
+        "raw": [
+          "0"
+        ]
+      },
+      "OBJRESH": {
+        "description": "CPPR horizontal",
+        "raw": [
+          "16"
+        ]
+      },
+      "OBJRESV": {
+        "description": "CPPR vertical",
+        "raw": [
+          "16"
+        ]
+      },
+      "OBJRESD": {
+        "description": "CPPR depth",
+        "raw": [
+          "16"
+        ]
+      },
+      "OBJVEL": {
+        "description": "object velocity",
+        "raw": [
+          "-1.2D4"
+        ]
+      },
+      "ANGLE": {
+        "description": "inc. angle (X-Z)",
+        "raw": [
+          "90.d0"
+        ]
+      },
+      "ANGLE2": {
+        "description": "inc. angle (Y-Z)",
+        "raw": [
+          "0.D0"
+        ]
+      },
+      "OBJMAT": {
+        "description": "object material",
+        "raw": [
+          "granite"
+        ]
+      },
+      "OBJTYPE": {
+        "description": "object type",
+        "raw": [
+          "SPHEROID"
+        ]
+      },
+      "OBJTPROF": {
+        "description": "object temp prof",
+        "raw": [
+          "CONDCONV"
+        ]
+      },
+      "OBJENER": {
+        "description": "object energy",
+        "raw": [
+          "0.D0"
+        ]
+      },
+      "OBJTEMP": {
+        "description": "object temp",
+        "raw": [
+          "293.D0"
+        ]
+      },
+      "OBJOFF_H": {
+        "description": "object shift hor",
+        "raw": [
+          "0"
+        ]
+      },
+      "OBJOFF_V": {
+        "description": "object shift ver",
+        "raw": [
+          "0"
+        ]
+      },
+      "OBJOFF_D": {
+        "description": "object shift dpth",
+        "raw": [
+          "0"
+        ]
+      },
+      "OBJDAM": {
+        "description": "object damage",
+        "raw": [
+          "1.D0"
+        ]
+      },
+      "LAYNUM": {
+        "description": "number of layers",
+        "raw": [
+          "2"
+        ]
+      },
+      "LAYTYPE": {
+        "description": "layer type",
+        "raw": [
+          "0"
+        ]
+      },
+      "LAYPOS": {
+        "description": "layer position",
+        "raw": [
+          "51",
+          "117"
+        ]
+      },
+      "LAYMAT": {
+        "description": "layer material",
+        "raw": [
+          "dunite_",
+          "granite"
+        ]
+      },
+      "LAYTPROF": {
+        "description": "layer therm. prof",
+        "raw": [
+          "CONDCONV",
+          "CONDCONV"
+        ]
+      },
+      "DT": {
+        "description": "initial time increment",
+        "raw": [
+          "5.0D-3"
+        ]
+      },
+      "DTMAX": {
+        "description": "maximum timestep",
+        "raw": [
+          "5.D-2"
+        ]
+      },
+      "TEND": {
+        "description": "end time",
+        "raw": [
+          "1.001D3"
+        ]
+      },
+      "DTSAVE": {
+        "description": "save interval",
+        "raw": [
+          "5.0D0"
+        ]
+      },
+      "TDUMP": {
+        "description": "dump interval",
+        "raw": [
+          "-23.d0"
+        ]
+      },
+      "TLIM": {
+        "description": "wallclock limit",
+        "raw": [
+          "3.8D5"
+        ]
+      },
+      "BND_L": {
+        "description": "left",
+        "raw": [
+          "FSLIP_OUT"
+        ]
+      },
+      "BND_R": {
+        "description": "right",
+        "raw": [
+          "FSLIP_OUT"
+        ]
+      },
+      "BND_B": {
+        "description": "bottom",
+        "raw": [
+          "NOSLIP"
+        ]
+      },
+      "BND_T": {
+        "description": "top",
+        "raw": [
+          "OUTFLOW"
+        ]
+      },
+      "BND_F": {
+        "description": "front",
+        "raw": [
+          "FREESLIP"
+        ]
+      },
+      "BND_BK": {
+        "description": "back",
+        "raw": [
+          "FSLIP_OUT"
+        ]
+      },
+      "BND_HYB_V": {
+        "description": "hybrid switchover",
+        "raw": [
+          "117"
+        ]
+      },
+      "AVIS": {
+        "description": "art. visc. linear",
+        "raw": [
+          "0.24D0"
+        ]
+      },
+      "AVIS2": {
+        "description": "art. visc. quad.",
+        "raw": [
+          "1.2D0"
+        ]
+      },
+      "ANC": {
+        "description": "alt. node coupl.",
+        "raw": [
+          "0.0D0"
+        ]
+      },
+      "EPS_MIN": {
+        "description": "vol. frac. cutoff",
+        "raw": [
+          "1.D-6"
+        ]
+      },
+      "TR_QUAL": {
+        "description": "tracer quality",
+        "raw": [
+          "1"
+        ]
+      },
+      "TR_SPCH": {
+        "description": "spacing horiz.",
+        "raw": [
+          "-1.D0",
+          "-1.D0",
+          "-1.D0"
+        ]
+      },
+      "TR_SPCV": {
+        "description": "spacing vertical",
+        "raw": [
+          "-1.D0",
+          "-1.D0",
+          "-1.D0"
+        ]
+      },
+      "TR_SPCD": {
+        "description": "spacing depth",
+        "raw": [
+          "-1.D0",
+          "-1.D0",
+          "-1.D0"
+        ]
+      },
+      "TR_VAR": {
+        "description": "add. tracer fiels",
+        "raw": [
+          "#TrP-TrT#"
+        ]
+      },
+      "CVIB": {
+        "description": "c_vib",
+        "raw": [
+          "0.1D0"
+        ]
+      },
+      "TOFF": {
+        "description": "toff",
+        "raw": [
+          "16.D0"
+        ]
+      },
+      "VIB_MAX": {
+        "description": "Max. vib.vel.",
+        "raw": [
+          "200.D0"
+        ]
+      },
+      "QUALITY": {
+        "description": "Compression rate",
+        "raw": [
+          "-50"
+        ]
+      },
+      "VARLIST": {
+        "description": "List of variables",
+        "raw": [
+          "#Den-Pre-Tmp-Yld-Dam-YAc-VEL-Vib-Sie-ICx-ICy-ICz-PMx#"
+        ]
+      },
+      "RANGE": {
+        "description": "write range",
+        "raw": [
+          "1"
+        ]
+      },
+      "RANGEH": {
+        "description": "write range hor.",
+        "raw": [
+          "0",
+          "0"
+        ]
+      },
+      "RANGEV": {
+        "description": "write range ver.",
+        "raw": [
+          "0",
+          "0"
+        ]
+      },
+      "RANGED": {
+        "description": "write range dpth",
+        "raw": [
+          "0",
+          "0"
+        ]
+      },
+      "STRESS": {
+        "description": "calc_stress",
+        "raw": [
+          "1"
+        ]
+      }
+    },
+    "inputfiles/A90_v12.mat": {
+      "MATNAME": {
+        "description": "Material name",
+        "raw": [
+          "granite",
+          "dunite_",
+          "calcite"
+        ]
+      },
+      "EOSNAME": {
+        "description": "EOS name",
+        "raw": [
+          "granit2",
+          "dunite_",
+          "calcite"
+        ]
+      },
+      "EOSTYPE": {
+        "description": "EOS type",
+        "raw": [
+          "aneos",
+          "aneos",
+          "aneos"
+        ]
+      },
+      "STRMOD": {
+        "description": "Strength model",
+        "raw": [
+          "ROCK",
+          "ROCK",
+          "ROCK"
+        ]
+      },
+      "DAMMOD": {
+        "description": "Damage model",
+        "raw": [
+          "IVANOV",
+          "IVANOV",
+          "IVANOV"
+        ]
+      },
+      "ACFL": {
+        "description": "Acoustic fluidisation",
+        "raw": [
+          "BLOCK",
+          "BLOCK",
+          "BLOCK"
+        ]
+      },
+      "PORMOD": {
+        "description": "Porosity model",
+        "raw": [
+          "NONE",
+          "NONE",
+          "NONE"
+        ]
+      },
+      "THSOFT": {
+        "description": "Thermal softening",
+        "raw": [
+          "OHNAKA",
+          "OHNAKA",
+          "OHNAKA"
+        ]
+      },
+      "LDWEAK": {
+        "description": "Low density weakening",
+        "raw": [
+          "POLY",
+          "POLY",
+          "POLY"
+        ]
+      },
+      "POIS": {
+        "description": "pois",
+        "raw": [
+          "3.0000D-01",
+          "2.5000D-01",
+          "3.0000D-01"
+        ]
+      },
+      "TMELT0": {
+        "description": "tmelt0",
+        "raw": [
+          "1.6730D+03",
+          "1.3730D+03",
+          "1.5000D+03"
+        ]
+      },
+      "TFRAC": {
+        "description": "tfrac",
+        "raw": [
+          "1.2000D+00",
+          "1.2000D+00",
+          "1.2000D+00"
+        ]
+      },
+      "ASIMON": {
+        "description": "a_simon",
+        "raw": [
+          "6.0000D+09",
+          "1.5200D+09",
+          "6.0000D+09"
+        ]
+      },
+      "CSIMON": {
+        "description": "c_simon",
+        "raw": [
+          "3.0000D+00",
+          "4.0500D+00",
+          "3.0000D+00"
+        ]
+      },
+      "YDAM0": {
+        "description": "ydam0 (ycoh)",
+        "raw": [
+          "1.0000D+04",
+          "1.0000D+04",
+          "1.0000D+04"
+        ]
+      },
+      "FRICDAM": {
+        "description": "fricdam",
+        "raw": [
+          "6.0000D-01",
+          "6.0000D-01",
+          "4.0000D-01"
+        ]
+      },
+      "YLIMDAM": {
+        "description": "ylimdam",
+        "raw": [
+          "2.5000D+09",
+          "3.5000D+09",
+          "5.0000D+08"
+        ]
+      },
+      "YINT0": {
+        "description": "yint0",
+        "raw": [
+          "1.0000D+07",
+          "1.0000D+07",
+          "5.0000D+06"
+        ]
+      },
+      "FRICINT": {
+        "description": "fricint",
+        "raw": [
+          "2.0000D+00",
+          "1.2000D+00",
+          "1.0000D+00"
+        ]
+      },
+      "YLIMINT": {
+        "description": "ylimint",
+        "raw": [
+          "2.5000D+09",
+          "3.5000D+09",
+          "5.0000D+08"
+        ]
+      },
+      "IVANOV_A": {
+        "description": "Damage parameter",
+        "raw": [
+          "1.0000D-04",
+          "1.0000D-04",
+          "1.0000D-04"
+        ]
+      },
+      "IVANOV_B": {
+        "description": "Damage parameter",
+        "raw": [
+          "1.0000D-11",
+          "1.0000D-11",
+          "1.0000D-11"
+        ]
+      },
+      "IVANOV_C": {
+        "description": "Damage parameter",
+        "raw": [
+          "3.0000D+08",
+          "3.0000D+08",
+          "3.0000D+08"
+        ]
+      },
+      "GAMETA": {
+        "description": "gam_eta",
+        "raw": [
+          "8.0000D-03",
+          "8.0000D-03",
+          "0.0000D-03"
+        ]
+      },
+      "GAMBETA": {
+        "description": "gam_beta",
+        "raw": [
+          "1.1500D+02",
+          "1.1500D+02",
+          "0.0000D+02"
+        ]
+      }
+    },
+    "inputfiles/A60_v12.mat": {
+      "MATNAME": {
+        "description": "Material name",
+        "raw": [
+          "granite",
+          "dunite_",
+          "calcite"
+        ]
+      },
+      "EOSNAME": {
+        "description": "EOS name",
+        "raw": [
+          "granit2",
+          "dunite_",
+          "calcite"
+        ]
+      },
+      "EOSTYPE": {
+        "description": "EOS type",
+        "raw": [
+          "aneos",
+          "aneos",
+          "aneos"
+        ]
+      },
+      "STRMOD": {
+        "description": "Strength model",
+        "raw": [
+          "ROCK",
+          "ROCK",
+          "ROCK"
+        ]
+      },
+      "DAMMOD": {
+        "description": "Damage model",
+        "raw": [
+          "IVANOV",
+          "IVANOV",
+          "IVANOV"
+        ]
+      },
+      "ACFL": {
+        "description": "Acoustic fluidisation",
+        "raw": [
+          "BLOCK",
+          "BLOCK",
+          "BLOCK"
+        ]
+      },
+      "PORMOD": {
+        "description": "Porosity model",
+        "raw": [
+          "NONE",
+          "NONE",
+          "NONE"
+        ]
+      },
+      "THSOFT": {
+        "description": "Thermal softening",
+        "raw": [
+          "OHNAKA",
+          "OHNAKA",
+          "OHNAKA"
+        ]
+      },
+      "LDWEAK": {
+        "description": "Low density weakening",
+        "raw": [
+          "POLY",
+          "POLY",
+          "POLY"
+        ]
+      },
+      "POIS": {
+        "description": "pois",
+        "raw": [
+          "3.0000D-01",
+          "2.5000D-01",
+          "3.0000D-01"
+        ]
+      },
+      "TMELT0": {
+        "description": "tmelt0",
+        "raw": [
+          "1.6730D+03",
+          "1.3730D+03",
+          "1.5000D+03"
+        ]
+      },
+      "TFRAC": {
+        "description": "tfrac",
+        "raw": [
+          "1.2000D+00",
+          "1.2000D+00",
+          "1.2000D+00"
+        ]
+      },
+      "ASIMON": {
+        "description": "a_simon",
+        "raw": [
+          "6.0000D+09",
+          "1.5200D+09",
+          "6.0000D+09"
+        ]
+      },
+      "CSIMON": {
+        "description": "c_simon",
+        "raw": [
+          "3.0000D+00",
+          "4.0500D+00",
+          "3.0000D+00"
+        ]
+      },
+      "YDAM0": {
+        "description": "ydam0 (ycoh)",
+        "raw": [
+          "1.0000D+04",
+          "1.0000D+04",
+          "1.0000D+04"
+        ]
+      },
+      "FRICDAM": {
+        "description": "fricdam",
+        "raw": [
+          "6.0000D-01",
+          "6.0000D-01",
+          "4.0000D-01"
+        ]
+      },
+      "YLIMDAM": {
+        "description": "ylimdam",
+        "raw": [
+          "2.5000D+09",
+          "3.5000D+09",
+          "5.0000D+08"
+        ]
+      },
+      "YINT0": {
+        "description": "yint0",
+        "raw": [
+          "1.0000D+07",
+          "1.0000D+07",
+          "5.0000D+06"
+        ]
+      },
+      "FRICINT": {
+        "description": "fricint",
+        "raw": [
+          "2.0000D+00",
+          "1.2000D+00",
+          "1.0000D+00"
+        ]
+      },
+      "YLIMINT": {
+        "description": "ylimint",
+        "raw": [
+          "2.5000D+09",
+          "3.5000D+09",
+          "5.0000D+08"
+        ]
+      },
+      "IVANOV_A": {
+        "description": "Damage parameter",
+        "raw": [
+          "1.0000D-04",
+          "1.0000D-04",
+          "1.0000D-04"
+        ]
+      },
+      "IVANOV_B": {
+        "description": "Damage parameter",
+        "raw": [
+          "1.0000D-11",
+          "1.0000D-11",
+          "1.0000D-11"
+        ]
+      },
+      "IVANOV_C": {
+        "description": "Damage parameter",
+        "raw": [
+          "3.0000D+08",
+          "3.0000D+08",
+          "3.0000D+08"
+        ]
+      },
+      "GAMETA": {
+        "description": "gam_eta",
+        "raw": [
+          "7.5000D-03",
+          "7.5000D-03",
+          "0.0000D-03"
+        ]
+      },
+      "GAMBETA": {
+        "description": "gam_beta",
+        "raw": [
+          "1.0800D+02",
+          "1.0800D+02",
+          "0.0000D+02"
+        ]
+      }
+    },
+    "inputfiles/A60_v20.mat": {
+      "MATNAME": {
+        "description": "Material name",
+        "raw": [
+          "granite",
+          "dunite_",
+          "calcite"
+        ]
+      },
+      "EOSNAME": {
+        "description": "EOS name",
+        "raw": [
+          "granit2",
+          "dunite_",
+          "calcite"
+        ]
+      },
+      "EOSTYPE": {
+        "description": "EOS type",
+        "raw": [
+          "aneos",
+          "aneos",
+          "aneos"
+        ]
+      },
+      "STRMOD": {
+        "description": "Strength model",
+        "raw": [
+          "ROCK",
+          "ROCK",
+          "ROCK"
+        ]
+      },
+      "DAMMOD": {
+        "description": "Damage model",
+        "raw": [
+          "IVANOV",
+          "IVANOV",
+          "IVANOV"
+        ]
+      },
+      "ACFL": {
+        "description": "Acoustic fluidisation",
+        "raw": [
+          "BLOCK",
+          "BLOCK",
+          "BLOCK"
+        ]
+      },
+      "PORMOD": {
+        "description": "Porosity model",
+        "raw": [
+          "NONE",
+          "NONE",
+          "NONE"
+        ]
+      },
+      "THSOFT": {
+        "description": "Thermal softening",
+        "raw": [
+          "OHNAKA",
+          "OHNAKA",
+          "OHNAKA"
+        ]
+      },
+      "LDWEAK": {
+        "description": "Low density weakening",
+        "raw": [
+          "POLY",
+          "POLY",
+          "POLY"
+        ]
+      },
+      "POIS": {
+        "description": "pois",
+        "raw": [
+          "3.0000D-01",
+          "2.5000D-01",
+          "3.0000D-01"
+        ]
+      },
+      "TMELT0": {
+        "description": "tmelt0",
+        "raw": [
+          "1.6730D+03",
+          "1.3730D+03",
+          "1.5000D+03"
+        ]
+      },
+      "TFRAC": {
+        "description": "tfrac",
+        "raw": [
+          "1.2000D+00",
+          "1.2000D+00",
+          "1.2000D+00"
+        ]
+      },
+      "ASIMON": {
+        "description": "a_simon",
+        "raw": [
+          "6.0000D+09",
+          "1.5200D+09",
+          "6.0000D+09"
+        ]
+      },
+      "CSIMON": {
+        "description": "c_simon",
+        "raw": [
+          "3.0000D+00",
+          "4.0500D+00",
+          "3.0000D+00"
+        ]
+      },
+      "YDAM0": {
+        "description": "ydam0 (ycoh)",
+        "raw": [
+          "1.0000D+04",
+          "1.0000D+04",
+          "1.0000D+04"
+        ]
+      },
+      "FRICDAM": {
+        "description": "fricdam",
+        "raw": [
+          "6.0000D-01",
+          "6.0000D-01",
+          "4.0000D-01"
+        ]
+      },
+      "YLIMDAM": {
+        "description": "ylimdam",
+        "raw": [
+          "2.5000D+09",
+          "3.5000D+09",
+          "5.0000D+08"
+        ]
+      },
+      "YINT0": {
+        "description": "yint0",
+        "raw": [
+          "1.0000D+07",
+          "1.0000D+07",
+          "5.0000D+06"
+        ]
+      },
+      "FRICINT": {
+        "description": "fricint",
+        "raw": [
+          "2.0000D+00",
+          "1.2000D+00",
+          "1.0000D+00"
+        ]
+      },
+      "YLIMINT": {
+        "description": "ylimint",
+        "raw": [
+          "2.5000D+09",
+          "3.5000D+09",
+          "5.0000D+08"
+        ]
+      },
+      "IVANOV_A": {
+        "description": "Damage parameter",
+        "raw": [
+          "1.0000D-04",
+          "1.0000D-04",
+          "1.0000D-04"
+        ]
+      },
+      "IVANOV_B": {
+        "description": "Damage parameter",
+        "raw": [
+          "1.0000D-11",
+          "1.0000D-11",
+          "1.0000D-11"
+        ]
+      },
+      "IVANOV_C": {
+        "description": "Damage parameter",
+        "raw": [
+          "3.0000D+08",
+          "3.0000D+08",
+          "3.0000D+08"
+        ]
+      },
+      "GAMETA": {
+        "description": "gam_eta",
+        "raw": [
+          "9.8000D-03",
+          "9.8000D-03",
+          "0.0000D-03"
+        ]
+      },
+      "GAMBETA": {
+        "description": "gam_beta",
+        "raw": [
+          "1.4200D+01",
+          "1.4200D+01",
+          "0.0000D+02"
+        ]
+      }
+    },
+    "inputfiles/A30_v12.inp": {
+      "VERSION": {
+        "description": "__DO NOT MODIFY__",
+        "raw": [
+          "4.1"
+        ]
+      },
+      "DIMENSION": {
+        "description": "dimension of input file",
+        "raw": [
+          "3"
+        ]
+      },
+      "PATH": {
+        "description": "Data file path",
+        "raw": [
+          "./"
+        ]
+      },
+      "MODEL": {
+        "description": "Modelname",
+        "raw": [
+          "A30_v12"
+        ]
+      },
+      "DUMP": {
+        "description": "Restart Filename",
+        "raw": [
+          "NONE"
+        ]
+      },
+      "GRIDH": {
+        "description": "horizontal cells",
+        "raw": [
+          "60",
+          "384",
+          "60"
+        ]
+      },
+      "GRIDV": {
+        "description": "vertical cells",
+        "raw": [
+          "50",
+          "114",
+          "40"
+        ]
+      },
+      "GRIDD": {
+        "description": "depth cells",
+        "raw": [
+          "0",
+          "192",
+          "58"
+        ]
+      },
+      "GRIDEXT": {
+        "description": "ext. factor",
+        "raw": [
+          "1.04d0"
+        ]
+      },
+      "GRIDSPC": {
+        "description": "grid spacing",
+        "raw": [
+          "500.D0"
+        ]
+      },
+      "GRIDSPCM": {
+        "description": "max. grid spacing",
+        "raw": [
+          "-20.D0"
+        ]
+      },
+      "S_TYPE": {
+        "description": "setup type",
+        "raw": [
+          "DEFAULT"
+        ]
+      },
+      "ALE_MODE": {
+        "description": "ALE modus",
+        "raw": [
+          "EULER"
+        ]
+      },
+      "T_SURF": {
+        "description": "Surface temp",
+        "raw": [
+          "293.D0"
+        ]
+      },
+      "GRAV_V": {
+        "description": "gravity",
+        "raw": [
+          "-9.81D0"
+        ]
+      },
+      "GRAD_TYPE": {
+        "description": "gradient type",
+        "raw": [
+          "DEFAULT"
+        ]
+      },
+      "GRAD_DIM": {
+        "description": "gradient dimension",
+        "raw": [
+          "1"
+        ]
+      },
+      "GRAD_OBJ": {
+        "description": "gradient in obj.",
+        "raw": [
+          "0"
+        ]
+      },
+      "ROCUTOFF": {
+        "description": "density cutoff",
+        "raw": [
+          "5.D0"
+        ]
+      },
+      "OBJNUM": {
+        "description": "number of proj.",
+        "raw": [
+          "1"
+        ]
+      },
+      "PR_TRACE": {
+        "description": "collision tracers",
+        "raw": [
+          "0"
+        ]
+      },
+      "OBJRESH": {
+        "description": "CPPR horizontal",
+        "raw": [
+          "21"
+        ]
+      },
+      "OBJRESV": {
+        "description": "CPPR vertical",
+        "raw": [
+          "21"
+        ]
+      },
+      "OBJRESD": {
+        "description": "CPPR depth",
+        "raw": [
+          "21"
+        ]
+      },
+      "OBJVEL": {
+        "description": "object velocity",
+        "raw": [
+          "-1.2D4"
+        ]
+      },
+      "ANGLE": {
+        "description": "inc. angle (X-Z)",
+        "raw": [
+          "30.d0"
+        ]
+      },
+      "ANGLE2": {
+        "description": "inc. angle (Y-Z)",
+        "raw": [
+          "0.D0"
+        ]
+      },
+      "OBJMAT": {
+        "description": "object material",
+        "raw": [
+          "granite"
+        ]
+      },
+      "OBJTYPE": {
+        "description": "object type",
+        "raw": [
+          "SPHEROID"
+        ]
+      },
+      "OBJTPROF": {
+        "description": "object temp prof",
+        "raw": [
+          "CONDCONV"
+        ]
+      },
+      "OBJENER": {
+        "description": "object energy",
+        "raw": [
+          "0.D0"
+        ]
+      },
+      "OBJTEMP": {
+        "description": "object temp",
+        "raw": [
+          "293.D0"
+        ]
+      },
+      "OBJOFF_H": {
+        "description": "object shift hor",
+        "raw": [
+          "80"
+        ]
+      },
+      "OBJOFF_V": {
+        "description": "object shift ver",
+        "raw": [
+          "0"
+        ]
+      },
+      "OBJOFF_D": {
+        "description": "object shift dpth",
+        "raw": [
+          "0"
+        ]
+      },
+      "OBJDAM": {
+        "description": "object damage",
+        "raw": [
+          "1.D0"
+        ]
+      },
+      "LAYNUM": {
+        "description": "number of layers",
+        "raw": [
+          "2"
+        ]
+      },
+      "LAYTYPE": {
+        "description": "layer type",
+        "raw": [
+          "0"
+        ]
+      },
+      "LAYPOS": {
+        "description": "layer position",
+        "raw": [
+          "55",
+          "121"
+        ]
+      },
+      "LAYMAT": {
+        "description": "layer material",
+        "raw": [
+          "dunite_",
+          "granite"
+        ]
+      },
+      "LAYTPROF": {
+        "description": "layer therm. prof",
+        "raw": [
+          "CONDCONV",
+          "CONDCONV"
+        ]
+      },
+      "DT": {
+        "description": "initial time increment",
+        "raw": [
+          "5.0D-3"
+        ]
+      },
+      "DTMAX": {
+        "description": "maximum timestep",
+        "raw": [
+          "5.D-2"
+        ]
+      },
+      "TEND": {
+        "description": "end time",
+        "raw": [
+          "1.001D3"
+        ]
+      },
+      "DTSAVE": {
+        "description": "save interval",
+        "raw": [
+          "5.0D0"
+        ]
+      },
+      "TDUMP": {
+        "description": "dump interval",
+        "raw": [
+          "-23.d0"
+        ]
+      },
+      "TLIM": {
+        "description": "wall clock limit (seconds)",
+        "raw": [
+          "4.D5"
+        ]
+      },
+      "BND_L": {
+        "description": "left",
+        "raw": [
+          "FSLIP_OUT"
+        ]
+      },
+      "BND_R": {
+        "description": "right",
+        "raw": [
+          "FSLIP_OUT"
+        ]
+      },
+      "BND_B": {
+        "description": "bottom",
+        "raw": [
+          "NOSLIP"
+        ]
+      },
+      "BND_T": {
+        "description": "top",
+        "raw": [
+          "OUTFLOW"
+        ]
+      },
+      "BND_F": {
+        "description": "front",
+        "raw": [
+          "FREESLIP"
+        ]
+      },
+      "BND_BK": {
+        "description": "back",
+        "raw": [
+          "FSLIP_OUT"
+        ]
+      },
+      "BND_HYB_V": {
+        "description": "hybrid switchover level",
+        "raw": [
+          "121"
+        ]
+      },
+      "AVIS": {
+        "description": "art. visc. linear",
+        "raw": [
+          "0.24D0"
+        ]
+      },
+      "AVIS2": {
+        "description": "art. visc. quad.",
+        "raw": [
+          "1.2D0"
+        ]
+      },
+      "ANC": {
+        "description": "alt. node coupl.",
+        "raw": [
+          "0.0D0"
+        ]
+      },
+      "EPS_MIN": {
+        "description": "vol. frac. cutoff",
+        "raw": [
+          "1.D-5"
+        ]
+      },
+      "TR_QUAL": {
+        "description": "tracer quality",
+        "raw": [
+          "1"
+        ]
+      },
+      "TR_SPCH": {
+        "description": "spacing horiz.",
+        "raw": [
+          "-1.D0",
+          "-1.D0",
+          "-1.D0"
+        ]
+      },
+      "TR_SPCV": {
+        "description": "spacing vertical",
+        "raw": [
+          "-1.D0",
+          "-1.D0",
+          "-1.D0"
+        ]
+      },
+      "TR_SPCD": {
+        "description": "spacing depth",
+        "raw": [
+          "-1.D0",
+          "-1.D0",
+          "-1.D0"
+        ]
+      },
+      "TR_VAR": {
+        "description": "add. tracer fiels",
+        "raw": [
+          "#TrP-TrT#"
+        ]
+      },
+      "CVIB": {
+        "description": "c_vib",
+        "raw": [
+          "0.1D0"
+        ]
+      },
+      "TOFF": {
+        "description": "toff",
+        "raw": [
+          "16.D0"
+        ]
+      },
+      "VIB_MAX": {
+        "description": "Max. vib.vel.",
+        "raw": [
+          "200.D0"
+        ]
+      },
+      "QUALITY": {
+        "description": "Compression rate",
+        "raw": [
+          "-50"
+        ]
+      },
+      "VARLIST": {
+        "description": "List of variables",
+        "raw": [
+          "#Den-Pre-Tmp-Yld-Dam-YAc-VEL-Vib-Sie-ICx-ICy-ICz-PMx#"
+        ]
+      },
+      "RANGE": {
+        "description": "write range",
+        "raw": [
+          "1"
+        ]
+      },
+      "RANGEH": {
+        "description": "write range hor.",
+        "raw": [
+          "0",
+          "0"
+        ]
+      },
+      "RANGEV": {
+        "description": "write range ver.",
+        "raw": [
+          "0",
+          "0"
+        ]
+      },
+      "RANGED": {
+        "description": "write range dpth",
+        "raw": [
+          "0",
+          "0"
+        ]
+      },
+      "STRESS": {
+        "description": "calc_stress",
+        "raw": [
+          "1"
+        ]
+      }
+    },
+    "inputfiles/A90_v20.inp": {
+      "VERSION": {
+        "description": "__DO NOT MODIFY__",
+        "raw": [
+          "4.1"
+        ]
+      },
+      "DIMENSION": {
+        "description": "dimension of input file",
+        "raw": [
+          "3"
+        ]
+      },
+      "PATH": {
+        "description": "Data file path",
+        "raw": [
+          "./"
+        ]
+      },
+      "MODEL": {
+        "description": "Modelname",
+        "raw": [
+          "A90_v20"
+        ]
+      },
+      "DUMP": {
+        "description": "Restart Filename",
+        "raw": [
+          "NONE"
+        ]
+      },
+      "GRIDH": {
+        "description": "horizontal cells",
+        "raw": [
+          "60",
+          "360",
+          "60"
+        ]
+      },
+      "GRIDV": {
+        "description": "vertical cells",
+        "raw": [
+          "50",
+          "114",
+          "40"
+        ]
+      },
+      "GRIDD": {
+        "description": "depth cells",
+        "raw": [
+          "0",
+          "180",
+          "58"
+        ]
+      },
+      "GRIDEXT": {
+        "description": "ext. factor",
+        "raw": [
+          "1.04d0"
+        ]
+      },
+      "GRIDSPC": {
+        "description": "grid spacing",
+        "raw": [
+          "500.D0"
+        ]
+      },
+      "GRIDSPCM": {
+        "description": "max. grid spacing",
+        "raw": [
+          "-20.D0"
+        ]
+      },
+      "S_TYPE": {
+        "description": "setup type",
+        "raw": [
+          "DEFAULT"
+        ]
+      },
+      "ALE_MODE": {
+        "description": "ALE modus",
+        "raw": [
+          "EULER"
+        ]
+      },
+      "T_SURF": {
+        "description": "Surface temp",
+        "raw": [
+          "293.D0"
+        ]
+      },
+      "GRAV_V": {
+        "description": "gravity",
+        "raw": [
+          "-9.81D0"
+        ]
+      },
+      "GRAD_TYPE": {
+        "description": "gradient type",
+        "raw": [
+          "DEFAULT"
+        ]
+      },
+      "GRAD_DIM": {
+        "description": "gradient dimension",
+        "raw": [
+          "1"
+        ]
+      },
+      "GRAD_OBJ": {
+        "description": "gradient in obj.",
+        "raw": [
+          "0"
+        ]
+      },
+      "ROCUTOFF": {
+        "description": "density cutoff",
+        "raw": [
+          "5.D0"
+        ]
+      },
+      "OBJNUM": {
+        "description": "number of proj.",
+        "raw": [
+          "1"
+        ]
+      },
+      "PR_TRACE": {
+        "description": "collision tracers",
+        "raw": [
+          "0"
+        ]
+      },
+      "OBJRESH": {
+        "description": "CPPR horizontal",
+        "raw": [
+          "12"
+        ]
+      },
+      "OBJRESV": {
+        "description": "CPPR vertical",
+        "raw": [
+          "12"
+        ]
+      },
+      "OBJRESD": {
+        "description": "CPPR depth",
+        "raw": [
+          "12"
+        ]
+      },
+      "OBJVEL": {
+        "description": "object velocity",
+        "raw": [
+          "-2.0D4"
+        ]
+      },
+      "ANGLE": {
+        "description": "inc. angle (X-Z)",
+        "raw": [
+          "90.d0"
+        ]
+      },
+      "ANGLE2": {
+        "description": "inc. angle (Y-Z)",
+        "raw": [
+          "0.D0"
+        ]
+      },
+      "OBJMAT": {
+        "description": "object material",
+        "raw": [
+          "granite"
+        ]
+      },
+      "OBJTYPE": {
+        "description": "object type",
+        "raw": [
+          "SPHEROID"
+        ]
+      },
+      "OBJTPROF": {
+        "description": "object temp prof",
+        "raw": [
+          "CONDCONV"
+        ]
+      },
+      "OBJENER": {
+        "description": "object energy",
+        "raw": [
+          "0.D0"
+        ]
+      },
+      "OBJTEMP": {
+        "description": "object temp",
+        "raw": [
+          "293.D0"
+        ]
+      },
+      "OBJOFF_H": {
+        "description": "object shift hor",
+        "raw": [
+          "0"
+        ]
+      },
+      "OBJOFF_V": {
+        "description": "object shift ver",
+        "raw": [
+          "0"
+        ]
+      },
+      "OBJOFF_D": {
+        "description": "object shift dpth",
+        "raw": [
+          "0"
+        ]
+      },
+      "OBJDAM": {
+        "description": "object damage",
+        "raw": [
+          "1.D0"
+        ]
+      },
+      "LAYNUM": {
+        "description": "number of layers",
+        "raw": [
+          "2"
+        ]
+      },
+      "LAYTYPE": {
+        "description": "layer type",
+        "raw": [
+          "0"
+        ]
+      },
+      "LAYPOS": {
+        "description": "layer position",
+        "raw": [
+          "55",
+          "121"
+        ]
+      },
+      "LAYMAT": {
+        "description": "layer material",
+        "raw": [
+          "dunite_",
+          "granite"
+        ]
+      },
+      "LAYTPROF": {
+        "description": "layer therm. prof",
+        "raw": [
+          "CONDCONV",
+          "CONDCONV"
+        ]
+      },
+      "DT": {
+        "description": "initial time increment",
+        "raw": [
+          "5.0D-3"
+        ]
+      },
+      "DTMAX": {
+        "description": "maximum timestep",
+        "raw": [
+          "5.D-2"
+        ]
+      },
+      "TEND": {
+        "description": "end time",
+        "raw": [
+          "1.001D3"
+        ]
+      },
+      "DTSAVE": {
+        "description": "save interval",
+        "raw": [
+          "5.0D0"
+        ]
+      },
+      "TDUMP": {
+        "description": "dump interval",
+        "raw": [
+          "0.d0"
+        ]
+      },
+      "BND_L": {
+        "description": "left",
+        "raw": [
+          "FREESLIP"
+        ]
+      },
+      "BND_R": {
+        "description": "right",
+        "raw": [
+          "FREESLIP"
+        ]
+      },
+      "BND_B": {
+        "description": "bottom",
+        "raw": [
+          "NOSLIP"
+        ]
+      },
+      "BND_T": {
+        "description": "top",
+        "raw": [
+          "OUTFLOW"
+        ]
+      },
+      "BND_F": {
+        "description": "front",
+        "raw": [
+          "FREESLIP"
+        ]
+      },
+      "BND_BK": {
+        "description": "back",
+        "raw": [
+          "FREESLIP"
+        ]
+      },
+      "AVIS": {
+        "description": "art. visc. linear",
+        "raw": [
+          "0.24D0"
+        ]
+      },
+      "AVIS2": {
+        "description": "art. visc. quad.",
+        "raw": [
+          "1.2D0"
+        ]
+      },
+      "ANC": {
+        "description": "alt. node coupl.",
+        "raw": [
+          "0.0D0"
+        ]
+      },
+      "EPS_MIN": {
+        "description": "vol. frac. cutoff",
+        "raw": [
+          "1.D-5"
+        ]
+      },
+      "TR_QUAL": {
+        "description": "tracer quality",
+        "raw": [
+          "1"
+        ]
+      },
+      "TR_SPCH": {
+        "description": "spacing horiz.",
+        "raw": [
+          "-1.D0",
+          "-1.D0",
+          "-1.D0"
+        ]
+      },
+      "TR_SPCV": {
+        "description": "spacing vertical",
+        "raw": [
+          "-1.D0",
+          "-1.D0",
+          "-1.D0"
+        ]
+      },
+      "TR_SPCD": {
+        "description": "spacing depth",
+        "raw": [
+          "-1.D0",
+          "-1.D0",
+          "-1.D0"
+        ]
+      },
+      "TR_VAR": {
+        "description": "add. tracer fiels",
+        "raw": [
+          "#TrP-TrT#"
+        ]
+      },
+      "CVIB": {
+        "description": "c_vib",
+        "raw": [
+          "0.1D0"
+        ]
+      },
+      "TOFF": {
+        "description": "toff",
+        "raw": [
+          "16.D0"
+        ]
+      },
+      "VIB_MAX": {
+        "description": "Max. vib.vel.",
+        "raw": [
+          "200.D0"
+        ]
+      },
+      "QUALITY": {
+        "description": "Compression rate",
+        "raw": [
+          "-50"
+        ]
+      },
+      "VARLIST": {
+        "description": "List of variables",
+        "raw": [
+          "#Den-Pre-Tmp-Yld-Dam-YAc-VEL-Vib-Sie-ICx-ICy-ICz-PMx#"
+        ]
+      },
+      "RANGE": {
+        "description": "write range",
+        "raw": [
+          "1"
+        ]
+      },
+      "RANGEH": {
+        "description": "write range hor.",
+        "raw": [
+          "0",
+          "0"
+        ]
+      },
+      "RANGEV": {
+        "description": "write range ver.",
+        "raw": [
+          "0",
+          "0"
+        ]
+      },
+      "RANGED": {
+        "description": "write range dpth",
+        "raw": [
+          "0",
+          "0"
+        ]
+      },
+      "STRESS": {
+        "description": "calc_stress",
+        "raw": [
+          "1"
+        ]
+      }
+    },
+    "inputfiles/A30_v20.mat": {
+      "MATNAME": {
+        "description": "Material name",
+        "raw": [
+          "granite",
+          "dunite_",
+          "calcite"
+        ]
+      },
+      "EOSNAME": {
+        "description": "EOS name",
+        "raw": [
+          "granit2",
+          "dunite_",
+          "calcite"
+        ]
+      },
+      "EOSTYPE": {
+        "description": "EOS type",
+        "raw": [
+          "aneos",
+          "aneos",
+          "aneos"
+        ]
+      },
+      "STRMOD": {
+        "description": "Strength model",
+        "raw": [
+          "ROCK",
+          "ROCK",
+          "ROCK"
+        ]
+      },
+      "DAMMOD": {
+        "description": "Damage model",
+        "raw": [
+          "IVANOV",
+          "IVANOV",
+          "IVANOV"
+        ]
+      },
+      "ACFL": {
+        "description": "Acoustic fluidisation",
+        "raw": [
+          "BLOCK",
+          "BLOCK",
+          "BLOCK"
+        ]
+      },
+      "PORMOD": {
+        "description": "Porosity model",
+        "raw": [
+          "NONE",
+          "NONE",
+          "NONE"
+        ]
+      },
+      "THSOFT": {
+        "description": "Thermal softening",
+        "raw": [
+          "OHNAKA",
+          "OHNAKA",
+          "OHNAKA"
+        ]
+      },
+      "LDWEAK": {
+        "description": "Low density weakening",
+        "raw": [
+          "POLY",
+          "POLY",
+          "POLY"
+        ]
+      },
+      "POIS": {
+        "description": "pois",
+        "raw": [
+          "3.0000D-01",
+          "2.5000D-01",
+          "3.0000D-01"
+        ]
+      },
+      "TMELT0": {
+        "description": "tmelt0",
+        "raw": [
+          "1.6730D+03",
+          "1.3730D+03",
+          "1.5000D+03"
+        ]
+      },
+      "TFRAC": {
+        "description": "tfrac",
+        "raw": [
+          "1.2000D+00",
+          "1.2000D+00",
+          "1.2000D+00"
+        ]
+      },
+      "ASIMON": {
+        "description": "a_simon",
+        "raw": [
+          "6.0000D+09",
+          "1.5200D+09",
+          "6.0000D+09"
+        ]
+      },
+      "CSIMON": {
+        "description": "c_simon",
+        "raw": [
+          "3.0000D+00",
+          "4.0500D+00",
+          "3.0000D+00"
+        ]
+      },
+      "YDAM0": {
+        "description": "ydam0 (ycoh)",
+        "raw": [
+          "1.0000D+04",
+          "1.0000D+04",
+          "1.0000D+04"
+        ]
+      },
+      "FRICDAM": {
+        "description": "fricdam",
+        "raw": [
+          "6.0000D-01",
+          "6.0000D-01",
+          "4.0000D-01"
+        ]
+      },
+      "YLIMDAM": {
+        "description": "ylimdam",
+        "raw": [
+          "2.5000D+09",
+          "3.5000D+09",
+          "5.0000D+08"
+        ]
+      },
+      "YINT0": {
+        "description": "yint0",
+        "raw": [
+          "1.0000D+07",
+          "1.0000D+07",
+          "5.0000D+06"
+        ]
+      },
+      "FRICINT": {
+        "description": "fricint",
+        "raw": [
+          "2.0000D+00",
+          "1.2000D+00",
+          "1.0000D+00"
+        ]
+      },
+      "YLIMINT": {
+        "description": "ylimint",
+        "raw": [
+          "2.5000D+09",
+          "3.5000D+09",
+          "5.0000D+08"
+        ]
+      },
+      "IVANOV_A": {
+        "description": "Damage parameter",
+        "raw": [
+          "1.0000D-04",
+          "1.0000D-04",
+          "1.0000D-04"
+        ]
+      },
+      "IVANOV_B": {
+        "description": "Damage parameter",
+        "raw": [
+          "1.0000D-11",
+          "1.0000D-11",
+          "1.0000D-11"
+        ]
+      },
+      "IVANOV_C": {
+        "description": "Damage parameter",
+        "raw": [
+          "3.0000D+08",
+          "3.0000D+08",
+          "3.0000D+08"
+        ]
+      },
+      "GAMETA": {
+        "description": "gam_eta",
+        "raw": [
+          "8.0000D-03",
+          "8.0000D-03",
+          "0.0000D-03"
+        ]
+      },
+      "GAMBETA": {
+        "description": "gam_beta",
+        "raw": [
+          "1.1500D+01",
+          "1.1500D+01",
+          "0.0000D+02"
+        ]
+      }
+    },
+    "inputfiles/A30_v12.mat": {
+      "MATNAME": {
+        "description": "Material name",
+        "raw": [
+          "granite",
+          "dunite_",
+          "calcite"
+        ]
+      },
+      "EOSNAME": {
+        "description": "EOS name",
+        "raw": [
+          "granit2",
+          "dunite_",
+          "calcite"
+        ]
+      },
+      "EOSTYPE": {
+        "description": "EOS type",
+        "raw": [
+          "aneos",
+          "aneos",
+          "aneos"
+        ]
+      },
+      "STRMOD": {
+        "description": "Strength model",
+        "raw": [
+          "ROCK",
+          "ROCK",
+          "ROCK"
+        ]
+      },
+      "DAMMOD": {
+        "description": "Damage model",
+        "raw": [
+          "IVANOV",
+          "IVANOV",
+          "IVANOV"
+        ]
+      },
+      "ACFL": {
+        "description": "Acoustic fluidisation",
+        "raw": [
+          "BLOCK",
+          "BLOCK",
+          "BLOCK"
+        ]
+      },
+      "PORMOD": {
+        "description": "Porosity model",
+        "raw": [
+          "NONE",
+          "NONE",
+          "NONE"
+        ]
+      },
+      "THSOFT": {
+        "description": "Thermal softening",
+        "raw": [
+          "OHNAKA",
+          "OHNAKA",
+          "OHNAKA"
+        ]
+      },
+      "LDWEAK": {
+        "description": "Low density weakening",
+        "raw": [
+          "POLY",
+          "POLY",
+          "POLY"
+        ]
+      },
+      "POIS": {
+        "description": "pois",
+        "raw": [
+          "3.0000D-01",
+          "2.5000D-01",
+          "3.0000D-01"
+        ]
+      },
+      "TMELT0": {
+        "description": "tmelt0",
+        "raw": [
+          "1.6730D+03",
+          "1.3730D+03",
+          "1.5000D+03"
+        ]
+      },
+      "TFRAC": {
+        "description": "tfrac",
+        "raw": [
+          "1.2000D+00",
+          "1.2000D+00",
+          "1.2000D+00"
+        ]
+      },
+      "ASIMON": {
+        "description": "a_simon",
+        "raw": [
+          "6.0000D+09",
+          "1.5200D+09",
+          "6.0000D+09"
+        ]
+      },
+      "CSIMON": {
+        "description": "c_simon",
+        "raw": [
+          "3.0000D+00",
+          "4.0500D+00",
+          "3.0000D+00"
+        ]
+      },
+      "YDAM0": {
+        "description": "ydam0 (ycoh)",
+        "raw": [
+          "1.0000D+04",
+          "1.0000D+04",
+          "1.0000D+04"
+        ]
+      },
+      "FRICDAM": {
+        "description": "fricdam",
+        "raw": [
+          "6.0000D-01",
+          "6.0000D-01",
+          "4.0000D-01"
+        ]
+      },
+      "YLIMDAM": {
+        "description": "ylimdam",
+        "raw": [
+          "2.5000D+09",
+          "3.5000D+09",
+          "5.0000D+08"
+        ]
+      },
+      "YINT0": {
+        "description": "yint0",
+        "raw": [
+          "1.0000D+07",
+          "1.0000D+07",
+          "5.0000D+06"
+        ]
+      },
+      "FRICINT": {
+        "description": "fricint",
+        "raw": [
+          "2.0000D+00",
+          "1.2000D+00",
+          "1.0000D+00"
+        ]
+      },
+      "YLIMINT": {
+        "description": "ylimint",
+        "raw": [
+          "2.5000D+09",
+          "3.5000D+09",
+          "5.0000D+08"
+        ]
+      },
+      "IVANOV_A": {
+        "description": "Damage parameter",
+        "raw": [
+          "1.0000D-04",
+          "1.0000D-04",
+          "1.0000D-04"
+        ]
+      },
+      "IVANOV_B": {
+        "description": "Damage parameter",
+        "raw": [
+          "1.0000D-11",
+          "1.0000D-11",
+          "1.0000D-11"
+        ]
+      },
+      "IVANOV_C": {
+        "description": "Damage parameter",
+        "raw": [
+          "3.0000D+08",
+          "3.0000D+08",
+          "3.0000D+08"
+        ]
+      },
+      "GAMETA": {
+        "description": "gam_eta",
+        "raw": [
+          "6.1000D-03",
+          "6.1000D-03",
+          "0.0000D-03"
+        ]
+      },
+      "GAMBETA": {
+        "description": "gam_beta",
+        "raw": [
+          "8.8000D+01",
+          "8.8000D+01",
+          "0.0000D+02"
+        ]
+      }
+    }
+  }
+}
