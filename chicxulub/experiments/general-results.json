@@ -1,0 +1,336 @@
+{
+  "collisions": [
+    {
+      "id": "A30_v12",
+      "D": 21,
+      "v": 12,
+      "angle": 30,
+      "rho": 2630,
+      "mass_kg": 12752996925945674,
+      "energy_J": 9.182157786680886e+23,
+      "momentum_kg_m_s": 153035963111348100000
+    },
+    {
+      "id": "A30_v20",
+      "D": 16,
+      "v": 20,
+      "angle": 30,
+      "rho": 2630,
+      "mass_kg": 5640457338157162,
+      "energy_J": 1.1280914676314324e+24,
+      "momentum_kg_m_s": 112809146763143230000
+    },
+    {
+      "id": "A45_v12",
+      "D": 18,
+      "v": 12,
+      "angle": 45,
+      "rho": 2630,
+      "mass_kg": 8031041795930803,
+      "energy_J": 5.782350093070178e+23,
+      "momentum_kg_m_s": 96372501551169630000
+    },
+    {
+      "id": "A45_v20",
+      "D": 14,
+      "v": 20,
+      "angle": 45,
+      "rho": 2630,
+      "mass_kg": 3778665755835755,
+      "energy_J": 7.55733151167151e+23,
+      "momentum_kg_m_s": 75573315116715100000
+    },
+    {
+      "id": "A60_v12",
+      "D": 17,
+      "v": 12,
+      "angle": 60,
+      "rho": 2630,
+      "mass_kg": 6765519263272982,
+      "energy_J": 4.871173869556547e+23,
+      "momentum_kg_m_s": 81186231159275780000
+    },
+    {
+      "id": "A60_v20",
+      "D": 13,
+      "v": 20,
+      "angle": 60,
+      "rho": 2630,
+      "mass_kg": 3025411321272286,
+      "energy_J": 6.050822642544572e+23,
+      "momentum_kg_m_s": 60508226425445720000
+    },
+    {
+      "id": "A90_v12",
+      "D": 16,
+      "v": 12,
+      "angle": 90,
+      "rho": 2630,
+      "mass_kg": 5640457338157162,
+      "energy_J": 4.061129283473157e+23,
+      "momentum_kg_m_s": 67685488057885940000
+    },
+    {
+      "id": "A90_v20",
+      "D": 12,
+      "v": 20,
+      "angle": 90,
+      "rho": 2630,
+      "mass_kg": 2379567939535052.5,
+      "energy_J": 4.759135879070105e+23,
+      "momentum_kg_m_s": 47591358790701050000
+    }
+  ],
+  "range": {
+    "id": "Range2022",
+    "D": 14,
+    "v": 12,
+    "angle": 90,
+    "rho": 2650,
+    "mass_kg": 3807400856640589.5,
+    "energy_J": 2.7413286167812245e+23,
+    "momentum_kg_m_s": 45688810279687070000,
+    "reported_initial_efficiency": 0.0019,
+    "implied_initial_wave_energy_J": 520852437188432600000,
+    "published_half_crater_4h_energies_J": [
+      39000000000000000000,
+      38400000000000000000
+    ],
+    "note": "4h post-handoff energies are separate half-crater runs; no direct decay fraction calculated"
+  },
+  "reference_id": "A60_v12",
+  "material": {
+    "retained_melt": [
+      {
+        "volume_km3": 9360,
+        "mass_kg": 24336000000000000,
+        "enthalpy_J": 3.6504e+22,
+        "fraction_reference_impact": 0.07493881552481556
+      },
+      {
+        "volume_km3": 14500,
+        "mass_kg": 37700000000000000,
+        "enthalpy_J": 5.655e+22,
+        "fraction_reference_impact": 0.11609111379378478
+      }
+    ],
+    "minimum_mineral": [
+      {
+        "id": "S_low",
+        "release_Gt": 67,
+        "element_or_species_mass_fraction": 0.23553133194749482,
+        "minimum_source_Gt": 284.46321534383287,
+        "minimum_source_km3": 96.10243761615975,
+        "required_km3_at_25pct_yield": 384.409750464639
+      },
+      {
+        "id": "S_high",
+        "release_Gt": 325,
+        "element_or_species_mass_fraction": 0.23553133194749482,
+        "minimum_source_Gt": 1379.8588803991893,
+        "minimum_source_km3": 466.16854067540174,
+        "required_km3_at_25pct_yield": 1864.674162701607
+      },
+      {
+        "id": "CO2",
+        "release_Gt": 425,
+        "element_or_species_mass_fraction": 0.43971184781088263,
+        "minimum_source_Gt": 966.542070940035,
+        "minimum_source_km3": 356.65759075278044,
+        "required_km3_at_25pct_yield": 1426.6303630111217
+      }
+    ],
+    "illustrative_target": {
+      "volume_km3": 19085.17537055799,
+      "anhydrite_km3": 8111.199532487146,
+      "calcite_km3": 10973.975838070844,
+      "sulfur_inventory_Gt": 5654.907223552641,
+      "CO2_inventory_Gt": 13076.799294629198,
+      "high_sulfur_required_fraction": 0.057472207262106396,
+      "CO2_required_fraction": 0.032500307638318855
+    }
+  },
+  "propagation": [
+    {
+      "distance_km": 1000,
+      "body_wave_reference_min": 2.7777777777777777,
+      "surface_wave_reference_min": 4.761904761904762,
+      "air_300_m_s_hours": 0.9259259259259259,
+      "air_314_m_s_hours": 0.8846426043878273,
+      "ocean_100m_hours": 8.868761900195846,
+      "ocean_4000m_hours": 1.4022743815170897,
+      "ocean_11000m_hours": 0.8456032684763392
+    },
+    {
+      "distance_km": 3000,
+      "body_wave_reference_min": 8.333333333333334,
+      "surface_wave_reference_min": 14.285714285714285,
+      "air_300_m_s_hours": 2.7777777777777777,
+      "air_314_m_s_hours": 2.653927813163482,
+      "ocean_100m_hours": 26.606285700587538,
+      "ocean_4000m_hours": 4.206823144551269,
+      "ocean_11000m_hours": 2.536809805429017
+    },
+    {
+      "distance_km": 10000,
+      "body_wave_reference_min": 27.77777777777778,
+      "surface_wave_reference_min": 47.61904761904762,
+      "air_300_m_s_hours": 9.25925925925926,
+      "air_314_m_s_hours": 8.846426043878273,
+      "ocean_100m_hours": 88.68761900195847,
+      "ocean_4000m_hours": 14.022743815170896,
+      "ocean_11000m_hours": 8.456032684763391
+    },
+    {
+      "distance_km": 20015.086796020572,
+      "body_wave_reference_min": 55.59746332227937,
+      "surface_wave_reference_min": 95.30993712390749,
+      "air_300_m_s_hours": 18.53248777409312,
+      "air_314_m_s_hours": 17.706198510280053,
+      "ocean_100m_hours": 177.5090392056602,
+      "ocean_4000m_hours": 28.066643457900614,
+      "ocean_11000m_hours": 16.924822813552613
+    }
+  ],
+  "thermal": [
+    {
+      "id": "short",
+      "F_W_m2": 5000,
+      "duration_s": 180,
+      "dose_J_m2": 900000,
+      "global_uniform_hypothetical_J": 459058024718809400000,
+      "global_fraction_reference": 0.0009423971244134637,
+      "column_air_energy_equivalent_K": 0.08670194549090227,
+      "slabs": [
+        {
+          "id": "soil_1cm",
+          "C_J_m2_K": 16000,
+          "no_loss_K": 56.25,
+          "radiation_only_K": 54.232138065994775,
+          "step_difference_K": 5.115907697472721e-13
+        },
+        {
+          "id": "soil_10cm",
+          "C_J_m2_K": 160000,
+          "no_loss_K": 5.625,
+          "radiation_only_K": 5.607555276691187,
+          "step_difference_K": 2.2737367544323206e-13
+        },
+        {
+          "id": "water_1m",
+          "C_J_m2_K": 4180000,
+          "no_loss_K": 0.215311004784689,
+          "radiation_only_K": 0.215285861850532,
+          "step_difference_K": 3.410605131648481e-13
+        }
+      ]
+    },
+    {
+      "id": "long",
+      "F_W_m2": 10000,
+      "duration_s": 1200,
+      "dose_J_m2": 12000000,
+      "global_uniform_hypothetical_J": 6.120773662917459e+21,
+      "global_fraction_reference": 0.012565294992179517,
+      "column_air_energy_equivalent_K": 1.1560259398786967,
+      "slabs": [
+        {
+          "id": "soil_1cm",
+          "C_J_m2_K": 16000,
+          "no_loss_K": 750,
+          "radiation_only_K": 360.31950846498853,
+          "step_difference_K": 3.2514435588382185e-11
+        },
+        {
+          "id": "soil_10cm",
+          "C_J_m2_K": 160000,
+          "no_loss_K": 75,
+          "radiation_only_K": 73.07493654838703,
+          "step_difference_K": 3.410605131648481e-13
+        },
+        {
+          "id": "water_1m",
+          "C_J_m2_K": 4180000,
+          "no_loss_K": 2.8708133971291865,
+          "radiation_only_K": 2.8685591389543674,
+          "step_difference_K": 4.547473508864641e-13
+        }
+      ]
+    }
+  ],
+  "dust": [
+    {
+      "diameter_um": 0.2,
+      "continuum_30km_to_ground_yr": 301.9348496546019,
+      "slip_30km_to_ground_yr": 54.90683016813765,
+      "slip_30km_to_10km_yr": 17.821927640636677,
+      "slip_50km_to_ground_yr": 56.48557439474644,
+      "refinement_difference_yr": 0.000008911630324348607
+    },
+    {
+      "diameter_um": 0.4,
+      "continuum_30km_to_ground_yr": 75.48371241365048,
+      "slip_30km_to_ground_yr": 21.975127941479535,
+      "slip_30km_to_10km_yr": 8.189499546346347,
+      "slip_50km_to_ground_yr": 22.759302472035262,
+      "refinement_difference_yr": 0.000001552187264053373
+    },
+    {
+      "diameter_um": 0.8,
+      "continuum_30km_to_ground_yr": 18.87092810341262,
+      "slip_30km_to_ground_yr": 7.973090892163088,
+      "slip_30km_to_10km_yr": 3.493909075736639,
+      "slip_50km_to_ground_yr": 8.35996169436712,
+      "refinement_difference_yr": 1.4479141263734618e-7
+    },
+    {
+      "diameter_um": 1,
+      "continuum_30km_to_ground_yr": 12.07739398618408,
+      "slip_30km_to_ground_yr": 5.643352628800741,
+      "slip_30km_to_10km_yr": 2.600354184752541,
+      "slip_50km_to_ground_yr": 5.950761193958609,
+      "refinement_difference_yr": 3.9783830452222446e-8
+    },
+    {
+      "diameter_um": 2.9,
+      "continuum_30km_to_ground_yr": 1.436075384801912,
+      "slip_30km_to_ground_yr": 0.9721888707846404,
+      "slip_30km_to_10km_yr": 0.5418528914935827,
+      "slip_50km_to_ground_yr": 1.0714586468410694,
+      "refinement_difference_yr": 2.6344005421563566e-8
+    },
+    {
+      "diameter_um": 4,
+      "continuum_30km_to_ground_yr": 0.754837124136505,
+      "slip_30km_to_ground_yr": 0.55370237303911,
+      "slip_30km_to_10km_yr": 0.32109167555841317,
+      "slip_50km_to_ground_yr": 0.6229738314767762,
+      "refinement_difference_yr": 1.8113671229613715e-8
+    },
+    {
+      "diameter_um": 8,
+      "continuum_30km_to_ground_yr": 0.18870928103412626,
+      "slip_30km_to_ground_yr": 0.15759369624419264,
+      "slip_30km_to_10km_yr": 0.09716574121407372,
+      "slip_50km_to_ground_yr": 0.18788582767485434,
+      "refinement_difference_yr": 5.611049486153874e-9
+    },
+    {
+      "diameter_um": 10,
+      "continuum_30km_to_ground_yr": 0.12077393986184067,
+      "slip_30km_to_ground_yr": 0.10399367172473499,
+      "slip_30km_to_10km_yr": 0.06501311416203369,
+      "slip_50km_to_ground_yr": 0.12675878316661798,
+      "refinement_difference_yr": 3.5138238152487844e-9
+    }
+  ],
+  "still_air_15yr_diameter_um": 0.5233409474634476,
+  "checks": {
+    "sphere_energy_ratio": true,
+    "heat_energy_bound": true,
+    "settling_monotonic": true,
+    "settling_refinement": true,
+    "slip_faster": true,
+    "arrival_monotonic": true
+  }
+}
