@@ -1,0 +1,73 @@
+/* DATA DESCRIPTION:
+Citation:	Bralower, Timothy J (2026): Isotope data from samples of IODP Hole 364-M0077A from the Chicxulub crater [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.912752
+Abstract:	Isotope data from Site M0077, Chicxulub crater
+Keyword(s):	IODP
+Coverage:	LATITUDE: 21.450150 * LONGITUDE: -89.949367
+	DATE/TIME START: 2016-07-04T00:00:00 * DATE/TIME END: 2016-07-04T00:00:00
+	MINIMUM ELEVATION: -19.8 m * MAXIMUM ELEVATION: -19.8 m
+Event(s):	364-M0077A (Chicx-03B) * LATITUDE: 21.450150 * LONGITUDE: -89.949367 * DATE/TIME: 2016-07-04T00:00:00 * ELEVATION: -19.8 m * IGSN: https://doi.org/10.58100/IBCR0364EHB0001 * LOCATION: Golf of Mexico * CAMPAIGN: Exp364 * BASIS: Myrtle
+Comment:	This dataset has been carefully reviewed and curated in accordance with PANGAEA's exceptionally high quality standards. However, due to discontinued communication from the authors' side, it did not receive the usual formal approval by the authors and therefore lacks final scientific validation.
+Parameter(s):	Sample ID (Sample ID) * PI: Bralower, Timothy J (https://orcid.org/0000-0002-3503-859X, bralower@psu.edu) * COMMENT: ROW
+	Sample code/label (Sample label) * PI: Bralower, Timothy J (https://orcid.org/0000-0002-3503-859X, bralower@psu.edu) * METHOD/DEVICE: DSDP/ODP/IODP sample designation (URI: hdl:10013/epic.27914.d001)
+	- (-) * PI: Bralower, Timothy J (https://orcid.org/0000-0002-3503-859X, bralower@psu.edu)
+	- (-) * PI: Bralower, Timothy J (https://orcid.org/0000-0002-3503-859X, bralower@psu.edu)
+	Mass [µg] (Mass) * PI: Bralower, Timothy J (https://orcid.org/0000-0002-3503-859X, bralower@psu.edu) * COMMENT: Sample weight
+	Calcium carbonate, mass [g] (CaCO3) * PI: Bralower, Timothy J (https://orcid.org/0000-0002-3503-859X, bralower@psu.edu) * COMMENT: Estimated
+	Intensity (Intensity) * PI: Bralower, Timothy J (https://orcid.org/0000-0002-3503-859X, bralower@psu.edu) * COMMENT: Sample intensity (mV)
+	Balance (Balance) * PI: Bralower, Timothy J (https://orcid.org/0000-0002-3503-859X, bralower@psu.edu) * COMMENT: Pressure Balance
+	Calcium carbonate [%] (CaCO3) * PI: Bralower, Timothy J (https://orcid.org/0000-0002-3503-859X, bralower@psu.edu)
+	δ13C [‰ PDB] (δ13C) * PI: Bralower, Timothy J (https://orcid.org/0000-0002-3503-859X, bralower@psu.edu) * METHOD/DEVICE: Isotope ratio mass spectrometer (IRMS) * COMMENT: raw
+	δ13C, standard deviation [±] (δ13C std dev) * PI: Bralower, Timothy J (https://orcid.org/0000-0002-3503-859X, bralower@psu.edu) * METHOD/DEVICE: Isotope ratio mass spectrometer (IRMS) * COMMENT: 1 sigma
+	δ18O [‰] (δ18O) * PI: Bralower, Timothy J (https://orcid.org/0000-0002-3503-859X, bralower@psu.edu) * METHOD/DEVICE: Isotope ratio mass spectrometer (IRMS)
+	δ18O, standard deviation [±] (δ18O std dev) * PI: Bralower, Timothy J (https://orcid.org/0000-0002-3503-859X, bralower@psu.edu) * METHOD/DEVICE: Isotope ratio mass spectrometer (IRMS) * COMMENT: 1 sigma
+	δ13C [‰ PDB] (δ13C) * PI: Bralower, Timothy J (https://orcid.org/0000-0002-3503-859X, bralower@psu.edu) * METHOD/DEVICE: Isotope ratio mass spectrometer (IRMS) * COMMENT: Offset Correction
+	δ18O [‰] (δ18O) * PI: Bralower, Timothy J (https://orcid.org/0000-0002-3503-859X, bralower@psu.edu) * METHOD/DEVICE: Isotope ratio mass spectrometer (IRMS) * COMMENT: Offset Correction
+	δ13C [‰ PDB] (δ13C) * PI: Bralower, Timothy J (https://orcid.org/0000-0002-3503-859X, bralower@psu.edu) * METHOD/DEVICE: Isotope ratio mass spectrometer (IRMS) * COMMENT: Source Correction
+	δ18O [‰] (δ18O) * PI: Bralower, Timothy J (https://orcid.org/0000-0002-3503-859X, bralower@psu.edu) * METHOD/DEVICE: Isotope ratio mass spectrometer (IRMS) * COMMENT: Source Correction
+License:	Creative Commons Attribution 4.0 International (CC-BY-4.0) (URI: https://creativecommons.org/licenses/by/4.0/)
+Size:	720 data points
+*/
+Sample ID (ROW)	Sample label (DSDP/ODP/IODP sample designation)	-	-	Mass [µg] (Sample weight)	CaCO3 [g] (Estimated)	Intensity (Sample intensity (mV))	Balance (Pressure Balance)	CaCO3 [%]	δ13C [‰ PDB] (raw, Isotope ratio mass spect...)	δ13C std dev [±] (1 sigma, Isotope ratio mass s...)	δ18O [‰] (Isotope ratio mass spectrometer)	δ18O std dev [±] (1 sigma, Isotope ratio mass s...)	δ13C [‰ PDB] (Offset Correction, Isotope ra...)	δ18O [‰] (Offset Correction, Isotope ra...)	δ13C [‰ PDB] (Source Correction, Isotope ra...)	δ18O [‰] (Source Correction, Isotope ra...)
+28	364-M0077A-40R-1,0-1	0.5	616.245	56	0.000045	4772	0.99	81.1	1.40	0.02	-3.19	0.05	1.47	-3.17	1.47	-3.16
+29	364-M0077A-40R-1,2-3	2.5	616.265	55	0.000027	3451	1.00	49.3	1.41	0.01	-3.20	0.08	1.47	-3.18	1.47	-3.17
+30	364-M0077A-40R-1,4-5	4.5	616.285	59	0.000052	6266	0.96	87.8	1.35	0.02	-3.06	0.04	1.42	-3.04	1.42	-3.03
+31	364-M0077A-40R-1,6-7	6.5	616.305	43	0.000035	4470	0.97	82.1	1.35	0.03	-2.86	0.05	1.41	-2.84	1.41	-2.83
+32	364-M0077A-40R-1,8-9	8.5	616.325	49	0.000027	3426	1.00	55.7	1.33	0.02	-2.60	0.08	1.40	-2.58	1.40	-2.57
+33	364-M0077A-40R-1,10-11	10.5	616.345	56	0.000050	5165	0.96	88.9	1.33	0.02	-2.64	0.04	1.40	-2.62	1.40	-2.62
+34	364-M0077A-40R-1,12-13	12.5	616.365	31	0.000027	3391	1.01	86.1	1.34	0.02	-2.63	0.07	1.41	-2.61	1.41	-2.60
+35	364-M0077A-40R-1,14-15	14.5	616.385	33	0.000013	1516	1.02	37.9	1.35	0.05	-2.71	0.12	1.41	-2.69	1.41	-2.68
+36	364-M0077A-40R-1,16-17	16.5	616.405	32	0.000032	4065	0.98	98.8	1.22	0.02	-2.81	0.06	1.29	-2.79	1.29	-2.79
+3	364-M0077A-40R-1,18-19	18.5	616.425	44	0.000000											
+4	364-M0077A-40R-1,20-21	20.5	616.445	48	0.000051	5531	0.95	106.9	1.27	0.03	-2.81	0.03	1.34	-2.79	1.34	-2.78
+5	364-M0077A-40R-1,22-23	22.5	616.465	54	0.000037	4276	0.97	67.8	1.31	0.02	-2.69	0.06	1.37	-2.67	1.37	-2.66
+6	364-M0077A-40R-1,24-25	24.5	616.485	42	0.000047	4822	0.98	112.1	1.31	0.03	-2.58	0.05	1.37	-2.56	1.37	-2.55
+7	364-M0077A-40R-1,29-30	29.5	616.535	47	0.000033	3837	1.00	70.9	1.04	0.03	-2.49	0.03	1.11	-2.47	1.11	-2.46
+7	364-M0077A-40R-1,31-32	31.5	616.555	60	0.000045	5964	0.95	75.0	0.82	0.04	-3.25	0.03	0.89	-3.23	0.89	-3.22
+8	364-M0077A-40R-1,39-40	39.5	616.635	56	0.000043	5543	0.97	76.6	1.39	0.02	-5.53	0.02	1.46	-5.51	1.46	-5.47
+9	364-M0077A-40R-1,41-42	41.5	616.655	43	0.000048	6489	0.95	112.6	1.36	0.04	-5.73	0.04	1.42	-5.71	1.42	-5.68
+10	364-M0077A-40R-1,44-45	44.5	616.685	37	0.000032	4337	0.98	87.6	1.40	0.03	-5.61	0.04	1.47	-5.59	1.47	-5.55
+11	364-M0077A-40R-1,46-47	46.5	616.705	48	0.000024	3187	1.00	49.0	1.45	0.03	-5.71	0.05	1.52	-5.69	1.52	-5.65
+12	364-M0077A-40R-1,48-49	48.5	616.725	37	0.000028	3724	0.99	74.9	1.40	0.02	-5.62	0.07	1.47	-5.60	1.47	-5.56
+13	364-M0077A-40R-1,50-51	50.5	616.745	32	0.000030	4010	0.97	94.1	1.46	0.02	-5.81	0.03	1.52	-5.79	1.52	-5.76
+14	364-M0077A-40R-1,52-53	52.5	616.765	30	0.000023	3049	1.00	75.3	1.48	0.02	-6.02	0.06	1.55	-6.00	1.55	-5.96
+15	364-M0077A-40R-1,54-55	54.5	616.785	60	0.000047	6334	0.96	78.5	1.50	0.02	-6.07	0.01	1.57	-6.05	1.57	-6.02
+16	364-M0077A-40R-1,57-58	57.5	616.815	53	0.000052	7105	0.95	97.7	1.10	0.02	-6.81	0.04	1.17	-6.79	1.17	-6.74
+17	364-M0077A-40R-1,59-60	59.5	616.835	51	0.000044	6031	0.96	85.7	1.04	0.02	-6.87	0.04	1.11	-6.85	1.11	-6.80
+18	364-M0077A-40R-1,61-62	61.5	616.855	55	0.000037	5004	0.96	67.6	1.11	0.02	-6.80	0.06	1.18	-6.78	1.18	-6.73
+19	364-M0077A-40R-1,63-64	63.5	616.875	39	0.000027	3653	0.98	68.5	1.08	0.03	-6.42	0.06	1.15	-6.40	1.15	-6.36
+20	364-M0077A-40R-1,66-67	66.5	616.905	57	0.000034	4551	0.97	59.3	1.16	0.04	-6.44	0.05	1.22	-6.42	1.22	-6.38
+21	364-M0077A-40R-1,68-69	68.5	616.925	36	0.000032	4228	0.97	87.8	1.11	0.04	-7.00	0.05	1.17	-6.98	1.17	-6.94
+22	364-M0077A-40R-1,70-71	70.5	616.945	60	0.000054	7191	0.95	89.7	1.40	0.02	-6.30	0.03	1.46	-6.28	1.46	-6.24
+23	364-M0077A-40R-1,77-78	77.5	617.015	58	0.000043	5649	0.97	73.4	1.45	0.01	-6.15	0.04	1.51	-6.14	1.51	-6.10
+24	364-M0077A-40R-1,79-80	79.5	617.035	51	0.000032	4321	0.98	62.0	1.39	0.04	-6.22	0.07	1.45	-6.20	1.45	-6.16
+25	364-M0077A-40R-1,81-82	81.5	617.055	38	0.000035	4508	0.97	91.3	1.46	0.04	-6.32	0.03	1.52	-6.30	1.52	-6.26
+26	364-M0077A-40R-1,83-84	83.5	617.075	46	0.000037	4227	0.98	80.2	1.38	0.02	-6.42	0.03	1.45	-6.40	1.45	-6.36
+27	364-M0077A-40R-1,85-86	85.5	617.095	31	0.000031	4103	0.98	100.3	1.39	0.02	-6.35	0.05	1.45	-6.33	1.45	-6.29
+28	364-M0077A-40R-1,87-88	87.5	617.115	39	0.000035	4773	0.95	90.5	1.30	0.03	-6.32	0.05	1.37	-6.30	1.37	-6.26
+29	364-M0077A-40R-1,89-90	89.5	617.135	58	0.000034	4564	0.98	58.8	1.24	0.03	-6.39	0.05	1.31	-6.37	1.31	-6.33
+30	364-M0077A-40R-1,91-92	91.5	617.155	55	0.000051	6950	0.95	93.3	1.35	0.02	-6.52	0.02	1.41	-6.51	1.41	-6.46
+31	364-M0077A-40R-1,93-94	93.5	617.175	59	0.000051	7053	0.94	86.1	1.28	0.02	-6.58	0.04	1.35	-6.56	1.35	-6.51
+33	364-M0077A-40R-1,97-98	97.5	617.215	65	0.000047	6411	0.94	71.8	1.08	0.04	-6.85	0.04	1.14	-6.83	1.14	-6.78
+34	364-M0077A-40R-1,99-100	99.5	617.235	31	0.000037	4928	0.95	118.1	1.07	0.04	-6.84	0.07	1.13	-6.82	1.13	-6.77
+35	364-M0077A-40R-1,101-102	101.5	617.255	62	0.000062	4675	0.99	99.5	1.05	0.03	-6.19	0.02	1.12	-6.17	1.12	-6.13
+36	364-M0077A-40R-1,106.5-107.5	107.0	617.310	80	0.000060	8213	0.94	74.9	0.94	0.03	-6.56	0.03	1.01	-6.54	1.01	-6.49

@@ -1,0 +1,189 @@
+{
+  "created": "2026-02-19T14:24:08.459941+00:00",
+  "modified": "2026-02-19T14:24:08.922135+00:00",
+  "id": 18700674,
+  "conceptrecid": "17742290",
+  "doi": "10.5281/zenodo.18700674",
+  "conceptdoi": "10.5281/zenodo.17742290",
+  "doi_url": "https://doi.org/10.5281/zenodo.18700674",
+  "metadata": {
+    "title": "cGENIE model outputs for KPG study",
+    "doi": "10.5281/zenodo.18700674",
+    "publication_date": "2026-02-19",
+    "description": "<h1>cGENIE Model Output for &ldquo;Darkness and body size shaped End-Cretaceous marine extinction patterns&rdquo;</h1>\n<p>This archive contains the cGENIE Earth System Model output used to produce all figures and results in the manuscript. The analysis scripts (Jupyter notebooks) and auxiliary data are available in the associated code repository: <a href=\"https://github.com/ruiying-ocean/kpg_selectivity\">https://github.com/ruiying-ocean/kpg_selectivity</a>.</p>\n<h2>Quick Start</h2>\n<ol>\n<li>Clone the code repository and install dependencies (see the repository README).</li>\n<li>Place these experiment directories under <code>model/</code> in the repository root so that scripts can find them at paths like <code>../model/muffin.u067bc.PO4Fe.main/</code>.</li>\n<li>Open the relevant Jupyter notebook in <code>code/</code> (see the figure-to-script mapping below) and run it.</li>\n</ol>\n<h2>Experiment Descriptions</h2>\n<table style=\"width: 100%; height: 411.6px;\"><colgroup> <col style=\"width: 36%;\"> <col style=\"width: 43%;\"> <col style=\"width: 20%;\"> </colgroup>\n<thead>\n<tr style=\"height: 19.6px;\">\n<th style=\"height: 19.6px;\">Directory</th>\n<th style=\"height: 19.6px;\">Description</th>\n<th style=\"height: 19.6px;\">Role</th>\n</tr>\n</thead>\n<tbody>\n<tr style=\"height: 39.2px;\">\n<td style=\"height: 39.2px;\"><code>muffin.u067bc.PO4Fe.SPIN</code></td>\n<td style=\"height: 39.2px;\">10 kyr spinup with late Maastrichtian boundary conditions</td>\n<td style=\"height: 39.2px;\">Baseline steady state; restart for all transient experiments</td>\n</tr>\n<tr style=\"height: 39.2px;\">\n<td style=\"height: 39.2px;\"><code>muffin.u067bc.PO4Fe.main</code></td>\n<td style=\"height: 39.2px;\">K-Pg transient experiment (100 yr): combined solar dimming + CO2 forcing + dust/iron deposition</td>\n<td style=\"height: 39.2px;\"><strong>Primary experiment</strong> used by most figures</td>\n</tr>\n<tr style=\"height: 39.2px;\">\n<td style=\"height: 39.2px;\"><code>muffin.u067bc.PO4Fe.Danian</code></td>\n<td style=\"height: 39.2px;\">Extended K-Pg experiment (5 kyr continuation of <code>main</code>)</td>\n<td style=\"height: 39.2px;\">Post-extinction ocean biogeochemistry recovery</td>\n</tr>\n<tr style=\"height: 39.2px;\">\n<td style=\"height: 39.2px;\"><code>muffin.u067bc.PO4Fe.solar</code></td>\n<td style=\"height: 39.2px;\">Solar forcing only (no CO2 increase)</td>\n<td style=\"height: 39.2px;\">Sensitivity: isolating the effect of impact winter darkness</td>\n</tr>\n<tr style=\"height: 58.8px;\">\n<td style=\"height: 58.8px;\"><code>muffin.u067bc.PO4Fe.CO2</code></td>\n<td style=\"height: 58.8px;\">CO2 forcing only (no solar dimming)</td>\n<td style=\"height: 58.8px;\">Sensitivity: isolating the effect of CO2-driven warming/acidification</td>\n</tr>\n<tr style=\"height: 39.2px;\">\n<td style=\"height: 39.2px;\"><code>muffin.u067bc.PO4Fe.forcePAR</code></td>\n<td style=\"height: 39.2px;\">Main experiment with forced (prescribed Late-Cretaceous) PAR for plankton</td>\n<td style=\"height: 39.2px;\">Sensitivity: decoupling light from temperature effects</td>\n</tr>\n<tr style=\"height: 39.2px;\">\n<td style=\"height: 39.2px;\"><code>muffin.u067bc.PO4Fe.forceSST</code></td>\n<td style=\"height: 39.2px;\">Main experiment with forced (prescribed Late-Cretaceous) SST for plankton</td>\n<td style=\"height: 39.2px;\">Sensitivity: decoupling temperature from light effects</td>\n</tr>\n<tr style=\"height: 58.8px;\">\n<td style=\"height: 58.8px;\"><code>muffin.u067bc.PO4Fe.noextinction</code></td>\n<td style=\"height: 58.8px;\">Main experiment without the extinction mechanism</td>\n<td style=\"height: 58.8px;\">Sensitivity: show the impacts of extinction on primary productivitiy</td>\n</tr>\n<tr style=\"height: 39.2px;\">\n<td style=\"height: 39.2px;\"><code>muffin.u067bc.PO4Fe.size_effect</code></td>\n<td style=\"height: 39.2px;\">Main experiment without body-size-dependent POC/DOC export ratio</td>\n<td style=\"height: 39.2px;\">Sensitivity: testing the role of size collapse on carbon export</td>\n</tr>\n</tbody>\n</table>\n<h2>Directory Structure Within Each Experiment</h2>\n<p>Each experiment directory contains output from the coupled cGENIE sub-models:</p>\n<pre><code>muffin.u067bc.PO4Fe.&lt;experiment&gt;/\n\u251c\u2500\u2500 archive/             Model configuration files (.config, definition.xml, makefile, job script)\n\u251c\u2500\u2500 biogem/              Ocean biogeochemistry (BioGeM) output  [largest component, ~228 MB]\n\u2502   \u251c\u2500\u2500 fields_biogem_2d.nc          2-D spatial fields (NetCDF timeslices)\n\u2502   \u251c\u2500\u2500 fields_biogem_3d.nc          3-D spatial fields (NetCDF timeslices)\n\u2502   \u251c\u2500\u2500 biogem_series_*.res          Time series (ASCII)\n\u2502   \u251c\u2500\u2500 biogem_year_*_diag_*.res     Annual diagnostic snapshots (ASCII)\n\u2502   \u2514\u2500\u2500 _restart.nc                  Restart file\n\u251c\u2500\u2500 ecogem/              Plankton ecosystem (EcoGeM) output  [~51 MB]\n\u2502   \u251c\u2500\u2500 fields_ecogem_2d.nc          2-D ecosystem fields (NetCDF timeslices)\n\u2502   \u251c\u2500\u2500 Plankton_params.txt          Plankton trait parameters\n\u2502   \u251c\u2500\u2500 Plankton_params_nohead.dat   Trait parameters (headerless, for parsing)\n\u2502   \u2514\u2500\u2500 Ecogem_properties.dat        Ecosystem configuration properties\n\u251c\u2500\u2500 sedgem/              Sediment (SedGeM) output  [~8 MB]\n\u2502   \u251c\u2500\u2500 fields_sedgem_2d.nc          2-D sediment fields (NetCDF)\n\u2502   \u2514\u2500\u2500 seddiag_misc_*.res           Sediment diagnostics (ASCII)\n\u251c\u2500\u2500 rokgem/              Rock weathering (RokGeM) output  [&lt;1 MB]\n\u2502   \u251c\u2500\u2500 fields_rokgem_2d.nc          2-D weathering fields (NetCDF)\n\u2502   \u251c\u2500\u2500 rokgem_series_*.res          Weathering time series (ASCII)\n\u2502   \u2514\u2500\u2500 RokGeM_DATA_GLOBAL_*.res     Global weathering snapshots\n\u251c\u2500\u2500 embm/                Energy-moisture balance atmosphere (EMBM) restart files\n\u251c\u2500\u2500 goldstein/           Ocean circulation (GOLDSTEIN) restart files\n\u2502   \u2514\u2500\u2500 rst.*                        Restart fields (streamfunction, T, S, density, overturning)\n\u251c\u2500\u2500 goldsteinseaice/     Sea-ice model restart files\n\u251c\u2500\u2500 atchem/              Atmospheric chemistry restart file\n\u251c\u2500\u2500 data_BIOGEM/         FORTRAN namelist for BioGeM\n\u251c\u2500\u2500 data_ECOGEM/         FORTRAN namelist for EcoGeM\n\u251c\u2500\u2500 data_SEDGEM/         FORTRAN namelist for SedGeM\n\u251c\u2500\u2500 data_ROKGEM/         FORTRAN namelist for RokGeM\n\u251c\u2500\u2500 data_EMBM/           FORTRAN namelist for EMBM\n\u251c\u2500\u2500 data_GEM/            FORTRAN namelist for GEM framework\n\u251c\u2500\u2500 data_GEMLITE/        FORTRAN namelist for GEMLite\n\u251c\u2500\u2500 data_ATCHEM/         FORTRAN namelist for atmospheric chemistry\n\u251c\u2500\u2500 data_GOLD/           FORTRAN namelist for GOLDSTEIN ocean\n\u251c\u2500\u2500 data_goldSIC/        FORTRAN namelist for sea-ice model\n\u2514\u2500\u2500 data_genie           FORTRAN namelist for the GENIE framework</code></pre>\n<h2>Key Output Files Used in the Analysis</h2>\n<p>The analysis scripts primarily read three NetCDF files per experiment, plus selected time series:</p>\n<h3>NetCDF timeslice files (spatial fields at saved time steps)</h3>\n<table><colgroup> <col style=\"width: 17%;\"> <col style=\"width: 44%;\"> <col style=\"width: 38%;\"> </colgroup>\n<thead>\n<tr>\n<th>File</th>\n<th>Variables used</th>\n<th>Description</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>ecogem/fields_ecogem_2d.nc</code></td>\n<td>Individual PFT biomass (PFTs 1-112), <code>eco2D_Plankton_Chl_Total</code>, <code>eco2D_Plankton_C_Total</code>, <code>eco2D_Uptake_Fluxes_C</code>, <code>eco2D_Size_Mean</code></td>\n<td>Plankton ecosystem: biomass per functional type, chlorophyll, carbon, net primary production, mean cell size</td>\n</tr>\n<tr>\n<td><code>biogem/fields_biogem_2d.nc</code></td>\n<td><code>ocn_sur_temp</code>, <code>ocn_sur_PO4</code>, <code>ocn_sur_TDFe</code>, <code>phys_MLD</code>, <code>phys_fxsw</code>, <code>bio_fexport_POC</code>, <code>bio_fpart_POC</code>, <code>misc_pH</code>, <code>carb_sur_pHsws</code>, <code>carb_ohm_cal</code>, <code>carb_ohm_arg</code>, <code>phys_cost</code></td>\n<td>Surface ocean fields: temperature, nutrients, mixed layer depth, PAR, POC export, pH, carbonate saturation</td>\n</tr>\n<tr>\n<td><code>biogem/fields_biogem_3d.nc</code></td>\n<td><code>ocn_DIC_13C</code>, <code>carb_pHsws</code>, <code>ocn_PO4</code>, <code>ocn_O2</code>, <code>phys_u</code>, <code>phys_v</code>, <code>misc_rho</code>, <code>phys_opsi</code>, <code>phys_opsia</code>, <code>phys_opsip</code></td>\n<td>3-D ocean fields: carbon isotopes, pH, nutrients, oxygen, currents, overturning circulation</td>\n</tr>\n</tbody>\n</table>\n<h3>Time series files (ASCII, global means over time)</h3>\n<table>\n<thead>\n<tr>\n<th>File</th>\n<th>Description</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>biogem/biogem_series_ocn_temp.res</code></td>\n<td>Global mean ocean temperature</td>\n</tr>\n<tr>\n<td><code>biogem/biogem_series_ocn_PO4.res</code></td>\n<td>Global mean phosphate</td>\n</tr>\n<tr>\n<td><code>biogem/biogem_series_misc_insol.res</code></td>\n<td>Global mean insolation</td>\n</tr>\n<tr>\n<td><code>biogem/biogem_series_misc_surpH.res</code></td>\n<td>Global mean surface pH</td>\n</tr>\n<tr>\n<td><code>biogem/biogem_series_fexport_POC.res</code></td>\n<td>Global POC export flux</td>\n</tr>\n<tr>\n<td><code>biogem/biogem_series_ocn_DIC_13C.res</code></td>\n<td>Global mean DIC delta-13C</td>\n</tr>\n<tr>\n<td><code>biogem/biogem_series_ocn_O2.res</code></td>\n<td>Global mean dissolved oxygen</td>\n</tr>\n<tr>\n<td><code>biogem/biogem_series_ocn_ALK.res</code></td>\n<td>Global mean alkalinity</td>\n</tr>\n</tbody>\n</table>\n<h3>Ecosystem trait files</h3>\n<table style=\"width: 86.2004%; height: 39.95px;\"><colgroup> <col style=\"width: 31%;\"> <col style=\"width: 68%;\"> </colgroup>\n<thead>\n<tr style=\"height: 19.6px;\">\n<th style=\"height: 19.6px;\">File</th>\n<th style=\"height: 19.6px;\">Description</th>\n</tr>\n</thead>\n<tbody>\n<tr style=\"height: 20.35px;\">\n<td style=\"height: 20.35px;\"><code>ecogem/Plankton_params.txt</code></td>\n<td style=\"height: 20.35px;\">Plankton functional type parameters (cell volume, carbon quota coefficients, trophic strategy)</td>\n</tr>\n</tbody>\n</table>\n<h2>&nbsp;</h2>\n<h2>Scripts to plot the model outputs</h2>\n<p><span>The analysis scripts (Jupyter notebooks) and auxiliary data are available in the associated code repository: <a href=\"https://github.com/ruiying-ocean/kpg_selectivity\">https://github.com/ruiying-ocean/kpg_selectivity</a>.</span> Here is just for description and might be outdated.</p>\n<h3>Main manuscript figures</h3>\n<table><colgroup> <col style=\"width: 21%;\"> <col style=\"width: 21%;\"> <col style=\"width: 56%;\"> </colgroup>\n<thead>\n<tr>\n<th>Script</th>\n<th>Figure</th>\n<th>Experiments required</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>plot_timeseries.ipynb</code></td>\n<td>Environmental and biological time series (Fig. 1)</td>\n<td><code>main</code>, <code>Danian</code>, <code>noextinction</code>, <code>size_effect</code>, <code>solar</code>, <code>CO2</code></td>\n</tr>\n<tr>\n<td><code>plot_diversity_timeseries.ipynb</code></td>\n<td>Plankton richness (Fig. 2)</td>\n<td><code>main</code></td>\n</tr>\n<tr>\n<td><code>plot_extinction_maps.ipynb</code></td>\n<td>Geographic extinction maps (Fig. 3)</td>\n<td><code>main</code>, <code>solar</code>, <code>CO2</code>, <code>forcePAR</code>, <code>forceSST</code></td>\n</tr>\n<tr>\n<td><code>plot_lat_selectivity.ipynb</code></td>\n<td>Latitudinal selectivity patterns (Fig. 4)</td>\n<td><code>main</code>, <code>solar</code>, <code>CO2</code>, <code>forcePAR</code>, <code>forceSST</code></td>\n</tr>\n</tbody>\n</table>\n<h3>Supplementary/extended figures</h3>\n<table><colgroup> <col style=\"width: 21%;\"> <col style=\"width: 23%;\"> <col style=\"width: 55%;\"> </colgroup>\n<thead>\n<tr>\n<th>Script</th>\n<th>Content</th>\n<th>Experiments required</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>plot_allometric_traits.ipynb</code></td>\n<td>Allometric trait relationships (Fig. S1)</td>\n<td>None (theoretical curves only)</td>\n</tr>\n<tr>\n<td><code>plot_cretaceous_climate.ipynb</code></td>\n<td>Pre-impact (Maastrichtian) climate baseline</td>\n<td><code>SPIN</code></td>\n</tr>\n<tr>\n<td><code>plot_maps.ipynb</code></td>\n<td>Environmental change maps (SST, pH, nutrients, PAR)</td>\n<td><code>main</code></td>\n</tr>\n<tr>\n<td><code>plot_Danian.ipynb</code></td>\n<td>Post-extinction recovery dynamics</td>\n<td><code>SPIN</code>, <code>main</code>, <code>Danian</code></td>\n</tr>\n<tr>\n<td><code>plot_photoacclimation.ipynb</code></td>\n<td>Chlorophyll:carbon ratio (photoacclimation)</td>\n<td><code>main</code></td>\n</tr>\n<tr>\n<td><code>plot_sensitivity_experiment.ipynb</code></td>\n<td>Individual extinction driver analysis</td>\n<td><code>main</code>, <code>solar</code>, <code>CO2</code>, <code>forcePAR</code>, <code>forceSST</code></td>\n</tr>\n<tr>\n<td><code>plot_threshold_sensitivity.ipynb</code></td>\n<td>Extinction threshold sensitivity</td>\n<td><code>main</code></td>\n</tr>\n<tr>\n<td><code>plot_alternative_extinction_threshold.ipynb</code></td>\n<td>Robustness of extinction criteria</td>\n<td><code>main</code></td>\n</tr>\n<tr>\n<td><code>plot_foram_distribution.ipynb</code></td>\n<td>Foraminifera biogeography</td>\n<td><code>main</code></td>\n</tr>\n<tr>\n<td><code>plot_mld_validation.ipynb</code></td>\n<td>Mixed layer depth model validation</td>\n<td><code>main</code></td>\n</tr>\n<tr>\n<td><code>plot_modern_validation.ipynb</code></td>\n<td>Modern ocean circulation validation</td>\n<td><code>main</code></td>\n</tr>\n</tbody>\n</table>\n<p>&nbsp;</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Rui, Ying",
+        "affiliation": null,
+        "orcid": "0000-0001-5811-2388"
+      }
+    ],
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 1,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "17742290"
+          }
+        }
+      ]
+    }
+  },
+  "title": "cGENIE model outputs for KPG study",
+  "links": {
+    "self": "https://zenodo.org/api/records/18700674",
+    "self_html": "https://zenodo.org/records/18700674",
+    "preview_html": "https://zenodo.org/records/18700674?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.18700674",
+    "self_doi": "https://doi.org/10.5281/zenodo.18700674",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.18700674",
+    "reserve_doi": "https://zenodo.org/api/records/18700674/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/17742290",
+    "parent_html": "https://zenodo.org/records/17742290",
+    "parent_doi": "https://doi.org/10.5281/zenodo.17742290",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17742290",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:18700674/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:18700674/sequence/default",
+    "files": "https://zenodo.org/api/records/18700674/files",
+    "media_files": "https://zenodo.org/api/records/18700674/media-files",
+    "latest": "https://zenodo.org/api/records/18700674/versions/latest",
+    "latest_html": "https://zenodo.org/records/18700674/latest",
+    "versions": "https://zenodo.org/api/records/18700674/versions",
+    "draft": "https://zenodo.org/api/records/18700674/draft",
+    "access_links": "https://zenodo.org/api/records/18700674/access/links",
+    "access_grants": "https://zenodo.org/api/records/18700674/access/grants",
+    "access_users": "https://zenodo.org/api/records/18700674/access/users",
+    "access_request": "https://zenodo.org/api/records/18700674/access/request",
+    "access": "https://zenodo.org/api/records/18700674/access",
+    "communities": "https://zenodo.org/api/records/18700674/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/18700674/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/18700674/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/18700674/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/18700674/quota-increase",
+    "requests": "https://zenodo.org/api/records/18700674/requests"
+  },
+  "updated": "2026-02-19T14:24:08.922135+00:00",
+  "recid": "18700674",
+  "revision": 4,
+  "files": [
+    {
+      "id": "71512dc4-55b5-4f89-9cb7-ce4b4ef88591",
+      "key": "muffin.u067bc.PO4Fe.SPIN.zip",
+      "size": 69808047,
+      "checksum": "md5:f3eb11f6751e2c46a1a8ff10a99401a0",
+      "links": {
+        "self": "https://zenodo.org/api/records/18700674/files/muffin.u067bc.PO4Fe.SPIN.zip/content"
+      }
+    },
+    {
+      "id": "725c7c0d-2172-47d4-bbc9-c82f2732aeb7",
+      "key": "muffin.u067bc.PO4Fe.main.zip",
+      "size": 117540440,
+      "checksum": "md5:b34d88a9c79a2f3bc084ac8d46dcb8ff",
+      "links": {
+        "self": "https://zenodo.org/api/records/18700674/files/muffin.u067bc.PO4Fe.main.zip/content"
+      }
+    },
+    {
+      "id": "4dc8cea8-ec43-4505-8cff-bef19eaaf167",
+      "key": "muffin.u067bc.PO4Fe.forceSST.zip",
+      "size": 106766913,
+      "checksum": "md5:28fa46fa07989606eb5b3cb1caa829e9",
+      "links": {
+        "self": "https://zenodo.org/api/records/18700674/files/muffin.u067bc.PO4Fe.forceSST.zip/content"
+      }
+    },
+    {
+      "id": "f6fea3c0-fd71-4a58-ac5e-cb29246edbde",
+      "key": "muffin.u067bc.PO4Fe.solar.zip",
+      "size": 106893915,
+      "checksum": "md5:1dfd81db7731fc8de4f2ac4bdb8c1f59",
+      "links": {
+        "self": "https://zenodo.org/api/records/18700674/files/muffin.u067bc.PO4Fe.solar.zip/content"
+      }
+    },
+    {
+      "id": "163a216c-80ff-4e56-806e-325d085be817",
+      "key": "muffin.u067bc.PO4Fe.CO2.zip",
+      "size": 109553195,
+      "checksum": "md5:12fbcd12b364ec06e5342877567e0594",
+      "links": {
+        "self": "https://zenodo.org/api/records/18700674/files/muffin.u067bc.PO4Fe.CO2.zip/content"
+      }
+    },
+    {
+      "id": "ae8a2a7a-a6a0-4b11-9d9b-8fb219d8c759",
+      "key": "muffin.u067bc.PO4Fe.size_effect.zip",
+      "size": 117298443,
+      "checksum": "md5:e230a1fad417aa70a8a3e6930ff241b5",
+      "links": {
+        "self": "https://zenodo.org/api/records/18700674/files/muffin.u067bc.PO4Fe.size_effect.zip/content"
+      }
+    },
+    {
+      "id": "2e9603d6-556d-4e14-8e17-5290ab702281",
+      "key": "muffin.u067bc.PO4Fe.noextinction.zip",
+      "size": 124025565,
+      "checksum": "md5:18dbaf3caaf9c82589b713069269659a",
+      "links": {
+        "self": "https://zenodo.org/api/records/18700674/files/muffin.u067bc.PO4Fe.noextinction.zip/content"
+      }
+    },
+    {
+      "id": "ec356a89-0c0e-40ca-bda9-b1c58d13e350",
+      "key": "muffin.u067bc.PO4Fe.forcePAR.zip",
+      "size": 109260422,
+      "checksum": "md5:1c0f7b3640681d688e588bf156aa4fd2",
+      "links": {
+        "self": "https://zenodo.org/api/records/18700674/files/muffin.u067bc.PO4Fe.forcePAR.zip/content"
+      }
+    },
+    {
+      "id": "6e278eff-c668-4f73-b92f-a47c28843ef4",
+      "key": "muffin.u067bc.PO4Fe.Danian.zip",
+      "size": 65809186,
+      "checksum": "md5:228e5c7f992007bc4b72761f58e95813",
+      "links": {
+        "self": "https://zenodo.org/api/records/18700674/files/muffin.u067bc.PO4Fe.Danian.zip/content"
+      }
+    },
+    {
+      "id": "66dac566-f872-40fd-ae51-98d2614f4885",
+      "key": "README.md",
+      "size": 9965,
+      "checksum": "md5:658525cc8cdeb635a99152c0a502a1ec",
+      "links": {
+        "self": "https://zenodo.org/api/records/18700674/files/README.md/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "370723"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 500,
+    "unique_downloads": 358,
+    "views": 791,
+    "unique_views": 762,
+    "version_downloads": 493,
+    "version_unique_downloads": 351,
+    "version_unique_views": 709,
+    "version_views": 732
+  },
+  "state": "done",
+  "submitted": true
+}

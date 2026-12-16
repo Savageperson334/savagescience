@@ -1,0 +1,220 @@
+/* DATA DESCRIPTION:
+Citation:	IODP Expedition 364 Scientists (2018): Foraminifers of IODP Hole 364-M0077A [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.886115
+Related to:	Gulick, Sean P S; Morgan, C L; Mellett, Claire; Green, S L; Bralower, Timothy J; Chenot, Elise; Christeson, Gail; Claeys, Philippe; Cockell, Charles; Coolen, Marco J L; Ferrière, Ludovic; Gebhardt, Andrea Catalina; Goto, Kazuhisha; Jones, Heather L; Kring, David; Lofi, Johanna; Lowery, Christopher M; Ocampo-Torres, Rubén; Perez-Cruz, Ligia; Pickersgill, A E; Poelchau, Michael; Rae, Auriol; Rasmussen, Cornelia; Rebolledo-Vieyra, Mario; Riller, Ulrich; Smit, J; Tikoo, N; Tomioka, Naotaka; Urrutia-Fucugauchi, Jaime; Whalen, Mark; Wittmann, Axel; Yamaguchi, Kosei E; Xiao, L; Zylberman, William (accepted): Site M0077: Post-Impact Sedimentary Rocks. In: Proceedings of the International Ocean Discovery Program, International Ocean Discovery Program, https://doi.org/10.14379/iodp.proc.364.105.2017
+Project(s):	Integrated Ocean Drilling Program / International Ocean Discovery Program (IODP) (URI: https://www.iodp.org/)
+Coverage:	LATITUDE: 21.450150 * LONGITUDE: -89.949367
+	DATE/TIME START: 2016-07-04T00:00:00 * DATE/TIME END: 2016-07-04T00:00:00
+	MINIMUM DEPTH, sediment/rock: 503.40 m * MAXIMUM DEPTH, sediment/rock: 617.21 m
+Event(s):	364-M0077A (Chicx-03B) * LATITUDE: 21.450150 * LONGITUDE: -89.949367 * DATE/TIME: 2016-07-04T00:00:00 * ELEVATION: -19.8 m * IGSN: https://doi.org/10.58100/IBCR0364EHB0001 * LOCATION: Golf of Mexico * CAMPAIGN: Exp364 * BASIS: Myrtle
+Parameter(s):	Sample code/label (Sample label) * PI: IODP Expedition 364 Scientists
+	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE * PI: IODP Expedition 364 Scientists * COMMENT: mbsf
+	Zone (Zone) * PI: IODP Expedition 364 Scientists
+	Principal investigator (PI) * PI: IODP Expedition 364 Scientists
+	Preservation (Preserv) * PI: IODP Expedition 364 Scientists
+	Abundance (Abund) * PI: IODP Expedition 364 Scientists
+	Pyrite (Py) * PI: IODP Expedition 364 Scientists
+	Fragments (Fragm) * PI: IODP Expedition 364 Scientists * COMMENT: Foraminifer fragments
+	Fish remains (Fish rem) * PI: IODP Expedition 364 Scientists * COMMENT: Fish debris
+	Echinoid spine (Echinoid spine) * PI: IODP Expedition 364 Scientists
+	Radiolarians abundance (Rad abund) * PI: IODP Expedition 364 Scientists
+	Ostracoda (Ostrac) * PI: IODP Expedition 364 Scientists
+	Dinoflagellates, calcareous (Dinofl cal) * PI: IODP Expedition 364 Scientists
+	Glasses (Glasses) * PI: IODP Expedition 364 Scientists * COMMENT: Reworked impactite glass
+	Glauconite (Glt) * PI: IODP Expedition 364 Scientists
+	Foraminifera, planktic [%] (Foram plankt) * PI: IODP Expedition 364 Scientists
+	Foraminifera, planktic reworked (Foram plankt rew) * PI: IODP Expedition 364 Scientists * COMMENT: Cretaceous reworking
+	Acarinina aspensis (A. aspensis) * PI: IODP Expedition 364 Scientists
+	Acarinina cuneicamerata (A. cuneicamerata) * PI: IODP Expedition 364 Scientists
+	Acarinina wilcoxensis (A. wilcoxensis) * PI: IODP Expedition 364 Scientists
+	Acarinina sp. (Acarinina sp.) * PI: IODP Expedition 364 Scientists
+	Acarinina soldadoensis (A. soldadoensis) * PI: IODP Expedition 364 Scientists
+	Astrorotalia palmerae (A. palmerae) * PI: IODP Expedition 364 Scientists
+	Igorina albeari (I. albeari) * PI: IODP Expedition 364 Scientists
+	Igorina broedermanni (I. broedermanni) * PI: IODP Expedition 364 Scientists
+	Igorina pusilla (I. pusilla) * PI: IODP Expedition 364 Scientists
+	Morozovella aragonensis (M. aragonensis) * PI: IODP Expedition 364 Scientists
+	Morozovella aequa (M. aequa) * PI: IODP Expedition 364 Scientists
+	Morozovella acuta (M. acuta) * PI: IODP Expedition 364 Scientists
+	Morozovella subbotinae (M. subbotinae) * PI: IODP Expedition 364 Scientists
+	Morozovella formosa (M. formosa) * PI: IODP Expedition 364 Scientists
+	Morozovella spp. (Morozovella spp.) * PI: IODP Expedition 364 Scientists
+	Pseudohastigerina wilcoxensis (P. wilcoxensis) * PI: IODP Expedition 364 Scientists
+	Planoglobanomalina pseudoalgeriana (P. pseudoalgeriana) * PI: IODP Expedition 364 Scientists
+	Subbotina spp. (Subbotina spp.) * PI: IODP Expedition 364 Scientists
+	Planorotalites pseudoscitula (P. pseudoscitula) * PI: IODP Expedition 364 Scientists
+	Parasubbotina eoclava (P. eoclava) * PI: IODP Expedition 364 Scientists
+	Globoturborotalita bassriverensis (G. bassriverensis) * PI: IODP Expedition 364 Scientists
+	Subbotina roesnaesensis (S. roesnaesensis) * PI: IODP Expedition 364 Scientists
+	Subbotina linaperta (S. linaperta) * PI: IODP Expedition 364 Scientists
+	Subbotina triloculinoides (S. triloculinoides) * PI: IODP Expedition 364 Scientists
+	Subbotina trivialis (S. trivialis) * PI: IODP Expedition 364 Scientists
+	Subbotina crociapertura (S. crociapertura) * PI: IODP Expedition 364 Scientists
+	Turborotalia frontosa (T. frontosa) * PI: IODP Expedition 364 Scientists
+	Zeauvigerina spp. (Zeauvigerina spp.) * PI: IODP Expedition 364 Scientists
+	Chiloguembelina criniata (C. criniata) * PI: IODP Expedition 364 Scientists
+	Chiloguembelina trinitatensis (C. trinitatensis) * PI: IODP Expedition 364 Scientists
+	Chiloguembelina spp. (Chiloguembelina spp.) * PI: IODP Expedition 364 Scientists
+	Globanomalina spp. (Globanomalina spp.) * PI: IODP Expedition 364 Scientists
+	Globanomalina archeocompressa (G. archeocompressa) * PI: IODP Expedition 364 Scientists
+	Globanomalina compressa (G. compressa) * PI: IODP Expedition 364 Scientists
+	Globanomalina planocompressa (G. planocompressa) * PI: IODP Expedition 364 Scientists
+	Globanomalina pseudomenardii (G. pseudomenardii) * PI: IODP Expedition 364 Scientists
+	Globanomalina planoconica (G. planoconica) * PI: IODP Expedition 364 Scientists
+	Chiloguembelina spp. (Chiloguembelina spp.) * PI: IODP Expedition 364 Scientists
+	Woodringina spp. (Woodringina spp.) * PI: IODP Expedition 364 Scientists
+	Parasubbotina pseudobulloides (P. pseudobulloides) * PI: IODP Expedition 364 Scientists
+	Parasubbotina varianta (P. varianta) * PI: IODP Expedition 364 Scientists
+	Eoglobigerina eobulloides (E. eobulloides) * PI: IODP Expedition 364 Scientists
+	Eoglobigerina spp. (Eoglobigerina spp.) * PI: IODP Expedition 364 Scientists
+	Eoglobigerina edita (E. edita) * PI: IODP Expedition 364 Scientists
+	Praemurica pseudoinconstans (P. pseudoinconstans) * PI: IODP Expedition 364 Scientists
+	Praemurica taurica (P. taurica) * PI: IODP Expedition 364 Scientists
+	Praemurica inconstans (P. inconstans) * PI: IODP Expedition 364 Scientists
+	Praemurica pseudoinconstans (P. pseudoinconstans) * PI: IODP Expedition 364 Scientists
+	Praemurica uncinata (P. uncinata) * PI: IODP Expedition 364 Scientists
+	Praemurica spp. (Praemurica spp.) * PI: IODP Expedition 364 Scientists
+	Rectoguembelina cretacea (R. cretacea) * PI: IODP Expedition 364 Scientists
+	Parvularugoglobigerina minutula (P. minutula) * PI: IODP Expedition 364 Scientists * COMMENT: Parvularugoglobigerina minutula/extensa
+	Parvularugoglobigerina alabamensis (P. alabamensis) * PI: IODP Expedition 364 Scientists
+	Parvularugoglobigerina eugubina (P. eugubina) * PI: IODP Expedition 364 Scientists * COMMENT: longiapertura
+	Guembelitria cretacea (G. cretacea) * PI: IODP Expedition 364 Scientists
+	Foraminifera, benthic (Foram benth) * PI: IODP Expedition 364 Scientists
+	Aragonia spp. (Aragonia spp.) * PI: IODP Expedition 364 Scientists
+	Uvigerina sp. (Uvigerina sp.) * PI: IODP Expedition 364 Scientists
+	Bolivina spp. (Bolivina spp.) * PI: IODP Expedition 364 Scientists
+	Bulimina trinitatensis (B. trinitatensis) * PI: IODP Expedition 364 Scientists
+	Bulimina sp. (Bulimina sp.) * PI: IODP Expedition 364 Scientists
+	Buliminella spp. (Buliminella spp.) * PI: IODP Expedition 364 Scientists
+	Gavelinella sp. (Gavelinella sp.) * PI: IODP Expedition 364 Scientists
+	Gaudryina sp. (Gaudryina sp.) * PI: IODP Expedition 364 Scientists
+	Gyroidinoides globosus (G. globosus) * PI: IODP Expedition 364 Scientists
+	Gyroidinoides sp. (Gyroidinoides sp.) * PI: IODP Expedition 364 Scientists
+	Nodosaria sp. (Nodosaria sp.) * PI: IODP Expedition 364 Scientists
+	Bolivina sp. (Bolivina sp.) * PI: IODP Expedition 364 Scientists
+	Foraminifera, benthic agglutinated (Foram benth agg) * PI: IODP Expedition 364 Scientists * COMMENT: Misc. arenaceous
+	Nuttallides sp. (Nuttallides sp.) * PI: IODP Expedition 364 Scientists
+	Osangularia sp. (Osangularia sp.) * PI: IODP Expedition 364 Scientists
+	Stensioeina beccariiformis (S. beccariiformis) * PI: IODP Expedition 364 Scientists
+	Trochammina spp. (Trochammina spp.) * PI: IODP Expedition 364 Scientists
+	Foraminifera, benthic, uniserial (Uniserial taxa) * PI: IODP Expedition 364 Scientists * COMMENT: uniserial spp.
+	Bulimina cf. midwayensis (B. cf. midwayensis) * PI: IODP Expedition 364 Scientists
+	Planulina spp. (Planulina spp.) * PI: IODP Expedition 364 Scientists
+	Anomalinoides spp. (Anomalinoides spp.) * PI: IODP Expedition 364 Scientists
+	Cibicidoides spp. (Cibicidoides spp.) * PI: IODP Expedition 364 Scientists
+	Cibicides spp. (Cibicides spp.) * PI: IODP Expedition 364 Scientists
+	Coryphostoma spp. (Coryphostoma spp.) * PI: IODP Expedition 364 Scientists
+	Lenticulina spp. (Lenticulina spp.) * PI: IODP Expedition 364 Scientists
+	Pyrgo spp. (Pyrgo spp.) * PI: IODP Expedition 364 Scientists
+	Spiroplectammina sp. (Spiroplectammina sp.) * PI: IODP Expedition 364 Scientists * COMMENT: Spiroplectammina? sp.
+	Bathysiphon spp. (Bathysiphon spp.) * PI: IODP Expedition 364 Scientists * COMMENT: Bathysiphon? spp.
+	Comment (Comment) * PI: IODP Expedition 364 Scientists
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	1476 data points
+*/
+Sample label	Depth sed [m] (mbsf)	Zone	PI	Preserv	Abund	Py	Fragm (Foraminifer fragments)	Fish rem (Fish debris)	Echinoid spine	Rad abund	Ostrac	Dinofl cal	Glasses (Reworked impactite glass)	Glt	Foram plankt [%]	Foram plankt rew (Cretaceous reworking)	A. aspensis	A. cuneicamerata	A. wilcoxensis	Acarinina sp.	A. soldadoensis	A. palmerae	I. albeari	I. broedermanni	I. pusilla	M. aragonensis	M. aequa	M. acuta	M. subbotinae	M. formosa	Morozovella spp.	P. wilcoxensis	P. pseudoalgeriana	Subbotina spp.	P. pseudoscitula	P. eoclava	G. bassriverensis	S. roesnaesensis	S. linaperta	S. triloculinoides	S. trivialis	S. crociapertura	T. frontosa	Zeauvigerina spp.	C. criniata	C. trinitatensis	Chiloguembelina spp.	Globanomalina spp.	G. archeocompressa	G. compressa	G. planocompressa	G. pseudomenardii	G. planoconica	Chiloguembelina spp.	Woodringina spp.	P. pseudobulloides	P. varianta	E. eobulloides	Eoglobigerina spp.	E. edita	P. pseudoinconstans	P. taurica	P. inconstans	P. pseudoinconstans	P. uncinata	Praemurica spp.	R. cretacea	P. minutula (Parvularugoglobigerina minutu...)	P. alabamensis	P. eugubina (longiapertura)	G. cretacea	Foram benth	Aragonia spp.	Uvigerina sp.	Bolivina spp.	B. trinitatensis	Bulimina sp.	Buliminella spp.	Gavelinella sp.	Gaudryina sp.	G. globosus	Gyroidinoides sp.	Nodosaria sp.	Bolivina sp.	Foram benth agg (Misc. arenaceous)	Nuttallides sp.	Osangularia sp.	S. beccariiformis	Trochammina spp.	Uniserial taxa (uniserial spp.)	B. cf. midwayensis	Planulina spp.	Anomalinoides spp.	Cibicidoides spp.	Cibicides spp.	Coryphostoma spp.	Lenticulina spp.	Pyrgo spp.	Spiroplectammina sp. (Spiroplectammina? sp.)	Bathysiphon spp. (Bathysiphon? spp.)	Comment
+Cuttings	503.40	E7b	CL	M	A					A					70				P	R				F			C					C	R	R									F																															C		R	F			F			F	C	C																offshore
+364-M0077A-1R-1,15	505.85	E7b	CL	M	R		F								99					R												P		R									F																																																			?							offshore
+364-M0077A-1R-1,CC	505.86	E7b	CL	M	C		F	P		P					99					A				R								R		A	P							P	P					P																								R		F		F								P										P							
+364-M0077A-2R-1,22-23	506.80	E7b	CL	P	A										99					R												P		R	R																																					P																													offshore
+364-M0077A-3R-1,44-45	506.56	E7b	CL	M	A		R			A					99			R	C	C				P								C	P	A																																								P			P																	P					P		
+364-M0077A-3R-1,83-84	506.95	E7a	CL	M	A		C			C					99				P	F				R										C																																																							P	P											offshore
+364-M0077A-4R-1,37-38	507.29	E7a	CL	M	C					A					99				C	C				R								A		A	C																																							P			P							P										P					R		
+364-M0077A-4R-2,37-38	508.29	E7a	CL	M	C					P					99					C				R								C		C	P																																									F														P		P		R	R					P	
+364-M0077A-4R-3,76-77	510.03	E7a	CL	P	F					A					100					R												P		C	R																																																																		offshore
+	511.00	E7a	CL	G	R		P			R					99				F	F												P		F	R																																																											P				P			
+364-M0077A-5R-2,109-110	512.40	E7a	CL	P	F					A					99																	R		C	R																																					P																													offshore
+364-M0077A-6R-1,143-144	513.95	E7a	CL	M	C					A					99			F		C												A		A	P	C																																								R														P				P							
+364-M0077A-6R-1,152	514.04	E7a	CL	VP	No recoverable foraminifers										0																																																																																						offshore
+364-M0077A-6R-2,149-150	515.53	E7a	CL	VP											0																																																																																						offshore
+364-M0077A-7R-3,60	518.68	E7a	CL	VP											0																																																																																						offshore
+364-M0077A-8R-3,81	521.67	E7a	CL	M	A	P				A					95				F	F				P							?	P		A			R	R																																							R														P		P								offshore
+364-M0077A-9R-3,78-79	524.53	E7a	CL	P	R					A					100																			R	P																																																																		offshore
+364-M0077A-9R-3,95-97	524.70	E7a	CL	VP	No recoverable foraminifers										0																																																																																						offshore
+364-M0077A-10R-1,56-59	525.20	E7a	CL	M	F		R								99				C	A	F			C										A																																																												P			R				
+364-M0077A-10R-2,155-160	527.67	E7a	CL	P	R					A					100					P				P										F																																																																			offshore
+364-M0077A-11R-3,41-42	530.80	E7a	CL	P	F					A					100				P													P		C			R	P	P																																																														offshore
+364-M0077A-12R-3,92-94	533.96	E7a	CL	P	R					A					99				R													P		F	P																																																	R						P				F							offshore
+364-M0077A-13R-2,80-82	535.79	E7a	CL	P	F		R			F					99					R	P			R								F		F																																																													P						
+364-M0077A-13R-3,73-74	536.96	E7a	CL	P	F					A					99									P										C	P																																																																		offshore
+364-M0077A-14R,22-24	537.16	E7a	CL	G	D		R		A	P					60				A	A	A			A								A		A	A		A	A																																		A		A	A		A	A			A	A		A			A			A		F		A	A	A					
+364-M0077A-14R-2,82-84	539.28	E7a	CL	G	F			P		C					1				P					P										R	P																																					F		R	R			R			R						R			R				F	C	P					
+364-M0077A-14R-2,151-152	539.97	E7a	CL	P	R					A					100				P					R								P		F	R																																																																		offshore
+364-M0077A-15R-1,46-47	540.45	E7a	CL	G	A		R	P		R					99			R		C		R		F		F						C		A	P		P																																																																
+364-M0077A-15R-2,20-22	541.69	E7a	CL	M	A				R	D					99					R	F			R			R					C		C	A		P																																								R	R			P			R											R						
+364-M0077A-15R-3,13-15	543.12	E7a	CL	P	R					A					99									P								P		R	P		P																																																					P											offshore
+364-M0077A-16R-1,67-69	543.71	E7a	CL	M	A		P			A					99			P	A		A		P	R			P					A		A	A		A	F	F																																																			P				R	R	P	?				
+364-M0077A-16R-3,63-67	546.06	E7a	CL	P	A					A					99				R					P							?	R		A										P																																								R									P	P							offshore
+364-M0077A-17R-3,0-1	548.74	E7a	CL	M	A			A		A					95				C					F								R		A				P																																														R	P									F		R					offshore
+364-M0077A-17R-3,42-43	549.16	E7a	CL	VP	No recoverable foraminifers										0																																																																																						offshore
+364-M0077A-18R-3,16-17	552.24	E7a	CL	P	A		A								99				R					R								P		A				P	?																																													P																	offshore
+364-M0077A-19R-2,62-64	554.14	E7a	CL	M	A	P	R	P		F					98		P	F		A				R								F		A	R	P																																					?				F							R						R				R		R	P				
+364-M0077A-19R-3,27-28	555.23		CL	VP	No recoverable foraminifers										0																																																																																						offshore
+364-M0077A-20R-2,152-153	558.27		CL	VP											0																																																																																						offshore
+364-M0077A-21R-3,15-17	561.29		CL	VP											0																																																																																						offshore
+364-M0077A-22R-3,69-70	564.45	E6/5	CL	P	F										99				R					R								R		F																																																												P							offshore
+364-M0077A-23R-2,152-154	567.41	E6/5	CL	M	A		A								99				C					R								R		A																																																														P					offshore
+364-M0077A-24R-3,16-17	570.57	E6/5	CL	P	R		F								100				R															R																																																																			offshore
+364-M0077A-25R-3,50-51	573.56	E6/5	CL	P	R		F								100				R															R																																																																			offshore
+364-M0077A-26R-3,51-52	576.64	E6/5	CL	VP	R	F	No recoverable foraminifers								0																																																																																						offshore
+364-M0077A-27R-3,16-17	579.69	E6/5	CL	P						A					99		R															P		R	P																																									P																			P						offshore
+364-M0077A-28R-3,36-38	582.60	E6/5	CL	VP	No recoverable foraminifers										0																																																																																						offshore
+364-M0077A-29R-3,83-84	585.80	E6/5	CL	P	R		F			A					99				P													P		F																																																		P						P				R			P				offshore
+364-M0077A-30R-3,44-45	588.80	E6/5	CL	VP						R					0																																																																																					C	offshore
+364-M0077A-31R-3,78-79	591.92	E5	CL	VP	No recoverable foraminifers										0																																																																																						offshore
+364-M0077A-32R-3,111-112	594.25	E5	CL	VP											0																																																																																						offshore
+364-M0077A-33R-2,97-99	597.36	E5	CL	VP						F					0						P													P																																																																			
+364-M0077A-33R-3,48-49	597.98	E5	CL	VP	No recoverable foraminifers										0																																																																																						offshore
+364-M0077A-34R-3,56-57	600.98	E5	CL	P	R		A								99				F					F		R								F																																											P																	R							offshore
+364-M0077A-35R-3,45-48	604.05	E5	CL	P	R		A	P							95				F					F						?	R			F											P																																																	R							offshore
+364-M0077A-36R-1,43-44	604.47	E5	CL	P	R					R				P	99				F		F										F			A																																						P																													
+364-M0077A-36R-2,0-2	605.03	E5	CL	M	A	R			R					P	90				F		F					P			C	R	C			A																																							P						F			C				R	R	P				R		C							
+364-M0077A-36R-2,40-42	605.43	E5	CL	P	R					P				P	95				R		R					R			R	P	F			A	P																																															P					P							C							
+364-M0077A-36R-3,6-7	606.17	E5	CL	M	F	R				R					90				F		F			P		R			R	F	C			A	F																																					F			C				F											P				F							
+364-M0077A-36R-4,16-17	606.89		CL	P		P		P							99				F					R			P			P				F					P	?				P				?																													P																	R							offshore
+364-M0077A-37R-1,0-1	607.02		CL	P	A	P	F	P					R		100																								P								C	A		A				C					P																																										offshore
+364-M0077A-37R-1,5-5.5	607.07		CL	M	P	R		R	P				R		0					RW																																																															RW											rw							
+364-M0077A-37R-1,6-7	607.08		CL	M		R		R	P				R		0																																rw																																																						
+364-M0077A-37R-1,8-9	607.10		CL	P	R	R	P	R	P				R		100					P											F			F																																																																			
+364-M0077A-37R-1,11-13	607.13		CL	VP		R	P	P	P				P		0	B																																																								B																													
+364-M0077A-37R-1,11-13	607.13	P4b	JS												0																																																																																						
+364-M0077A-37R-1,24-25	607.26		CL	VP	RW	R	P	R	R				R		0																																																																																						
+364-M0077A-37R-1,29-31	607.31		CL	VP											0																																																																																						
+364-M0077A-37R-1,35-39	607.37		CL	P	A	P	R								90					A			F				A	A			A			A																																						F					F	F		F		R			P									C			R				
+364-M0077A-37R-1,50-52	607.52		CL	VP	F										95					F			R				F	F			A			A																		P																				F					R	R		R		F												F							
+364-M0077A-37R-1,74-77	607.77	P3	CL	VP	F	P	R	P							98																			A																																											R					R												R							
+364-M0077A-37R-1,100-102	608.02	P3	CL	P	F		R								99										P									C										P			C			P				R	P				C						P	C											P																	R							
+364-M0077A-37R-1,135-137	608.37	P3	CL	P	F										0										P									C													C			P					P				C						P	C																																			
+364-M0077A-37R-1,147-148	608.49		CL	P	A		A								100																									P								A		A																																																			offshore
+364-M0077A-37R-2,30-32	609.30		CL	M	A		R								0																									?																							?																P			P	P		?									P							
+364-M0077A-37R-2,30-31	609.30	p2	JS	M	A		A								90																																			C				R		R							C		R																																				
+364-M0077A-37R-2,55-57	609.55		JS	P	A		A		P			R			90																																			R				C		R									Aff			C	C																																
+364-M0077A-37R-2,135-136	610.35		CL	G	A		P		P						60																			A												F	R	C		F				C		A			A		C					C	P								F		F				F	C	R		P		C			R				A			P				
+364-M0077A-37R-2,135-136	610.35	p2	JS	M	A		A								50																			A																C				C									R		C																																				
+364-M0077A-37R-3,20-21	613.06	P1c	JS	M	A										90																									F										R				C		C			C				F																																						
+364-M0077A-37R-3,33-34	610.19		CL	P	A	F	A								95																									?							A	A			A			A					P							?																												R							offshore
+364-M0077A-38R-1,60-62	610.71	P1c	JS	P											95																			C						C	C									C													F																																						
+364-M0077A-38R-2,15-17	611.75	p1b	JS	P											95																			C						F	F																						?																																						
+364-M0077A-38R-2,34-36	611.94	p1b	JS												0																																																																																						
+364-M0077A-38R-2,40-42	612.00	P1b	JS	p	A	P									95																			C						C	C										R			C		C						F																																							
+364-M0077A-38R-2,65-67	610.79		JS	P-M	A										95																			C						F	F													C		C						C																																							
+364-M0077A-38R-2,140-142	611.54	P1b	JS	G-M	A		A								95																			C						P	C										C								C																																										
+364-M0077A-38R-3,14-15	613.19	P1b	CL	P	A		C								99																									F							F	A						F												P																												R							offshore
+364-M0077A-38R-3,14-15	613.19	P1b	JS	P-M	A		R								90																										F										C			C	R				C																																										
+364-M0077A-39R-1,5-7	613.24	P1b	JS	M	A		C					R			95																			A														C			C		C	C	C	R		F	A	C	C	C		R																																					
+364-M0077A-39R-1,80-82	613.99	P1b	JS	M-G	A	P	C								98																									F	A										R			C	C	Aff	C		A			C																																							
+364-M0077A-39R-1,105-107	614.61	P1b	JS	P-M	A	P	D								95																			A																	R			C	C	C		C	A	C		C			Aff						R																														
+364-M0077A-39R-2,5-7	614.66	P1b	JS	M-G	A		A					A			95																			A											C						F			A	A	C		C	A	C	C	C									R																														
+364-M0077A-39R-2,30-32	614.86	P1b	JS	M	A										95																			A						R	C							R	R					A	C	R		C	A	C		C									C																														
+364-M0077A-39R-2,35/37	614.96	P1a	JS	M-P	A	P	A					D			95																			F							R				C			C						C				F	A	C		C						C	C		A																														
+364-M0077A-39R-2,46-49	615.05	P1a	CL/JS	M	D		R								98																										R			A				C			A			A	C	A				C		C		A		A			A		R							P				P			R		R					R									
+364-M0077A-39R-2,55/57	615.11	P1a	JS	M	A						R	A			98																			R							C							C						C	C				A										C		A																														
+364-M0077A-39R-2,80-82	615.36	P1a	JS	M-G	A		R								98																			A							R										F			A	C	R		C	A	C		F							C		A																														
+364-M0077A-39R-2,115-117	615.71	P1a	JS	M	A	R						D			98																			F														C	C					A	C													C	C		A																														
+364-M0077A-39R-3,25-26	616.02	P1a	CL/JS	M	A		P								98																													A				A			A			C					A	C		C				A				C	R							P							P		P					P									
+364-M0077A-39R-3,41-44	616.18	P1a	CL	P	A		A								100																																C	A						C																																															offshore
+364-M0077A-39R-CC,47-49	616.24	P1a	JS	VP	F	P	P					D			30																																							C	R														R	?	R																														
+364-M0077A-40R-1,10-11	616.34	Pa	JS	M											90																																							C	C				C									C	C	R	A																														
+364-M0077A-40R-1,32-33	616.55	Pa	JS	M	A	P	P					R			95																																							A	A				F									A	C	A	A																														
+364-M0077A-40R-1,33.5-34	616.57	Pa	JS												95																																																							A	A																														
+364-M0077A-40R-1,42-43	616.65		JS	VP		P							P																																																																																								
+364-M0077A-40R-1,97-98	617.21		CL		P	R			P				R			C																																																																																					
