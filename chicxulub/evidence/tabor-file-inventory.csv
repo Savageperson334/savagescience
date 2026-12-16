@@ -1,0 +1,5 @@
+filename,format,listed_kByte,scenario,interval
+SO2_mon_20yr.nc,netCDF,133597.711,SO2,20-year monthly transient
+cntl_mon_30yr.nc,netCDF,6660.573,control,30-year averaged Maastrichtian climatology
+dust_mon_20yr.nc,netCDF,133737.589,dust,20-year monthly transient
+soot_mon_20yr.nc,netCDF,133701.307,soot,20-year monthly transient
