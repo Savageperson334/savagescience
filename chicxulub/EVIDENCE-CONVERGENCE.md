@@ -69,3 +69,7 @@ Priority multi-domain tests:
 ## Status and limitations
 
 This first register contains literature-derived comparisons, simple arithmetic and links to prior calculations. New original instrument data were not acquired in this pass; no new physical simulation, formal statistical pooling or uncertainty propagation was performed. Some primary uncertainty and sample-overlap audits remain outstanding. This is not a systematic literature review or proof of independent confirmation for every row. Continue to add relations whenever a source supplies a new constraint, whether supportive or contradictory.
+
+## General physical experiments v0.1 — 2026-12-16
+
+Added R14–R18 to the CSV: volatile mineral budgets, conditional energy terms, Tanis propagation ordering, thermal dose versus surface/air heating, and dust settling versus plume persistence. See [experiments/README.md](experiments/README.md) and executable results. These are reduced calculations and sensitivity tests, not independent measurements or a closed reconstruction. Total register: 18 relationships. Earlier 13 are retained unchanged.
