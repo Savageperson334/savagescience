@@ -1,6 +1,6 @@
 # Chicxulub round 2: ejecta arrival, ground heating and the missing gravity high
 
-16 December 2026. AI-assisted, preliminary, not peer reviewed. Follows [Report 01](REPORT-01.md). These are reduced calculations: nothing is fitted, and no new field data were acquired. `python chicxulub/check.py` reruns everything in this report and in Report 01.
+16 December 2026. AI-assisted, preliminary, not peer reviewed. Follows [Report 01](REPORT-01.md). These are reduced calculations and nothing is fitted. The only field data used is the M0077A core density table. `python chicxulub/check.py` reruns everything in this report and in Report 01.
 
 ## Findings
 
@@ -74,6 +74,7 @@ Gravity adds linearly, so the radial v0.2 profile splits exactly by material. Va
 The observed contrast is about +11 mGal ([Rae et al. 2019](https://doi.org/10.1029/2019JE005929), as recorded in the repo). Two v0.2 assumptions cause most of the gap:
 
 - **Melt density.** v0.2 applies the density of porous melt rock from the peak-ring core (2,315 kg/m³) to the whole 2.5 km central sheet, a contrast of −385 kg/m³. Earlier models used −100 to −150.
+  The full core table shows why this matters ([script](../modern-model/mad-by-unit.py)). The 22 melt samples have a median density of 2,343 kg/m³, close to the v0.2 value, but also a median porosity of 21%. The same rock with 5% porosity would be about 2,596 kg/m³. The −125 contrast corresponds to about 6% porosity. So the question is whether the thick central sheet is as porous as the thin melt layer on the peak ring.
 - **Central burial.** v0.2 uses 1.65 km of cover at the centre, while [two-stage-reconstruction.md](../two-stage-reconstruction.md) gives about 1 km.
 
 | Change to v0.2 | Centre minus ring, mGal |
@@ -85,7 +86,7 @@ The observed contrast is about +11 mGal ([Rae et al. 2019](https://doi.org/10.10
 | Both, plus uplift (local density law) | +19.1 |
 | Both, plus uplift (Brocher density law) | +30.4 |
 
-The +10.7 result is not a validated model. It is one of nine cases, it leaves out an uplift that is independently supported, and its absolute values are still about 18 mGal lower than the observed profile. With the uplift included, matching the contrast needs lighter melt, less ring damage or a smaller uplift contrast. Gravity alone cannot choose between them. Density logs from the central wells could.
+The +10.7 result is not a validated model. It is one of nine cases, it leaves out an uplift that is independently supported, and its absolute values are still about 18 mGal lower than the observed profile. With the uplift included, matching the contrast needs lighter melt, less ring damage or a smaller uplift contrast. Gravity alone cannot choose between them. Density or porosity logs from the central wells could.
 
 ## Corrections made in this round
 
@@ -97,4 +98,4 @@ The +10.7 result is not a validated model. It is one of nine cases, it leaves ou
 
 1. Read the DePalma supplement for the definition of arrival and for grain size by height in the deposit.
 2. Get the flux curve from Johnson et al. 2026 and rerun GEX06 with it.
-3. Find density logs for the central wells (C-1, S-1) before changing the crater model again.
+3. Find density or porosity measurements of the central melt sheet (wells C-1 and S-1) before changing the crater model again.

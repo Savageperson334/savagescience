@@ -17,6 +17,7 @@ JOBS = [  # command, script, committed results (None: rely on the script's own a
     (PY, 'collins-2020/fetch-small.py', None),
     (PY, 'modern-model/model.py', None),
     (PY, 'modern-model/audit-mad.py', None),
+    (PY, 'modern-model/mad-by-unit.py', 'modern-model/mad-by-unit-results.json'),
     (PY, 'modern-model/volume.py', None),
     (PY, 'modern-model/gravity-components.py', None),
     (PY, 'modern-model/gravity-attribution.py', 'modern-model/gravity-attribution-results.json'),

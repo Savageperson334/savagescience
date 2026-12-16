@@ -1,0 +1,53 @@
+{
+ "rows_used": 715,
+ "rows_excluded": 4,
+ "units": {
+  "postimpact_sediment": {
+   "samples": 82,
+   "bulk_density_median_kg_m3": 2078,
+   "bulk_density_range_kg_m3": [
+    1815,
+    2604
+   ],
+   "grain_density_median_kg_m3": 2513,
+   "porosity_median": 0.262
+  },
+  "suevite": {
+   "samples": 87,
+   "bulk_density_median_kg_m3": 2099,
+   "bulk_density_range_kg_m3": [
+    1877,
+    2674
+   ],
+   "grain_density_median_kg_m3": 2634,
+   "porosity_median": 0.334
+  },
+  "melt_rock": {
+   "samples": 22,
+   "bulk_density_median_kg_m3": 2343,
+   "bulk_density_range_kg_m3": [
+    2244,
+    2447
+   ],
+   "grain_density_median_kg_m3": 2678,
+   "porosity_median": 0.208
+  },
+  "unit_4_mostly_granitoid": {
+   "samples": 524,
+   "bulk_density_median_kg_m3": 2458,
+   "bulk_density_range_kg_m3": [
+    1978,
+    2668
+   ],
+   "grain_density_median_kg_m3": 2621,
+   "porosity_median": 0.101
+  }
+ },
+ "melt_density_if_porosity_were": {
+  "0.02": 2645,
+  "0.05": 2596,
+  "0.1": 2513,
+  "0.2": 2348
+ },
+ "porosity_for_contrast_-125": 0.062
+}
