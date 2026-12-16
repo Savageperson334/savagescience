@@ -1,0 +1,97 @@
+{
+  "profile": [
+    {
+      "depth_km": 3,
+      "vp_km_s": 5.8,
+      "local_density_kg_m3": 2726.344827586207,
+      "brocher_density_kg_m3": 2675.1760940800004
+    },
+    {
+      "depth_km": 4.5,
+      "vp_km_s": 5.859999999999999,
+      "local_density_kg_m3": 2732.484641638225,
+      "brocher_density_kg_m3": 2687.3255673998665
+    },
+    {
+      "depth_km": 8,
+      "vp_km_s": 6,
+      "local_density_kg_m3": 2746.3333333333335,
+      "brocher_density_kg_m3": 2716.6560000000013
+    },
+    {
+      "depth_km": 10,
+      "vp_km_s": 6.085714285714285,
+      "local_density_kg_m3": 2754.4976525821594,
+      "brocher_density_kg_m3": 2735.304698519579
+    },
+    {
+      "depth_km": 15,
+      "vp_km_s": 6.3,
+      "local_density_kg_m3": 2773.936507936508,
+      "brocher_density_kg_m3": 2784.2742055800004
+    },
+    {
+      "depth_km": 20,
+      "vp_km_s": 6.38974358974359,
+      "local_density_kg_m3": 2781.690208667737,
+      "brocher_density_kg_m3": 2805.7924085354566
+    },
+    {
+      "depth_km": 25,
+      "vp_km_s": 6.47948717948718,
+      "local_density_kg_m3": 2789.229125445192,
+      "brocher_density_kg_m3": 2827.9114855790745
+    },
+    {
+      "depth_km": 30,
+      "vp_km_s": 6.56923076923077,
+      "local_density_kg_m3": 2796.56206088993,
+      "brocher_density_kg_m3": 2850.632803998261
+    },
+    {
+      "depth_km": 34.5,
+      "vp_km_s": 6.65,
+      "local_density_kg_m3": 2802.9924812030076,
+      "brocher_density_kg_m3": 2871.5969495806253
+    }
+  ],
+  "cases": {
+    "local": {
+      "contrast_at_top_kg_m3": 41.451866298282766,
+      "center_mgal": 7.249529943727952,
+      "at_35km_mgal": 0.5504037918553241,
+      "central_relative_high_mgal": 6.699126151872628,
+      "net_component_mass_kg": 332119995771692.8,
+      "coarse_fine_max_mgal": 0.00023166777598859767
+    },
+    "brocher": {
+      "contrast_at_top_kg_m3": 96.94863818013391,
+      "center_mgal": 18.299856860390896,
+      "at_35km_mgal": 1.421938730490915,
+      "central_relative_high_mgal": 16.87791812989998,
+      "net_component_mass_kg": 847642872919354.1,
+      "coarse_fine_max_mgal": 0.0003972211437641704
+    }
+  },
+  "assumptions": {
+    "zknots": [
+      3,
+      8,
+      15,
+      34.5
+    ],
+    "vknots": [
+      5.8,
+      6,
+      6.3,
+      6.65
+    ],
+    "top": 4.5,
+    "bottom": 15,
+    "rad": 18.75,
+    "shift": 10.5,
+    "station_height_km": 0.1,
+    "reference": "local modern undisturbed crystalline crust scenario; not measured density or exact preimpact profile",
+    "geometry": "uniform shift inside cylinder, no mass compensation; component only"
+  }
+}
