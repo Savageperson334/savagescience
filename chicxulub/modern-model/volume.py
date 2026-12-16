@@ -23,14 +23,16 @@ def grid(dx, dz):
     z = dz*(np.arange(round(50/dz))+.5)
     return x, z
 
-def build(dx=2., dz=1., asym=True, density_shift=0.):
+def build(dx=2., dz=1., asym=True, density_shift=0., center_cover_km=.65, materials=None):
+    # center_cover_km: extra central burial above 1 km; materials: optional override.
+    materials=materials or MATERIALS
     x,z = grid(dx,dz)
     X,Y=np.meshgrid(x,x,indexing='xy'); r=np.hypot(X,Y)
     # A smooth radial scenario, not a fitted reconstruction. Ring azimuthal
     # variation uses a west-to-northeast gradient; unsurveyed sectors unknown.
     ring=np.exp(-((r-40)/9)**2)
     az=(X+Y)/np.maximum(r,1)/np.sqrt(2)
-    cover=1.+.65*np.exp(-(r/32)**2)-.15*ring
+    cover=1.+center_cover_km*np.exp(-(r/32)**2)-.15*ring
     if asym: cover += .25*ring*az
     cover=np.where(r<95,cover,.5+.5*np.exp(-((r-95)/12)**2))
     breccia=np.where(r<95,.187,0.)
@@ -41,13 +43,13 @@ def build(dx=2., dz=1., asym=True, density_shift=0.):
     rm=np.hypot(X-(1.04 if asym else 0),Y-(10.01 if asym else 0))
     moho=30-1.75*np.exp(-(rm/19)**2)+.75*np.exp(-((rm-42)/12)**2)
     edges=[np.zeros_like(r),cover,top,bottom,damaged,moho,np.full_like(r,50.)]
-    names=list(MATERIALS)
+    names=list(materials)
     rho=np.zeros((len(z),len(x),len(x)),np.float32); slow=np.zeros_like(rho)
     melt_volume=0.; fractions=[]
     for i,name in enumerate(names):
         f=np.clip(np.minimum(z[:,None,None]+dz/2,edges[i+1])-np.maximum(z[:,None,None]-dz/2,edges[i]),0,dz)/dz
         f=f.astype(np.float32); fractions.append(f)
-        d,v=MATERIALS[name]
+        d,v=materials[name]
         if name=='damaged': d+=density_shift
         rho+=f*d; slow+=f/v
         if name=='melt': melt_volume=float(f.sum(dtype=np.float64)*dx*dx*dz)

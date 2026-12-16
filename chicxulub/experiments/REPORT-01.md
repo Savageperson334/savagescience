@@ -2,6 +2,8 @@
 
 **Research progress report 01 | 16 December 2026 | Preliminary, not peer reviewed**
 
+> Follow-up: [Report 02](REPORT-02.md) replaces the slab heating estimates with a conduction model and adds ejecta arrival times.
+
 ## Summary
 
 This project aims to reconstruct the Chicxulub event as a set of connected physical processes, from the pre-impact Earth to the first-day disturbances, climate and ecological consequences, and surviving geological evidence. The breadth-first plan identifies 40 facets across five research programs. This report summarizes the first four general numerical experiments, which test basic physical consistency across several of those facets.

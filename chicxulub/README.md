@@ -8,7 +8,7 @@ Reconstruct the 66 Ma event as a set of coupled, time-dependent physical fields 
 
 ## Current development sequence (2026-12-16)
 
-**Start here: [BREADTH-FIRST.md](BREADTH-FIRST.md).** We now pursue five parallel programs: ancient Earth, collision, first-day propagation, environmental aftermath and surviving evidence. [facet-inventory.csv](facet-inventory.csv) tracks 40 facets, their evidence stages, required variables and next actions. Prioritize broad acquisition and model interfaces before deeper crater tuning. The earlier master plan remains the detailed crater branch roadmap.
+**Start here: [BREADTH-FIRST.md](BREADTH-FIRST.md).** Results so far: [Report 01](experiments/REPORT-01.md), [Report 02](experiments/REPORT-02.md). Rerun every calculation with `python chicxulub/check.py`. We now pursue five parallel programs: ancient Earth, collision, first-day propagation, environmental aftermath and surviving evidence. [facet-inventory.csv](facet-inventory.csv) tracks 40 facets, their evidence stages, required variables and next actions. Prioritize broad acquisition and model interfaces before deeper crater tuning. The earlier master plan remains the detailed crater branch roadmap.
 
 ## Detailed crater branch plan (2026-12-15)
 
@@ -50,7 +50,7 @@ This is an initial targeted survey, not an exhaustive systematic review. Additio
 
 ## Data acquisition
 
-See [data-sources.csv](data-sources.csv). Prioritize original output, inputs and observation tables before digitizing figures. No external binary datasets are vendored yet. Record source DOI/version, file names, checksums, license, coordinate frame, units, missing-value policy, resolution and whether observed, interpreted or simulated. Keep original files immutable and outside Git unless redistribution and size are appropriate. A derived value from another model is not independent validation.
+See [data-sources.csv](data-sources.csv). Prioritize original output, inputs and observation tables before digitizing figures. The only vendored external files are the three small Collins 2020 source archives (collins-2020/); no large datasets are included. Record source DOI/version, file names, checksums, license, coordinate frame, units, missing-value policy, resolution and whether observed, interpreted or simulated. Keep original files immutable and outside Git unless redistribution and size are appropriate. A derived value from another model is not independent validation.
 
 ## Initial physical anchors
 
