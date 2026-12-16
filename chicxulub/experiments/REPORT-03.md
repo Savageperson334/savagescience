@@ -4,14 +4,14 @@
 
 ## Findings
 
-1. **The repo already has a map of the right age.** The file labelled 65 Ma was made from Scotese's 66 Ma Cretaceous–Paleogene boundary map.
+1. **The repo probably already has a map of the right age.** The file labelled 65 Ma records that it was made from Scotese's 66 Ma Cretaceous–Paleogene boundary map.
 2. **A direct tsunami could not have made the Tanis deposit.** The map shows land between the Gulf and Tanis. Even with a 200 m deep seaway added, the wave needs about 16 hours, against an inferred 1–2 hours.
 3. **The first wave reaches 82% of the ocean within 24 hours** and the point opposite the crater in about 29 hours.
 4. **The published tsunami loses 70% of its energy between hours 1 and 2.**
 
 ## 1. The map's real age
 
-The archive names its files 65 Ma and 70 Ma, so the project treated them as bracketing the impact. Each file's history records the original map it was resampled from: `Map16_PALEOMAP_KT_Boundary_66Ma` and `Map17_PALEOMAP_Late_Cretaceous_69Ma`. Map 16 can be used directly, with no interpolation. It is still a reconstruction, not an observation.
+The archive names its files 65 Ma and 70 Ma, so the project treated them as bracketing the impact. Each file's history records the original map it was resampled from: `Map16_PALEOMAP_KT_Boundary_66Ma` and `Map17_PALEOMAP_Late_Cretaceous_69Ma`. The [integrated reference](../reference/README.md) found the same conflict in the labels. Map 16 is named for the boundary itself, so it is used here directly, with no interpolation. The age still needs confirming with the authors, and the map is a reconstruction, not an observation. The results barely depend on this choice, because the 69 Ma map gives nearly the same times.
 
 ## 2. Tsunami arrival (GEX07)
 
@@ -59,7 +59,7 @@ Report 01 estimated 5.21 × 10²⁰ J at generation from the published 0.19% eff
 ## 4. Other files checked
 
 - **Control climate (Tabor et al.).** Global mean near-surface air is 20.3 °C. Rain and evaporation balance to within 0.01%, so the file reads correctly. The 293 K starting temperature in the heating tests is a fair global average.
-- **Core mineralogy.** The table has no column for anhydrite or gypsum; halite is the only evaporite listed. That fits sulfate rock being lost from the peak ring, but a missing column is not a measured zero, so check the method's mineral list first.
+- **Core mineralogy.** All 183 samples come from the mostly granitic Unit 4. They cannot show whether sulfate rock was lost from the layers above.
 
 ## Correction to Report 02
 
