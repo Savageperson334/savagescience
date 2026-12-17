@@ -17,8 +17,8 @@
 | Northwest ([Schultz & D'Hondt 1996](https://digitalcommons.uri.edu/gsofacpubs/1183/)) | 19–22° off | 9–24° off | No | **Yes** |
 | Northeast (Hildebrand et al. 1998) | 109–112° off | 66–81° off | No | No |
 
-3. **The two readings allow almost separate ranges.** If the inland sites did not burn, the asteroid travelled toward 204–263° (south-southwest to west). If they did, 249° round through north to 25°. They overlap only at 249–263°.
-4. **The southwest fit has a weak spot.** At 68–71° off the path, El Rosario is in a zone whose published curve has not been read. If heat lights plants only within 60° of the path, no direction fits both a burned El Rosario and an unburned interior. [Report 09](BURN-SHARE.md) finds that falling debris alone would probably not have charred trunks there.
+3. **The two readings allow separate ranges.** If the inland sites did not burn, the asteroid travelled toward 204–233° (south-southwest to southwest). If all of them did, 249° round through north to 25°. In between, the southern sites would burn and the northern ones would not.
+4. **The southwest fit no longer has a gap.** An earlier version noted that the heat curve for El Rosario's angle had not been read. [Report 11](../heat-pulse/FULL-CURVES.md) now has it: a peak of 44 kW/m², enough to char trunks.
 
 ## The dispute about the inland sites
 
@@ -31,13 +31,13 @@ A rough check shows how both can look right. Robertson et al. give 1.75% charcoa
 
 ## How the test works
 
-One rule from [Morgan et al. 2013](https://meetingorganizer.copernicus.org/EPSC2013/EPSC2013-586-1.pdf) was applied at every whole degree of travel direction. Within 60° of the path, debris heat can light dry litter. From 90° it cannot. Between 60° and 90° either result is allowed, because the published curve for that zone has not been read. Distances match published ones: 2,281–3,461 km for the inland sites against 2,300–3,580, and 2,517 km for El Rosario against 2,500, once the opening of the Gulf of California is undone.
+One rule from [Morgan et al. 2013](https://doi.org/10.1002/2013JG002428) was applied at every whole degree of travel direction. Within 90° of the path, debris heat can light dry litter: the [published curves](../heat-pulse/FULL-CURVES.md) peak at 23–56 kW/m² out to 4,000–5,000 km. Behind that, the authors say it cannot. Distances match published ones: 2,281–3,461 km for the inland sites against 2,300–3,580, and 2,517 km for El Rosario against 2,500, once the opening of the Gulf of California is undone.
 
 ## Limits
 
 - **This does not settle the direction.** It rests on two areas, only 30–45° apart as seen from the crater.
 - **The fireball could have lit El Rosario directly.** Published estimates of its reach run from about 1,250 to 3,000 km. If it did, the site says nothing about direction, and finding 1 falls. See the separate [El Rosario study](../el-rosario/README.md) for that site's timing and temperatures.
-- The 60° edge is approximate. It comes from the zones shown for a 45° impact, and a [2015 lab test](https://doi.org/10.1144/jgs2014-082) in which pulses for 30–60° lit dry litter. Wet or living plants are harder to light.
+- **The 90° edge is approximate and matters.** No curve is shown past 90°, and Colorado is only 99° off a southwest path. The zones are for a 45° impact. Wet or living plants are harder to light.
 - Site coordinates are modern and approximate, and travel directions are compass points, not degrees.
 - Soot and chemical burn markers at marine sites worldwide ([compiled by Lyons et al. 2020](https://doi.org/10.1073/pnas.2004596117)) were left out. They can travel far, and some come from rock burned at the crater.
 - The 2003, 2013 and 2015 papers were read only as abstracts, excerpts or automatic summaries. The El Rosario paper was read through an automatic summary of its full text.

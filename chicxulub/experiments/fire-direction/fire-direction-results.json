@@ -44,7 +44,7 @@
    "allowed_if_interior_did_not_burn": [
     [
      206,
-     263
+     233
     ]
    ],
    "allowed_if_interior_burned": [
@@ -53,7 +53,6 @@
      25
     ]
    ],
-   "allowed_if_only_published_zones_count_and_interior_did_not_burn": [],
    "proposals": {
     "southwest": {
      "source": "Collins et al. 2020",
@@ -64,7 +63,7 @@
      ],
      "share_of_sector_fitting": {
       "el_rosario_alone": 0.93,
-      "interior_did_not_burn": 0.93,
+      "interior_did_not_burn": 0.62,
       "interior_burned": 0.0
      }
     },
@@ -106,7 +105,7 @@
    "allowed_if_interior_did_not_burn": [
     [
      204,
-     263
+     233
     ]
    ],
    "allowed_if_interior_burned": [
@@ -115,7 +114,6 @@
      23
     ]
    ],
-   "allowed_if_only_published_zones_count_and_interior_did_not_burn": [],
    "proposals": {
     "southwest": {
      "source": "Collins et al. 2020",
@@ -126,7 +124,7 @@
      ],
      "share_of_sector_fitting": {
       "el_rosario_alone": 0.98,
-      "interior_did_not_burn": 0.98,
+      "interior_did_not_burn": 0.67,
       "interior_burned": 0.0
      }
     },

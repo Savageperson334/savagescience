@@ -13,8 +13,8 @@
 | Asteroid travelled toward | Proposed by | Tanis is | Published heat there |
 |---|---|---|---|
 | Southwest | [Collins et al. 2020](https://doi.org/10.1038/s41467-020-15269-x) | 113° off, behind | Too low to ignite any plant matter; no number given |
-| Northeast | Hildebrand et al. 1998, as described by Collins et al. | 67° off, to the side | Curve exists in the full paper; not yet read |
-| Northwest | [Schultz & D'Hondt 1996](https://digitalcommons.uri.edu/gsofacpubs/1183/) | 23° off, ahead | Up to 56 kW/m², from a curve for somewhat closer sites |
+| Northeast | Hildebrand et al. 1998, as described by Collins et al. | 67° off, to the side | 23–44 kW/m² peak, from the [full curves](FULL-CURVES.md) |
+| Northwest | [Schultz & D'Hondt 1996](https://digitalcommons.uri.edu/gsofacpubs/1183/) | 23° off, ahead | About 55 kW/m² peak, from curves for nearer and farther sites |
 
 2. **The best-supported direction gives weak heat at Tanis.** Collins et al. prefer travel toward the southwest. Over that whole 45° compass sector, Tanis stays behind the impact (90–135° off). Their conclusion holds only if the crater's lopsided shape was caused by the impact direction.
 3. **A fierce pulse is not a deep one.** The pulse ahead of the asteroid peaks at 56 kW/m² but lasts about a minute, and carries less total heat than the 2009 no-dust curve (2.3 against 5.8 MJ/m²).
@@ -34,7 +34,7 @@ The pulses were read from Figure 1 of [Morgan et al. 2013, EPSC abstract 586](ht
 
 ## Limits
 
-- **No curve was made for Tanis**, at about 3,050 km. Ahead of the impact, its peak should fall between those for 2,000–2,500 km and for farther sites. Nothing is interpolated here.
+- **No curve was made for Tanis**, at about 3,050 km. Ahead of the impact, the 2,000–2,500 km and 4,000–5,000 km curves both peak near 55 kW/m², so its distance matters little. See [Report 11](FULL-CURVES.md).
 - Schultz & D'Hondt proposed a 20–30° impact, but the curves are for 45°. Collins et al. rule out angles under 30°.
 - Sources give compass points, not degrees. Each was treated as the middle of a 45° sector. For travel toward the northwest, that puts Tanis 0–45° off.
 - The curves are heat at the ground, with absorption by the lower air already included. The [El Rosario study](../el-rosario/REGIONAL.md) confirmed this in the full paper. An earlier version of this report said it was unclear.
@@ -43,5 +43,5 @@ The pulses were read from Figure 1 of [Morgan et al. 2013, EPSC abstract 586](ht
 
 ## Next
 
-1. Extract the 60–90° curve and the 4,000–5,000 km curves from the full 2013 paper.
+1. ~~Extract the 60–90° curve and the 4,000–5,000 km curves.~~ Done in [Report 11](FULL-CURVES.md).
 2. Compare with charcoal records on either side of the crater. If heat was one-sided, fires should be too. This would test the impact direction with evidence from outside the crater. Started in [Report 08](../fire-direction/README.md).

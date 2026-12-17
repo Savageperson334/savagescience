@@ -4,8 +4,8 @@ Run: python chicxulub/experiments/heat-pulse/direction.py [--figure FILE]
 
 direction-curves.csv holds two pulses read from Figure 1 of Morgan et al. (2013),
 EPSC abstract 586, for a 45 degree impact: 2000-2500 km away within 30 degrees of
-the downrange direction, and 7000-8000 km away at 30-60 degrees. That abstract gives
-no curve for Tanis or for uprange sites (90-180 degrees); it says in words that uprange
+the downrange direction, and 7000-8000 km away at 30-60 degrees. The full set of curves
+is in full-curves.py. The abstract gives no curve for uprange sites (90-180 degrees); it says in words that uprange
 heat is too low to ignite any plant matter. Nothing is interpolated here.
 """
 import argparse
@@ -104,7 +104,7 @@ def figure(curves, to_tanis, path):
         b.set_theta_zero_location('N'); b.set_theta_direction(-1)
         b.set(ylim=(0, 1), yticks=[], xticks=np.radians(range(0, 360, 90)), xticklabels=['N', 'E', 'S', 'W'])
         b.grid(False); b.spines['polar'].set_color('#BBBBBB'); b.tick_params(axis='x', pad=-2)
-        notes = {'southwest': ('weak heat\nat Tanis', .60, 247), 'northwest': ('fierce heat\npossible', .74, 291), 'northeast': ('curve not\nyet read', .70, 72)}
+        notes = {'southwest': ('weak heat\nat Tanis', .60, 247), 'northwest': ('fierce heat\npossible', .74, 291), 'northeast': ('strong heat\nat Tanis', .70, 72)}
         for name, (d, source) in PROPOSALS.items():
             b.annotate('', (radians(d), .86), (radians(d), 0), arrowprops=dict(arrowstyle='-|>', lw=1.6, color='#444444', shrinkA=0, shrinkB=0))
             text, r, at = notes[name]

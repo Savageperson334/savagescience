@@ -73,7 +73,7 @@ def rows():
     add(s, 'Ejecta', 'Ejecta enters air', fly(30), fly(60), 'calculated', 'launch at 30-60 degrees', comparison='published 13-25 min', sources=DEPALMA)
     add(s, 'Ejecta', 'Steep late ejecta', fly(70), fly(79), 'calculated', 'launch at 70-79 degrees', comparison='published 38-120 min', sources=DEPALMA)
     add(s, 'Heat', 'Heat pulse begins', fly(30), None, 'linked',
-        HEAT_START+'weak if the asteroid travelled southwest (best supported), up to the peak shown if northwest; curve is for 2000-2500 km',
+        HEAT_START+'weak if the asteroid travelled southwest (best supported), up to the peak shown if northwest; curves for 2000-2500 and 4000-5000 km agree there',
         strength=f'below plant ignition, or up to {TANIS_PEAK:.0f} kW/m2', strength_class='conditional model', sources=MORGAN)
     add(s, 'Ejecta', '1.0-1.4 mm spherules land', fly(30)+fall(1.4), fly(60)+fall(1.), 'calculated', 'single-grain fall; collective fall is earlier', sources='REPORT-02.md')
     add(s, 'Ejecta', '0.3 mm spherules land', fly(30)+fall(.3), fly(60)+fall(.3), 'calculated', 'single-grain fall; collective fall is earlier', sources='REPORT-04.md')

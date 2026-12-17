@@ -32,7 +32,6 @@ CHARCOAL = (1.75, 16.3)                  # % in layer, % in surrounding rock: Ro
 THICKNESS_CM = (1.5, 2.35)               # Belcher et al. 2015; Kaskes et al. 2025, Starkville South L1-L3
 YEARS_PER_CM = (14.2, 142.)              # Clyde et al. 2016: long-term rate about ten times the rate at the boundary
 BOREAL_INTERVAL = (70., 130.)            # years between fires, historical boreal North America; a comparison, not Cretaceous
-OTHER_DIRECTIONS_LIMIT = 20.             # kW/m2, Morgan et al. 2011 abstract: below this away from the path
 CHAR_C = (300., 395.)                    # charring marker; lowest El Rosario charcoal temperature
 MOISTURE = (0., .3, 1.)                  # kg water per kg dry wood
 
@@ -74,7 +73,7 @@ def main():
         ordinary_charcoal_years_in_the_layer=[round(lo, 1), round(hi, 1)],
         upper_bound_on_share_burned_by_usual_years_between_fires={str(n): [round(share(lo, n), 2), round(share(hi, n), 2)] for n in (20, 50, 70, 100, 130, 200, 350)},
         usual_interval_that_would_mean_everything_burned_years=[round(lo, 1), round(hi, 1)],
-        peak_heat_needed_to_char_wood_kW_m2=need, published_limit_away_from_the_path_kW_m2=OTHER_DIRECTIONS_LIMIT,
+        peak_heat_needed_to_char_wood_kW_m2=need,
         checks=dict(largest_gap_between_the_two_heating_codes_C=round(max(gaps), 2))), indent=1))
 
 

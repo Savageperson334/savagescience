@@ -51,7 +51,6 @@
    "395C": 67.0
   }
  },
- "published_limit_away_from_the_path_kW_m2": 20.0,
  "checks": {
   "largest_gap_between_the_two_heating_codes_C": 0.66
  }

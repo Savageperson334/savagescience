@@ -1,0 +1,141 @@
+{
+ "curves": {
+  "near_0_30": {
+   "peak_kW_m2": 55.5,
+   "peak_time_s": 40,
+   "dose_MJ_m2": 2.3,
+   "seconds_above_8_kW_m2": 64
+  },
+  "near_30_60": {
+   "peak_kW_m2": 47.0,
+   "peak_time_s": 55,
+   "dose_MJ_m2": 2.8,
+   "seconds_above_8_kW_m2": 86
+  },
+  "near_60_90": {
+   "peak_kW_m2": 43.6,
+   "peak_time_s": 60,
+   "dose_MJ_m2": 3.0,
+   "seconds_above_8_kW_m2": 98
+  },
+  "mid_0_30": {
+   "peak_kW_m2": 54.7,
+   "peak_time_s": 45,
+   "dose_MJ_m2": 3.7,
+   "seconds_above_8_kW_m2": 100
+  },
+  "mid_30_60": {
+   "peak_kW_m2": 30.2,
+   "peak_time_s": 100,
+   "dose_MJ_m2": 4.1,
+   "seconds_above_8_kW_m2": 176
+  },
+  "mid_60_90": {
+   "peak_kW_m2": 23.1,
+   "peak_time_s": 135,
+   "dose_MJ_m2": 4.3,
+   "seconds_above_8_kW_m2": 220
+  },
+  "far_30_60": {
+   "peak_kW_m2": 9.9,
+   "peak_time_s": 195,
+   "dose_MJ_m2": 3.0,
+   "seconds_above_8_kW_m2": 162
+  },
+  "far_60_90": {
+   "peak_kW_m2": 7.1,
+   "peak_time_s": 255,
+   "dose_MJ_m2": 2.7,
+   "seconds_above_8_kW_m2": 0
+  },
+  "s60_near_0_30": {
+   "peak_kW_m2": 35.3,
+   "peak_time_s": 65,
+   "dose_MJ_m2": 2.5,
+   "seconds_above_8_kW_m2": 96
+  },
+  "s60_mid_0_30": {
+   "peak_kW_m2": 20.2,
+   "peak_time_s": 135,
+   "dose_MJ_m2": 4.2,
+   "seconds_above_8_kW_m2": 224
+  }
+ },
+ "el_rosario_trunk": {
+  "near_60_90": {
+   "dry": {
+    "surface_peak_C": 495,
+    "peak_at_2mm_C": 309,
+    "seconds_until_surface_reaches_300C": 41
+   },
+   "30% moisture": {
+    "surface_peak_C": 413,
+    "peak_at_2mm_C": 159,
+    "seconds_until_surface_reaches_300C": 52
+   },
+   "100% moisture": {
+    "surface_peak_C": 316,
+    "peak_at_2mm_C": 81,
+    "seconds_until_surface_reaches_300C": 74
+   }
+  },
+  "mid_60_90": {
+   "dry": {
+    "surface_peak_C": 384,
+    "peak_at_2mm_C": 286,
+    "seconds_until_surface_reaches_300C": 94
+   },
+   "30% moisture": {
+    "surface_peak_C": 314,
+    "peak_at_2mm_C": 174,
+    "seconds_until_surface_reaches_300C": 138
+   },
+   "100% moisture": {
+    "surface_peak_C": 229,
+    "peak_at_2mm_C": 92,
+    "seconds_until_surface_reaches_300C": null
+   }
+  }
+ },
+ "el_rosario_sensitivity_of_the_near_curve": {
+  "60 degree impact": {
+   "scale": 0.64,
+   "surface_peak_C": {
+    "dry": 370,
+    "30% moisture": 276,
+    "100% moisture": 189
+   }
+  },
+  "three particle sizes": {
+   "scale": 1.32,
+   "surface_peak_C": {
+    "dry": 580,
+    "30% moisture": 512,
+    "100% moisture": 404
+   }
+  },
+  "size and speed change with time": {
+   "scale": 1.63,
+   "surface_peak_C": {
+    "dry": 647,
+    "30% moisture": 588,
+    "100% moisture": 493
+   }
+  }
+ },
+ "tanis_bracket_kW_m2": {
+  "northwest": [
+   55.5,
+   54.7
+  ],
+  "northeast": [
+   43.6,
+   23.1
+  ],
+  "southwest": null
+ },
+ "checks": {
+  "near_0_30_peak_minus_2013_abstract_kW_m2": -0.5,
+  "near_0_30_dose_over_2013_abstract": 1.01
+ }
+}

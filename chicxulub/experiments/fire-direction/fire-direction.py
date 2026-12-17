@@ -3,8 +3,8 @@ Run: python chicxulub/experiments/fire-direction/fire-direction.py [--figure FIL
 (numpy, scipy via GEX10's imports; matplotlib for the figure)
 
 Rule from Morgan et al. (2013), applied at every travel direction from 0 to 359 degrees:
-  0-60 degrees off the travel direction   ejecta heat can light dry litter
-  60-90                                   published curve not yet read; fits either reading
+  0-90 degrees off the travel direction   ejecta heat can light dry litter (Figure 4:
+                                          peaks of 23-56 kW/m2 out to 4000-5000 km)
   90-180 (behind the impact)              ejecta heat too weak to light any plants
 The western interior of North America is read two ways, because the papers disagree.
 Fires lit by the impact plume itself, not by falling ejecta, are outside this rule.
@@ -20,7 +20,7 @@ HERE = Path(__file__).resolve().parent
 spec = importlib.util.spec_from_file_location('direction', HERE.parent/'heat-pulse'/'direction.py')
 d = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(d)
-LIT, DARK = 60, 90
+EDGE = 90                           # degrees; see the rule above
 BAJA_SHIFT = (300., 125.)           # km and bearing; illustrative, undoes the opening of the Gulf
 PUBLISHED_KM = {'El Rosario': 2500, 'western interior': (2300, 3580)}   # Santa Catharina 2022; Belcher 2003
 LAYER_CM, IN_LAYER, AROUND = 1.5, 1.75, 16.3   # Belcher 2015 thickness; charcoal % from Robertson 2013
@@ -59,16 +59,15 @@ def main():
     results = {}
     for basis in ('El Rosario', 'El Rosario, moved back'):
         baja = geometry[basis]['bearing_degrees']
-        can_burn = lambda b, t: d.off(b, t) < DARK
-        stays_dark = lambda b, t: d.off(b, t) > LIT
+        can_burn = lambda b, t: d.off(b, t) < EDGE
+        stays_dark = lambda b, t: d.off(b, t) >= EDGE
         baja_ok = [can_burn(baja, t) for t in range(360)]
         quiet = [baja_ok[t] and all(stays_dark(b, t) for b in interior) for t in range(360)]
         burned = [baja_ok[t] and all(can_burn(b, t) for b in interior) for t in range(360)]
-        strict = [d.off(baja, t) <= LIT and all(d.off(b, t) >= DARK for b in interior) for t in range(360)]
         sector = lambda ok, c: sum(ok[round(c+k) % 360] for k in range(-22, 23))/45
         results[basis] = dict(
             allowed_by_el_rosario_alone=arcs(baja_ok), allowed_if_interior_did_not_burn=arcs(quiet),
-            allowed_if_interior_burned=arcs(burned), allowed_if_only_published_zones_count_and_interior_did_not_burn=arcs(strict),
+            allowed_if_interior_burned=arcs(burned),
             proposals={n: dict(source=s, degrees_off_el_rosario=round(d.off(baja, c)),
                                degrees_off_interior=[round(min(d.off(b, c) for b in interior)), round(max(d.off(b, c) for b in interior))],
                                share_of_sector_fitting=dict(el_rosario_alone=round(sector(baja_ok, c), 2), interior_did_not_burn=round(sector(quiet, c), 2),

@@ -16,6 +16,7 @@ PY, NODE = [sys.executable, '-B'], [shutil.which('node')]
 JOBS = [  # command, script, committed results (None: rely on the script's own assertions)
     (PY, 'reference/earth/earth.py', 'reference/earth/results.json'),
     (PY, 'reference/earth/test_earth.py', None),
+    (PY, 'reference/target/test_target.py', None),
     (PY, 'collision-baseline.py', None),
     (PY, 'collins-2020/fetch-small.py', None),
     (PY, 'modern-model/model.py', None),
@@ -35,6 +36,7 @@ JOBS = [  # command, script, committed results (None: rely on the script's own a
     (PY, 'experiments/ocean-chemistry/verify-pyco2sys.py', 'experiments/ocean-chemistry/verify-pyco2sys-results.json'),
     (PY, 'experiments/heat-pulse/heat-pulse.py', 'experiments/heat-pulse/heat-pulse-results.json'),
     (PY, 'experiments/heat-pulse/direction.py', 'experiments/heat-pulse/direction-results.json'),
+    (PY, 'experiments/heat-pulse/full-curves.py', 'experiments/heat-pulse/full-curves-results.json'),
     (PY, 'experiments/fire-direction/fire-direction.py', 'experiments/fire-direction/fire-direction-results.json'),
     (PY, 'experiments/el-rosario/evaluate.py', 'experiments/el-rosario/results.json'),
     (PY, 'experiments/el-rosario/regional.py', 'experiments/el-rosario/regional-results.json'),

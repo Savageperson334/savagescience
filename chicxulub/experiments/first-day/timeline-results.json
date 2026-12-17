@@ -74,7 +74,7 @@
    "time_class": "linked",
    "strength": "below plant ignition, or up to 56 kW/m2",
    "strength_class": "conditional model",
-   "basis": "starts when ejecta enters the air; end not known; weak if the asteroid travelled southwest (best supported), up to the peak shown if northwest; curve is for 2000-2500 km",
+   "basis": "starts when ejecta enters the air; end not known; weak if the asteroid travelled southwest (best supported), up to the peak shown if northwest; curves for 2000-2500 and 4000-5000 km agree there",
    "comparison": "",
    "sources": "https://meetingorganizer.copernicus.org/EPSC2013/EPSC2013-586-1.pdf; heat-pulse/DIRECTION.md"
   },
