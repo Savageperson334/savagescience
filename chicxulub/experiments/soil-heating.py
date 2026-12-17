@@ -18,7 +18,9 @@ SLAB_1CM = {'short_5kW_180s': 54.23, 'long_10kW_1200s': 360.32}  # general-resul
 
 
 def run(F, t_pulse, k, C, loss=True, t_end=None, refine=1):
-    """Returns surface rise at pulse end, depths, and peak rise at each depth."""
+    """Returns surface rise at pulse end, depths, peak rise at each depth, and heat content.
+    F is an absorbed flux in W/m2, or a function of time giving it until t_pulse."""
+    F_at = F if callable(F) else lambda _: F
     n = 160*refine
     q = 1.045**(1/refine)
     h = q**np.arange(n)
@@ -40,7 +42,7 @@ def run(F, t_pulse, k, C, loss=True, t_end=None, refine=1):
         on = t < t_pulse-1e-9
         since = t if on else t-t_pulse
         dt = min(max(.02, .01*since)/refine, (t_pulse if on else t_end)-t)
-        flux = F if on else 0.
+        flux = F_at(t+dt/2) if on else 0.
         new = T.copy()
         for _ in range(4):                   # fixed point on the surface flux
             s = surface(new[0], flux)

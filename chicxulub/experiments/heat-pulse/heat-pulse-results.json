@@ -1,0 +1,204 @@
+{
+ "cases": {
+  "no_reflection": {
+   "exposure": {
+    "peak_kW_m2": 5.8,
+    "peak_time_min": 7.5,
+    "dose_MJ_m2": 5.8,
+    "minutes_above_kW_m2": {
+     "1.4": 22.3,
+     "5": 6.4,
+     "8": 0.0,
+     "10": 0.0,
+     "12.5": 0.0,
+     "20": 0.0
+    },
+    "best_20min_mean_kW_m2": 3.9,
+    "energy_over_lethal_dose": 3.9
+   },
+   "ground": {
+    "dry": {
+     "surface_peak_rise_K": 162,
+     "peak_rise_K": {
+      "1cm": 89.1,
+      "2cm": 57.1,
+      "5cm": 22.2,
+      "10cm": 8.4
+     },
+     "depth_where_peak_rise_is_30K_cm": 3.9,
+     "depth_where_peak_rise_is_10K_cm": 8.9
+    },
+    "intermediate": {
+     "surface_peak_rise_K": 106,
+     "peak_rise_K": {
+      "1cm": 71.2,
+      "2cm": 51.7,
+      "5cm": 25.3,
+      "10cm": 11.2
+     },
+     "depth_where_peak_rise_is_30K_cm": 4.2,
+     "depth_where_peak_rise_is_10K_cm": 11.0
+    },
+    "wet": {
+     "surface_peak_rise_K": 55,
+     "peak_rise_K": {
+      "1cm": 39.6,
+      "2cm": 30.2,
+      "5cm": 16.4,
+      "10cm": 8.0
+     },
+     "depth_where_peak_rise_is_30K_cm": 2.0,
+     "depth_where_peak_rise_is_10K_cm": 8.2
+    }
+   },
+   "intermediate_soil_if_every_reading_is_off_by_0.2_kW_m2": {
+    "surface_peak_rise_K": [
+     102,
+     110
+    ],
+    "depth_where_peak_rise_is_30K_cm": [
+     3.9,
+     4.6
+    ]
+   }
+  },
+  "half_reflection": {
+   "exposure": {
+    "peak_kW_m2": 10.3,
+    "peak_time_min": 10.0,
+    "dose_MJ_m2": 11.9,
+    "minutes_above_kW_m2": {
+     "1.4": 35.7,
+     "5": 15.8,
+     "8": 7.7,
+     "10": 1.9,
+     "12.5": 0.0,
+     "20": 0.0
+    },
+    "best_20min_mean_kW_m2": 7.1,
+    "energy_over_lethal_dose": 7.9
+   },
+   "ground": {
+    "dry": {
+     "surface_peak_rise_K": 251,
+     "peak_rise_K": {
+      "1cm": 142.9,
+      "2cm": 94.7,
+      "5cm": 38.3,
+      "10cm": 14.5
+     },
+     "depth_where_peak_rise_is_30K_cm": 6.0,
+     "depth_where_peak_rise_is_10K_cm": 12.7
+    },
+    "intermediate": {
+     "surface_peak_rise_K": 178,
+     "peak_rise_K": {
+      "1cm": 122.9,
+      "2cm": 91.6,
+      "5cm": 46.3,
+      "10cm": 20.9
+     },
+     "depth_where_peak_rise_is_30K_cm": 7.5,
+     "depth_where_peak_rise_is_10K_cm": 17.3
+    },
+    "wet": {
+     "surface_peak_rise_K": 96,
+     "peak_rise_K": {
+      "1cm": 72.2,
+      "2cm": 56.8,
+      "5cm": 31.9,
+      "10cm": 15.9
+     },
+     "depth_where_peak_rise_is_30K_cm": 5.4,
+     "depth_where_peak_rise_is_10K_cm": 14.9
+    }
+   },
+   "intermediate_soil_if_every_reading_is_off_by_0.2_kW_m2": {
+    "surface_peak_rise_K": [
+     174,
+     182
+    ],
+    "depth_where_peak_rise_is_30K_cm": [
+     7.1,
+     7.8
+    ]
+   }
+  },
+  "full_reflection": {
+   "exposure": {
+    "peak_kW_m2": 18.6,
+    "peak_time_min": 10.8,
+    "dose_MJ_m2": 34.0,
+    "minutes_above_kW_m2": {
+     "1.4": 64.9,
+     "5": 44.9,
+     "8": 32.4,
+     "10": 26.4,
+     "12.5": 17.8,
+     "20": 0.0
+    },
+    "best_20min_mean_kW_m2": 15.0,
+    "energy_over_lethal_dose": 22.6
+   },
+   "ground": {
+    "dry": {
+     "surface_peak_rise_K": 376,
+     "peak_rise_K": {
+      "1cm": 247.4,
+      "2cm": 177.2,
+      "5cm": 77.8,
+      "10cm": 29.0
+     },
+     "depth_where_peak_rise_is_30K_cm": 9.8,
+     "depth_where_peak_rise_is_10K_cm": 19.5
+    },
+    "intermediate": {
+     "surface_peak_rise_K": 309,
+     "peak_rise_K": {
+      "1cm": 237.0,
+      "2cm": 187.7,
+      "5cm": 103.0,
+      "10cm": 46.4
+     },
+     "depth_where_peak_rise_is_30K_cm": 13.8,
+     "depth_where_peak_rise_is_10K_cm": 29.3
+    },
+    "wet": {
+     "surface_peak_rise_K": 202,
+     "peak_rise_K": {
+      "1cm": 164.7,
+      "2cm": 135.5,
+      "5cm": 81.8,
+      "10cm": 41.2
+     },
+     "depth_where_peak_rise_is_30K_cm": 13.1,
+     "depth_where_peak_rise_is_10K_cm": 31.1
+    }
+   },
+   "intermediate_soil_if_every_reading_is_off_by_0.2_kW_m2": {
+    "surface_peak_rise_K": [
+     306,
+     312
+    ],
+    "depth_where_peak_rise_is_30K_cm": [
+     13.6,
+     14.0
+    ]
+   }
+  }
+ },
+ "readings_agree_with_the_abstract": {
+  "no dust: peak about 6 kW/m2": true,
+  "no dust: above 5 kW/m2 for only a few minutes": true,
+  "no dust: above the solar maximum for about 25 minutes": true,
+  "full reflection: above 10 kW/m2 for more than 20 minutes": true
+ },
+ "checks": {
+  "no_reflection_refinement_K": 0,
+  "no_reflection_energy_balance_relative": 0.003153315385895139,
+  "half_reflection_refinement_K": 0,
+  "half_reflection_energy_balance_relative": -0.0014443323673020148,
+  "full_reflection_refinement_K": 0,
+  "full_reflection_energy_balance_relative": -0.0009438298320264549
+ }
+}

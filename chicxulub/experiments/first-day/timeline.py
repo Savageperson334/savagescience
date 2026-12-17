@@ -18,6 +18,9 @@ HERE = Path(__file__).resolve().parent
 spec = importlib.util.spec_from_file_location('arrival', HERE.parent/'ejecta-arrival.py')
 arrival = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(arrival)
+HEAT = {c: v['exposure']['peak_kW_m2'] for c, v in json.loads((HERE.parent/'heat-pulse'/'heat-pulse-results.json').read_text())['cases'].items()}
+HEAT_PEAK = f"peak {HEAT['no_reflection']}-{HEAT['full_reflection']} kW/m2"     # no dust to full reflection
+HEAT_BASIS = 'starts when ejecta enters the air; end not known; strength is for a generic distant site and may differ greatly with direction from the crater'
 TSUNAMI = json.loads((HERE.parent/'tsunami-travel-results.json').read_text())['maps']
 
 TANIS_KM, ANTIPODE_KM = arrival.TANIS_KM, pi*6371
@@ -31,6 +34,7 @@ CURTAIN = {'Tanis': (30, 60), 'Antipode': (30, 45)}   # launch angles, degrees
 DEPALMA = 'https://doi.org/10.1073/pnas.1817407116'
 MESCHEDE = 'https://doi.org/10.1111/j.1365-246X.2011.05170.x'
 WRIGHT = 'https://doi.org/10.1038/s41586-022-05012-5'
+GOLDIN = 'https://www.lpi.usra.edu/meetings/lpsc2009/pdf/2342.pdf; heat-pulse/README.md'
 JOHNSON = 'https://doi.org/10.1029/2026JG009837'
 COLUMNS = ['site', 'hazard', 'event', 'start_min', 'end_min', 'time_class', 'strength',
            'strength_class', 'basis', 'comparison', 'sources']
@@ -65,7 +69,8 @@ def rows():
     add(s, 'Seismic', 'Surface waves', *rayleigh(TANIS_KM), 'calculated', 'group speed 3.5-4.0 km/s', comparison='published 13 min', sources=DEPALMA)
     add(s, 'Ejecta', 'Ejecta enters air', fly(30), fly(60), 'calculated', 'launch at 30-60 degrees', comparison='published 13-25 min', sources=DEPALMA)
     add(s, 'Ejecta', 'Steep late ejecta', fly(70), fly(79), 'calculated', 'launch at 70-79 degrees', comparison='published 38-120 min', sources=DEPALMA)
-    add(s, 'Heat', 'Heat pulse begins', fly(30), None, 'linked', 'starts when ejecta enters the air; end not known', strength='flux not extracted', sources=JOHNSON)
+    add(s, 'Heat', 'Heat pulse begins', fly(30), None, 'linked', HEAT_BASIS,
+        strength=HEAT_PEAK, strength_class='generic model', sources=GOLDIN)
     add(s, 'Ejecta', '1.0-1.4 mm spherules land', fly(30)+fall(1.4), fly(60)+fall(1.), 'calculated', 'single-grain fall; collective fall is earlier', sources='REPORT-02.md')
     add(s, 'Ejecta', '0.3 mm spherules land', fly(30)+fall(.3), fly(60)+fall(.3), 'calculated', 'single-grain fall; collective fall is earlier', sources='REPORT-04.md')
     add(s, 'Water', 'Local surges', 13, 120, 'published', 'ballistic bounds on embedded ejecta', strength='no depth or speed registered', sources=DEPALMA)
@@ -83,7 +88,8 @@ def rows():
     add(s, 'Water', 'Waves made by the shaking', rayleigh(ANTIPODE_KM)[0], None, 'conditional',
         'published model says metre-scale motion over ~500 km could excite them; not modelled here', sources=MESCHEDE)
     add(s, 'Ejecta', 'Ejecta enters air', lo, hi, 'calculated', 'launch at 30-45 degrees, with modern rotation; shallower launches arrive sooner')
-    add(s, 'Heat', 'Heat pulse begins', lo, None, 'linked', 'starts when ejecta enters the air; end not known', strength='flux not extracted', sources=JOHNSON)
+    add(s, 'Heat', 'Heat pulse begins', lo, None, 'linked', HEAT_BASIS,
+        strength=HEAT_PEAK, strength_class='generic model', sources=GOLDIN)
     add(s, 'Ejecta', '0.25 mm spherules land', lo+fall(.25), hi+fall(.25), 'calculated',
         'single-grain fall; collective fall is earlier', sources='size: '+JOHNSON)
     add(s, 'Air', 'Air pressure wave', *air(ANTIPODE_KM), 'calculated', air_basis, sources=WRIGHT)
@@ -141,7 +147,8 @@ def figure(data, path):
                 else:
                     ax.barh(y, b-a, left=a, height=.56, facecolor='white' if soft else c, edgecolor=c, lw=1.2, hatch='////' if soft else None)
                 known = r['strength_class'] != 'unknown'
-                ax.text(1.02, y, '4 m, 0.2 m/s' if known else 'unknown', transform=ax.get_yaxis_transform(),
+                label = {'published model': '4 m, 0.2 m/s', 'generic model': f"{HEAT['no_reflection']:.0f}–{HEAT['full_reflection']:.0f} kW/m²*"}
+                ax.text(1.02, y, label.get(r['strength_class'], 'unknown'), transform=ax.get_yaxis_transform(),
                         va='center', color='black' if known else '#6B6B6B')
             ax.set(ylim=(len(g)-.4, -.6), xscale='log', xlim=(4.5, 3000), yticks=range(len(g)), yticklabels=[r['event'] for r in g])
             ax.set_title(titles[site], loc='left')
@@ -153,6 +160,7 @@ def figure(data, path):
         ticks = {5: '5 min', 10: '10', 30: '30', 60: '1 h', 180: '3', 360: '6', 720: '12', 1440: '24', 2880: '48 h'}
         axes[-1].set_xticks(list(ticks), list(ticks.values())); axes[-1].minorticks_off(); axes[0].minorticks_off()
         axes[-1].set_xlabel('Time after impact (log scale)')
+        fig.text(.985, .012, '* generic site', ha='right')
         fig.subplots_adjust(left=.235, right=.86, top=.94, bottom=.09)
         fig.savefig(path, dpi=300)
     return fig
@@ -168,8 +176,8 @@ def main():
             w = csv.DictWriter(f, COLUMNS, lineterminator='\n'); w.writeheader(); w.writerows(data)
     if args.figure:
         figure(data, args.figure)
-    known = sum(r['strength_class'] != 'unknown' for r in data)
-    print(json.dumps(dict(rows=data, summary=dict(rows=len(data), with_a_known_strength=known),
+    count = lambda c: sum(r['strength_class'] == c for r in data)
+    print(json.dumps(dict(rows=data, summary=dict(rows=len(data), strength_for_this_site=count('published model'), strength_for_a_generic_site_only=count('generic model')),
                           antipode_flight_by_launch_angle_min={str(a): round(antipode_flight(a), 1) for a in (1, 10, 20, 30, 40, 45)},
                           antipode_flight_without_rotation_min={str(a): round(arrival.flight(pi-1e-9, radians(a))[1]/60, 1) for a in (1, 10, 20, 30, 40)},
                           checks=tests), indent=1))

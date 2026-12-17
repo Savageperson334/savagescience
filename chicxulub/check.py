@@ -31,6 +31,7 @@ JOBS = [  # command, script, committed results (None: rely on the script's own a
     (NODE, 'experiments/ocean-chemistry/carbonate-box.js', 'experiments/ocean-chemistry/carbonate-box-results.json'),
     (PY, 'experiments/ocean-chemistry/transient-box.py', 'experiments/ocean-chemistry/transient-results.json'),
     (PY, 'experiments/ocean-chemistry/verify-pyco2sys.py', 'experiments/ocean-chemistry/verify-pyco2sys-results.json'),
+    (PY, 'experiments/heat-pulse/heat-pulse.py', 'experiments/heat-pulse/heat-pulse-results.json'),
     (PY, 'experiments/first-day/timeline.py', 'experiments/first-day/timeline-results.json'),
 ]
 

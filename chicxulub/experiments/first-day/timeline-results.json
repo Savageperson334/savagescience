@@ -72,11 +72,11 @@
    "start_min": 13.0,
    "end_min": null,
    "time_class": "linked",
-   "strength": "flux not extracted",
-   "strength_class": "unknown",
-   "basis": "starts when ejecta enters the air; end not known",
+   "strength": "peak 5.8-18.6 kW/m2",
+   "strength_class": "generic model",
+   "basis": "starts when ejecta enters the air; end not known; strength is for a generic distant site and may differ greatly with direction from the crater",
    "comparison": "",
-   "sources": "https://doi.org/10.1029/2026JG009837"
+   "sources": "https://www.lpi.usra.edu/meetings/lpsc2009/pdf/2342.pdf; heat-pulse/README.md"
   },
   {
    "site": "Tanis",
@@ -202,11 +202,11 @@
    "start_min": 92.9,
    "end_min": null,
    "time_class": "linked",
-   "strength": "flux not extracted",
-   "strength_class": "unknown",
-   "basis": "starts when ejecta enters the air; end not known",
+   "strength": "peak 5.8-18.6 kW/m2",
+   "strength_class": "generic model",
+   "basis": "starts when ejecta enters the air; end not known; strength is for a generic distant site and may differ greatly with direction from the crater",
    "comparison": "",
-   "sources": "https://doi.org/10.1029/2026JG009837"
+   "sources": "https://www.lpi.usra.edu/meetings/lpsc2009/pdf/2342.pdf; heat-pulse/README.md"
   },
   {
    "site": "Antipode",
@@ -250,7 +250,8 @@
  ],
  "summary": {
   "rows": 19,
-  "with_a_known_strength": 1
+  "strength_for_this_site": 1,
+  "strength_for_a_generic_site_only": 2
  },
  "antipode_flight_by_launch_angle_min": {
   "1": 40.9,

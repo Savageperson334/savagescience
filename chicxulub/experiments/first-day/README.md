@@ -6,11 +6,11 @@
 
 ![First-day timeline for Tanis and the antipode](first-day-timeline.png)
 
-Solid marks are calculated or published times. Hatched or open marks depend on a condition. Arrows start when an effect begins and have no known end.
+Solid marks are calculated or published times. Hatched or open marks depend on a condition. Arrows start when an effect begins and have no known end. An asterisk marks a strength that is not specific to the site.
 
 ## Findings
 
-1. **We know when, but not how strong.** All 19 rows have a time. Only one has a strength: ground motion at the antipode, from a published model.
+1. **We know when, but mostly not how strong.** All 19 rows have a time. Only one has a strength for its own site: ground motion at the antipode, from a published model. The two heat rows have a peak of 5.8–18.6 kW/m², from a [model of a generic distant site](../heat-pulse/README.md), not of Tanis or the antipode.
 2. **At the antipode, shaking and heat arrive almost together.** The focused surface waves arrive 83–95 minutes after impact. Ejecta launched at 30–45° starts arriving at 93 minutes.
 3. **Earth's rotation matters for the far side.** While ejecta is in flight, the ground below it turns. For a 30° launch this cuts the flight from 131 to 93 minutes, and for 40° from 504 to 145.
 4. **At Tanis, the heat and the surface waves start within minutes of each other**, at about 13 minutes. The air pressure wave follows at about 2.7 hours.
@@ -40,7 +40,7 @@ Each row needs: site, hazard, event, start, end, how the time is known, strength
 
 ## Next: fill the strength column
 
-1. **Heat:** extract the flux curve from [Johnson et al. 2026](https://doi.org/10.1029/2026JG009837) and run it through the [ground-heating model](../REPORT-02.md).
+1. **Heat:** a generic value is in, from [Report 06](../heat-pulse/README.md). Next, find values for each site's distance and direction from the crater.
 2. **Tsunami height at the antipode:** read it from the published Range et al. simulation output.
 3. **Ground motion at Tanis:** scale from Meschede et al. if their source files can be obtained.
 4. **Air pressure:** find a published Chicxulub blast model. Do not scale up from Tonga.
