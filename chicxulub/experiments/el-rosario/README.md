@@ -2,6 +2,8 @@
 
 2026-12-17. AI-assisted, preliminary, not peer reviewed. Independent of the Tanis timing and generic ground-heating branches. [Source-linked inputs](inputs.json) · [Calculation](evaluate.py) · [Results](results.json). Run `python chicxulub/experiments/el-rosario/evaluate.py` from repo root; Python standard library only. Compare stdout with results.json.
 
+**Follow-up:** [Regional geometry, moist-wood heating and coupled inundation timing](REGIONAL.md): conditional paleoposition, directional reference, conservative thermal/moisture calculations and coast-arrival timing sensitivity.
+
 ## 1. Local evidence (not another simulation)
 
 Santa Catharina et al. (2022), [Timing and causes of forest fire at the K–Pg boundary](https://doi.org/10.1038/s41598-022-17292-y), Fig. 1–5, Results, Discussion, Methods. The coastal source of the timber was on the Pacific margin ~2,500 km from the crater in their reconstruction; the deposit is offshore sediment gravity flow, not an in-place burned forest.
