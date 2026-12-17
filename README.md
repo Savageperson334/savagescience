@@ -8,22 +8,14 @@ What happened across the planet, where, and when? The aim is a defensible physic
 
 | | |
 |---|---|
-| [Chicxulub project overview](chicxulub/README.md) | Scope, physical anchors and coupling architecture |
-| [Current priorities](chicxulub/ROADMAP.md) | What we are working on next, with deliverables and validation gates |
+| [Chicxulub project overview](chicxulub/README.md) | Project navigation and reference links |
+| [Current priorities](chicxulub/ROADMAP.md) | Single active execution queue |
 | [Integrated physical reference](chicxulub/reference/README.md) | Source data, borehole properties, ancient geography and scenario inputs |
 | [Evidence convergence](chicxulub/EVIDENCE-CONVERGENCE.md) | Cross-domain comparisons, conflicting estimates and open tests |
 | [Numerical experiments](chicxulub/experiments/README.md) | Reproducible reduced models and their limits |
 | [Modern crater model](chicxulub/modern-model/README.md) | Geometry, density, gravity, borehole and seismic constraints |
 
-## Research program
-
-- **Ancient Earth:** paleogeography, ocean depth, land surfaces, atmospheric and oceanic initial conditions.
-- **Collision:** impactor, target lithology, energy, momentum, crater collapse, ejecta and volatile source budgets.
-- **First day:** seismic waves, airblast, tsunami, ejecta and radiative exposure; distinguish these mechanisms and their arrival times.
-- **Aftermath:** atmospheric dust, sulfur and soot, climate, ocean chemistry and biological response.
-- **Surviving evidence:** crater structure, stratigraphy, isotope records, event deposits and 66 million years of geological evolution.
-
-We are building the inputs and numerical interfaces before attempting a global coupled simulation. Use scenario-specific source assumptions, explicit coordinates and times, conserved mass/energy budgets and independent observational comparisons wherever possible.
+Research spans ancient Earth, collision, the first day, environmental aftermath and surviving evidence. Start with source-linked reference data and separate physical fields; only couple compatible scenarios with conserved budgets and validated interfaces.
 
 ## Reproduce the bundled checks
 
