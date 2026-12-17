@@ -1,0 +1,1130 @@
+{
+  "status": "conditional sensitivity, not reconstructed conditions",
+  "geometry": {
+    "rounded_Tanis_anchor_misfit_km": 1.91,
+    "cases": [
+      {
+        "illustrative_SE_restore_km": 0,
+        "relative_frame_lat_lon": [
+          30.06,
+          -115.73
+        ],
+        "approx_GEX07_paleo_lat_lon": [
+          38.51,
+          -96.89
+        ],
+        "distance_km": 2795,
+        "bearing_modern_frame_deg": 295.8,
+        "bearing_paleo_frame_deg": 308.1,
+        "off_downrange": {
+          "SW": {
+            "centre_deg": 70.8,
+            "over_45deg_sector_min_max": [
+              48.27,
+              93.27
+            ]
+          },
+          "NW": {
+            "centre_deg": 19.2,
+            "over_45deg_sector_min_max": [
+              0.23,
+              41.73
+            ]
+          },
+          "NE": {
+            "centre_deg": 109.2,
+            "over_45deg_sector_min_max": [
+              86.73,
+              131.73
+            ]
+          }
+        }
+      },
+      {
+        "illustrative_SE_restore_km": 300,
+        "relative_frame_lat_lon": [
+          28.13,
+          -113.57
+        ],
+        "approx_GEX07_paleo_lat_lon": [
+          36.28,
+          -94.98
+        ],
+        "distance_km": 2542,
+        "bearing_modern_frame_deg": 292.2,
+        "bearing_paleo_frame_deg": 304.6,
+        "off_downrange": {
+          "SW": {
+            "centre_deg": 67.2,
+            "over_45deg_sector_min_max": [
+              44.71,
+              89.71
+            ]
+          },
+          "NW": {
+            "centre_deg": 22.8,
+            "over_45deg_sector_min_max": [
+              0.29,
+              45.29
+            ]
+          },
+          "NE": {
+            "centre_deg": 112.8,
+            "over_45deg_sector_min_max": [
+              90.29,
+              135.29
+            ]
+          }
+        }
+      },
+      {
+        "illustrative_SE_restore_km": 500,
+        "relative_frame_lat_lon": [
+          26.83,
+          -112.17
+        ],
+        "approx_GEX07_paleo_lat_lon": [
+          34.77,
+          -93.77
+        ],
+        "distance_km": 2378,
+        "bearing_modern_frame_deg": 289.5,
+        "bearing_paleo_frame_deg": 301.8,
+        "off_downrange": {
+          "SW": {
+            "centre_deg": 64.5,
+            "over_45deg_sector_min_max": [
+              41.95,
+              86.95
+            ]
+          },
+          "NW": {
+            "centre_deg": 25.5,
+            "over_45deg_sector_min_max": [
+              3.05,
+              48.05
+            ]
+          },
+          "NE": {
+            "centre_deg": 115.5,
+            "over_45deg_sector_min_max": [
+              93.05,
+              138.05
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "tsunami": {
+    "linear_slope_scenarios": [
+      {
+        "offshore_source_distance_assumed_km": 5,
+        "depth_at_25km_assumed_m": 1500,
+        "source_depth_m": 300,
+        "trigger_delay_min": 0,
+        "wave_travel_min": 3.072,
+        "coast_arrival_min": [
+          8.28,
+          10.02
+        ],
+        "signed_window_after_10min_atmospheric_entry_s": [
+          -103.17,
+          1.0
+        ]
+      },
+      {
+        "offshore_source_distance_assumed_km": 5,
+        "depth_at_25km_assumed_m": 1500,
+        "source_depth_m": 300,
+        "trigger_delay_min": 2,
+        "wave_travel_min": 3.072,
+        "coast_arrival_min": [
+          10.28,
+          12.02
+        ],
+        "signed_window_after_10min_atmospheric_entry_s": [
+          16.83,
+          121.0
+        ]
+      },
+      {
+        "offshore_source_distance_assumed_km": 5,
+        "depth_at_25km_assumed_m": 1500,
+        "source_depth_m": 300,
+        "trigger_delay_min": 5,
+        "wave_travel_min": 3.072,
+        "coast_arrival_min": [
+          13.28,
+          15.02
+        ],
+        "signed_window_after_10min_atmospheric_entry_s": [
+          196.83,
+          301.0
+        ]
+      },
+      {
+        "offshore_source_distance_assumed_km": 5,
+        "depth_at_25km_assumed_m": 3000,
+        "source_depth_m": 600,
+        "trigger_delay_min": 0,
+        "wave_travel_min": 2.172,
+        "coast_arrival_min": [
+          7.38,
+          9.12
+        ],
+        "signed_window_after_10min_atmospheric_entry_s": [
+          -157.16,
+          -52.99
+        ]
+      },
+      {
+        "offshore_source_distance_assumed_km": 5,
+        "depth_at_25km_assumed_m": 3000,
+        "source_depth_m": 600,
+        "trigger_delay_min": 2,
+        "wave_travel_min": 2.172,
+        "coast_arrival_min": [
+          9.38,
+          11.12
+        ],
+        "signed_window_after_10min_atmospheric_entry_s": [
+          -37.16,
+          67.01
+        ]
+      },
+      {
+        "offshore_source_distance_assumed_km": 5,
+        "depth_at_25km_assumed_m": 3000,
+        "source_depth_m": 600,
+        "trigger_delay_min": 5,
+        "wave_travel_min": 2.172,
+        "coast_arrival_min": [
+          12.38,
+          14.12
+        ],
+        "signed_window_after_10min_atmospheric_entry_s": [
+          142.84,
+          247.01
+        ]
+      },
+      {
+        "offshore_source_distance_assumed_km": 12.5,
+        "depth_at_25km_assumed_m": 1500,
+        "source_depth_m": 750,
+        "trigger_delay_min": 0,
+        "wave_travel_min": 4.858,
+        "coast_arrival_min": [
+          10.07,
+          11.8
+        ],
+        "signed_window_after_10min_atmospheric_entry_s": [
+          3.96,
+          108.12
+        ]
+      },
+      {
+        "offshore_source_distance_assumed_km": 12.5,
+        "depth_at_25km_assumed_m": 1500,
+        "source_depth_m": 750,
+        "trigger_delay_min": 2,
+        "wave_travel_min": 4.858,
+        "coast_arrival_min": [
+          12.07,
+          13.8
+        ],
+        "signed_window_after_10min_atmospheric_entry_s": [
+          123.96,
+          228.12
+        ]
+      },
+      {
+        "offshore_source_distance_assumed_km": 12.5,
+        "depth_at_25km_assumed_m": 1500,
+        "source_depth_m": 750,
+        "trigger_delay_min": 5,
+        "wave_travel_min": 4.858,
+        "coast_arrival_min": [
+          15.07,
+          16.8
+        ],
+        "signed_window_after_10min_atmospheric_entry_s": [
+          303.96,
+          408.12
+        ]
+      },
+      {
+        "offshore_source_distance_assumed_km": 12.5,
+        "depth_at_25km_assumed_m": 3000,
+        "source_depth_m": 1500,
+        "trigger_delay_min": 0,
+        "wave_travel_min": 3.435,
+        "coast_arrival_min": [
+          8.64,
+          10.38
+        ],
+        "signed_window_after_10min_atmospheric_entry_s": [
+          -81.41,
+          22.76
+        ]
+      },
+      {
+        "offshore_source_distance_assumed_km": 12.5,
+        "depth_at_25km_assumed_m": 3000,
+        "source_depth_m": 1500,
+        "trigger_delay_min": 2,
+        "wave_travel_min": 3.435,
+        "coast_arrival_min": [
+          10.64,
+          12.38
+        ],
+        "signed_window_after_10min_atmospheric_entry_s": [
+          38.59,
+          142.76
+        ]
+      },
+      {
+        "offshore_source_distance_assumed_km": 12.5,
+        "depth_at_25km_assumed_m": 3000,
+        "source_depth_m": 1500,
+        "trigger_delay_min": 5,
+        "wave_travel_min": 3.435,
+        "coast_arrival_min": [
+          13.64,
+          15.38
+        ],
+        "signed_window_after_10min_atmospheric_entry_s": [
+          218.59,
+          322.76
+        ]
+      },
+      {
+        "offshore_source_distance_assumed_km": 25,
+        "depth_at_25km_assumed_m": 1500,
+        "source_depth_m": 1500,
+        "trigger_delay_min": 0,
+        "wave_travel_min": 6.87,
+        "coast_arrival_min": [
+          12.08,
+          13.81
+        ],
+        "signed_window_after_10min_atmospheric_entry_s": [
+          124.68,
+          228.85
+        ]
+      },
+      {
+        "offshore_source_distance_assumed_km": 25,
+        "depth_at_25km_assumed_m": 1500,
+        "source_depth_m": 1500,
+        "trigger_delay_min": 2,
+        "wave_travel_min": 6.87,
+        "coast_arrival_min": [
+          14.08,
+          15.81
+        ],
+        "signed_window_after_10min_atmospheric_entry_s": [
+          244.68,
+          348.85
+        ]
+      },
+      {
+        "offshore_source_distance_assumed_km": 25,
+        "depth_at_25km_assumed_m": 1500,
+        "source_depth_m": 1500,
+        "trigger_delay_min": 5,
+        "wave_travel_min": 6.87,
+        "coast_arrival_min": [
+          17.08,
+          18.81
+        ],
+        "signed_window_after_10min_atmospheric_entry_s": [
+          424.68,
+          528.85
+        ]
+      },
+      {
+        "offshore_source_distance_assumed_km": 25,
+        "depth_at_25km_assumed_m": 3000,
+        "source_depth_m": 3000,
+        "trigger_delay_min": 0,
+        "wave_travel_min": 4.858,
+        "coast_arrival_min": [
+          10.07,
+          11.8
+        ],
+        "signed_window_after_10min_atmospheric_entry_s": [
+          3.96,
+          108.12
+        ]
+      },
+      {
+        "offshore_source_distance_assumed_km": 25,
+        "depth_at_25km_assumed_m": 3000,
+        "source_depth_m": 3000,
+        "trigger_delay_min": 2,
+        "wave_travel_min": 4.858,
+        "coast_arrival_min": [
+          12.07,
+          13.8
+        ],
+        "signed_window_after_10min_atmospheric_entry_s": [
+          123.96,
+          228.12
+        ]
+      },
+      {
+        "offshore_source_distance_assumed_km": 25,
+        "depth_at_25km_assumed_m": 3000,
+        "source_depth_m": 3000,
+        "trigger_delay_min": 5,
+        "wave_travel_min": 4.858,
+        "coast_arrival_min": [
+          15.07,
+          16.8
+        ],
+        "signed_window_after_10min_atmospheric_entry_s": [
+          303.96,
+          408.12
+        ]
+      },
+      {
+        "offshore_source_distance_assumed_km": 50,
+        "depth_at_25km_assumed_m": 1500,
+        "source_depth_m": 3000,
+        "trigger_delay_min": 0,
+        "wave_travel_min": 9.715,
+        "coast_arrival_min": [
+          14.92,
+          16.66
+        ],
+        "signed_window_after_10min_atmospheric_entry_s": [
+          295.41,
+          399.58
+        ]
+      },
+      {
+        "offshore_source_distance_assumed_km": 50,
+        "depth_at_25km_assumed_m": 1500,
+        "source_depth_m": 3000,
+        "trigger_delay_min": 2,
+        "wave_travel_min": 9.715,
+        "coast_arrival_min": [
+          16.92,
+          18.66
+        ],
+        "signed_window_after_10min_atmospheric_entry_s": [
+          415.41,
+          519.58
+        ]
+      },
+      {
+        "offshore_source_distance_assumed_km": 50,
+        "depth_at_25km_assumed_m": 1500,
+        "source_depth_m": 3000,
+        "trigger_delay_min": 5,
+        "wave_travel_min": 9.715,
+        "coast_arrival_min": [
+          19.92,
+          21.66
+        ],
+        "signed_window_after_10min_atmospheric_entry_s": [
+          595.41,
+          699.58
+        ]
+      },
+      {
+        "offshore_source_distance_assumed_km": 50,
+        "depth_at_25km_assumed_m": 3000,
+        "source_depth_m": 6000,
+        "trigger_delay_min": 0,
+        "wave_travel_min": 6.87,
+        "coast_arrival_min": [
+          12.08,
+          13.81
+        ],
+        "signed_window_after_10min_atmospheric_entry_s": [
+          124.68,
+          228.85
+        ]
+      },
+      {
+        "offshore_source_distance_assumed_km": 50,
+        "depth_at_25km_assumed_m": 3000,
+        "source_depth_m": 6000,
+        "trigger_delay_min": 2,
+        "wave_travel_min": 6.87,
+        "coast_arrival_min": [
+          14.08,
+          15.81
+        ],
+        "signed_window_after_10min_atmospheric_entry_s": [
+          244.68,
+          348.85
+        ]
+      },
+      {
+        "offshore_source_distance_assumed_km": 50,
+        "depth_at_25km_assumed_m": 3000,
+        "source_depth_m": 6000,
+        "trigger_delay_min": 5,
+        "wave_travel_min": 6.87,
+        "coast_arrival_min": [
+          17.08,
+          18.81
+        ],
+        "signed_window_after_10min_atmospheric_entry_s": [
+          424.68,
+          528.85
+        ]
+      }
+    ],
+    "direct_2500km_4km_uniform_water_hours": 3.51,
+    "note": "Linear shallow-water phase speed, no tsunami amplitude, source efficiency, runup, breaking or offshore backwash; 10 min atmospheric arrival is not known surface-pulse start."
+  },
+  "thermal_model": {
+    "parameters": {
+      "rho_dry_kg_m3": 500.0,
+      "cp_dry_J_kg_K": 1500.0,
+      "k_W_m_K": 0.12,
+      "absorptivity": 0.9,
+      "emissivity": 0.9,
+      "h_W_m2_K": 10.0,
+      "ambient_C": 20.0,
+      "moisture_latent_J_kg": 2257000.0,
+      "cell_spacing_mm": 0.5,
+      "step_max_s": 0.1
+    },
+    "proximal_reference_peak_kW_m2": 56.0,
+    "proximal_reference_dose_MJ_m2": 2.2913,
+    "cases": {
+      "m0_q30": {
+        "moisture_dry_basis": 0.0,
+        "quench_s_after_assumed_surface_pulse_start": 30.0,
+        "scale": 1.0,
+        "additional_flux_kW_m2": 0.0,
+        "additional_duration_s": 0,
+        "peak_surface_C": 314.05,
+        "peak_at_depth_C": {
+          "1": 158.0,
+          "2": 80.21,
+          "5": 23.37,
+          "10": 20.01,
+          "20": 20.0
+        },
+        "deepest_node_at_threshold_mm": {
+          "100": 1.5,
+          "200": 0.5,
+          "300": 0.0,
+          "395": null,
+          "716": null
+        },
+        "absorbed_MJ_m2": 0.3364,
+        "evaporation_and_water_sensible_MJ_m2": 0.0,
+        "relative_energy_closure": 1.7304395663609984e-16
+      },
+      "m0_q90": {
+        "moisture_dry_basis": 0.0,
+        "quench_s_after_assumed_surface_pulse_start": 90.0,
+        "scale": 1.0,
+        "additional_flux_kW_m2": 0.0,
+        "additional_duration_s": 0,
+        "peak_surface_C": 527.5,
+        "peak_at_depth_C": {
+          "1": 388.94,
+          "2": 292.38,
+          "5": 138.28,
+          "10": 33.21,
+          "20": 20.01
+        },
+        "deepest_node_at_threshold_mm": {
+          "100": 6.0,
+          "200": 3.0,
+          "300": 1.5,
+          "395": 0.5,
+          "716": null
+        },
+        "absorbed_MJ_m2": 2.0066,
+        "evaporation_and_water_sensible_MJ_m2": 0.0,
+        "relative_energy_closure": 1.1023106878626607e-15
+      },
+      "m0_q240": {
+        "moisture_dry_basis": 0.0,
+        "quench_s_after_assumed_surface_pulse_start": 240.0,
+        "scale": 1.0,
+        "additional_flux_kW_m2": 0.0,
+        "additional_duration_s": 0,
+        "peak_surface_C": 527.5,
+        "peak_at_depth_C": {
+          "1": 388.94,
+          "2": 292.38,
+          "5": 143.65,
+          "10": 70.6,
+          "20": 25.72
+        },
+        "deepest_node_at_threshold_mm": {
+          "100": 7.0,
+          "200": 3.0,
+          "300": 1.5,
+          "395": 0.5,
+          "716": null
+        },
+        "absorbed_MJ_m2": 2.0622,
+        "evaporation_and_water_sensible_MJ_m2": 0.0,
+        "relative_energy_closure": 1.4677734461757843e-15
+      },
+      "m0_extra40": {
+        "moisture_dry_basis": 0.0,
+        "quench_s_after_assumed_surface_pulse_start": 240.0,
+        "scale": 1.0,
+        "additional_flux_kW_m2": 40.0,
+        "additional_duration_s": 120.0,
+        "peak_surface_C": 608.34,
+        "peak_at_depth_C": {
+          "1": 490.41,
+          "2": 430.63,
+          "5": 278.05,
+          "10": 133.97,
+          "20": 28.1
+        },
+        "deepest_node_at_threshold_mm": {
+          "100": 11.5,
+          "200": 7.0,
+          "300": 4.0,
+          "395": 2.5,
+          "716": null
+        },
+        "absorbed_MJ_m2": 6.3822,
+        "evaporation_and_water_sensible_MJ_m2": 0.0,
+        "relative_energy_closure": 1.8240711517702455e-15
+      },
+      "m0_extra80": {
+        "moisture_dry_basis": 0.0,
+        "quench_s_after_assumed_surface_pulse_start": 240.0,
+        "scale": 1.0,
+        "additional_flux_kW_m2": 80.0,
+        "additional_duration_s": 120.0,
+        "peak_surface_C": 744.9,
+        "peak_at_depth_C": {
+          "1": 656.55,
+          "2": 571.97,
+          "5": 358.7,
+          "10": 165.4,
+          "20": 29.5
+        },
+        "deepest_node_at_threshold_mm": {
+          "100": 12.5,
+          "200": 8.5,
+          "300": 6.0,
+          "395": 4.0,
+          "716": 0.0
+        },
+        "absorbed_MJ_m2": 10.7022,
+        "evaporation_and_water_sensible_MJ_m2": 0.0,
+        "relative_energy_closure": 1.3053276689897653e-15
+      },
+      "m0.3_q30": {
+        "moisture_dry_basis": 0.3,
+        "quench_s_after_assumed_surface_pulse_start": 30.0,
+        "scale": 1.0,
+        "additional_flux_kW_m2": 0.0,
+        "additional_duration_s": 0,
+        "peak_surface_C": 216.83,
+        "peak_at_depth_C": {
+          "1": 71.91,
+          "2": 38.58,
+          "5": 20.37,
+          "10": 20.0,
+          "20": 20.0
+        },
+        "deepest_node_at_threshold_mm": {
+          "100": 0.5,
+          "200": 0.0,
+          "300": null,
+          "395": null,
+          "716": null
+        },
+        "absorbed_MJ_m2": 0.3364,
+        "evaporation_and_water_sensible_MJ_m2": 0.1345,
+        "relative_energy_closure": 4.326098915902496e-16
+      },
+      "m0.3_q90": {
+        "moisture_dry_basis": 0.3,
+        "quench_s_after_assumed_surface_pulse_start": 90.0,
+        "scale": 1.0,
+        "additional_flux_kW_m2": 0.0,
+        "additional_duration_s": 0,
+        "peak_surface_C": 438.83,
+        "peak_at_depth_C": {
+          "1": 250.48,
+          "2": 134.61,
+          "5": 46.11,
+          "10": 20.69,
+          "20": 20.0
+        },
+        "deepest_node_at_threshold_mm": {
+          "100": 2.5,
+          "200": 1.0,
+          "300": 0.5,
+          "395": 0.0,
+          "716": null
+        },
+        "absorbed_MJ_m2": 2.0066,
+        "evaporation_and_water_sensible_MJ_m2": 0.9319,
+        "relative_energy_closure": 1.508425151812062e-15
+      },
+      "m0.3_q240": {
+        "moisture_dry_basis": 0.3,
+        "quench_s_after_assumed_surface_pulse_start": 240.0,
+        "scale": 1.0,
+        "additional_flux_kW_m2": 0.0,
+        "additional_duration_s": 0,
+        "peak_surface_C": 438.83,
+        "peak_at_depth_C": {
+          "1": 250.48,
+          "2": 134.61,
+          "5": 58.03,
+          "10": 32.48,
+          "20": 20.2
+        },
+        "deepest_node_at_threshold_mm": {
+          "100": 2.5,
+          "200": 1.0,
+          "300": 0.5,
+          "395": 0.0,
+          "716": null
+        },
+        "absorbed_MJ_m2": 2.0622,
+        "evaporation_and_water_sensible_MJ_m2": 0.939,
+        "relative_energy_closure": 9.032451976466365e-16
+      },
+      "m0.3_extra40": {
+        "moisture_dry_basis": 0.3,
+        "quench_s_after_assumed_surface_pulse_start": 240.0,
+        "scale": 1.0,
+        "additional_flux_kW_m2": 40.0,
+        "additional_duration_s": 120.0,
+        "peak_surface_C": 544.23,
+        "peak_at_depth_C": {
+          "1": 421.45,
+          "2": 329.08,
+          "5": 113.3,
+          "10": 42.72,
+          "20": 20.23
+        },
+        "deepest_node_at_threshold_mm": {
+          "100": 5.5,
+          "200": 3.5,
+          "300": 2.0,
+          "395": 1.0,
+          "716": null
+        },
+        "absorbed_MJ_m2": 6.3822,
+        "evaporation_and_water_sensible_MJ_m2": 2.0537,
+        "relative_energy_closure": 1.5322197674870064e-15
+      },
+      "m0.3_extra80": {
+        "moisture_dry_basis": 0.3,
+        "quench_s_after_assumed_surface_pulse_start": 240.0,
+        "scale": 1.0,
+        "additional_flux_kW_m2": 80.0,
+        "additional_duration_s": 120.0,
+        "peak_surface_C": 722.43,
+        "peak_at_depth_C": {
+          "1": 595.86,
+          "2": 474.5,
+          "5": 176.38,
+          "10": 48.1,
+          "20": 20.26
+        },
+        "deepest_node_at_threshold_mm": {
+          "100": 6.5,
+          "200": 4.5,
+          "300": 3.5,
+          "395": 2.5,
+          "716": 0.0
+        },
+        "absorbed_MJ_m2": 10.7022,
+        "evaporation_and_water_sensible_MJ_m2": 2.4569,
+        "relative_energy_closure": 4.351092229965885e-17
+      },
+      "m1_q30": {
+        "moisture_dry_basis": 1.0,
+        "quench_s_after_assumed_surface_pulse_start": 30.0,
+        "scale": 1.0,
+        "additional_flux_kW_m2": 0.0,
+        "additional_duration_s": 0,
+        "peak_surface_C": 100.0,
+        "peak_at_depth_C": {
+          "1": 46.95,
+          "2": 25.48,
+          "5": 20.01,
+          "10": 20.0,
+          "20": 20.0
+        },
+        "deepest_node_at_threshold_mm": {
+          "100": 0.0,
+          "200": null,
+          "300": null,
+          "395": null,
+          "716": null
+        },
+        "absorbed_MJ_m2": 0.3364,
+        "evaporation_and_water_sensible_MJ_m2": 0.139,
+        "relative_energy_closure": 6.921758265443993e-16
+      },
+      "m1_q90": {
+        "moisture_dry_basis": 1.0,
+        "quench_s_after_assumed_surface_pulse_start": 90.0,
+        "scale": 1.0,
+        "additional_flux_kW_m2": 0.0,
+        "additional_duration_s": 0,
+        "peak_surface_C": 311.57,
+        "peak_at_depth_C": {
+          "1": 100.0,
+          "2": 69.73,
+          "5": 24.76,
+          "10": 20.01,
+          "20": 20.0
+        },
+        "deepest_node_at_threshold_mm": {
+          "100": 1.0,
+          "200": 0.5,
+          "300": 0.0,
+          "395": null,
+          "716": null
+        },
+        "absorbed_MJ_m2": 2.0066,
+        "evaporation_and_water_sensible_MJ_m2": 1.2604,
+        "relative_energy_closure": 2.3206540797108646e-16
+      },
+      "m1_q240": {
+        "moisture_dry_basis": 1.0,
+        "quench_s_after_assumed_surface_pulse_start": 240.0,
+        "scale": 1.0,
+        "additional_flux_kW_m2": 0.0,
+        "additional_duration_s": 0,
+        "peak_surface_C": 311.57,
+        "peak_at_depth_C": {
+          "1": 100.0,
+          "2": 70.21,
+          "5": 36.75,
+          "10": 22.1,
+          "20": 20.0
+        },
+        "deepest_node_at_threshold_mm": {
+          "100": 1.0,
+          "200": 0.5,
+          "300": 0.0,
+          "395": null,
+          "716": null
+        },
+        "absorbed_MJ_m2": 2.0622,
+        "evaporation_and_water_sensible_MJ_m2": 1.2604,
+        "relative_energy_closure": 7.903395479408069e-16
+      },
+      "m1_extra40": {
+        "moisture_dry_basis": 1.0,
+        "quench_s_after_assumed_surface_pulse_start": 240.0,
+        "scale": 1.0,
+        "additional_flux_kW_m2": 40.0,
+        "additional_duration_s": 120.0,
+        "peak_surface_C": 460.16,
+        "peak_at_depth_C": {
+          "1": 315.8,
+          "2": 171.87,
+          "5": 56.2,
+          "10": 22.97,
+          "20": 20.0
+        },
+        "deepest_node_at_threshold_mm": {
+          "100": 2.5,
+          "200": 1.5,
+          "300": 1.0,
+          "395": 0.0,
+          "716": null
+        },
+        "absorbed_MJ_m2": 6.3822,
+        "evaporation_and_water_sensible_MJ_m2": 3.4862,
+        "relative_energy_closure": 1.3862940753453867e-15
+      },
+      "m1_extra80": {
+        "moisture_dry_basis": 1.0,
+        "quench_s_after_assumed_surface_pulse_start": 240.0,
+        "scale": 1.0,
+        "additional_flux_kW_m2": 80.0,
+        "additional_duration_s": 120.0,
+        "peak_surface_C": 682.28,
+        "peak_at_depth_C": {
+          "1": 488.14,
+          "2": 308.85,
+          "5": 68.81,
+          "10": 23.58,
+          "20": 20.0
+        },
+        "deepest_node_at_threshold_mm": {
+          "100": 3.5,
+          "200": 2.5,
+          "300": 2.0,
+          "395": 1.0,
+          "716": null
+        },
+        "absorbed_MJ_m2": 10.7022,
+        "evaporation_and_water_sensible_MJ_m2": 4.4534,
+        "relative_energy_closure": 8.702184459931769e-16
+      },
+      "m0.3_scale0.25": {
+        "moisture_dry_basis": 0.3,
+        "quench_s_after_assumed_surface_pulse_start": 240.0,
+        "scale": 0.25,
+        "additional_flux_kW_m2": 0.0,
+        "additional_duration_s": 0,
+        "peak_surface_C": 133.84,
+        "peak_at_depth_C": {
+          "1": 86.76,
+          "2": 66.07,
+          "5": 38.58,
+          "10": 26.16,
+          "20": 20.09
+        },
+        "deepest_node_at_threshold_mm": {
+          "100": 0.5,
+          "200": null,
+          "300": null,
+          "395": null,
+          "716": null
+        },
+        "absorbed_MJ_m2": 0.5155,
+        "evaporation_and_water_sensible_MJ_m2": 0.13,
+        "relative_energy_closure": 1.2419621467641253e-15
+      },
+      "m0.3_scale0.5": {
+        "moisture_dry_basis": 0.3,
+        "quench_s_after_assumed_surface_pulse_start": 240.0,
+        "scale": 0.5,
+        "additional_flux_kW_m2": 0.0,
+        "additional_duration_s": 0,
+        "peak_surface_C": 231.44,
+        "peak_at_depth_C": {
+          "1": 107.78,
+          "2": 80.96,
+          "5": 44.31,
+          "10": 28.07,
+          "20": 20.13
+        },
+        "deepest_node_at_threshold_mm": {
+          "100": 1.0,
+          "200": 0.0,
+          "300": null,
+          "395": null,
+          "716": null
+        },
+        "absorbed_MJ_m2": 1.0311,
+        "evaporation_and_water_sensible_MJ_m2": 0.4859,
+        "relative_energy_closure": 1.1855093219112103e-15
+      }
+    },
+    "coupled_pre_inundation_cases": [
+      {
+        "source_distance_km": 5,
+        "depth_at_25km_m": 3000,
+        "slide_delay_min": 0,
+        "P_speed_km_s": 8.0,
+        "assumed_surface_pulse_onset_min": 10.0,
+        "coast_arrival_min": 7.381,
+        "available_window_s": 0.0,
+        "peak_surface_C": 20.0,
+        "deepest_node_at_300_C_mm": null,
+        "absorbed_MJ_m2": 0.0
+      },
+      {
+        "source_distance_km": 5,
+        "depth_at_25km_m": 3000,
+        "slide_delay_min": 0,
+        "P_speed_km_s": 6.0,
+        "assumed_surface_pulse_onset_min": 10.0,
+        "coast_arrival_min": 9.117,
+        "available_window_s": 0.0,
+        "peak_surface_C": 20.0,
+        "deepest_node_at_300_C_mm": null,
+        "absorbed_MJ_m2": 0.0
+      },
+      {
+        "source_distance_km": 5,
+        "depth_at_25km_m": 3000,
+        "slide_delay_min": 0,
+        "P_speed_km_s": 8.0,
+        "assumed_surface_pulse_onset_min": 12.0,
+        "coast_arrival_min": 7.381,
+        "available_window_s": 0.0,
+        "peak_surface_C": 20.0,
+        "deepest_node_at_300_C_mm": null,
+        "absorbed_MJ_m2": 0.0
+      },
+      {
+        "source_distance_km": 5,
+        "depth_at_25km_m": 3000,
+        "slide_delay_min": 0,
+        "P_speed_km_s": 6.0,
+        "assumed_surface_pulse_onset_min": 12.0,
+        "coast_arrival_min": 9.117,
+        "available_window_s": 0.0,
+        "peak_surface_C": 20.0,
+        "deepest_node_at_300_C_mm": null,
+        "absorbed_MJ_m2": 0.0
+      },
+      {
+        "source_distance_km": 25,
+        "depth_at_25km_m": 3000,
+        "slide_delay_min": 0,
+        "P_speed_km_s": 8.0,
+        "assumed_surface_pulse_onset_min": 10.0,
+        "coast_arrival_min": 10.066,
+        "available_window_s": 3.96,
+        "peak_surface_C": 22.23,
+        "deepest_node_at_300_C_mm": null,
+        "absorbed_MJ_m2": 0.0014
+      },
+      {
+        "source_distance_km": 25,
+        "depth_at_25km_m": 3000,
+        "slide_delay_min": 0,
+        "P_speed_km_s": 6.0,
+        "assumed_surface_pulse_onset_min": 10.0,
+        "coast_arrival_min": 11.802,
+        "available_window_s": 108.12,
+        "peak_surface_C": 438.83,
+        "deepest_node_at_300_C_mm": 0.5,
+        "absorbed_MJ_m2": 2.0312
+      },
+      {
+        "source_distance_km": 25,
+        "depth_at_25km_m": 3000,
+        "slide_delay_min": 0,
+        "P_speed_km_s": 8.0,
+        "assumed_surface_pulse_onset_min": 12.0,
+        "coast_arrival_min": 10.066,
+        "available_window_s": 0.0,
+        "peak_surface_C": 20.0,
+        "deepest_node_at_300_C_mm": null,
+        "absorbed_MJ_m2": 0.0
+      },
+      {
+        "source_distance_km": 25,
+        "depth_at_25km_m": 3000,
+        "slide_delay_min": 0,
+        "P_speed_km_s": 6.0,
+        "assumed_surface_pulse_onset_min": 12.0,
+        "coast_arrival_min": 11.802,
+        "available_window_s": 0.0,
+        "peak_surface_C": 20.0,
+        "deepest_node_at_300_C_mm": null,
+        "absorbed_MJ_m2": 0.0
+      },
+      {
+        "source_distance_km": 25,
+        "depth_at_25km_m": 1500,
+        "slide_delay_min": 0,
+        "P_speed_km_s": 8.0,
+        "assumed_surface_pulse_onset_min": 10.0,
+        "coast_arrival_min": 12.078,
+        "available_window_s": 124.68,
+        "peak_surface_C": 438.83,
+        "deepest_node_at_300_C_mm": 0.5,
+        "absorbed_MJ_m2": 2.0433
+      },
+      {
+        "source_distance_km": 25,
+        "depth_at_25km_m": 1500,
+        "slide_delay_min": 0,
+        "P_speed_km_s": 6.0,
+        "assumed_surface_pulse_onset_min": 10.0,
+        "coast_arrival_min": 13.814,
+        "available_window_s": 228.85,
+        "peak_surface_C": 438.83,
+        "deepest_node_at_300_C_mm": 0.5,
+        "absorbed_MJ_m2": 2.0622
+      },
+      {
+        "source_distance_km": 25,
+        "depth_at_25km_m": 1500,
+        "slide_delay_min": 0,
+        "P_speed_km_s": 8.0,
+        "assumed_surface_pulse_onset_min": 12.0,
+        "coast_arrival_min": 12.078,
+        "available_window_s": 4.68,
+        "peak_surface_C": 22.91,
+        "deepest_node_at_300_C_mm": null,
+        "absorbed_MJ_m2": 0.002
+      },
+      {
+        "source_distance_km": 25,
+        "depth_at_25km_m": 1500,
+        "slide_delay_min": 0,
+        "P_speed_km_s": 6.0,
+        "assumed_surface_pulse_onset_min": 12.0,
+        "coast_arrival_min": 13.814,
+        "available_window_s": 108.85,
+        "peak_surface_C": 438.83,
+        "deepest_node_at_300_C_mm": 0.5,
+        "absorbed_MJ_m2": 2.0319
+      },
+      {
+        "source_distance_km": 25,
+        "depth_at_25km_m": 1500,
+        "slide_delay_min": 2,
+        "P_speed_km_s": 8.0,
+        "assumed_surface_pulse_onset_min": 10.0,
+        "coast_arrival_min": 14.078,
+        "available_window_s": 244.68,
+        "peak_surface_C": 438.83,
+        "deepest_node_at_300_C_mm": 0.5,
+        "absorbed_MJ_m2": 2.0622
+      },
+      {
+        "source_distance_km": 25,
+        "depth_at_25km_m": 1500,
+        "slide_delay_min": 2,
+        "P_speed_km_s": 6.0,
+        "assumed_surface_pulse_onset_min": 10.0,
+        "coast_arrival_min": 15.814,
+        "available_window_s": 348.85,
+        "peak_surface_C": 438.83,
+        "deepest_node_at_300_C_mm": 0.5,
+        "absorbed_MJ_m2": 2.0622
+      },
+      {
+        "source_distance_km": 25,
+        "depth_at_25km_m": 1500,
+        "slide_delay_min": 2,
+        "P_speed_km_s": 8.0,
+        "assumed_surface_pulse_onset_min": 12.0,
+        "coast_arrival_min": 14.078,
+        "available_window_s": 124.68,
+        "peak_surface_C": 438.83,
+        "deepest_node_at_300_C_mm": 0.5,
+        "absorbed_MJ_m2": 2.0433
+      },
+      {
+        "source_distance_km": 25,
+        "depth_at_25km_m": 1500,
+        "slide_delay_min": 2,
+        "P_speed_km_s": 6.0,
+        "assumed_surface_pulse_onset_min": 12.0,
+        "coast_arrival_min": 15.814,
+        "available_window_s": 228.85,
+        "peak_surface_C": 438.83,
+        "deepest_node_at_300_C_mm": 0.5,
+        "absorbed_MJ_m2": 2.0622
+      }
+    ],
+    "checks": {
+      "wet_surface_grid_refinement_difference_C": 4.6200000000000045,
+      "dry_surface_grid_refinement_difference_C": 0.4199999999999591,
+      "maximum_relative_energy_residual": 1.8240711517702455e-15,
+      "zero_forcing": "pass",
+      "rotation_invariance": "pass",
+      "linear_slope_quadrature": "pass"
+    }
+  }
+}
