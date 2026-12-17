@@ -1,0 +1,750 @@
+{
+  "status": "diagnostic; not replication of authors' workbook or revised emission",
+  "published_summary": {
+    "site_Gt": {
+      "Coulee": 71,
+      "Farm": 57,
+      "Dogie Creek": 48,
+      "Brownie Butte": 104,
+      "Tanis": 58
+    },
+    "mean_Gt": 67.6,
+    "twice_population_SD_Gt": 39.24487227651531,
+    "twice_sample_SD_Gt": 43.87710108929258,
+    "leave_one_out_mean_Gt": {
+      "Coulee": 66.75,
+      "Farm": 70.25,
+      "Dogie Creek": 72.5,
+      "Brownie Butte": 58.5,
+      "Tanis": 70
+    },
+    "alberta_pair_collapsed_mean_Gt": 68.5,
+    "uniform_67_Gt_g_m2": 131.37254901960785,
+    "uniform_325_Gt_g_m2": 637.2549019607843,
+    "retention_times_regional_enrichment_if_325_emitted": 0.20615384615384616
+  },
+  "synthetic_binary": [
+    {
+      "true_impact_wt_pct": 0.01,
+      "total_wt_pct": 0.06999999999999999,
+      "mixed_delta_permille": 4.357142857142858,
+      "printed_recovery_fraction": 0.12741312741312738,
+      "binary_recovery_fraction": 1.0
+    },
+    {
+      "true_impact_wt_pct": 0.06,
+      "total_wt_pct": 0.12,
+      "mixed_delta_permille": 10.25,
+      "printed_recovery_fraction": 0.445945945945946,
+      "binary_recovery_fraction": 1.0
+    },
+    {
+      "true_impact_wt_pct": 0.3,
+      "total_wt_pct": 0.36,
+      "mixed_delta_permille": 15.75,
+      "printed_recovery_fraction": 0.7432432432432433,
+      "binary_recovery_fraction": 1.0
+    },
+    {
+      "true_impact_wt_pct": 0.9,
+      "total_wt_pct": 0.96,
+      "mixed_delta_permille": 17.468750000000004,
+      "printed_recovery_fraction": 0.8361486486486487,
+      "binary_recovery_fraction": 1.0000000000000002
+    }
+  ],
+  "scenario_count": 96,
+  "nominal_scenarios": [
+    {
+      "site": "Coulee",
+      "window": "clay_only",
+      "lo_cm": -3,
+      "hi_cm": 0,
+      "background": "Cousineau_Coulee_model",
+      "background_s_wt_pct": 0.06,
+      "background_delta_permille": 2.0,
+      "impact_delta_permille": 18.5,
+      "volcanic_delta_permille": 8.0,
+      "post_clay_density_kg_m3": 1300,
+      "clay_density_kg_m3": 2200,
+      "intervals": 3,
+      "sampled_cm": 3.0,
+      "three_source_infeasible_intervals": 2,
+      "printed_positive_from_two_negative_offsets": 0,
+      "signed_kg_m2": {
+        "excess": 0.0608432,
+        "printed_equations": 0.04468143394594596,
+        "binary_isotope": 0.06415496533333334,
+        "three_source_impact": 0.06604740266666667,
+        "three_source_volcanic": -0.005204202666666668
+      },
+      "uniform_global_equivalent_Gt_not_emission": {
+        "excess": 31.030032,
+        "printed_equations": 22.787531312432442,
+        "binary_isotope": 32.719032320000004,
+        "three_source_impact": 33.684175360000005,
+        "three_source_volcanic": -2.6541433600000004
+      },
+      "interval_details": [
+        {
+          "sample": "KC-lam",
+          "kg_m2": 0.04192890810810812,
+          "binary_kg_m2": 0.051792000000000005,
+          "three_source_impact_kg_m2": 0.05171885714285715,
+          "three_source_feasible": true
+        },
+        {
+          "sample": "K-sat",
+          "kg_m2": 0.0017240389189189188,
+          "binary_kg_m2": 0.004557013333333333,
+          "three_source_impact_kg_m2": 0.0049383923809523805,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "K-bound",
+          "kg_m2": 0.0010284869189189196,
+          "binary_kg_m2": 0.007805952,
+          "three_source_impact_kg_m2": 0.009390153142857143,
+          "three_source_feasible": false
+        }
+      ]
+    },
+    {
+      "site": "Coulee",
+      "window": "clay_plus_2cm",
+      "lo_cm": -3,
+      "hi_cm": 2,
+      "background": "Cousineau_Coulee_model",
+      "background_s_wt_pct": 0.06,
+      "background_delta_permille": 2.0,
+      "impact_delta_permille": 18.5,
+      "volcanic_delta_permille": 8.0,
+      "post_clay_density_kg_m3": 1300,
+      "clay_density_kg_m3": 2200,
+      "intervals": 4,
+      "sampled_cm": 5.0,
+      "three_source_infeasible_intervals": 2,
+      "printed_positive_from_two_negative_offsets": 0,
+      "signed_kg_m2": {
+        "excess": 0.25404920000000003,
+        "printed_equations": 0.18577403178378382,
+        "binary_isotope": 0.23512278715151516,
+        "three_source_impact": 0.22430769409523818,
+        "three_source_volcanic": 0.02974150590476189
+      },
+      "uniform_global_equivalent_Gt_not_emission": {
+        "excess": 129.56509200000002,
+        "printed_equations": 94.74475620972974,
+        "binary_isotope": 119.91262144727274,
+        "three_source_impact": 114.39692398857147,
+        "three_source_volcanic": 15.168168011428563
+      },
+      "interval_details": [
+        {
+          "sample": "KC-15",
+          "kg_m2": 0.14109259783783787,
+          "binary_kg_m2": 0.17096782181818182,
+          "three_source_impact_kg_m2": 0.15826029142857148,
+          "three_source_feasible": true
+        },
+        {
+          "sample": "KC-lam",
+          "kg_m2": 0.04192890810810812,
+          "binary_kg_m2": 0.051792000000000005,
+          "three_source_impact_kg_m2": 0.05171885714285715,
+          "three_source_feasible": true
+        },
+        {
+          "sample": "K-sat",
+          "kg_m2": 0.0017240389189189188,
+          "binary_kg_m2": 0.004557013333333333,
+          "three_source_impact_kg_m2": 0.0049383923809523805,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "K-bound",
+          "kg_m2": 0.0010284869189189196,
+          "binary_kg_m2": 0.007805952,
+          "three_source_impact_kg_m2": 0.009390153142857143,
+          "three_source_feasible": false
+        }
+      ]
+    },
+    {
+      "site": "Coulee",
+      "window": "clay_plus_8cm",
+      "lo_cm": -3,
+      "hi_cm": 8,
+      "background": "Cousineau_Coulee_model",
+      "background_s_wt_pct": 0.06,
+      "background_delta_permille": 2.0,
+      "impact_delta_permille": 18.5,
+      "volcanic_delta_permille": 8.0,
+      "post_clay_density_kg_m3": 1300,
+      "clay_density_kg_m3": 2200,
+      "intervals": 7,
+      "sampled_cm": 11.0,
+      "three_source_infeasible_intervals": 4,
+      "printed_positive_from_two_negative_offsets": 0,
+      "signed_kg_m2": {
+        "excess": 0.7061892000000001,
+        "printed_equations": 0.31939403286486495,
+        "binary_isotope": 0.3995653338181819,
+        "three_source_impact": 0.22435169600000007,
+        "three_source_volcanic": 0.48183750399999997
+      },
+      "uniform_global_equivalent_Gt_not_emission": {
+        "excess": 360.15649200000007,
+        "printed_equations": 162.89095676108113,
+        "binary_isotope": 203.77832024727275,
+        "three_source_impact": 114.41936496000002,
+        "three_source_volcanic": 245.73712704
+      },
+      "interval_details": [
+        {
+          "sample": "KC-12",
+          "kg_m2": 0.011826486486486487,
+          "binary_kg_m2": 0.017004000000000005,
+          "three_source_impact_kg_m2": -0.004850857142857142,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KC-13",
+          "kg_m2": 0.051543636756756744,
+          "binary_kg_m2": 0.06206480484848484,
+          "three_source_impact_kg_m2": -0.023020449523809525,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KC-14",
+          "kg_m2": 0.07024987783783784,
+          "binary_kg_m2": 0.08537374181818182,
+          "three_source_impact_kg_m2": 0.027915308571428564,
+          "three_source_feasible": true
+        },
+        {
+          "sample": "KC-15",
+          "kg_m2": 0.14109259783783787,
+          "binary_kg_m2": 0.17096782181818182,
+          "three_source_impact_kg_m2": 0.15826029142857148,
+          "three_source_feasible": true
+        },
+        {
+          "sample": "KC-lam",
+          "kg_m2": 0.04192890810810812,
+          "binary_kg_m2": 0.051792000000000005,
+          "three_source_impact_kg_m2": 0.05171885714285715,
+          "three_source_feasible": true
+        },
+        {
+          "sample": "K-sat",
+          "kg_m2": 0.0017240389189189188,
+          "binary_kg_m2": 0.004557013333333333,
+          "three_source_impact_kg_m2": 0.0049383923809523805,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "K-bound",
+          "kg_m2": 0.0010284869189189196,
+          "binary_kg_m2": 0.007805952,
+          "three_source_impact_kg_m2": 0.009390153142857143,
+          "three_source_feasible": false
+        }
+      ]
+    },
+    {
+      "site": "Coulee",
+      "window": "full_postboundary",
+      "lo_cm": -3,
+      "hi_cm": 32,
+      "background": "Cousineau_Coulee_model",
+      "background_s_wt_pct": 0.06,
+      "background_delta_permille": 2.0,
+      "impact_delta_permille": 18.5,
+      "volcanic_delta_permille": 8.0,
+      "post_clay_density_kg_m3": 1300,
+      "clay_density_kg_m3": 2200,
+      "intervals": 19,
+      "sampled_cm": 35.0,
+      "three_source_infeasible_intervals": 12,
+      "printed_positive_from_two_negative_offsets": 2,
+      "signed_kg_m2": {
+        "excess": 1.0303052,
+        "printed_equations": 0.3981794717837838,
+        "binary_isotope": 0.513295432,
+        "three_source_impact": 0.21786127885714288,
+        "three_source_volcanic": 0.8124439211428574
+      },
+      "uniform_global_equivalent_Gt_not_emission": {
+        "excess": 525.455652,
+        "printed_equations": 203.07153060972976,
+        "binary_isotope": 261.78067032,
+        "three_source_impact": 111.10925221714285,
+        "three_source_volcanic": 414.34639978285725
+      },
+      "interval_details": [
+        {
+          "sample": "KC-top",
+          "kg_m2": 0.0002475200000000001,
+          "binary_kg_m2": 0.0009771587878787881,
+          "three_source_impact_kg_m2": -0.002000464761904762,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KC-01",
+          "kg_m2": 0.0006247027027027029,
+          "binary_kg_m2": 0.0013622424242424249,
+          "three_source_impact_kg_m2": -0.007293619047619047,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KC-02",
+          "kg_m2": 5.298378378378374e-06,
+          "binary_kg_m2": 0.00012884969696969688,
+          "three_source_impact_kg_m2": -0.00022837904761904783,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KC-03",
+          "kg_m2": 0.001968031351351352,
+          "binary_kg_m2": 0.004409489696969697,
+          "three_source_impact_kg_m2": -0.001999944761904763,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KC-04",
+          "kg_m2": 0.0046835978378378385,
+          "binary_kg_m2": 0.008163306666666667,
+          "three_source_impact_kg_m2": -0.003247375238095236,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KC-05",
+          "kg_m2": 0.025234054054054055,
+          "binary_kg_m2": 0.03314290909090909,
+          "three_source_impact_kg_m2": 8.171428571428221e-05,
+          "three_source_feasible": true
+        },
+        {
+          "sample": "KC-06",
+          "kg_m2": 0.027389046486486487,
+          "binary_kg_m2": 0.035710385454545454,
+          "three_source_impact_kg_m2": 0.0013826057142857088,
+          "three_source_feasible": true
+        },
+        {
+          "sample": "KC-07",
+          "kg_m2": 0.01616095351351351,
+          "binary_kg_m2": 0.023102402424242423,
+          "three_source_impact_kg_m2": 0.003885489523809513,
+          "three_source_feasible": true
+        },
+        {
+          "sample": "KC-08",
+          "kg_m2": 0.0018568216216216216,
+          "binary_kg_m2": 0.005485527272727272,
+          "three_source_impact_kg_m2": 0.0031675428571428556,
+          "three_source_feasible": true
+        },
+        {
+          "sample": "KC-09",
+          "kg_m2": 0.0005920832432432434,
+          "binary_kg_m2": 0.0015431236363636367,
+          "three_source_impact_kg_m2": -0.004305377142857143,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KC-10",
+          "kg_m2": 1.574054054054053e-05,
+          "binary_kg_m2": -0.0002848969696969697,
+          "three_source_impact_kg_m2": 7.230476190476137e-05,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KC-11",
+          "kg_m2": 7.5891891891891956e-06,
+          "binary_kg_m2": -1.040000000000001e-05,
+          "three_source_impact_kg_m2": 0.0039950857142857146,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KC-12",
+          "kg_m2": 0.011826486486486487,
+          "binary_kg_m2": 0.017004000000000005,
+          "three_source_impact_kg_m2": -0.004850857142857142,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KC-13",
+          "kg_m2": 0.051543636756756744,
+          "binary_kg_m2": 0.06206480484848484,
+          "three_source_impact_kg_m2": -0.023020449523809525,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KC-14",
+          "kg_m2": 0.07024987783783784,
+          "binary_kg_m2": 0.08537374181818182,
+          "three_source_impact_kg_m2": 0.027915308571428564,
+          "three_source_feasible": true
+        },
+        {
+          "sample": "KC-15",
+          "kg_m2": 0.14109259783783787,
+          "binary_kg_m2": 0.17096782181818182,
+          "three_source_impact_kg_m2": 0.15826029142857148,
+          "three_source_feasible": true
+        },
+        {
+          "sample": "KC-lam",
+          "kg_m2": 0.04192890810810812,
+          "binary_kg_m2": 0.051792000000000005,
+          "three_source_impact_kg_m2": 0.05171885714285715,
+          "three_source_feasible": true
+        },
+        {
+          "sample": "K-sat",
+          "kg_m2": 0.0017240389189189188,
+          "binary_kg_m2": 0.004557013333333333,
+          "three_source_impact_kg_m2": 0.0049383923809523805,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "K-bound",
+          "kg_m2": 0.0010284869189189196,
+          "binary_kg_m2": 0.007805952,
+          "three_source_impact_kg_m2": 0.009390153142857143,
+          "three_source_feasible": false
+        }
+      ]
+    },
+    {
+      "site": "Farm",
+      "window": "clay_only",
+      "lo_cm": -2,
+      "hi_cm": 0,
+      "background": "Cousineau_Coulee_model",
+      "background_s_wt_pct": 0.06,
+      "background_delta_permille": 2.0,
+      "impact_delta_permille": 18.5,
+      "volcanic_delta_permille": 8.0,
+      "post_clay_density_kg_m3": 1300,
+      "clay_density_kg_m3": 2200,
+      "intervals": 1,
+      "sampled_cm": 2,
+      "three_source_infeasible_intervals": 1,
+      "printed_positive_from_two_negative_offsets": 0,
+      "signed_kg_m2": {
+        "excess": 0.28771599999999997,
+        "printed_equations": 0.028149511351351346,
+        "binary_isotope": 0.03445757333333333,
+        "three_source_impact": -0.1102615276190476,
+        "three_source_volcanic": 0.3979775276190476
+      },
+      "uniform_global_equivalent_Gt_not_emission": {
+        "excess": 146.73516,
+        "printed_equations": 14.356250789189186,
+        "binary_isotope": 17.5733624,
+        "three_source_impact": -56.23337908571428,
+        "three_source_volcanic": 202.96853908571427
+      },
+      "interval_details": [
+        {
+          "sample": "KF-20",
+          "kg_m2": 0.028149511351351346,
+          "binary_kg_m2": 0.03445757333333333,
+          "three_source_impact_kg_m2": -0.1102615276190476,
+          "three_source_feasible": false
+        }
+      ]
+    },
+    {
+      "site": "Farm",
+      "window": "clay_plus_2cm",
+      "lo_cm": -2,
+      "hi_cm": 2,
+      "background": "Cousineau_Coulee_model",
+      "background_s_wt_pct": 0.06,
+      "background_delta_permille": 2.0,
+      "impact_delta_permille": 18.5,
+      "volcanic_delta_permille": 8.0,
+      "post_clay_density_kg_m3": 1300,
+      "clay_density_kg_m3": 2200,
+      "intervals": 2,
+      "sampled_cm": 4.0,
+      "three_source_infeasible_intervals": 1,
+      "printed_positive_from_two_negative_offsets": 0,
+      "signed_kg_m2": {
+        "excess": 0.44148,
+        "printed_equations": 0.08367078270270269,
+        "binary_isotope": 0.10302433212121209,
+        "three_source_impact": -0.09037890666666665,
+        "three_source_volcanic": 0.5318589066666666
+      },
+      "uniform_global_equivalent_Gt_not_emission": {
+        "excess": 225.1548,
+        "printed_equations": 42.67209917837837,
+        "binary_isotope": 52.54240938181817,
+        "three_source_impact": -46.093242399999994,
+        "three_source_volcanic": 271.2480424
+      },
+      "interval_details": [
+        {
+          "sample": "KF-19",
+          "kg_m2": 0.05552127135135134,
+          "binary_kg_m2": 0.06856675878787877,
+          "three_source_impact_kg_m2": 0.019882620952380962,
+          "three_source_feasible": true
+        },
+        {
+          "sample": "KF-20",
+          "kg_m2": 0.028149511351351346,
+          "binary_kg_m2": 0.03445757333333333,
+          "three_source_impact_kg_m2": -0.1102615276190476,
+          "three_source_feasible": false
+        }
+      ]
+    },
+    {
+      "site": "Farm",
+      "window": "clay_plus_8cm",
+      "lo_cm": -2,
+      "hi_cm": 8,
+      "background": "Cousineau_Coulee_model",
+      "background_s_wt_pct": 0.06,
+      "background_delta_permille": 2.0,
+      "impact_delta_permille": 18.5,
+      "volcanic_delta_permille": 8.0,
+      "post_clay_density_kg_m3": 1300,
+      "clay_density_kg_m3": 2200,
+      "intervals": 5,
+      "sampled_cm": 10.0,
+      "three_source_infeasible_intervals": 3,
+      "printed_positive_from_two_negative_offsets": 0,
+      "signed_kg_m2": {
+        "excess": 1.01244,
+        "printed_equations": 0.18642688648648648,
+        "binary_isotope": 0.2279077212121212,
+        "three_source_impact": -0.22039643809523807,
+        "three_source_volcanic": 1.2328364380952381
+      },
+      "uniform_global_equivalent_Gt_not_emission": {
+        "excess": 516.3444,
+        "printed_equations": 95.07771210810812,
+        "binary_isotope": 116.23293781818181,
+        "three_source_impact": -112.40218342857142,
+        "three_source_volcanic": 628.7465834285715
+      },
+      "interval_details": [
+        {
+          "sample": "KF-16",
+          "kg_m2": 0.016912929729729728,
+          "binary_kg_m2": 0.020428436363636362,
+          "three_source_impact_kg_m2": -0.08324902857142857,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KF-17",
+          "kg_m2": 0.029679070270270273,
+          "binary_kg_m2": 0.03601835151515152,
+          "three_source_impact_kg_m2": -0.0515894476190476,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KF-18",
+          "kg_m2": 0.05616410378378379,
+          "binary_kg_m2": 0.06843660121212121,
+          "three_source_impact_kg_m2": 0.004820944761904759,
+          "three_source_feasible": true
+        },
+        {
+          "sample": "KF-19",
+          "kg_m2": 0.05552127135135134,
+          "binary_kg_m2": 0.06856675878787877,
+          "three_source_impact_kg_m2": 0.019882620952380962,
+          "three_source_feasible": true
+        },
+        {
+          "sample": "KF-20",
+          "kg_m2": 0.028149511351351346,
+          "binary_kg_m2": 0.03445757333333333,
+          "three_source_impact_kg_m2": -0.1102615276190476,
+          "three_source_feasible": false
+        }
+      ]
+    },
+    {
+      "site": "Farm",
+      "window": "full_postboundary",
+      "lo_cm": -2,
+      "hi_cm": 38,
+      "background": "Cousineau_Coulee_model",
+      "background_s_wt_pct": 0.06,
+      "background_delta_permille": 2.0,
+      "impact_delta_permille": 18.5,
+      "volcanic_delta_permille": 8.0,
+      "post_clay_density_kg_m3": 1300,
+      "clay_density_kg_m3": 2200,
+      "intervals": 20,
+      "sampled_cm": 39.0,
+      "three_source_infeasible_intervals": 18,
+      "printed_positive_from_two_negative_offsets": 0,
+      "signed_kg_m2": {
+        "excess": 2.0990320000000002,
+        "printed_equations": 0.34763881837837834,
+        "binary_isotope": 0.44133067515151514,
+        "three_source_impact": -0.5059272247619048,
+        "three_source_volcanic": 2.6049592247619047
+      },
+      "uniform_global_equivalent_Gt_not_emission": {
+        "excess": 1070.5063200000002,
+        "printed_equations": 177.29579737297297,
+        "binary_isotope": 225.0786443272727,
+        "three_source_impact": -258.02288462857143,
+        "three_source_volcanic": 1328.5292046285715
+      },
+      "interval_details": [
+        {
+          "sample": "KF-01",
+          "kg_m2": 0.002542996756756758,
+          "binary_kg_m2": 0.003257784242424244,
+          "three_source_impact_kg_m2": -0.0573994819047619,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KF-02",
+          "kg_m2": 0.008038216216216216,
+          "binary_kg_m2": 0.010478,
+          "three_source_impact_kg_m2": -0.03835742857142858,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KF-03",
+          "kg_m2": 0.01959230702702703,
+          "binary_kg_m2": 0.025106041212121216,
+          "three_source_impact_kg_m2": -0.02293279238095238,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KF-04",
+          "kg_m2": 0.029673729729729727,
+          "binary_kg_m2": 0.03728872727272727,
+          "three_source_impact_kg_m2": -0.015213714285714294,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KF-05",
+          "kg_m2": 0.016128081081081082,
+          "binary_kg_m2": 0.02111790909090909,
+          "three_source_impact_kg_m2": -0.019929000000000002,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KF-06",
+          "kg_m2": 0.02295818270270271,
+          "binary_kg_m2": 0.029229720000000008,
+          "three_source_impact_kg_m2": -0.019840154285714288,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KF-07",
+          "kg_m2": 0.008872324324324323,
+          "binary_kg_m2": 0.01134230303030303,
+          "three_source_impact_kg_m2": -0.013970666666666668,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KF-08",
+          "kg_m2": 0.024061524324324325,
+          "binary_kg_m2": 0.030504618181818186,
+          "three_source_impact_kg_m2": -0.020258457142857147,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KF-09",
+          "kg_m2": 0.00657072,
+          "binary_kg_m2": 0.010515534545454546,
+          "three_source_impact_kg_m2": -0.004335017142857141,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KF-10",
+          "kg_m2": 0.007339729729729729,
+          "binary_kg_m2": 0.010593030303030302,
+          "three_source_impact_kg_m2": -0.014390380952380955,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KF-11",
+          "kg_m2": 0.005349535135135136,
+          "binary_kg_m2": 0.007728145454545456,
+          "three_source_impact_kg_m2": -0.018758628571428574,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KF-12",
+          "kg_m2": 0.008075234594594596,
+          "binary_kg_m2": 0.011597323636363639,
+          "three_source_impact_kg_m2": -0.013510491428571426,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KF-13",
+          "kg_m2": 5.2365405405405485e-05,
+          "binary_kg_m2": 0.001590349090909091,
+          "three_source_impact_kg_m2": 0.0021574057142857137,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KF-14",
+          "kg_m2": 0.00013698486486486483,
+          "binary_kg_m2": 0.0003332254545454545,
+          "three_source_impact_kg_m2": -0.007098074285714286,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KF-15",
+          "kg_m2": 0.0018200000000000007,
+          "binary_kg_m2": 0.0027402424242424245,
+          "three_source_impact_kg_m2": -0.02169390476190476,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KF-16",
+          "kg_m2": 0.016912929729729728,
+          "binary_kg_m2": 0.020428436363636362,
+          "three_source_impact_kg_m2": -0.08324902857142857,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KF-17",
+          "kg_m2": 0.029679070270270273,
+          "binary_kg_m2": 0.03601835151515152,
+          "three_source_impact_kg_m2": -0.0515894476190476,
+          "three_source_feasible": false
+        },
+        {
+          "sample": "KF-18",
+          "kg_m2": 0.05616410378378379,
+          "binary_kg_m2": 0.06843660121212121,
+          "three_source_impact_kg_m2": 0.004820944761904759,
+          "three_source_feasible": true
+        },
+        {
+          "sample": "KF-19",
+          "kg_m2": 0.05552127135135134,
+          "binary_kg_m2": 0.06856675878787877,
+          "three_source_impact_kg_m2": 0.019882620952380962,
+          "three_source_feasible": true
+        },
+        {
+          "sample": "KF-20",
+          "kg_m2": 0.028149511351351346,
+          "binary_kg_m2": 0.03445757333333333,
+          "three_source_impact_kg_m2": -0.1102615276190476,
+          "three_source_feasible": false
+        }
+      ]
+    }
+  ]
+}
