@@ -33,6 +33,7 @@ JOBS = [  # command, script, committed results (None: rely on the script's own a
     (PY, 'experiments/ocean-chemistry/verify-pyco2sys.py', 'experiments/ocean-chemistry/verify-pyco2sys-results.json'),
     (PY, 'experiments/heat-pulse/heat-pulse.py', 'experiments/heat-pulse/heat-pulse-results.json'),
     (PY, 'experiments/heat-pulse/direction.py', 'experiments/heat-pulse/direction-results.json'),
+    (PY, 'experiments/fire-direction/fire-direction.py', 'experiments/fire-direction/fire-direction-results.json'),
     (PY, 'experiments/first-day/timeline.py', 'experiments/first-day/timeline-results.json'),
 ]
 

@@ -44,4 +44,4 @@ The pulses were read from Figure 1 of [Morgan et al. 2013, EPSC abstract 586](ht
 ## Next
 
 1. Read the full 2013 paper for curves at 4,000–5,000 km and for sites behind the impact.
-2. Compare with charcoal records on either side of the crater. If heat was one-sided, fires should be too. This would test the impact direction with evidence from outside the crater.
+2. Compare with charcoal records on either side of the crater. If heat was one-sided, fires should be too. This would test the impact direction with evidence from outside the crater. Started in [Report 08](../fire-direction/README.md).

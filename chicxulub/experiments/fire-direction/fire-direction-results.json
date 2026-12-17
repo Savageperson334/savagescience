@@ -1,0 +1,178 @@
+{
+ "geometry": {
+  "El Rosario": {
+   "bearing_degrees": 295.8,
+   "distance_km": 2795
+  },
+  "Madrid East South": {
+   "bearing_degrees": 323.6,
+   "distance_km": 2286
+  },
+  "Berwind Canyon": {
+   "bearing_degrees": 324.0,
+   "distance_km": 2298
+  },
+  "Clear Creek North": {
+   "bearing_degrees": 323.9,
+   "distance_km": 2281
+  },
+  "Mud Buttes": {
+   "bearing_degrees": 338.0,
+   "distance_km": 3038
+  },
+  "Rock Creek East": {
+   "bearing_degrees": 338.0,
+   "distance_km": 3437
+  },
+  "Wood Mountain Creek": {
+   "bearing_degrees": 338.6,
+   "distance_km": 3461
+  },
+  "El Rosario, moved back": {
+   "bearing_degrees": 293.3,
+   "distance_km": 2517
+  }
+ },
+ "directions": {
+  "El Rosario": {
+   "allowed_by_el_rosario_alone": [
+    [
+     206,
+     25
+    ]
+   ],
+   "allowed_if_interior_did_not_burn": [
+    [
+     206,
+     263
+    ]
+   ],
+   "allowed_if_interior_burned": [
+    [
+     249,
+     25
+    ]
+   ],
+   "allowed_if_only_published_zones_count_and_interior_did_not_burn": [],
+   "proposals": {
+    "southwest": {
+     "source": "Collins et al. 2020",
+     "degrees_off_el_rosario": 71,
+     "degrees_off_interior": [
+      99,
+      114
+     ],
+     "share_of_sector_fitting": {
+      "el_rosario_alone": 0.93,
+      "interior_did_not_burn": 0.93,
+      "interior_burned": 0.0
+     }
+    },
+    "northeast": {
+     "source": "Hildebrand et al. 1998",
+     "degrees_off_el_rosario": 109,
+     "degrees_off_interior": [
+      66,
+      81
+     ],
+     "share_of_sector_fitting": {
+      "el_rosario_alone": 0.07,
+      "interior_did_not_burn": 0.0,
+      "interior_burned": 0.07
+     }
+    },
+    "northwest": {
+     "source": "Schultz & D'Hondt 1996",
+     "degrees_off_el_rosario": 19,
+     "degrees_off_interior": [
+      9,
+      24
+     ],
+     "share_of_sector_fitting": {
+      "el_rosario_alone": 1.0,
+      "interior_did_not_burn": 0.0,
+      "interior_burned": 1.0
+     }
+    }
+   }
+  },
+  "El Rosario, moved back": {
+   "allowed_by_el_rosario_alone": [
+    [
+     204,
+     23
+    ]
+   ],
+   "allowed_if_interior_did_not_burn": [
+    [
+     204,
+     263
+    ]
+   ],
+   "allowed_if_interior_burned": [
+    [
+     249,
+     23
+    ]
+   ],
+   "allowed_if_only_published_zones_count_and_interior_did_not_burn": [],
+   "proposals": {
+    "southwest": {
+     "source": "Collins et al. 2020",
+     "degrees_off_el_rosario": 68,
+     "degrees_off_interior": [
+      99,
+      114
+     ],
+     "share_of_sector_fitting": {
+      "el_rosario_alone": 0.98,
+      "interior_did_not_burn": 0.98,
+      "interior_burned": 0.0
+     }
+    },
+    "northeast": {
+     "source": "Hildebrand et al. 1998",
+     "degrees_off_el_rosario": 112,
+     "degrees_off_interior": [
+      66,
+      81
+     ],
+     "share_of_sector_fitting": {
+      "el_rosario_alone": 0.02,
+      "interior_did_not_burn": 0.0,
+      "interior_burned": 0.02
+     }
+    },
+    "northwest": {
+     "source": "Schultz & D'Hondt 1996",
+     "degrees_off_el_rosario": 22,
+     "degrees_off_interior": [
+      9,
+      24
+     ],
+     "share_of_sector_fitting": {
+      "el_rosario_alone": 1.0,
+      "interior_did_not_burn": 0.0,
+      "interior_burned": 1.0
+     }
+    }
+   }
+  }
+ },
+ "years_of_ordinary_charcoal_in_the_boundary_layer": {
+  "0.05_mm_per_year": 32.2,
+  "0.1_mm_per_year": 16.1,
+  "0.5_mm_per_year": 3.2
+ },
+ "checks": {
+  "el_rosario_moved_back_minus_published_km": 17,
+  "interior_range_km": [
+   2281,
+   3461
+  ],
+  "published_interior_range_km": [
+   2300,
+   3580
+  ]
+ }
+}
