@@ -1,0 +1,370 @@
+{
+  "ocean_by_relative_level_m": {
+    "modern": {
+      "-50": {
+        "wet_fraction": 0.6875106190210547,
+        "area_km2": 350674740.8233459,
+        "volume_km3": 1310595784.3833683,
+        "mass_kg": 1.3433606789929524e+21,
+        "mean_depth_m": 3737.354396573397
+      },
+      "0": {
+        "wet_fraction": 0.7016096619117053,
+        "area_km2": 357866161.689799,
+        "volume_km3": 1328417178.2591937,
+        "mass_kg": 1.3616276077156735e+21,
+        "mean_depth_m": 3712.050259199067
+      },
+      "50": {
+        "wet_fraction": 0.7399147975752258,
+        "area_km2": 377404250.48344547,
+        "volume_km3": 1346963328.6210673,
+        "mass_kg": 1.380637411836594e+21,
+        "mean_depth_m": 3569.020027982305
+      }
+    },
+    "file65_history66": {
+      "-50": {
+        "wet_fraction": 0.6866359401250145,
+        "area_km2": 350228598.1941465,
+        "volume_km3": 1320076287.344475,
+        "mass_kg": 1.353078194528087e+21,
+        "mean_depth_m": 3769.184738628058
+      },
+      "0": {
+        "wet_fraction": 0.6987424345292809,
+        "area_km2": 356403690.86913747,
+        "volume_km3": 1337834598.297868,
+        "mass_kg": 1.3712804632553146e+21,
+        "mean_depth_m": 3753.705790855818
+      },
+      "50": {
+        "wet_fraction": 0.7290898677270493,
+        "area_km2": 371882838.3569747,
+        "volume_km3": 1356179075.0606847,
+        "mass_kg": 1.390083551937202e+21,
+        "mean_depth_m": 3646.7912341759434
+      }
+    },
+    "file70_history69": {
+      "-50": {
+        "wet_fraction": 0.6756425830991551,
+        "area_km2": 344621277.3482358,
+        "volume_km3": 1312516883.8703637,
+        "mass_kg": 1.3453298059671228e+21,
+        "mean_depth_m": 3808.577618798855
+      },
+      "0": {
+        "wet_fraction": 0.6920060520963771,
+        "area_km2": 352967701.520916,
+        "volume_km3": 1330081721.8531368,
+        "mass_kg": 1.3633337648994653e+21,
+        "mean_depth_m": 3768.281675977425
+      },
+      "50": {
+        "wet_fraction": 0.7282133344905329,
+        "area_km2": 371435749.8945797,
+        "volume_km3": 1348342849.8649807,
+        "mass_kg": 1.3820514211116053e+21,
+        "mean_depth_m": 3630.08366924203
+      }
+    }
+  },
+  "modern_volume_relative_to_NOAA_minus_one": -0.004930952614836226,
+  "TREFHT_area_mean_K_by_record": [
+    292.462297399897,
+    292.7234409018041,
+    292.92448062047686,
+    293.33423275906864,
+    293.94360482416994,
+    294.6225440511285,
+    294.91773442661395,
+    294.7723519763742,
+    294.00931651253165,
+    293.1148723089467,
+    292.461854232059,
+    292.3614016555057
+  ],
+  "TREFHT_equal_record_mean_K": 293.47067763904806,
+  "standard_air_by_geopotential_m": {
+    "0": {
+      "temperature_K": 288.15,
+      "pressure_Pa": 101325.0,
+      "density_kg_m3": 1.225000018124288,
+      "sound_m_s": 340.293988026089,
+      "column_below_kg_m2": 0.0
+    },
+    "1000": {
+      "temperature_K": 281.65,
+      "pressure_Pa": 89874.56291621955,
+      "density_kg_m3": 1.1116425003060326,
+      "sound_m_s": 336.43397148578794,
+      "column_below_kg_m2": 1167.6196340014628
+    },
+    "5000": {
+      "temperature_K": 255.64999999999998,
+      "pressure_Pa": 54019.888188145786,
+      "density_kg_m3": 0.736115547399152,
+      "sound_m_s": 320.5293944425378,
+      "column_below_kg_m2": 4823.778947128144
+    },
+    "11000": {
+      "temperature_K": 216.64999999999998,
+      "pressure_Pa": 22632.040095007793,
+      "density_kg_m3": 0.3639176481016034,
+      "sound_m_s": 295.0694935090715,
+      "column_below_kg_m2": 8024.448706234261
+    },
+    "20000": {
+      "temperature_K": 216.64999999999998,
+      "pressure_Pa": 5474.877424281044,
+      "density_kg_m3": 0.08803468478868634,
+      "sound_m_s": 295.0694935090715,
+      "column_below_kg_m2": 9773.992400638235
+    },
+    "25000": {
+      "temperature_K": 221.64999999999998,
+      "pressure_Pa": 2511.0168179486163,
+      "density_kg_m3": 0.03946571655883876,
+      "sound_m_s": 298.45498168015223,
+      "column_below_kg_m2": 10076.222071966613
+    },
+    "32000": {
+      "temperature_K": 228.64999999999998,
+      "pressure_Pa": 868.015776620215,
+      "density_kg_m3": 0.013224964644819147,
+      "sound_m_s": 303.13115019030954,
+      "column_below_kg_m2": 10243.761551944832
+    },
+    "47000": {
+      "temperature_K": 270.65,
+      "pressure_Pa": 110.90577336731009,
+      "density_kg_m3": 0.0014275266667897412,
+      "sound_m_s": 329.79873100377444,
+      "column_below_kg_m2": 10320.965286477309
+    },
+    "51000": {
+      "temperature_K": 270.65,
+      "pressure_Pa": 66.93852812117976,
+      "density_kg_m3": 0.0008616010783511182,
+      "sound_m_s": 329.79873100377444,
+      "column_below_kg_m2": 10325.448697759055
+    },
+    "71000": {
+      "temperature_K": 214.64999999999998,
+      "pressure_Pa": 3.9563921603966064,
+      "density_kg_m3": 6.421057314412165e-05,
+      "sound_m_s": 293.7043717136331,
+      "column_below_kg_m2": 10331.871088275773
+    },
+    "84852": {
+      "temperature_K": 186.94599999999997,
+      "pressure_Pa": 0.3733803018821502,
+      "density_kg_m3": 6.957822285571988e-06,
+      "sound_m_s": 274.0962242881649,
+      "column_below_kg_m2": 10332.236453804115
+    }
+  },
+  "illustrative_water_by_depth_m": {
+    "0": {
+      "temperature_C68": 25.0,
+      "practical_salinity": 35.0,
+      "gauge_Pa": 0.0,
+      "density_kg_m3": 1023.3430584772268,
+      "column_kg_m2": 0.0
+    },
+    "100": {
+      "temperature_C68": 22.204435894753814,
+      "practical_salinity": 35.0,
+      "gauge_Pa": 1004185.9756354224,
+      "density_kg_m3": 1024.5974768597569,
+      "column_kg_m2": 102398.47202004991
+    },
+    "200": {
+      "temperature_C68": 19.781023154581007,
+      "practical_salinity": 35.0,
+      "gauge_Pa": 2009523.2561475192,
+      "density_kg_m3": 1025.6970819337866,
+      "column_kg_m2": 204914.34446498237
+    },
+    "1000": {
+      "temperature_C68": 9.032671765277293,
+      "practical_salinity": 35.0,
+      "gauge_Pa": 10082029.585884674,
+      "density_kg_m3": 1031.6465656923708,
+      "column_kg_m2": 1028080.902844975
+    },
+    "3000": {
+      "temperature_C68": 4.289039521394058,
+      "practical_salinity": 35.0,
+      "gauge_Pa": 30415739.112391386,
+      "density_kg_m3": 1041.4491787199036,
+      "column_kg_m2": 3101542.2302612397
+    },
+    "4000": {
+      "temperature_C68": 4.069268620874721,
+      "practical_salinity": 35.0,
+      "gauge_Pa": 40650826.492455505,
+      "density_kg_m3": 1045.9071488276331,
+      "column_kg_m2": 4145230.6845309567
+    },
+    "6000": {
+      "temperature_C68": 4.003978278329891,
+      "practical_salinity": 35.0,
+      "gauge_Pa": 61249674.19249477,
+      "density_kg_m3": 1054.5362222444314,
+      "column_kg_m2": 6245728.581370272
+    }
+  },
+  "PREM": {
+    "mass_kg": 5.973176947921367e+24,
+    "radial_P_diameter_s": 1213.5486664236034
+  },
+  "collision_cases": {
+    "R22": {
+      "case": "R22",
+      "diameter_km": 14,
+      "density_kg_m3": 2650,
+      "speed_km_s": 12,
+      "angle_deg": 90,
+      "mass_kg": 3807400856640589.5,
+      "energy_J": 2.7413286167812245e+23,
+      "momentum_kg_m_s": 4.568881027968708e+19,
+      "normal_momentum_kg_m_s": 4.568881027968708e+19,
+      "tangential_momentum_kg_m_s": 2797.6327632934735,
+      "diameter_crossing_s": 1.1666666666666667,
+      "source_doi": "10.1029/2021AV000627",
+      "swept_standard_air_kg": 1590530089849.6738,
+      "swept_air_to_impactor": 0.00041774694857138245
+    },
+    "A17": {
+      "case": "A17",
+      "diameter_km": 12.2,
+      "density_kg_m3": 2600,
+      "speed_km_s": 18,
+      "angle_deg": 60,
+      "mass_kg": 2472017052628811.5,
+      "energy_J": 4.0046676252586746e+23,
+      "momentum_kg_m_s": 4.44963069473186e+19,
+      "normal_momentum_kg_m_s": 3.8534932190967914e+19,
+      "tangential_momentum_kg_m_s": 2.2248153473659306e+19,
+      "diameter_crossing_s": 0.6777777777777778,
+      "source_doi": "10.1002/2017GL074879",
+      "swept_standard_air_kg": 1394680882425.743,
+      "swept_air_to_impactor": 0.0005641874035385802
+    },
+    "C20-low": {
+      "case": "C20-low",
+      "diameter_km": 17,
+      "density_kg_m3": 2630,
+      "speed_km_s": 12,
+      "angle_deg": 60,
+      "mass_kg": 6765519263272982.0,
+      "energy_J": 4.871173869556547e+23,
+      "momentum_kg_m_s": 8.118623115927578e+19,
+      "normal_momentum_kg_m_s": 7.030933862144858e+19,
+      "tangential_momentum_kg_m_s": 4.05931155796379e+19,
+      "diameter_crossing_s": 1.4166666666666667,
+      "source_doi": "10.1038/s41467-020-15269-x",
+      "swept_standard_air_kg": 2708027244161.7827,
+      "swept_air_to_impactor": 0.0004002689429712317
+    },
+    "C20-high": {
+      "case": "C20-high",
+      "diameter_km": 13,
+      "density_kg_m3": 2650,
+      "speed_km_s": 20,
+      "angle_deg": 60,
+      "mass_kg": 3048418251472075.5,
+      "energy_J": 6.096836502944151e+23,
+      "momentum_kg_m_s": 6.096836502944151e+19,
+      "normal_momentum_kg_m_s": 5.280015294269913e+19,
+      "tangential_momentum_kg_m_s": 3.0484182514720764e+19,
+      "diameter_crossing_s": 0.65,
+      "source_doi": "10.1038/s41467-020-15269-x",
+      "swept_standard_air_kg": 1583586865963.1184,
+      "swept_air_to_impactor": 0.0005194782130694852
+    }
+  },
+  "DART_energy_GJ": 10.939012904096998,
+  "water_jump_checks": [
+    {
+      "reference_GPa": 0.5,
+      "calculated_jump_GPa": 0.5010980235575964,
+      "pressure_relative_error": 0.002196047115192723,
+      "volume_relative_error": -0.0002577175624414174
+    },
+    {
+      "reference_GPa": 1,
+      "calculated_jump_GPa": 1.0001517268915951,
+      "pressure_relative_error": 0.00015172689159514974,
+      "volume_relative_error": -5.9080189852678267e-05
+    },
+    {
+      "reference_GPa": 2,
+      "calculated_jump_GPa": 2.000357356757836,
+      "pressure_relative_error": 0.00017867837891794025,
+      "volume_relative_error": -7.712167397844194e-05
+    },
+    {
+      "reference_GPa": 3,
+      "calculated_jump_GPa": 2.9992154122579358,
+      "pressure_relative_error": -0.0002615292473547859,
+      "volume_relative_error": 0.00016444446196706153
+    },
+    {
+      "reference_GPa": 4,
+      "calculated_jump_GPa": 4.001008185266521,
+      "pressure_relative_error": 0.0002520463166302278,
+      "volume_relative_error": -0.00021236742997088331
+    },
+    {
+      "reference_GPa": 6,
+      "calculated_jump_GPa": 5.99832301856658,
+      "pressure_relative_error": -0.00027949690556994256,
+      "volume_relative_error": 5.149922460701006e-06
+    },
+    {
+      "reference_GPa": 8,
+      "calculated_jump_GPa": 8.001788780195648,
+      "pressure_relative_error": 0.00022359752445599845,
+      "volume_relative_error": -0.0001026901986199702
+    }
+  ],
+  "fluid_tests": {
+    "wet_bed": [
+      {
+        "cells": 100,
+        "mean_absolute_error": 0.023846765315211318,
+        "max_balance_error": 2.220446049250313e-16
+      },
+      {
+        "cells": 200,
+        "mean_absolute_error": 0.014716794442570423,
+        "max_balance_error": 2.220446049250313e-16
+      },
+      {
+        "cells": 400,
+        "mean_absolute_error": 0.008830520958108004,
+        "max_balance_error": 1.1102230246251565e-16
+      }
+    ],
+    "sod": [
+      {
+        "cells": 100,
+        "mean_absolute_error": 0.0245840397231949,
+        "max_balance_error": 4.440892098500626e-16
+      },
+      {
+        "cells": 200,
+        "mean_absolute_error": 0.016791134556949815,
+        "max_balance_error": 1.3877787807814457e-16
+      },
+      {
+        "cells": 400,
+        "mean_absolute_error": 0.011031185936317382,
+        "max_balance_error": 0.0
+      }
+    ]
+  }
+}
