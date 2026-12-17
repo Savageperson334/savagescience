@@ -5,7 +5,7 @@ Updated 2026-12-17. One living execution queue. Goal: reconstruct physically pla
 ## Current state
 
 - **Reference:** [native data and scenarios](reference/README.md) are indexed; common age, coordinate, units and source compatibility remain unresolved.
-- **First day:** the [Tanis/antipode timeline](experiments/first-day/README.md) contains 19 timing rows but only one strength estimate; launch assumptions and the ground-motion source need checking.
+- **First day:** the [Tanis/antipode timeline](experiments/first-day/README.md) contains 19 timing rows. Heat now has a [conditional value at Tanis](experiments/heat-pulse/DIRECTION.md), and [fire evidence](experiments/fire-direction/BURN-SHARE.md) is being tested against impact direction. Most other strengths are unknown; launch assumptions and the ground-motion source need checking.
 - **Aftermath:** [ocean chemistry](experiments/ocean-chemistry/TRANSIENT.md) has equilibrium and transient models and a PyCO2SYS comparison. Deposition, buffering, climate and proxy age remain unresolved.
 - **Crater:** the [modern model](modern-model/README.md) and original borehole data constrain a reduced structure; real regional seismic/gravity volumes remain missing.
 

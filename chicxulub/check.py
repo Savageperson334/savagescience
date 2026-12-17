@@ -34,6 +34,9 @@ JOBS = [  # command, script, committed results (None: rely on the script's own a
     (PY, 'experiments/heat-pulse/heat-pulse.py', 'experiments/heat-pulse/heat-pulse-results.json'),
     (PY, 'experiments/heat-pulse/direction.py', 'experiments/heat-pulse/direction-results.json'),
     (PY, 'experiments/fire-direction/fire-direction.py', 'experiments/fire-direction/fire-direction-results.json'),
+    (PY, 'experiments/el-rosario/evaluate.py', 'experiments/el-rosario/results.json'),
+    (PY, 'experiments/el-rosario/regional.py', 'experiments/el-rosario/regional-results.json'),
+    (PY, 'experiments/fire-direction/burn-share.py', 'experiments/fire-direction/burn-share-results.json'),
     (PY, 'experiments/first-day/timeline.py', 'experiments/first-day/timeline-results.json'),
 ]
 
@@ -58,6 +61,8 @@ def differences(new, old, path=''):
             return [] if abs(new-old) <= 1e-7 else [f'{path}: {new} vs committed {old}']
         if path.endswith('/max_relative_alkalinity_anomaly_residual'):
             return [] if abs(new-old) <= 1e-5 else [f'{path}: {new} vs committed {old}']
+        if path.endswith(('/relative_energy_closure', '/maximum_relative_energy_residual')):
+            return [] if max(abs(new), abs(old)) <= 1e-9 else [f'{path}: {new} vs committed {old}']
         tiny = 'difference' in path or 'error' in path or 'coarse_fine' in path
         return [] if tiny or math.isclose(new, old, rel_tol=1e-3, abs_tol=.011 if abs(old) < 10 and 'mgal' in path else 0) else [f'{path}: {new} vs committed {old}']
     return [] if new == old else [f'{path}: {new!r} vs committed {old!r}']

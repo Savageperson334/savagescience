@@ -4,7 +4,7 @@ Run: python chicxulub/experiments/fire-direction/fire-direction.py [--figure FIL
 
 Rule from Morgan et al. (2013), applied at every travel direction from 0 to 359 degrees:
   0-60 degrees off the travel direction   ejecta heat can light dry litter
-  60-90                                   no published result; fits either reading
+  60-90                                   published curve not yet read; fits either reading
   90-180 (behind the impact)              ejecta heat too weak to light any plants
 The western interior of North America is read two ways, because the papers disagree.
 Fires lit by the impact plume itself, not by falling ejecta, are outside this rule.
