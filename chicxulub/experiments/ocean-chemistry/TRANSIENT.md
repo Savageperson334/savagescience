@@ -6,7 +6,25 @@
 
 - `node carbonate-box.js` produced JSON exactly equal to the committed equilibrium output (74 cases including the sensitivities, five checks).
 - `python transient-box.py` (Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0) generates [transient-results.json](transient-results.json), with 72 core scenarios, four NOx sensitivity scenarios and two controls. The 74 equilibrium states are separately solved using SciPy's Brent root method, fixing TA and DIC rather than the original JS's combined carbon inventory/pH equation.
-- Numerical agreement: max final pH difference 5.7e-12; max pCO2 difference 2.7e-9 microatm, across 74 cases. Both solvers use the same carbonate constants, so this tests arithmetic and partitioning, not the accuracy of the simplified chemical formulation. PyCO2SYS 1.8.3.4 could not be installed from the available package index; external chemistry verification remains outstanding. [PyCO2SYS documentation](https://pyco2sys.readthedocs.io/en/latest/co2sys_nd/), [version](https://pypi.org/project/PyCO2SYS/1.8.3.4/).
+- Numerical agreement: max final pH difference 5.7e-12; max pCO2 difference 2.7e-9 microatm, across 74 cases. Both solvers use the same carbonate constants, so this tests arithmetic and partitioning, not the accuracy of the simplified chemical formulation. PyCO2SYS 1.8.3.4 could not be installed in that environment; the external check was done on 17 December (next section). [PyCO2SYS documentation](https://pyco2sys.readthedocs.io/en/latest/co2sys_nd/), [version](https://pypi.org/project/PyCO2SYS/1.8.3.4/).
+
+## Check against PyCO2SYS (17 December)
+
+[verify-pyco2sys.py](verify-pyco2sys.py) re-solves every case with PyCO2SYS chemistry and separately written equations ([results](verify-pyco2sys-results.json)).
+
+- **Equilibrium, 74 cases:** pH changes agree within 0.0006 and pCO2 within 0.05%.
+- **Transient, 72 cases:** peak pH changes agree within 0.008. The same number of cases, 46, reach a drop of 0.25.
+
+Both use carbonate constants from Lueker et al. 2000, so this tests the simplified chemistry and the solvers, not the scenarios. It also gives how long pH stays at least 0.25 lower:
+
+| Depth | S | Cases reaching the drop | Median duration | Longest |
+|---:|---:|---:|---:|---:|
+| 50 m | 67 Gt | 9 of 18 | 0.5 y | 1.2 y |
+| 50 m | 325 Gt | 17 of 18 | 2.9 y | 28.4 y |
+| 100 m | 67 Gt | 6 of 18 | 0.1 y | 0.5 y |
+| 100 m | 325 Gt | 14 of 18 | 1.4 y | 8.4 y |
+
+Every duration is shorter than the roughly 100–1000 years that the Geulhemmerberg clay is taken to represent. For 67 Gt to reach the drop at all, the acid must rain out quickly: an e-folding time under 68–440 days for a 50 m surface layer, or 9–73 days for 100 m, depending on mixing and gas exchange.
 
 ## Model and interfaces
 
@@ -59,4 +77,4 @@ For a modern-mass atmosphere an independent +250 ppm increment corresponds to ~1
 - OC05 (conditional persistence mismatch): in the tested rate/closed-box scenarios none sustain -0.25 pH at 100 or 1000 years; interpret alongside temporal uncertainty and missing forcing, not as rejection of the observed proxy or proof of a unique carbon source.
 - OC06 (independent proxy family): terrestrial leaf-gas-exchange and stomata supply separate pCO2 constraints. Age, calibration, resolution and shared fossil data need explicit dependency tags; competing reconstructions must not be averaged as if identical time/space samples.
 
-Next: actual PyCO2SYS consistency test; acquire original workbook and supplement under verified permissions; derive pH proxy observation operators with age and uncertainty (rather than direct matching arbitrary checkpoints); introduce depth-dependent climate priors, time-dependent forcing, carbonate buffering and biological export with transparent inventory constraints; reproduce a Tyrrell benchmark using the published settings. Proposed register links F25/F26/F32/F34, I12/I14/I15, pending coordinated merge. 
+Next: acquire original workbook and supplement under verified permissions; derive pH proxy observation operators with age and uncertainty (rather than direct matching arbitrary checkpoints); introduce depth-dependent climate priors, time-dependent forcing, carbonate buffering and biological export with transparent inventory constraints; reproduce a Tyrrell benchmark using the published settings. Proposed register links F25/F26/F32/F34, I12/I14/I15, pending coordinated merge. 

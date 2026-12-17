@@ -30,11 +30,11 @@ We are building the inputs and numerical interfaces before attempting a global c
 ```sh
 git clone https://github.com/Savageperson334/savagescience.git
 cd savagescience
-python -m pip install numpy scipy h5py matplotlib
+python -m pip install -r chicxulub/requirements.txt
 python chicxulub/check.py
 ```
 
-Node.js must also be installed. The runner checks 16 bundled calculations against numerical assertions or committed results, using local inputs; passing these checks is not independent validation of the actual impact. Some separate reference and acquisition scripts have additional dependencies or data requirements.
+Node.js must also be installed. The runner checks 18 bundled calculations against numerical assertions or committed results, using local inputs; passing these checks is not independent validation of the actual impact. The same checks run automatically on every pull request and every push to `main`. Some separate reference and acquisition scripts have additional dependencies or data requirements.
 
 ## Secondary research
 

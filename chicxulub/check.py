@@ -1,5 +1,5 @@
 """Re-run the bundled Chicxulub numerical checks and compare committed results.
-Run from anywhere: python chicxulub/check.py (numpy, scipy, h5py; Node.js).
+Run from anywhere: python chicxulub/check.py (pip install -r chicxulub/requirements.txt; Node.js).
 Requires bundled original inputs; no downloads or working-tree output writes.
 Not a complete scientific validation suite.
 """
@@ -30,6 +30,8 @@ JOBS = [  # command, script, committed results (None: rely on the script's own a
     (PY, 'experiments/tsunami-travel.py', 'experiments/tsunami-travel-results.json'),
     (NODE, 'experiments/ocean-chemistry/carbonate-box.js', 'experiments/ocean-chemistry/carbonate-box-results.json'),
     (PY, 'experiments/ocean-chemistry/transient-box.py', 'experiments/ocean-chemistry/transient-results.json'),
+    (PY, 'experiments/ocean-chemistry/verify-pyco2sys.py', 'experiments/ocean-chemistry/verify-pyco2sys-results.json'),
+    (PY, 'experiments/first-day/timeline.py', 'experiments/first-day/timeline-results.json'),
 ]
 
 
