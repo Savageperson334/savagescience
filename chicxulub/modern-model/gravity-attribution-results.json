@@ -1,0 +1,181 @@
+{
+ "radius_bins_km": [
+  [
+   0,
+   10
+  ],
+  [
+   15,
+   25
+  ],
+  [
+   30,
+   40
+  ],
+  [
+   35,
+   45
+  ],
+  [
+   55,
+   65
+  ],
+  [
+   85,
+   95
+  ]
+ ],
+ "full_profile_mgal": [
+  -66.3,
+  -65.03,
+  -53.58,
+  -48.85,
+  -25.13,
+  -13.91
+ ],
+ "by_material_mgal": {
+  "sediment": [
+   -17.82,
+   -15.0,
+   -9.88,
+   -8.69,
+   -8.63,
+   -8.24
+  ],
+  "suevite": [
+   -3.74,
+   -3.73,
+   -3.71,
+   -3.76,
+   -3.7,
+   -3.2
+  ],
+  "melt": [
+   -35.88,
+   -34.94,
+   -10.75,
+   -4.24,
+   -5.81,
+   -1.16
+  ],
+  "damaged": [
+   -10.96,
+   -11.72,
+   -27.54,
+   -30.11,
+   -5.13,
+   -0.68
+  ],
+  "mantle": [
+   2.1,
+   0.36,
+   -1.7,
+   -2.05,
+   -1.86,
+   -0.62
+  ]
+ },
+ "attribution_sum_error_mgal": 3.889433315862334e-06,
+ "target_center_minus_ring_mgal": 11.0,
+ "cases": {
+  "v0.2": {
+   "profile_mgal": [
+    -66.3,
+    -65.03,
+    -53.58,
+    -48.85,
+    -25.13,
+    -13.91
+   ],
+   "center_minus_ring_mgal": -17.45
+  },
+  "flat_1km_cover": {
+   "profile_mgal": [
+    -58.26,
+    -58.98,
+    -50.51,
+    -46.54,
+    -24.59,
+    -13.86
+   ],
+   "center_minus_ring_mgal": -11.72
+  },
+  "melt_contrast_-125": {
+   "profile_mgal": [
+    -42.07,
+    -41.44,
+    -46.33,
+    -45.98,
+    -21.2,
+    -13.12
+   ],
+   "center_minus_ring_mgal": 3.92
+  },
+  "uplift_local_law": {
+   "profile_mgal": [
+    -57.81,
+    -60.94,
+    -52.77,
+    -48.3,
+    -24.98,
+    -13.87
+   ],
+   "center_minus_ring_mgal": -9.51
+  },
+  "uplift_brocher": {
+   "profile_mgal": [
+    -46.45,
+    -55.46,
+    -51.68,
+    -47.57,
+    -24.77,
+    -13.81
+   ],
+   "center_minus_ring_mgal": 1.12
+  },
+  "cover+melt": {
+   "profile_mgal": [
+    -33.19,
+    -34.89,
+    -43.43,
+    -43.88,
+    -20.7,
+    -13.08
+   ],
+   "center_minus_ring_mgal": 10.69
+  },
+  "cover+uplift_brocher": {
+   "profile_mgal": [
+    -37.23,
+    -49.0,
+    -48.56,
+    -45.23,
+    -24.23,
+    -13.76
+   ],
+   "center_minus_ring_mgal": 8.0
+  },
+  "cover+melt+uplift_local_law": {
+   "profile_mgal": [
+    -24.2,
+    -30.63,
+    -42.6,
+    -43.32,
+    -20.54,
+    -13.04
+   ],
+   "center_minus_ring_mgal": 19.12
+  },
+  "cover+melt+uplift_brocher": {
+   "profile_mgal": [
+    -12.16,
+    -24.92,
+    -41.49,
+    -42.57,
+    -20.34,
+    -12.98
+   ],
+   "center_minus_ring_mgal": 30.41
+  }
+ }
+}

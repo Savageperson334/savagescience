@@ -1,5 +1,5 @@
 "id","parameter","value_or_reference_cases","unit","evidence_class","inference_chain","source","limitations"
-"P01","event_age","~66","Ma","inferred_strong","40Ar/39Ar impact glass, U-Pb boundary ash, stratigraphic association","https://doi.org/10.1126/science.1233948","calibration/systematic uncertainties; no exact date"
+"P01","event_age","~66","Ma","inferred_strong","40Ar/39Ar impact glass, U-Pb boundary ash, stratigraphic association","https://doi.org/10.1126/science.1230492","calibration/systematic uncertainties; no exact date"
 "P02","impact_location","Yucatan crater","geographic","observed_and_inferred","gravity anomaly, seismic reflection/refraction, drilling","https://doi.org/10.1029/2021JE006938","paleocoordinates require plate reconstruction"
 "P03","final_crater_diameter","~180-200","km","geophysical_inference","gravity, seismic structural boundaries","https://doi.org/10.1029/2023EA003383","define rim vs ring vs basin; not transient diameter"
 "P04","impactor_type","carbonaceous-type","categorical","proxy_inference","Ru isotope ratios at three K-Pg sites vs meteorites","https://doi.org/10.1126/science.adk4868","does not identify precise mineralogy, porosity or density"

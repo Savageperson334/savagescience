@@ -1,0 +1,151 @@
+{
+ "distance_km": 3050.0,
+ "ballistic_flight_by_launch_angle_deg": {
+  "30": {
+   "speed_km_s": 4.978,
+   "flight_min": 12.98,
+   "apex_km": 475,
+   "flight_with_rotation_min": 12.65
+  },
+  "45": {
+   "speed_km_s": 4.954,
+   "flight_min": 17.22,
+   "apex_km": 871,
+   "flight_with_rotation_min": 16.64
+  },
+  "50": {
+   "speed_km_s": 5.073,
+   "flight_min": 19.18,
+   "apex_km": 1066,
+   "flight_with_rotation_min": 18.45
+  },
+  "60": {
+   "speed_km_s": 5.559,
+   "flight_min": 25.02,
+   "apex_km": 1676,
+   "flight_with_rotation_min": 23.71
+  },
+  "70": {
+   "speed_km_s": 6.605,
+   "flight_min": 38.66,
+   "apex_km": 3144,
+   "flight_with_rotation_min": null
+  },
+  "75": {
+   "speed_km_s": 7.571,
+   "flight_min": 58.22,
+   "apex_km": 5188,
+   "flight_with_rotation_min": null
+  },
+  "79": {
+   "speed_km_s": 8.822,
+   "flight_min": 113.27,
+   "apex_km": 10336,
+   "flight_with_rotation_min": null
+  }
+ },
+ "fall_from_70km_by_diameter_mm": {
+  "0.25": {
+   "ground_speed_m_s": 1.93,
+   "fall_min": 222.6,
+   "fall_min_density_2000": 285.1
+  },
+  "0.3": {
+   "ground_speed_m_s": 2.35,
+   "fall_min": 174.8,
+   "fall_min_density_2000": 222.2
+  },
+  "0.5": {
+   "ground_speed_m_s": 3.86,
+   "fall_min": 94.4,
+   "fall_min_density_2000": 117.6
+  },
+  "1.0": {
+   "ground_speed_m_s": 7.03,
+   "fall_min": 46.3,
+   "fall_min_density_2000": 56.4
+  },
+  "1.4": {
+   "ground_speed_m_s": 9.13,
+   "fall_min": 34.1,
+   "fall_min_density_2000": 41.3
+  },
+  "3.0": {
+   "ground_speed_m_s": 14.96,
+   "fall_min": 18.9,
+   "fall_min_density_2000": 22.4
+  }
+ },
+ "ground_arrival_min_by_diameter_then_angle": {
+  "0.25": {
+   "30": 235.6,
+   "45": 239.8,
+   "50": 241.8,
+   "60": 247.6
+  },
+  "0.3": {
+   "30": 187.8,
+   "45": 192.0,
+   "50": 194.0,
+   "60": 199.8
+  },
+  "0.5": {
+   "30": 107.4,
+   "45": 111.6,
+   "50": 113.6,
+   "60": 119.4
+  },
+  "1.0": {
+   "30": 59.3,
+   "45": 63.5,
+   "50": 65.5,
+   "60": 71.3
+  },
+  "1.4": {
+   "30": 47.1,
+   "45": 51.3,
+   "50": 53.3,
+   "60": 59.1
+  },
+  "3.0": {
+   "30": 31.9,
+   "45": 36.1,
+   "50": 38.1,
+   "60": 43.9
+  }
+ },
+ "smallest_single_sphere_mm_on_ground_by_120_min": {
+  "45": 0.464,
+  "60": 0.497
+ },
+ "published_comparison": {
+  "curtain_30_to_60_deg_min": [
+   13,
+   25
+  ],
+  "fireball_70_to_79_deg_min": [
+   38,
+   120
+  ],
+  "P_S_Rayleigh_min": [
+   6,
+   10,
+   13
+  ],
+  "surge_window_min": [
+   13,
+   120
+  ],
+  "spherule_diameter_mm": [
+   0.3,
+   1.4
+  ]
+ },
+ "checks": {
+  "kepler_vs_rk4_s": 4.962946604791796e-07,
+  "range_vs_rk4_km": 1.3773172019559965e-06,
+  "fall_refinement_min": 3.096763709891093e-05,
+  "standard_density_11km_kg_m3": 0.3639188952921145,
+  "stokes_limit_ratio": 1.0116486278948464
+ }
+}
