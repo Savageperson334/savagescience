@@ -4,7 +4,7 @@ Tanis,Seismic,First S wave,10.5,,calculated,,unknown,"iasp91 modern Earth model,
 Tanis,Seismic,Surface waves,12.7,14.5,calculated,,unknown,group speed 3.5-4.0 km/s,published 13 min,https://doi.org/10.1073/pnas.1817407116
 Tanis,Ejecta,Ejecta enters air,13.0,25.0,calculated,,unknown,launch at 30-60 degrees,published 13-25 min,https://doi.org/10.1073/pnas.1817407116
 Tanis,Ejecta,Steep late ejecta,38.7,113.3,calculated,,unknown,launch at 70-79 degrees,published 38-120 min,https://doi.org/10.1073/pnas.1817407116
-Tanis,Heat,Heat pulse begins,13.0,,linked,peak 5.8-18.6 kW/m2,generic model,starts when ejecta enters the air; end not known; strength is for a generic distant site and may differ greatly with direction from the crater,,https://www.lpi.usra.edu/meetings/lpsc2009/pdf/2342.pdf; heat-pulse/README.md
+Tanis,Heat,Heat pulse begins,13.0,,linked,"below plant ignition, or up to 56 kW/m2",conditional model,"starts when ejecta enters the air; end not known; weak if the asteroid travelled southwest (best supported), up to the peak shown if northwest; curve is for 2000-2500 km",,https://meetingorganizer.copernicus.org/EPSC2013/EPSC2013-586-1.pdf; heat-pulse/DIRECTION.md
 Tanis,Ejecta,1.0-1.4 mm spherules land,47.1,71.3,calculated,,unknown,single-grain fall; collective fall is earlier,,REPORT-02.md
 Tanis,Ejecta,0.3 mm spherules land,187.8,199.8,calculated,,unknown,single-grain fall; collective fall is earlier,,REPORT-04.md
 Tanis,Water,Local surges,13,120,published,no depth or speed registered,unknown,ballistic bounds on embedded ejecta,,https://doi.org/10.1073/pnas.1817407116

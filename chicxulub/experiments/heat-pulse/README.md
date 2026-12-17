@@ -47,7 +47,7 @@ The model holds the supplied energy to within 0.4%, and a finer grid gives the s
 ## Limits
 
 - **One ejecta scenario.** It assumes 0.5 g/cm² of 0.25 mm spherules entering at 8 km/s and 45°, with the peak inflow at 10 minutes. It is not a model of Tanis or the antipode.
-- **Direction matters.** [Morgan et al. 2013](https://doi.org/10.1002/2013JG002428) finds enough heat for fires several thousand km downrange, but too little at most uprange sites (abstract only, not read in full). Either site could therefore have had much less than these curves.
+- **Direction matters.** [Morgan et al. 2013](https://doi.org/10.1002/2013JG002428) finds enough heat for fires several thousand km downrange, but too little at most uprange sites (abstract only, not read in full). Either site could therefore have had much less than these curves. [Report 07](DIRECTION.md) works this through for Tanis.
 - Full reflection is a limit, not a prediction. Real dust also absorbs and emits.
 - The curves stop at 67 minutes. The fully reflected one is still at 1.8 kW/m² then, so its total is slightly low.
 - The ground model has no boiling water, evaporation, plants or fire. Moist ground above 100 °C would be cooler than shown.
@@ -56,5 +56,5 @@ The model holds the supplied energy to within 0.4%, and a finer grid gives the s
 ## Next
 
 1. Read the curve in Johnson et al. 2026 directly and compare it with this one.
-2. Find heat by distance and direction in Morgan et al. 2013, then replace the generic value for Tanis.
+2. Find heat by distance and direction in Morgan et al. 2013, then replace the generic value for Tanis. Started in [Report 07](DIRECTION.md): the answer depends on which way the asteroid was travelling.
 3. Add water to the soil model, since it matters most in the hottest cases.
