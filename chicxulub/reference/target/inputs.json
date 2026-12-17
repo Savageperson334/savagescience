@@ -1,0 +1,43 @@
+{
+  "coordinate_convention": "Local idealized Cartesian east, north, depth below sea level in km; origin impact center; no geographic rotation implied.",
+  "domain_half_width_km": 160,
+  "domain_bottom_km": 50,
+  "gravity_m_s2": 9.80665,
+  "sea_level_air_pressure_Pa": 101325,
+  "materials": {
+    "seawater": {"density_kg_m3": 1025},
+    "calcite": {"density_kg_m3": 2710, "formula": "CaCO3", "CO2_equivalent_mass_fraction": 0.43971},
+    "dolomite": {"density_kg_m3": 2850, "formula": "CaMg(CO3)2", "CO2_equivalent_mass_fraction": 0.47732},
+    "anhydrite": {"density_kg_m3": 2960, "formula": "CaSO4", "S_mass_fraction": 0.23553},
+    "gypsum": {"density_kg_m3": 2320, "formula": "CaSO4*2H2O", "S_mass_fraction": 0.18624},
+    "siliciclastic_proxy": {"density_kg_m3": 2650},
+    "upper_crust": {"density_kg_m3": 2700},
+    "middle_crust": {"density_kg_m3": 2850},
+    "lower_crust": {"density_kg_m3": 3000},
+    "mantle": {"density_kg_m3": 3300}
+  },
+  "crust": {"middle_top_km_below_seafloor": 8, "lower_top_km_below_seafloor": 15, "moho_km_below_seafloor": 34.5},
+  "composition": {
+    "ward_uniform": {
+      "upper": {"dolomite": 0.4, "calcite": 0.29, "anhydrite": 0.28, "siliciclastic_proxy": 0.03},
+      "lower": {"dolomite": 0.4, "calcite": 0.29, "anhydrite": 0.28, "siliciclastic_proxy": 0.03}
+    },
+    "artemieva_layered": {
+      "upper": {"calcite": 0.75, "anhydrite": 0.25},
+      "lower": {"calcite": 0.4, "anhydrite": 0.6}
+    }
+  },
+  "scenarios": {
+    "flat_center": {"geometry": "flat", "center_water_km": 0.15, "center_sediment_km": 3.0},
+    "NE_basin": {"geometry": "directional", "center_water_km": 0.15, "center_sediment_km": 3.0, "axis_azimuth_deg": 45, "axis_distance_km": 100, "deep_water_km": 1.5, "deep_sediment_km": 4, "shallow_water_km": 0.0, "shallow_sediment_km": 3},
+    "range_radial": {"geometry": "radial", "center_water_km": 0.15, "center_sediment_km": 3.0, "radii_km": [0, 50, 150], "water_km": [0.15, 1, 3]},
+    "collins_NW_endmember": {"geometry": "flat", "center_water_km": 0, "center_sediment_km": 3},
+    "collins_NE_endmember": {"geometry": "flat", "center_water_km": 2, "center_sediment_km": 4}
+  },
+  "sources": {
+    "geometry": ["https://doi.org/10.1038/ngeo103", "https://doi.org/10.1016/j.epsl.2008.03.032", "https://doi.org/10.1029/2021AV000627", "https://doi.org/10.1002/2017GL074879"],
+    "composition": ["https://geoweb.princeton.edu/archival/keller/Ward_et_all_1995_geology.pdf", "https://acp.copernicus.org/articles/16/13185/2016/", "https://doi.org/10.1002/2017GL074879"],
+    "mineral_density": ["https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-18844.pdf"],
+    "crust_context": ["https://doi.org/10.1029/2007JB005393", "https://doi.org/10.1016/j.epsl.2009.04.033"]
+  }
+}
