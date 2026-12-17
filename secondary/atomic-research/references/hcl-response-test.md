@@ -26,7 +26,7 @@ Compute the all-electron MP2 energy in an axial field. Optimize the zero-field s
 | aug-cc-pVDZ | 529.38 | 0.9939 | 0.01866 | 0.01870 | 0.01867 |
 | aug-cc-pVTZ | 539.61 | 1.0731 | 0.02134 | 0.02138 | 0.02135 |
 
-Run with Python and PySCF 2.15.1, NumPy and SciPy. From the project root run `python analysis/hcl_finite_field.py aug-cc-pVDZ` and `python analysis/hcl_finite_field.py aug-cc-pVTZ`. The two methods of extracting response from the same energy surface give an internal numerical check. The cross-check against spectroscopy uses different physical inputs. The larger basis gives a response about 23% above the Smith-based estimate. Its dipole slope is about 13% higher and its stiffness about 4.5% higher. Because the slope is squared, its error dominates. The basis-set shift exceeds the field-step shift. These calculations establish neither a converged ab initio value nor experimental validation.
+Run with Python and PySCF 2.15.1, NumPy and SciPy. from the atomic-research directory run `python analysis/hcl_finite_field.py aug-cc-pVDZ` and `python analysis/hcl_finite_field.py aug-cc-pVTZ`. The two methods of extracting response from the same energy surface give an internal numerical check. The cross-check against spectroscopy uses different physical inputs. The larger basis gives a response about 23% above the Smith-based estimate. Its dipole slope is about 13% higher and its stiffness about 4.5% higher. Because the slope is squared, its error dominates. The basis-set shift exceeds the field-step shift. These calculations establish neither a converged ab initio value nor experimental validation.
 
 ## What to measure or eliminate next
 

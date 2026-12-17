@@ -1,14 +1,14 @@
 # Chicxulub: planetary impact reconstruction
 
-Started 2026-12-14. Independent SavageScience side project. Research and reproducibility first; no new discovery or integrated simulation claimed.
+Started 2026-12-14. **Primary SavageScience research project as of 2026-12-17.** Research and reproducibility first; no new discovery or integrated simulation claimed.
 
 ## Objective
 
 Reconstruct the 66 Ma event as a set of coupled, time-dependent physical fields on the actual Late Cretaceous Earth. Ask what conditions existed at any paleolocation from seconds to decades after impact, with particular attention to the first day, far field and antipode. Separate measurable ground motion, air overpressure, radiative flux, near-surface air temperature, ocean waves, aerosol opacity and ecological stress: these are not interchangeable. The present-day crater and its 66 Myr geological evolution are now core components of the reconstruction, not optional extensions. Global aftermath modeling now proceeds in parallel using distinct published reference scenarios.
 
-## Current development sequence (2026-12-16)
+## Current development sequence (2026-12-17)
 
-**Start here: [BREADTH-FIRST.md](BREADTH-FIRST.md).** Results so far: [Report 01](experiments/REPORT-01.md), [Report 02](experiments/REPORT-02.md), [Report 03](experiments/REPORT-03.md), [Report 04](experiments/REPORT-04.md). Rerun every calculation with `python chicxulub/check.py`. We now pursue five parallel programs: ancient Earth, collision, first-day propagation, environmental aftermath and surviving evidence. [facet-inventory.csv](facet-inventory.csv) tracks 40 facets, their evidence stages, required variables and next actions. Prioritize broad acquisition and model interfaces before deeper crater tuning. The earlier master plan remains the detailed crater branch roadmap.
+**Start here: [ROADMAP.md](ROADMAP.md)** for the current execution queue and file map; [BREADTH-FIRST.md](BREADTH-FIRST.md) defines the wider program. Results so far: [Report 01](experiments/REPORT-01.md), [Report 02](experiments/REPORT-02.md), [Report 03](experiments/REPORT-03.md), [Report 04](experiments/REPORT-04.md). See also the [ocean chemistry experiment](experiments/ocean-chemistry/TRANSIENT.md). Rerun the bundled numerical checks with `python chicxulub/check.py` (from repository root). We now pursue five parallel programs: ancient Earth, collision, first-day propagation, environmental aftermath and surviving evidence. [facet-inventory.csv](facet-inventory.csv) tracks 40 facets, their evidence stages, required variables and next actions. Prioritize broad acquisition and model interfaces before deeper crater tuning. The earlier master plan remains the detailed crater branch roadmap.
 
 ## Detailed crater branch plan (2026-12-15)
 
@@ -20,7 +20,7 @@ Reconstruct the 66 Ma event as a set of coupled, time-dependent physical fields 
 - [modern-model/](modern-model/): existing numerical constraints, reduced melt-volume model, selected core observations and seismic importer; [acquisition status](modern-model/acquisition.md).
 - [quantities.csv](quantities.csv) and [cross-references.csv](cross-references.csv): source-linked quantitative records and model dependencies.
 
-The first deliverable is a provisional modern crater volume with provenance masks and testable gravity/seismic forward operators. Real seismic binaries are still unacquired. The modern model is not yet a measured 3D reconstruction; neither full simulation has run. The master plan supersedes the earlier ordering below, which remains as historical context and a downstream research inventory.
+The first deliverable of the crater branch is a provisional modern crater volume with provenance masks and testable gravity/seismic forward operators. Real seismic binaries are still unacquired. The modern model is not yet a measured 3D reconstruction; neither full simulation has run. The master plan remains a detailed crater roadmap; the breadth-first program and current execution queue govern project-wide priority.
 
 ## Initial source survey
 
@@ -50,7 +50,7 @@ This is an initial targeted survey, not an exhaustive systematic review. Additio
 
 ## Data acquisition
 
-See [data-sources.csv](data-sources.csv). Prioritize original output, inputs and observation tables before digitizing figures. The only vendored external files are the three small Collins 2020 source archives (collins-2020/); no large datasets are included. Record source DOI/version, file names, checksums, license, coordinate frame, units, missing-value policy, resolution and whether observed, interpreted or simulated. Keep original files immutable and outside Git unless redistribution and size are appropriate. A derived value from another model is not independent validation.
+See [data-sources.csv](data-sources.csv). Prioritize original output, inputs and observation tables before digitizing figures. The [acquisition report](data-acquisition/ACQUISITION-REPORT-01.md) now lists 12 original assets (16.29 MB), in addition to small Collins inputs and metadata. The [reference layer](reference/README.md) indexes and checks selected files. Major seismic volumes and complete hydrocode/climate output remain unacquired. Record source DOI/version, file names, checksums, license, coordinate frame, units, missing-value policy, resolution and whether observed, interpreted or simulated. Keep original files immutable and outside Git unless redistribution and size are appropriate. A derived value from another model is not independent validation.
 
 ## Initial physical anchors
 
@@ -95,7 +95,7 @@ Common output schema: scenario_id, model_id, variable, t_since_impact_s, paleola
 
 Start with Python NumPy/SciPy/xarray/netCDF4/pandas/matplotlib. GeoClaw and SPECFEM3D_GLOBE are candidate open solvers for later stages; iSALE is restricted and PlanetWRF available by request, so first reproduce public outputs, not proprietary solvers. Use the published tsunami initial-condition files rather than inventing a source from impact energy. Reduced physical tests: sphere mass and kinetic energy; great-circle distances; shallow-water speed sqrt(g*h) in constant depth; diffusion and energy balance for prescribed flux; conservation checks. These are sanity checks, not event simulations. For temperature, distinguish thermal radiation absorbed by the surface from atmospheric sensible heat, latent heat, convection and subsurface diffusion. For seismic waves do not estimate ground acceleration from total impact energy alone.
 
-Current milestone order is in the master plan: modern geometry and forward geophysics, geological evolution and preimpact target, collision reproduction, joint inversion, and finally global consequences.
+The crater-branch milestone order remains in the master plan. The project-wide priority order is in [ROADMAP.md](ROADMAP.md), covering reference integration, first-day chronology, aftermath coupling and modern evidence in parallel.
 
 ## Scientific standards
 

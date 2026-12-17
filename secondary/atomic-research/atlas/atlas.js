@@ -1,6 +1,6 @@
 'use strict';
 const $=id=>document.getElementById(id);
-const repo='https://github.com/Savageperson334/savagescience/blob/main/';
+const repo='https://github.com/Savageperson334/savagescience/blob/main/secondary/atomic-research/';
 const state={s:'He',mode:'light',wave:587.7,q:0,r:30,field:0.0005,partner:'Xe',isotope:0};
 const partners=Object.keys(ATOMS).filter(s=>PAIRS[s+'-'+s]!==undefined);
 const auEV=27.211386246, modes=['light','charge','field','pair'];

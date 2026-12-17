@@ -46,7 +46,7 @@ The primary analysis uses all NIST central values with numeric entries. Source p
 
 ## Reproduce
 
-Run `python3 analysis/heavy-period-test.py` from the repository root for the summary, or add `--csv` for every prediction, reference value and qualifier. The script verifies that the frozen constants reproduce the original light-sequence fit and that all 100 target energies are present.
+Run `python3 analysis/heavy-period-test.py` from the atomic-research directory for the summary, or add `--csv` for every prediction, reference value and qualifier. The script verifies that the frozen constants reproduce the original light-sequence fit and that all 100 target energies are present.
 
 - [Analysis script](../analysis/heavy-period-test.py)
 - [NIST heavy-sequence energies, including neutral anchors](../data/ionization-heavy-sequences.csv)
