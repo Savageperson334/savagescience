@@ -1,5 +1,7 @@
 # Integrated physical reference v0.1
 
+For the original literature survey, physical anchors and coupling conventions, see [physical anchors and coupling specification](physical-anchors.md).
+
 2026-12-16. This is the reference layer between acquired original files and physical models. Start with [reference-index.csv](reference-index.csv), which maps 12 source families to existing facet IDs and records their spatial/temporal support and limitations. The original data remain unchanged in [data-acquisition/original](../data-acquisition/original/), with source licenses and hashes in the acquisition reports. Literature anchors remain in [physical-reference.csv](../physical-reference.csv), and [evidence-convergence.csv](../evidence-convergence.csv) records cross-method tests. This is not a single, harmonized Earth grid or a reconstructed 66 Ma event.
 
 ## 1. Modern borehole reference: 364-M0077A
