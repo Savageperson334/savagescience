@@ -14,6 +14,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 PY, NODE = [sys.executable, '-B'], [shutil.which('node')]
 JOBS = [  # command, script, committed results (None: rely on the script's own assertions)
+    (PY, 'reference/earth/earth.py', 'reference/earth/results.json'),
+    (PY, 'reference/earth/test_earth.py', None),
     (PY, 'collision-baseline.py', None),
     (PY, 'collins-2020/fetch-small.py', None),
     (PY, 'modern-model/model.py', None),
