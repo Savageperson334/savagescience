@@ -11,6 +11,7 @@ What happened across the planet, where, and when? The aim is a defensible physic
 | [Chicxulub project overview](chicxulub/README.md) | Project navigation and reference links |
 | [Current priorities](chicxulub/ROADMAP.md) | Single active execution queue |
 | [Integrated physical reference](chicxulub/reference/README.md) | Source data, borehole properties, ancient geography and scenario inputs |
+| [Earth reference model](chicxulub/reference/earth/README.md) | Ocean inventories, air and water columns, Earth interior and fluid benchmarks |
 | [Evidence convergence](chicxulub/EVIDENCE-CONVERGENCE.md) | Cross-domain comparisons, conflicting estimates and open tests |
 | [Numerical experiments](chicxulub/experiments/README.md) | Reproducible reduced models and their limits |
 | [Modern crater model](chicxulub/modern-model/README.md) | Geometry, density, gravity, borehole and seismic constraints |
