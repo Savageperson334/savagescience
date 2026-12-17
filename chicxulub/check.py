@@ -1,6 +1,7 @@
-"""Re-run every Chicxulub calculation and compare with the committed results.
-Run from anywhere: python chicxulub/check.py   (numpy, scipy, h5py; node for the .js files)
-Covers scripts whose inputs are in the repo; fetches nothing, changes no files.
+"""Re-run the bundled Chicxulub numerical checks and compare committed results.
+Run from anywhere: python chicxulub/check.py (numpy, scipy, h5py; Node.js).
+Requires bundled original inputs; no downloads or working-tree output writes.
+Not a complete scientific validation suite.
 """
 import json
 import math
@@ -27,6 +28,8 @@ JOBS = [  # command, script, committed results (None: rely on the script's own a
     (PY, 'experiments/tanis-order.py', 'experiments/tanis-order-results.json'),
     (PY, 'experiments/soil-heating.py', 'experiments/soil-heating-results.json'),
     (PY, 'experiments/tsunami-travel.py', 'experiments/tsunami-travel-results.json'),
+    (NODE, 'experiments/ocean-chemistry/carbonate-box.js', 'experiments/ocean-chemistry/carbonate-box-results.json'),
+    (PY, 'experiments/ocean-chemistry/transient-box.py', 'experiments/ocean-chemistry/transient-results.json'),
 ]
 
 
@@ -43,23 +46,51 @@ def differences(new, old, path=''):
         return [d for i, (a, b) in enumerate(zip(new, old)) for d in differences(a, b, f'{path}/{i}')]
     number = lambda x: isinstance(x, (int, float)) and not isinstance(x, bool)
     if number(new) and number(old):
+        # These residuals are asserted by the chemistry scripts; allow round-off.
+        if path.endswith('/carbon_closure_relative') or path.endswith('/alkalinity_residual_mol_kg'):
+            return [] if abs(new-old) <= 1e-12 else [f'{path}: {new} vs committed {old}']
+        if path.endswith('/max_relative_carbon_anomaly_residual'):
+            return [] if abs(new-old) <= 1e-7 else [f'{path}: {new} vs committed {old}']
+        if path.endswith('/max_relative_alkalinity_anomaly_residual'):
+            return [] if abs(new-old) <= 1e-5 else [f'{path}: {new} vs committed {old}']
         tiny = 'difference' in path or 'error' in path or 'coarse_fine' in path
         return [] if tiny or math.isclose(new, old, rel_tol=1e-3, abs_tol=.011 if abs(old) < 10 and 'mgal' in path else 0) else [f'{path}: {new} vs committed {old}']
     return [] if new == old else [f'{path}: {new!r} vs committed {old!r}']
 
 
 def main():
+    # fetch-small.py can otherwise acquire missing inputs; the checker is offline.
+    missing = [p for p in ('inputfiles.tgz', 'postprocessing.tgz', 'plot_frame.py')
+               if not (ROOT/'collins-2020'/p).is_file()]
+    if missing:
+        print('Missing Collins inputs (acquire separately): ' + ', '.join(missing))
+        return 1
     failed = 0
     with tempfile.TemporaryDirectory() as tmp:
         for command, script, committed in JOBS:
             if command[0] is None:
-                print(f'SKIP  {script} (node not found)')
+                print(f'FAIL  {script} (node not found)')
+                failed += 1
                 continue
             extra = ['--output', tmp] if script.endswith('volume.py') else []
-            r = subprocess.run([*command, str(ROOT/script), *extra], capture_output=True, text=True, cwd=ROOT.parent)
+            run_script = ROOT/script
+            transient_output = None
+            if script.endswith('transient-box.py'):
+                # The transient solver writes beside its script; isolate both inputs and output.
+                work = Path(tmp)/'ocean-chemistry'
+                work.mkdir()
+                shutil.copy2(run_script, work/run_script.name)
+                shutil.copy2(run_script.parent/'carbonate-box-results.json', work/'carbonate-box-results.json')
+                run_script = work/run_script.name
+                transient_output = work/'transient-results.json'
+            r = subprocess.run([*command, str(run_script), *extra], capture_output=True, text=True, cwd=ROOT.parent)
             problems = [r.stderr.strip()[-500:] or f'exit {r.returncode}'] if r.returncode else []
             if not problems and committed:
-                problems = differences(json.loads(r.stdout), json.loads((ROOT/committed).read_text()))
+                try:
+                    new = json.loads(transient_output.read_text() if transient_output else r.stdout)
+                    problems = differences(new, json.loads((ROOT/committed).read_text()))
+                except (OSError, ValueError) as exc:
+                    problems = [f'could not load check result: {exc}']
             failed += bool(problems)
             print(('FAIL  ' if problems else 'ok    ')+script+('' if committed else '  (own assertions only)'))
             for p in problems[:10]:

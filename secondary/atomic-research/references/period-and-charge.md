@@ -60,6 +60,6 @@ Keep the eight main-group positions as the neutral overview. Expand the filling 
 
 ## Reproduction and sources
 
-Run `python analysis/period-and-charge.py` from the repository root with Python 3. The script reads the [neutral baseline](../data/element-baseline.csv) and the [ionic energy extract](../data/ionization-H-Kr.csv). The H–Kr slice spans two short periods and a full transition series. Heavier series remain outside this charge analysis.
+Run `python analysis/period-and-charge.py` from the atomic-research directory with Python 3. The script reads the [neutral baseline](../data/element-baseline.csv) and the [ionic energy extract](../data/ionization-H-Kr.csv). The H–Kr slice spans two short periods and a full transition series. Heavier series remain outside this charge analysis.
 
 The ionic file contains NIST ASD energies and reported uncertainties in eV, initial ion charge, isoelectronic symbol, and source delimiters, downloaded December 13, 2026. One row represents one starting ion. Parentheses flag theoretical or otherwise non-experimentally evaluated values and square brackets flag semiempirical estimates. [NIST ASD query](https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Kr+I-III&units=1&at_num_out=on&ion_charge_out=on&seq_out=on&e_out=0&unc_out=on&format=2) · [ASD documentation](https://physics.nist.gov/PhysRefData/ASD/Html/iehelp.html) · [ASD citation](https://doi.org/10.18434/T4W30F)

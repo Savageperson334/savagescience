@@ -40,7 +40,7 @@ Using only the full axial and transverse runs at the weakest field predicts 0.58
 
 [Results for every field, including optimized displacements](../data/co2-mode-reduction.csv) · [Calculation script](../analysis/co2_mode_reduction.py)
 
-Run from the repository root with Python, NumPy, SciPy and PySCF installed:
+Run from the atomic-research directory with Python, NumPy, SciPy and PySCF installed:
 
 ```sh
 python analysis/co2_mode_reduction.py axial

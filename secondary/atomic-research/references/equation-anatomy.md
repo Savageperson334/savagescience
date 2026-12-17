@@ -70,7 +70,7 @@ Use every neutral deuterated entry with a matching hydrogen parent and the requi
 
 For H₂ → D₂ the model gives 0.288 cm⁻¹ versus 0.562 cm⁻¹ for the small ωₑyₑ term. That is a large fractional error in a small coefficient. The coefficient multiplies (v+½)³, so its effect on a predicted spectral interval depends on which levels are requested. The tabulation alone does not identify the cause of the discrepancy. No target vibrational coefficient was used to set s. There are no fitted parameters in this comparison.
 
-[Input data](../data/isotope-rovibration.csv) · [Reproduction script](../analysis/isotope-rovibration.py). Run `python3 analysis/isotope-rovibration.py` from the repository root.
+[Input data](../data/isotope-rovibration.csv) · [Reproduction script](../analysis/isotope-rovibration.py). Run `python3 analysis/isotope-rovibration.py` from the atomic-research directory.
 
 ## Where to look for the next reduction (relations 33–34)
 

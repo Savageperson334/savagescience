@@ -57,4 +57,4 @@ For all 15 neutral species in the previous dispersion check, the reference ident
 
 The fall down each of these three sampled families shows how much detail the two inputs leave undetermined. This fraction measures saturation of the bound. It does not identify which transitions carry the missing information or establish a universal trend for all elements. The [earlier unlike-pair test](integrating-property-families.md) supplied a separate identical-pair coefficient for each atom to retain more information about its spectrum.
 
-Run `python3 analysis/dispersion-strength-bound.py` from the repository root to print the inputs, reference values, ceilings and fractions for each atom. [Reproduction script](../analysis/dispersion-strength-bound.py) · [Dispersion data](../data/atomic-pair-dispersion.csv)
+Run `python3 analysis/dispersion-strength-bound.py` from the atomic-research directory to print the inputs, reference values, ceilings and fractions for each atom. [Reproduction script](../analysis/dispersion-strength-bound.py) · [Dispersion data](../data/atomic-pair-dispersion.csv)
