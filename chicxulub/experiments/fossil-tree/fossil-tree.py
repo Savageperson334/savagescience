@@ -214,7 +214,7 @@ def figure(pulses, cases, fire, path):
         ax[2].plot(E_KJ, [np.nan if fire[str(D)][str(E)][str(RAMAN['median'])] is None else fire[str(D)][str(E)][str(RAMAN['median'])]
                           for E in E_KJ], marker=mk, ms=3.5, lw=1.1, color='#7a3b14', label=f'{D//60} min of fire')
     ax[2].set(xlabel='Activation energy (kJ/mol)', ylabel='Extra fire heat (kW/m²)', ylim=(0, 200),
-              title='716 °C needs 85–175 kW/m² of fire')
+              title='716 °C needs at least 85 kW/m² of fire')
     ax[2].legend(frameon=False, loc='upper right')
     for a in ax[:2]:
         a.axhspan(RAMAN['minimum'], RAMAN['maximum'], **band)
