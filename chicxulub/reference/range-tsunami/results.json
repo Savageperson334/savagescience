@@ -1,0 +1,335 @@
+{
+  "source": "Range et al 2022, DOI 10.7910/DVN/GWOFIO",
+  "assets": {
+    "MOST_max_output.nc": {
+      "file_id": 5028698,
+      "bytes": 73609704,
+      "md5": "3ff83299107361cacc8b6a24b6367d95",
+      "sha256": "d8acbcd409fe4ba0d8cf9a0c1b541cd8a5a13b94b2e31b46debf377311f3842a"
+    },
+    "tarball_pre_impact_bathymetry.tar": {
+      "file_id": 5245660,
+      "bytes": 61617152,
+      "md5": "0a729f355497920fe4c8d8c9e3bc684c",
+      "sha256": "58d13a2bd0cf80b5694350d2224b4be8bac8815b5e129d2ba82e714c76e7675b"
+    },
+    "SI_Fig4_data.mat": {
+      "file_id": 5245654,
+      "bytes": 758,
+      "md5": "29c4a42fb008a49b2c8fd2fd1901c4c8",
+      "sha256": "cc0ee73a341e66b711eec7088e65aa46a0caac82a5add3c84e1d2f7120ab6e93"
+    }
+  },
+  "bathymetry": {
+    "0.1": {
+      "stored_shape": [
+        1681,
+        3600
+      ],
+      "active_shape": [
+        1681,
+        3600
+      ],
+      "zero_depth_cells": 1714691,
+      "positive_depth_cells": 4336909,
+      "wet_area_km2": 373408904.11999625,
+      "water_volume_km3": 1292859521.6621714,
+      "mean_positive_depth_m": 3462.315727872163,
+      "max_depth_m": 5629.111191362805,
+      "model_domain_area_km2": 507007575.83641136
+    },
+    "0.2": {
+      "stored_shape": [
+        1681,
+        3600
+      ],
+      "active_shape": [
+        841,
+        1800
+      ],
+      "zero_depth_cells": 428282,
+      "positive_depth_cells": 1085518,
+      "wet_area_km2": 373850133.80711234,
+      "water_volume_km3": 1294677597.9067159,
+      "mean_positive_depth_m": 3463.092509082005,
+      "max_depth_m": 5515.2644123209675,
+      "model_domain_area_km2": 507053495.5526404
+    }
+  },
+  "most_metadata": {
+    "title": "MOST CPU v2.6.3  2021-05-26  15:51:03",
+    "time_first_s": 6.0,
+    "time_last_s": 172800.0,
+    "time_count": 576,
+    "time_units_attribute": "seconds since 1970-01-01T00:00:00Z",
+    "nested_grids_excluded": {
+      "b": {
+        "shape": [
+          251,
+          251
+        ],
+        "valid_cells": 31759,
+        "positive_minimum_cells": 962
+      },
+      "c": {
+        "shape": [
+          141,
+          151
+        ],
+        "valid_cells": 15608,
+        "positive_minimum_cells": 962
+      }
+    }
+  },
+  "most_A": {
+    "shape": [
+      1677,
+      3596
+    ],
+    "native_lon_extent": [
+      0.2,
+      359.7
+    ],
+    "native_lat_extent": [
+      -85.8,
+      81.8
+    ],
+    "valid_cells": 4322031,
+    "preimpact_positive_depth_and_valid_cells": 4322022,
+    "valid_but_preimpact_zero_depth_cells": 9,
+    "preimpact_positive_depth_but_invalid_cells": 55,
+    "all_valid": {
+      "cells": 4322031,
+      "area_km2": 372838655.306219,
+      "max_amp_a_area_fraction_above": {
+        "1": 0.804851284866983,
+        "10": 0.06416107154783525,
+        "100": 0.007803702256386456
+      },
+      "max_amp_a_maximum": {
+        "value": 2117.590625,
+        "lat": 24.7,
+        "lon_0_360": 287.9
+      },
+      "max_amp_a_cell_median": 1.774969482421875,
+      "max_speed_a_area_fraction_above": {
+        "0.2": 0.389533642826444,
+        "1": 0.054136353780491225,
+        "10": 0.007509221837510043
+      },
+      "max_speed_a_maximum": {
+        "value": 248.37009765625,
+        "lat": 23.0,
+        "lon_0_360": 288.3
+      },
+      "max_speed_a_cell_median": 0.15123496055603028,
+      "min_amp_a_minimum_m": -1582.7525
+    },
+    "common_preimpact_wet": {
+      "cells": 4322022,
+      "area_km2": 372837904.9341748,
+      "max_amp_a_area_fraction_above": {
+        "1": 0.8048529047073908,
+        "10": 0.06416120067814571,
+        "100": 0.007803717962085736
+      },
+      "max_amp_a_maximum": {
+        "value": 2117.590625,
+        "lat": 24.7,
+        "lon_0_360": 287.9
+      },
+      "max_amp_a_cell_median": 1.7749726104736328,
+      "max_speed_a_area_fraction_above": {
+        "0.2": 0.3895344268002621,
+        "1": 0.05413646273509567,
+        "10": 0.007509236950539234
+      },
+      "max_speed_a_maximum": {
+        "value": 248.37009765625,
+        "lat": 23.0,
+        "lon_0_360": 288.3
+      },
+      "max_speed_a_cell_median": 0.1512351894378662,
+      "min_amp_a_minimum_m": -1582.7525
+    },
+    "preimpact_depth_bands": {
+      "0-200m": {
+        "cells": 418113,
+        "area_km2": 28011350.732785556,
+        "max_amp_a_area_fraction_above": {
+          "1": 0.5894635544459547,
+          "10": 0.07914408338233551,
+          "100": 0.024616781959273446
+        },
+        "max_amp_a_maximum": {
+          "value": 1102.21203125,
+          "lat": 22.6,
+          "lon_0_360": 288.7
+        },
+        "max_amp_a_cell_median": 0.922779541015625,
+        "max_speed_a_area_fraction_above": {
+          "0.2": 0.7833656496284993,
+          "1": 0.3157239283564213,
+          "10": 0.030171660290501886
+        },
+        "max_speed_a_maximum": {
+          "value": 174.0687109375,
+          "lat": 22.9,
+          "lon_0_360": 289.1
+        },
+        "max_speed_a_cell_median": 0.4102681350708008,
+        "min_amp_a_minimum_m": -1491.9675
+      },
+      "200-1000m": {
+        "cells": 493926,
+        "area_km2": 28732993.862372067,
+        "max_amp_a_area_fraction_above": {
+          "1": 0.6953889150872062,
+          "10": 0.09893482730921883,
+          "100": 0.027989318165118654
+        },
+        "max_amp_a_maximum": {
+          "value": 1771.22390625,
+          "lat": 23.8,
+          "lon_0_360": 290.4
+        },
+        "max_amp_a_cell_median": 2.1276033782958983,
+        "max_speed_a_area_fraction_above": {
+          "0.2": 0.7010211018532138,
+          "1": 0.15598594998724155,
+          "10": 0.030586670298368045
+        },
+        "max_speed_a_maximum": {
+          "value": 248.37009765625,
+          "lat": 23.0,
+          "lon_0_360": 288.3
+        },
+        "max_speed_a_cell_median": 0.3640666770935059,
+        "min_amp_a_minimum_m": -1582.7525
+      },
+      "1000-3000m": {
+        "cells": 519223,
+        "area_km2": 41077909.77601634,
+        "max_amp_a_area_fraction_above": {
+          "1": 0.7547957670546134,
+          "10": 0.11286245424894857,
+          "100": 0.02515688659805883
+        },
+        "max_amp_a_maximum": {
+          "value": 2117.04375,
+          "lat": 24.8,
+          "lon_0_360": 288.5
+        },
+        "max_amp_a_cell_median": 1.866976776123047,
+        "max_speed_a_area_fraction_above": {
+          "0.2": 0.4678714268876533,
+          "1": 0.08958699190946919,
+          "10": 0.02067268978340445
+        },
+        "max_speed_a_maximum": {
+          "value": 146.54931640625,
+          "lat": 22.1,
+          "lon_0_360": 286.4
+        },
+        "max_speed_a_cell_median": 0.16162982940673828,
+        "min_amp_a_minimum_m": -1008.399609375
+      },
+      "3000-10000m": {
+        "cells": 2890760,
+        "area_km2": 275015650.5630008,
+        "max_amp_a_area_fraction_above": {
+          "1": 0.8457044611091242,
+          "10": 0.05172777415809642,
+          "100": 0.001390332937612424
+        },
+        "max_amp_a_maximum": {
+          "value": 2117.590625,
+          "lat": 24.7,
+          "lon_0_360": 287.9
+        },
+        "max_amp_a_cell_median": 1.7879283142089843,
+        "max_speed_a_area_fraction_above": {
+          "0.2": 0.30517701147174875,
+          "1": 0.011556731167508107,
+          "10": 0.0008237411854132514
+        },
+        "max_speed_a_maximum": {
+          "value": 125.737783203125,
+          "lat": 24.5,
+          "lon_0_360": 287.5
+        },
+        "max_speed_a_cell_median": 0.1301268529891968,
+        "min_amp_a_minimum_m": -288.785390625
+      }
+    }
+  },
+  "energy": {
+    "hours_post_handoff": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "series_J": {
+      "energy_fiducial": [
+        3.2882630635015347e+20,
+        9.961979476493228e+19,
+        5.323592272701379e+19,
+        3.708952719802398e+19,
+        3.028656407538702e+19,
+        2.446708094962711e+19,
+        2.0915692179937055e+19
+      ],
+      "energy_handoff_600s_largermesh": [
+        2.8651011227501937e+20,
+        1.6986259382138254e+20,
+        1.018991753514718e+20,
+        7.193697327719268e+19,
+        5.681702640420341e+19,
+        4.5196305723840225e+19,
+        3.704961588644985e+19
+      ],
+      "energy_handoff_850s_largermesh": [
+        2.8395320724749386e+20,
+        1.6516662883717762e+20,
+        1.0727216610041843e+20,
+        7.83653068921688e+19,
+        6.272956391231821e+19,
+        5.101427281891805e+19,
+        4.263884887716887e+19
+      ],
+      "energy_indianocean": [
+        1.3048105915238526e+16,
+        1.169071464433879e+16,
+        1.03132707175218e+16,
+        9148001490797330.0,
+        8158755469512750.0,
+        7618592492505078.0,
+        7111856622076676.0
+      ],
+      "energy_onefifth": [
+        4.0648610720905055e+20,
+        1.3932927189465045e+20,
+        7.746964629962844e+19,
+        6.000351922537377e+19,
+        4.9318103746023965e+19,
+        4.260031921782879e+19,
+        3.804578929094824e+19
+      ]
+    },
+    "fiducial_fraction_remaining_hour7_vs_hour1": 0.06360711347000567,
+    "indian_ocean_fraction_remaining_hour7_vs_hour1": 0.5450489648287521,
+    "fiducial_to_indian_ocean_ratio": [
+      25201.075810254286,
+      8521.27502856919,
+      5161.88551480262,
+      4054.385784188509,
+      3712.154897712085,
+      3211.4962145169234,
+      2940.96088987655
+    ]
+  }
+}
