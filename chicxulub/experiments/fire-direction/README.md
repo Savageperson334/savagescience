@@ -45,4 +45,4 @@ One rule from [Morgan et al. 2013](https://doi.org/10.1002/2013JG002428) was app
 ## Next
 
 1. ~~Find how fast the boundary layer formed.~~ Done in [Report 09](BURN-SHARE.md): speed does not settle it. The usual time between fires matters more.
-2. Look for land sites with charcoal records south or east of the crater. Colombia and the eastern United States would separate the two best directions more clearly.
+2. Expand geographic coverage with the [wood-heat catalogue](../../reference/wood-heat/README.md). In particular, El Mimbral and Mussel Creek are transported charcoal/wood prospects; obtain original source-area and burial-time constraints before including them in a direction fit. The catalogue also tracks Tanis, inland profile overlaps, and distant leads. Its modern coordinates are not paleocoordinates, and its 20 records are not 20 independent observations. Further south/east land sites remain a priority.
