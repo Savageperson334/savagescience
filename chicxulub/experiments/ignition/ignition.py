@@ -216,7 +216,7 @@ def figure(curves, params, published, direction, path):
     ax[0].set(xlabel='Steady heat (kW/m²)', ylabel='Seconds to flame', yscale='log', ylim=(10, 1000), xlim=(10, 50),
               title='Fitted to pine needles\nwithout a pilot flame')
     ax[0].set_yticks([10, 30, 100, 300, 1000]); ax[0].set_yticklabels(['10', '30', '100', '300', '1k'])
-    ax[0].legend(frameon=False, loc='lower left')
+    ax[0].legend(frameon=False, loc='upper right')
     order = ['near_0_30', 'near_30_60', 'near_60_90', 's60_near_0_30', 'mid_0_30', 'mid_30_60', 'mid_60_90', 's60_mid_0_30', 'far_30_60', 'far_60_90']
     label = {'near': '2,250', 'mid': '4,500', 'far': '7,500'}
     for i, n in enumerate(order):
