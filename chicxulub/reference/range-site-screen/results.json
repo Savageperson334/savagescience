@@ -1,0 +1,2017 @@
+{
+  "source": "Range et al. 2022 Fig. 5, NOAA PDF page 10",
+  "conditional_same_coordinate_labels_only": true,
+  "not_independent_validation": true,
+  "marker_count": 46,
+  "radii_km": [
+    100,
+    300,
+    600,
+    1000
+  ],
+  "groups": {
+    "complete": {
+      "100": {
+        "markers": 16,
+        "with_matched_wet": 14,
+        "median_marker_area_fraction_ge_0p2": 0.0,
+        "markers_majority_above_threshold": 4
+      },
+      "300": {
+        "markers": 16,
+        "with_matched_wet": 15,
+        "median_marker_area_fraction_ge_0p2": 0.03921732585006723,
+        "markers_majority_above_threshold": 3
+      },
+      "600": {
+        "markers": 16,
+        "with_matched_wet": 16,
+        "median_marker_area_fraction_ge_0p2": 0.07488927691675148,
+        "markers_majority_above_threshold": 2
+      },
+      "1000": {
+        "markers": 16,
+        "with_matched_wet": 16,
+        "median_marker_area_fraction_ge_0p2": 0.09233748350231914,
+        "markers_majority_above_threshold": 2
+      }
+    },
+    "hiatus": {
+      "100": {
+        "markers": 30,
+        "with_matched_wet": 28,
+        "median_marker_area_fraction_ge_0p2": 0.9959015372164739,
+        "markers_majority_above_threshold": 17
+      },
+      "300": {
+        "markers": 30,
+        "with_matched_wet": 30,
+        "median_marker_area_fraction_ge_0p2": 0.8211404146249794,
+        "markers_majority_above_threshold": 17
+      },
+      "600": {
+        "markers": 30,
+        "with_matched_wet": 30,
+        "median_marker_area_fraction_ge_0p2": 0.6032961235007442,
+        "markers_majority_above_threshold": 16
+      },
+      "1000": {
+        "markers": 30,
+        "with_matched_wet": 30,
+        "median_marker_area_fraction_ge_0p2": 0.43957607034798396,
+        "markers_majority_above_threshold": 14
+      }
+    }
+  },
+  "offset_sensitivity_600km": {
+    "lat+0_lon+0": {
+      "complete": {
+        "with_matched_wet": 16,
+        "median_marker_area_fraction_ge_0p2": 0.07485032417040544
+      },
+      "hiatus": {
+        "with_matched_wet": 30,
+        "median_marker_area_fraction_ge_0p2": 0.6031344133199796
+      }
+    },
+    "lat+0_lon-10": {
+      "complete": {
+        "with_matched_wet": 15,
+        "median_marker_area_fraction_ge_0p2": 0.0739177014336187
+      },
+      "hiatus": {
+        "with_matched_wet": 30,
+        "median_marker_area_fraction_ge_0p2": 0.44707600577487006
+      }
+    },
+    "lat+0_lon+10": {
+      "complete": {
+        "with_matched_wet": 16,
+        "median_marker_area_fraction_ge_0p2": 0.05210653710464977
+      },
+      "hiatus": {
+        "with_matched_wet": 30,
+        "median_marker_area_fraction_ge_0p2": 0.5995084578318731
+      }
+    },
+    "lat-5_lon+0": {
+      "complete": {
+        "with_matched_wet": 15,
+        "median_marker_area_fraction_ge_0p2": 0.03902690145310736
+      },
+      "hiatus": {
+        "with_matched_wet": 30,
+        "median_marker_area_fraction_ge_0p2": 0.9641348224198172
+      }
+    },
+    "lat+5_lon+0": {
+      "complete": {
+        "with_matched_wet": 15,
+        "median_marker_area_fraction_ge_0p2": 0.04481897239466922
+      },
+      "hiatus": {
+        "with_matched_wet": 29,
+        "median_marker_area_fraction_ge_0p2": 0.15048233054051574
+      }
+    }
+  },
+  "markers": [
+    {
+      "id": "M01",
+      "category": "complete",
+      "region_note": "Indian Ocean",
+      "fig5_lat": -11.73,
+      "fig5_lon_0_360": 66.09,
+      "nearest_matched_wet_km": 3.28,
+      "neighborhoods": {
+        "100": {
+          "cells": 260,
+          "wet_area_km2": 31474.84471423771,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 0.0,
+          "max_speed_m_s": 0.046926293373107913,
+          "max_amplitude_m": 0.14789653778076173
+        },
+        "300": {
+          "cells": 2338,
+          "wet_area_km2": 282962.2434683274,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 0.0,
+          "max_speed_m_s": 0.05289350032806397,
+          "max_amplitude_m": 0.19459833145141603
+        },
+        "600": {
+          "cells": 9343,
+          "wet_area_km2": 1129781.0303290777,
+          "speed_area_fraction_ge_0p2": 0.002197255401952977,
+          "amplitude_area_fraction_ge_1": 0.0,
+          "max_speed_m_s": 0.2206008529663086,
+          "max_amplitude_m": 0.294098949432373
+        },
+        "1000": {
+          "cells": 25884,
+          "wet_area_km2": 3123780.309992502,
+          "speed_area_fraction_ge_0p2": 0.162773900593116,
+          "amplitude_area_fraction_ge_1": 0.0011654011306617043,
+          "max_speed_m_s": 3.2052630615234374,
+          "max_amplitude_m": 1.2703297424316407
+        }
+      }
+    },
+    {
+      "id": "M02",
+      "category": "complete",
+      "region_note": "Indian Ocean",
+      "fig5_lat": -40.52,
+      "fig5_lon_0_360": 89.57,
+      "nearest_matched_wet_km": 3.76,
+      "neighborhoods": {
+        "100": {
+          "cells": 336,
+          "wet_area_km2": 31576.77618640503,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 0.0,
+          "max_speed_m_s": 0.04089632511138916,
+          "max_amplitude_m": 0.6117874145507812
+        },
+        "300": {
+          "cells": 3006,
+          "wet_area_km2": 282397.3859983668,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 0.0,
+          "max_speed_m_s": 0.046636953353881835,
+          "max_amplitude_m": 0.7594699859619141
+        },
+        "600": {
+          "cells": 12051,
+          "wet_area_km2": 1130442.396959066,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 0.0,
+          "max_speed_m_s": 0.050758376121520996,
+          "max_amplitude_m": 0.9578363037109375
+        },
+        "1000": {
+          "cells": 33543,
+          "wet_area_km2": 3135737.4740813905,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 0.0,
+          "max_speed_m_s": 0.05826173305511475,
+          "max_amplitude_m": 0.9972593688964844
+        }
+      }
+    },
+    {
+      "id": "M03",
+      "category": "complete",
+      "region_note": "Indian Ocean",
+      "fig5_lat": -51.0,
+      "fig5_lon_0_360": 57.83,
+      "nearest_matched_wet_km": 1.85,
+      "neighborhoods": {
+        "100": {
+          "cells": 401,
+          "wet_area_km2": 31196.626851703517,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 0.0,
+          "max_speed_m_s": 0.09983310699462891,
+          "max_amplitude_m": 0.4442656707763672
+        },
+        "300": {
+          "cells": 3627,
+          "wet_area_km2": 282011.430883869,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 0.0,
+          "max_speed_m_s": 0.15077136993408202,
+          "max_amplitude_m": 0.47937946319580077
+        },
+        "600": {
+          "cells": 14506,
+          "wet_area_km2": 1125813.0984534926,
+          "speed_area_fraction_ge_0p2": 0.06445707169978511,
+          "amplitude_area_fraction_ge_1": 0.013864273993941412,
+          "max_speed_m_s": 5.96326416015625,
+          "max_amplitude_m": 4.35796630859375
+        },
+        "1000": {
+          "cells": 40549,
+          "wet_area_km2": 3130662.949534775,
+          "speed_area_fraction_ge_0p2": 0.06644467495926085,
+          "amplitude_area_fraction_ge_1": 0.0076045574696893894,
+          "max_speed_m_s": 5.96326416015625,
+          "max_amplitude_m": 4.35796630859375
+        }
+      }
+    },
+    {
+      "id": "M04",
+      "category": "complete",
+      "region_note": "Indian Ocean",
+      "fig5_lat": -53.54,
+      "fig5_lon_0_360": 58.91,
+      "nearest_matched_wet_km": 4.97,
+      "neighborhoods": {
+        "100": {
+          "cells": 430,
+          "wet_area_km2": 31589.31971135672,
+          "speed_area_fraction_ge_0p2": 0.043374279301188645,
+          "amplitude_area_fraction_ge_1": 0.0,
+          "max_speed_m_s": 0.24771900177001954,
+          "max_amplitude_m": 0.7157498168945312
+        },
+        "300": {
+          "cells": 3804,
+          "wet_area_km2": 279372.12461640046,
+          "speed_area_fraction_ge_0p2": 0.2198431262163347,
+          "amplitude_area_fraction_ge_1": 0.05587021713193165,
+          "max_speed_m_s": 5.96326416015625,
+          "max_amplitude_m": 4.35796630859375
+        },
+        "600": {
+          "cells": 15380,
+          "wet_area_km2": 1126514.5083826222,
+          "speed_area_fraction_ge_0p2": 0.12572786107990785,
+          "amplitude_area_fraction_ge_1": 0.013855641580095732,
+          "max_speed_m_s": 5.96326416015625,
+          "max_amplitude_m": 4.35796630859375
+        },
+        "1000": {
+          "cells": 43021,
+          "wet_area_km2": 3132937.4975963808,
+          "speed_area_fraction_ge_0p2": 0.07929345152406247,
+          "amplitude_area_fraction_ge_1": 0.0072276418751880435,
+          "max_speed_m_s": 5.96326416015625,
+          "max_amplitude_m": 4.35796630859375
+        }
+      }
+    },
+    {
+      "id": "M05",
+      "category": "complete",
+      "region_note": "Indian Ocean",
+      "fig5_lat": -57.27,
+      "fig5_lon_0_360": 64.35,
+      "nearest_matched_wet_km": 4.78,
+      "neighborhoods": {
+        "100": {
+          "cells": 471,
+          "wet_area_km2": 31489.638531627883,
+          "speed_area_fraction_ge_0p2": 0.9665055694400113,
+          "amplitude_area_fraction_ge_1": 0.0021096904590345014,
+          "max_speed_m_s": 0.6127766036987304,
+          "max_amplitude_m": 1.0105648803710938
+        },
+        "300": {
+          "cells": 4232,
+          "wet_area_km2": 282671.3966162956,
+          "speed_area_fraction_ge_0p2": 0.5325553368749265,
+          "amplitude_area_fraction_ge_1": 0.027852979458645646,
+          "max_speed_m_s": 0.6852207946777343,
+          "max_amplitude_m": 1.1817242431640624
+        },
+        "600": {
+          "cells": 16918,
+          "wet_area_km2": 1126671.9419189536,
+          "speed_area_fraction_ge_0p2": 0.24467660004978042,
+          "amplitude_area_fraction_ge_1": 0.02009790907849137,
+          "max_speed_m_s": 5.96326416015625,
+          "max_amplitude_m": 4.35796630859375
+        },
+        "1000": {
+          "cells": 47351,
+          "wet_area_km2": 3131835.466166502,
+          "speed_area_fraction_ge_0p2": 0.11864376660710638,
+          "amplitude_area_fraction_ge_1": 0.007230185140502078,
+          "max_speed_m_s": 5.96326416015625,
+          "max_amplitude_m": 4.35796630859375
+        }
+      }
+    },
+    {
+      "id": "M06",
+      "category": "complete",
+      "region_note": "Indian Ocean",
+      "fig5_lat": -62.21,
+      "fig5_lon_0_360": 66.96,
+      "nearest_matched_wet_km": 2.75,
+      "neighborhoods": {
+        "100": {
+          "cells": 544,
+          "wet_area_km2": 31348.44565002902,
+          "speed_area_fraction_ge_0p2": 0.912369406076632,
+          "amplitude_area_fraction_ge_1": 0.0,
+          "max_speed_m_s": 0.5286194229125977,
+          "max_amplitude_m": 0.8432621002197266
+        },
+        "300": {
+          "cells": 4914,
+          "wet_area_km2": 282860.80760887015,
+          "speed_area_fraction_ge_0p2": 0.48637056946482166,
+          "amplitude_area_fraction_ge_1": 0.0,
+          "max_speed_m_s": 0.5544952392578125,
+          "max_amplitude_m": 0.867010498046875
+        },
+        "600": {
+          "cells": 19693,
+          "wet_area_km2": 1129202.3489460621,
+          "speed_area_fraction_ge_0p2": 0.238968627455873,
+          "amplitude_area_fraction_ge_1": 0.006230211080957579,
+          "max_speed_m_s": 0.6852207946777343,
+          "max_amplitude_m": 1.1817242431640624
+        },
+        "1000": {
+          "cells": 55149,
+          "wet_area_km2": 3131800.363438202,
+          "speed_area_fraction_ge_0p2": 0.14093750252200743,
+          "amplitude_area_fraction_ge_1": 0.0072302661799027714,
+          "max_speed_m_s": 5.96326416015625,
+          "max_amplitude_m": 4.35796630859375
+        }
+      }
+    },
+    {
+      "id": "M07",
+      "category": "complete",
+      "region_note": "Pacific",
+      "fig5_lat": 7.63,
+      "fig5_lon_0_360": 174.35,
+      "nearest_matched_wet_km": 6.33,
+      "neighborhoods": {
+        "100": {
+          "cells": 254,
+          "wet_area_km2": 31125.375520464713,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.1423646068572998,
+          "max_amplitude_m": 1.8018338012695312
+        },
+        "300": {
+          "cells": 2310,
+          "wet_area_km2": 283004.905946088,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.14855311393737794,
+          "max_amplitude_m": 1.8839219665527345
+        },
+        "600": {
+          "cells": 9227,
+          "wet_area_km2": 1129459.5313261545,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 0.9964075159780276,
+          "max_speed_m_s": 0.161658935546875,
+          "max_amplitude_m": 1.8973324584960938
+        },
+        "1000": {
+          "cells": 25677,
+          "wet_area_km2": 3136788.749675755,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 0.9873477397644703,
+          "max_speed_m_s": 0.16279729843139648,
+          "max_amplitude_m": 2.2535836791992185
+        }
+      }
+    },
+    {
+      "id": "M08",
+      "category": "complete",
+      "region_note": "Pacific",
+      "fig5_lat": 7.41,
+      "fig5_lon_0_360": 191.74,
+      "nearest_matched_wet_km": 4.61,
+      "neighborhoods": {
+        "100": {
+          "cells": 258,
+          "wet_area_km2": 31631.946269718428,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.13794962882995607,
+          "max_amplitude_m": 2.094169464111328
+        },
+        "300": {
+          "cells": 2306,
+          "wet_area_km2": 282655.14116063446,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.14406633377075195,
+          "max_amplitude_m": 2.3349655151367186
+        },
+        "600": {
+          "cells": 9217,
+          "wet_area_km2": 1128807.7985813187,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.15082839012145996,
+          "max_amplitude_m": 2.3349655151367186
+        },
+        "1000": {
+          "cells": 25652,
+          "wet_area_km2": 3135322.1250786134,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.19097356796264647,
+          "max_amplitude_m": 3.02187744140625
+        }
+      }
+    },
+    {
+      "id": "M09",
+      "category": "complete",
+      "region_note": "Pacific",
+      "fig5_lat": -20.74,
+      "fig5_lon_0_360": 168.26,
+      "nearest_matched_wet_km": 6.4,
+      "neighborhoods": {
+        "100": {
+          "cells": 270,
+          "wet_area_km2": 31218.167239621842,
+          "speed_area_fraction_ge_0p2": 0.8229903151024472,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.2150856590270996,
+          "max_amplitude_m": 2.8891091918945313
+        },
+        "300": {
+          "cells": 2452,
+          "wet_area_km2": 283428.4014464375,
+          "speed_area_fraction_ge_0p2": 0.36151013639717866,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.2155170440673828,
+          "max_amplitude_m": 2.9633935546875
+        },
+        "600": {
+          "cells": 9792,
+          "wet_area_km2": 1130784.2643515195,
+          "speed_area_fraction_ge_0p2": 0.15322656281677602,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.2155170440673828,
+          "max_amplitude_m": 3.063227233886719
+        },
+        "1000": {
+          "cells": 27214,
+          "wet_area_km2": 3135584.82424886,
+          "speed_area_fraction_ge_0p2": 0.11715168039264948,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.2155170440673828,
+          "max_amplitude_m": 3.492276306152344
+        }
+      }
+    },
+    {
+      "id": "M10",
+      "category": "complete",
+      "region_note": "Pacific",
+      "fig5_lat": -22.57,
+      "fig5_lon_0_360": 171.96,
+      "nearest_matched_wet_km": 5.35,
+      "neighborhoods": {
+        "100": {
+          "cells": 277,
+          "wet_area_km2": 31623.731934599196,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.19498538970947266,
+          "max_amplitude_m": 2.75908447265625
+        },
+        "300": {
+          "cells": 2485,
+          "wet_area_km2": 283627.44991041895,
+          "speed_area_fraction_ge_0p2": 0.062277885868434205,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.20883317947387695,
+          "max_amplitude_m": 2.9900177001953123
+        },
+        "600": {
+          "cells": 9912,
+          "wet_area_km2": 1130172.441195189,
+          "speed_area_fraction_ge_0p2": 0.06741139452973977,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.21543024063110353,
+          "max_amplitude_m": 3.286812438964844
+        },
+        "1000": {
+          "cells": 27549,
+          "wet_area_km2": 3133946.868742423,
+          "speed_area_fraction_ge_0p2": 0.052894658329241645,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.2155170440673828,
+          "max_amplitude_m": 3.802309875488281
+        }
+      }
+    },
+    {
+      "id": "M11",
+      "category": "complete",
+      "region_note": "North Atlantic",
+      "fig5_lat": 32.63,
+      "fig5_lon_0_360": 315.22,
+      "nearest_matched_wet_km": 3.82,
+      "neighborhoods": {
+        "100": {
+          "cells": 302,
+          "wet_area_km2": 31445.216909216866,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.8790446472167969,
+          "max_amplitude_m": 17.802166748046876
+        },
+        "300": {
+          "cells": 2716,
+          "wet_area_km2": 282698.07005364186,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 1.3225518798828124,
+          "max_amplitude_m": 20.66630126953125
+        },
+        "600": {
+          "cells": 10849,
+          "wet_area_km2": 1128048.9310086723,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 9.558639526367188,
+          "max_amplitude_m": 44.0384619140625
+        },
+        "1000": {
+          "cells": 25382,
+          "wet_area_km2": 2666598.1264358116,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 16.98455078125,
+          "max_amplitude_m": 65.7485205078125
+        }
+      }
+    },
+    {
+      "id": "M12",
+      "category": "complete",
+      "region_note": "equatorial Atlantic",
+      "fig5_lat": 2.62,
+      "fig5_lon_0_360": 306.96,
+      "nearest_matched_wet_km": 145.41,
+      "neighborhoods": {
+        "100": null,
+        "300": {
+          "cells": 345,
+          "wet_area_km2": 42530.270181768436,
+          "speed_area_fraction_ge_0p2": 0.9913062776775585,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 11.543155517578125,
+          "max_amplitude_m": 57.202080078125
+        },
+        "600": {
+          "cells": 2853,
+          "wet_area_km2": 350922.71598136507,
+          "speed_area_fraction_ge_0p2": 0.9989463595759974,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 17.535655517578125,
+          "max_amplitude_m": 89.29818359375
+        },
+        "1000": {
+          "cells": 11160,
+          "wet_area_km2": 1368990.654754748,
+          "speed_area_fraction_ge_0p2": 0.9985571762792587,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 17.535655517578125,
+          "max_amplitude_m": 112.64849609375
+        }
+      }
+    },
+    {
+      "id": "M13",
+      "category": "complete",
+      "region_note": "South Atlantic",
+      "fig5_lat": -34.99,
+      "fig5_lon_0_360": 320.22,
+      "nearest_matched_wet_km": 316.49,
+      "neighborhoods": {
+        "100": null,
+        "300": null,
+        "600": {
+          "cells": 2296,
+          "wet_area_km2": 225018.87129125537,
+          "speed_area_fraction_ge_0p2": 0.3827084670932599,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 4.294234924316406,
+          "max_amplitude_m": 5.12841064453125
+        },
+        "1000": {
+          "cells": 10411,
+          "wet_area_km2": 1003466.2284334278,
+          "speed_area_fraction_ge_0p2": 0.20249424742994918,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 4.386788330078125,
+          "max_amplitude_m": 6.300512084960937
+        }
+      }
+    },
+    {
+      "id": "M14",
+      "category": "complete",
+      "region_note": "South Atlantic",
+      "fig5_lat": -36.94,
+      "fig5_lon_0_360": 326.74,
+      "nearest_matched_wet_km": 5.62,
+      "neighborhoods": {
+        "100": {
+          "cells": 319,
+          "wet_area_km2": 31522.284394655115,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.13907443046569823,
+          "max_amplitude_m": 1.931881103515625
+        },
+        "300": {
+          "cells": 2778,
+          "wet_area_km2": 274243.3342393345,
+          "speed_area_fraction_ge_0p2": 0.03921732585006723,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 3.1422384643554686,
+          "max_amplitude_m": 2.48179931640625
+        },
+        "600": {
+          "cells": 9177,
+          "wet_area_km2": 898572.014466855,
+          "speed_area_fraction_ge_0p2": 0.08236715930376322,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 4.294234924316406,
+          "max_amplitude_m": 4.558297729492187
+        },
+        "1000": {
+          "cells": 21802,
+          "wet_area_km2": 2097683.781791251,
+          "speed_area_fraction_ge_0p2": 0.10538151548057581,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 4.386788330078125,
+          "max_amplitude_m": 5.12841064453125
+        }
+      }
+    },
+    {
+      "id": "M15",
+      "category": "complete",
+      "region_note": "South Atlantic",
+      "fig5_lat": -31.15,
+      "fig5_lon_0_360": 345.87,
+      "nearest_matched_wet_km": 5.85,
+      "neighborhoods": {
+        "100": {
+          "cells": 296,
+          "wet_area_km2": 31322.052839246986,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.11379347801208496,
+          "max_amplitude_m": 1.3243380737304689
+        },
+        "300": {
+          "cells": 2674,
+          "wet_area_km2": 282864.8408178829,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.1252450466156006,
+          "max_amplitude_m": 1.3813858032226562
+        },
+        "600": {
+          "cells": 10696,
+          "wet_area_km2": 1130126.7524380803,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.14646793365478517,
+          "max_amplitude_m": 2.0290866088867188
+        },
+        "1000": {
+          "cells": 29754,
+          "wet_area_km2": 3135273.137914999,
+          "speed_area_fraction_ge_0p2": 0.0036815589492049505,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.2386082649230957,
+          "max_amplitude_m": 2.337078094482422
+        }
+      }
+    },
+    {
+      "id": "M16",
+      "category": "complete",
+      "region_note": "Southern Ocean",
+      "fig5_lat": -67.74,
+      "fig5_lon_0_360": 343.48,
+      "nearest_matched_wet_km": 4.77,
+      "neighborhoods": {
+        "100": {
+          "cells": 673,
+          "wet_area_km2": 31507.154111654992,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.06778929233551026,
+          "max_amplitude_m": 1.4614544677734376
+        },
+        "300": {
+          "cells": 6052,
+          "wet_area_km2": 282862.0776486288,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.07235158920288086,
+          "max_amplitude_m": 1.488833465576172
+        },
+        "600": {
+          "cells": 24332,
+          "wet_area_km2": 1130588.9762785917,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.1064784049987793,
+          "max_amplitude_m": 1.5917977905273437
+        },
+        "1000": {
+          "cells": 65168,
+          "wet_area_km2": 3027654.770748318,
+          "speed_area_fraction_ge_0p2": 0.009252385381825597,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 4.88783203125,
+          "max_amplitude_m": 3.23937744140625
+        }
+      }
+    },
+    {
+      "id": "M17",
+      "category": "hiatus",
+      "region_note": "Indian Ocean",
+      "fig5_lat": -18.06,
+      "fig5_lon_0_360": 63.91,
+      "nearest_matched_wet_km": 4.32,
+      "neighborhoods": {
+        "100": {
+          "cells": 269,
+          "wet_area_km2": 31620.068371777244,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 0.0,
+          "max_speed_m_s": 0.4414444732666016,
+          "max_amplitude_m": 0.20908452987670897
+        },
+        "300": {
+          "cells": 2407,
+          "wet_area_km2": 282858.98047924717,
+          "speed_area_fraction_ge_0p2": 0.7888916939134852,
+          "amplitude_area_fraction_ge_1": 0.0004117914339598596,
+          "max_speed_m_s": 0.9718321228027343,
+          "max_amplitude_m": 1.0253717803955078
+        },
+        "600": {
+          "cells": 7947,
+          "wet_area_km2": 935900.5407133576,
+          "speed_area_fraction_ge_0p2": 0.601025725299517,
+          "amplitude_area_fraction_ge_1": 0.013567131792792288,
+          "max_speed_m_s": 3.5348251342773436,
+          "max_amplitude_m": 1.4112881469726561
+        },
+        "1000": {
+          "cells": 18980,
+          "wet_area_km2": 2245592.793413422,
+          "speed_area_fraction_ge_0p2": 0.4527762853579244,
+          "amplitude_area_fraction_ge_1": 0.008190827196851685,
+          "max_speed_m_s": 3.7735931396484377,
+          "max_amplitude_m": 1.425047607421875
+        }
+      }
+    },
+    {
+      "id": "M18",
+      "category": "hiatus",
+      "region_note": "Indian Ocean",
+      "fig5_lat": -22.17,
+      "fig5_lon_0_360": 67.17,
+      "nearest_matched_wet_km": 4.36,
+      "neighborhoods": {
+        "100": {
+          "cells": 274,
+          "wet_area_km2": 31373.849807924034,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 0.0,
+          "max_speed_m_s": 0.5948559188842774,
+          "max_amplitude_m": 0.4934798049926758
+        },
+        "300": {
+          "cells": 2377,
+          "wet_area_km2": 272253.2006918028,
+          "speed_area_fraction_ge_0p2": 0.9975169474635656,
+          "amplitude_area_fraction_ge_1": 0.001242883702970879,
+          "max_speed_m_s": 3.7735931396484377,
+          "max_amplitude_m": 1.0175081634521483
+        },
+        "600": {
+          "cells": 7143,
+          "wet_area_km2": 823057.8011418596,
+          "speed_area_fraction_ge_0p2": 0.9870747280675412,
+          "amplitude_area_fraction_ge_1": 0.01912307460685902,
+          "max_speed_m_s": 3.7735931396484377,
+          "max_amplitude_m": 2.312070007324219
+        },
+        "1000": {
+          "cells": 16663,
+          "wet_area_km2": 1933948.0191799097,
+          "speed_area_fraction_ge_0p2": 0.7438907802177238,
+          "amplitude_area_fraction_ge_1": 0.08110026072913229,
+          "max_speed_m_s": 4.012596435546875,
+          "max_amplitude_m": 5.487821044921875
+        }
+      }
+    },
+    {
+      "id": "M19",
+      "category": "hiatus",
+      "region_note": "Indian Ocean",
+      "fig5_lat": -42.81,
+      "fig5_lon_0_360": 85.0,
+      "nearest_matched_wet_km": 0.87,
+      "neighborhoods": {
+        "100": {
+          "cells": 344,
+          "wet_area_km2": 31200.065562867345,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 0.0,
+          "max_speed_m_s": 0.048456430435180664,
+          "max_amplitude_m": 0.9469366455078125
+        },
+        "300": {
+          "cells": 3114,
+          "wet_area_km2": 282318.0664703899,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 0.0,
+          "max_speed_m_s": 0.05387087345123291,
+          "max_amplitude_m": 0.99446533203125
+        },
+        "600": {
+          "cells": 12476,
+          "wet_area_km2": 1129327.616332379,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 0.0,
+          "max_speed_m_s": 0.05872207164764404,
+          "max_amplitude_m": 0.9972593688964844
+        },
+        "1000": {
+          "cells": 34742,
+          "wet_area_km2": 3133358.9995411695,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 0.0,
+          "max_speed_m_s": 0.10024611473083496,
+          "max_amplitude_m": 0.9972593688964844
+        }
+      }
+    },
+    {
+      "id": "M20",
+      "category": "hiatus",
+      "region_note": "Indian Ocean",
+      "fig5_lat": -58.77,
+      "fig5_lon_0_360": 67.61,
+      "nearest_matched_wet_km": 3.25,
+      "neighborhoods": {
+        "100": {
+          "cells": 493,
+          "wet_area_km2": 31601.92494738575,
+          "speed_area_fraction_ge_0p2": 0.7906084667293273,
+          "amplitude_area_fraction_ge_1": 0.045410076782383554,
+          "max_speed_m_s": 0.6604250335693359,
+          "max_amplitude_m": 1.1817242431640624
+        },
+        "300": {
+          "cells": 4420,
+          "wet_area_km2": 283063.24450646905,
+          "speed_area_fraction_ge_0p2": 0.46386273426174246,
+          "amplitude_area_fraction_ge_1": 0.024853700095585185,
+          "max_speed_m_s": 0.6852207946777343,
+          "max_amplitude_m": 1.1817242431640624
+        },
+        "600": {
+          "cells": 17700,
+          "wet_area_km2": 1129973.0263861758,
+          "speed_area_fraction_ge_0p2": 0.2579276462046567,
+          "amplitude_area_fraction_ge_1": 0.010807821732201595,
+          "max_speed_m_s": 0.6852207946777343,
+          "max_amplitude_m": 1.8628965759277343
+        },
+        "1000": {
+          "cells": 49439,
+          "wet_area_km2": 3131964.919005507,
+          "speed_area_fraction_ge_0p2": 0.12926089359909118,
+          "amplitude_area_fraction_ge_1": 0.007229886296799426,
+          "max_speed_m_s": 5.96326416015625,
+          "max_amplitude_m": 4.35796630859375
+        }
+      }
+    },
+    {
+      "id": "M21",
+      "category": "hiatus",
+      "region_note": "Pacific",
+      "fig5_lat": -62.72,
+      "fig5_lon_0_360": 145.0,
+      "nearest_matched_wet_km": 177.04,
+      "neighborhoods": {
+        "100": null,
+        "300": {
+          "cells": 521,
+          "wet_area_km2": 27473.019832217073,
+          "speed_area_fraction_ge_0p2": 0.2776624417229025,
+          "amplitude_area_fraction_ge_1": 0.07126428310242394,
+          "max_speed_m_s": 1.8026585388183594,
+          "max_amplitude_m": 1.5769691467285156
+        },
+        "600": {
+          "cells": 5607,
+          "wet_area_km2": 282667.2586985406,
+          "speed_area_fraction_ge_0p2": 0.028476322057810574,
+          "amplitude_area_fraction_ge_1": 0.006926324159423183,
+          "max_speed_m_s": 1.8862557983398438,
+          "max_amplitude_m": 1.5769691467285156
+        },
+        "1000": {
+          "cells": 26538,
+          "wet_area_km2": 1318547.7630988245,
+          "speed_area_fraction_ge_0p2": 0.1816440125376981,
+          "amplitude_area_fraction_ge_1": 0.27974961880218974,
+          "max_speed_m_s": 6.08866455078125,
+          "max_amplitude_m": 19.77866943359375
+        }
+      }
+    },
+    {
+      "id": "M22",
+      "category": "hiatus",
+      "region_note": "Pacific",
+      "fig5_lat": 25.77,
+      "fig5_lon_0_360": 184.13,
+      "nearest_matched_wet_km": 4.92,
+      "neighborhoods": {
+        "100": {
+          "cells": 285,
+          "wet_area_km2": 31734.639833382636,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.08141609191894532,
+          "max_amplitude_m": 1.5419511413574218
+        },
+        "300": {
+          "cells": 2541,
+          "wet_area_km2": 282846.24179742904,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.09279801368713379,
+          "max_amplitude_m": 1.843898468017578
+        },
+        "600": {
+          "cells": 10167,
+          "wet_area_km2": 1130554.913190931,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 0.9800421296161572,
+          "max_speed_m_s": 0.10628334045410157,
+          "max_amplitude_m": 1.9190882873535156
+        },
+        "1000": {
+          "cells": 28276,
+          "wet_area_km2": 3136568.956178244,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 0.9911272739723948,
+          "max_speed_m_s": 0.12656431198120116,
+          "max_amplitude_m": 2.2232119750976564
+        }
+      }
+    },
+    {
+      "id": "M23",
+      "category": "hiatus",
+      "region_note": "Pacific",
+      "fig5_lat": 13.01,
+      "fig5_lon_0_360": 178.91,
+      "nearest_matched_wet_km": 1.68,
+      "neighborhoods": {
+        "100": {
+          "cells": 261,
+          "wet_area_km2": 31440.46330585726,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.15509732246398925,
+          "max_amplitude_m": 1.626263885498047
+        },
+        "300": {
+          "cells": 2346,
+          "wet_area_km2": 282542.60966079356,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.16292367935180663,
+          "max_amplitude_m": 2.3053428649902346
+        },
+        "600": {
+          "cells": 9387,
+          "wet_area_km2": 1129521.612775002,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.16292367935180663,
+          "max_amplitude_m": 2.3127485656738282
+        },
+        "1000": {
+          "cells": 26113,
+          "wet_area_km2": 3135637.9724421105,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 0.9983204538783289,
+          "max_speed_m_s": 0.16292367935180663,
+          "max_amplitude_m": 2.3127485656738282
+        }
+      }
+    },
+    {
+      "id": "M24",
+      "category": "hiatus",
+      "region_note": "Pacific",
+      "fig5_lat": -10.22,
+      "fig5_lon_0_360": 170.0,
+      "nearest_matched_wet_km": 2.64,
+      "neighborhoods": {
+        "100": {
+          "cells": 262,
+          "wet_area_km2": 31878.194329404836,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.1319711399078369,
+          "max_amplitude_m": 2.194591064453125
+        },
+        "300": {
+          "cells": 2328,
+          "wet_area_km2": 283187.13956295204,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.1453517818450928,
+          "max_amplitude_m": 2.5304183959960938
+        },
+        "600": {
+          "cells": 9294,
+          "wet_area_km2": 1129599.7205482163,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.18306804656982423,
+          "max_amplitude_m": 3.492276306152344
+        },
+        "1000": {
+          "cells": 25850,
+          "wet_area_km2": 3135418.803133053,
+          "speed_area_fraction_ge_0p2": 0.0031440040348974046,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.20473758697509767,
+          "max_amplitude_m": 3.709266357421875
+        }
+      }
+    },
+    {
+      "id": "M25",
+      "category": "hiatus",
+      "region_note": "Pacific",
+      "fig5_lat": -12.8,
+      "fig5_lon_0_360": 177.83,
+      "nearest_matched_wet_km": 2.88,
+      "neighborhoods": {
+        "100": {
+          "cells": 257,
+          "wet_area_km2": 30987.43941440995,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.1429752540588379,
+          "max_amplitude_m": 2.5355215454101563
+        },
+        "300": {
+          "cells": 2339,
+          "wet_area_km2": 281939.38646469277,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.16495277404785155,
+          "max_amplitude_m": 3.1003411865234374
+        },
+        "600": {
+          "cells": 9383,
+          "wet_area_km2": 1130024.64718435,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.1650058937072754,
+          "max_amplitude_m": 3.201058654785156
+        },
+        "1000": {
+          "cells": 26074,
+          "wet_area_km2": 3133626.304026669,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.1954399299621582,
+          "max_amplitude_m": 3.495525207519531
+        }
+      }
+    },
+    {
+      "id": "M26",
+      "category": "hiatus",
+      "region_note": "Pacific",
+      "fig5_lat": -18.48,
+      "fig5_lon_0_360": 196.3,
+      "nearest_matched_wet_km": 2.43,
+      "neighborhoods": {
+        "100": {
+          "cells": 267,
+          "wet_area_km2": 31311.66404495846,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.6378638458251953,
+          "max_amplitude_m": 10.540797119140626
+        },
+        "300": {
+          "cells": 2417,
+          "wet_area_km2": 283360.99795359204,
+          "speed_area_fraction_ge_0p2": 0.8533891353364735,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.8703254699707031,
+          "max_amplitude_m": 12.2413134765625
+        },
+        "600": {
+          "cells": 9646,
+          "wet_area_km2": 1129790.8609253038,
+          "speed_area_fraction_ge_0p2": 0.6055665217019714,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.9533650207519532,
+          "max_amplitude_m": 12.460614013671876
+        },
+        "1000": {
+          "cells": 26809,
+          "wet_area_km2": 3133094.9453199245,
+          "speed_area_fraction_ge_0p2": 0.42637585533804345,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 1.037173309326172,
+          "max_amplitude_m": 12.49796142578125
+        }
+      }
+    },
+    {
+      "id": "M27",
+      "category": "hiatus",
+      "region_note": "Pacific",
+      "fig5_lat": -29.45,
+      "fig5_lon_0_360": 172.61,
+      "nearest_matched_wet_km": 5.23,
+      "neighborhoods": {
+        "100": {
+          "cells": 298,
+          "wet_area_km2": 32083.638041248596,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.1741306686401367,
+          "max_amplitude_m": 3.1937594604492188
+        },
+        "300": {
+          "cells": 2630,
+          "wet_area_km2": 283074.3082664025,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.18940162658691406,
+          "max_amplitude_m": 3.268793029785156
+        },
+        "600": {
+          "cells": 10512,
+          "wet_area_km2": 1130171.8734693008,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.19186290740966797,
+          "max_amplitude_m": 3.4186660766601564
+        },
+        "1000": {
+          "cells": 29247,
+          "wet_area_km2": 3136258.1237403937,
+          "speed_area_fraction_ge_0p2": 0.014547932967712762,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.21283409118652344,
+          "max_amplitude_m": 4.196838989257812
+        }
+      }
+    },
+    {
+      "id": "M28",
+      "category": "hiatus",
+      "region_note": "Pacific",
+      "fig5_lat": -42.81,
+      "fig5_lon_0_360": 148.48,
+      "nearest_matched_wet_km": 1.98,
+      "neighborhoods": {
+        "100": {
+          "cells": 346,
+          "wet_area_km2": 31380.6091876341,
+          "speed_area_fraction_ge_0p2": 0.9507557427712883,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.4838074493408203,
+          "max_amplitude_m": 3.9986398315429685
+        },
+        "300": {
+          "cells": 3102,
+          "wet_area_km2": 281274.7896258015,
+          "speed_area_fraction_ge_0p2": 0.6974870639376697,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 6.577184448242187,
+          "max_amplitude_m": 9.109901123046875
+        },
+        "600": {
+          "cells": 10397,
+          "wet_area_km2": 951170.1008285127,
+          "speed_area_fraction_ge_0p2": 0.4802259586193404,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 7.912619018554688,
+          "max_amplitude_m": 19.5759521484375
+        },
+        "1000": {
+          "cells": 25227,
+          "wet_area_km2": 2337660.599234619,
+          "speed_area_fraction_ge_0p2": 0.4038500026373334,
+          "amplitude_area_fraction_ge_1": 0.9837830113300294,
+          "max_speed_m_s": 8.758672485351562,
+          "max_amplitude_m": 23.88382080078125
+        }
+      }
+    },
+    {
+      "id": "M29",
+      "category": "hiatus",
+      "region_note": "Pacific",
+      "fig5_lat": -51.41,
+      "fig5_lon_0_360": 159.57,
+      "nearest_matched_wet_km": 2.84,
+      "neighborhoods": {
+        "100": {
+          "cells": 408,
+          "wet_area_km2": 31458.348417388366,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.44760154724121093,
+          "max_amplitude_m": 7.4202337646484375
+        },
+        "300": {
+          "cells": 3665,
+          "wet_area_km2": 282403.4140814691,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 5.29308837890625,
+          "max_amplitude_m": 19.4258203125
+        },
+        "600": {
+          "cells": 12251,
+          "wet_area_km2": 948818.4592091384,
+          "speed_area_fraction_ge_0p2": 0.9822299342533071,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 7.6895849609375,
+          "max_amplitude_m": 23.5570361328125
+        },
+        "1000": {
+          "cells": 30214,
+          "wet_area_km2": 2351142.5634590876,
+          "speed_area_fraction_ge_0p2": 0.927728487006496,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 8.758672485351562,
+          "max_amplitude_m": 23.88382080078125
+        }
+      }
+    },
+    {
+      "id": "M30",
+      "category": "hiatus",
+      "region_note": "Pacific",
+      "fig5_lat": -49.61,
+      "fig5_lon_0_360": 173.48,
+      "nearest_matched_wet_km": 1.69,
+      "neighborhoods": {
+        "100": {
+          "cells": 389,
+          "wet_area_km2": 31163.735844871306,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.5656927490234375,
+          "max_amplitude_m": 5.927500610351562
+        },
+        "300": {
+          "cells": 3527,
+          "wet_area_km2": 282411.62128362036,
+          "speed_area_fraction_ge_0p2": 0.9576950210288719,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 1.5224732971191406,
+          "max_amplitude_m": 12.07135986328125
+        },
+        "600": {
+          "cells": 14133,
+          "wet_area_km2": 1129399.949726103,
+          "speed_area_fraction_ge_0p2": 0.9089581312919167,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 1.5224732971191406,
+          "max_amplitude_m": 12.07135986328125
+        },
+        "1000": {
+          "cells": 39407,
+          "wet_area_km2": 3134186.2194078146,
+          "speed_area_fraction_ge_0p2": 0.7593719407111151,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 1.5224732971191406,
+          "max_amplitude_m": 12.07135986328125
+        }
+      }
+    },
+    {
+      "id": "M31",
+      "category": "hiatus",
+      "region_note": "Pacific",
+      "fig5_lat": -19.31,
+      "fig5_lon_0_360": 215.87,
+      "nearest_matched_wet_km": 3.27,
+      "neighborhoods": {
+        "100": {
+          "cells": 267,
+          "wet_area_km2": 31154.488432771348,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.18781795501708984,
+          "max_amplitude_m": 4.03725830078125
+        },
+        "300": {
+          "cells": 2420,
+          "wet_area_km2": 282302.5072166409,
+          "speed_area_fraction_ge_0p2": 0.11711348317861027,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.21352062225341797,
+          "max_amplitude_m": 4.03725830078125
+        },
+        "600": {
+          "cells": 9688,
+          "wet_area_km2": 1129088.6852960954,
+          "speed_area_fraction_ge_0p2": 0.3017232262172924,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.24806678771972657,
+          "max_amplitude_m": 5.206067504882813
+        },
+        "1000": {
+          "cells": 26952,
+          "wet_area_km2": 3134206.308506877,
+          "speed_area_fraction_ge_0p2": 0.40105560359156467,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.5357714080810547,
+          "max_amplitude_m": 5.21823486328125
+        }
+      }
+    },
+    {
+      "id": "M32",
+      "category": "hiatus",
+      "region_note": "Pacific",
+      "fig5_lat": -23.38,
+      "fig5_lon_0_360": 218.26,
+      "nearest_matched_wet_km": 4.63,
+      "neighborhoods": {
+        "100": {
+          "cells": 278,
+          "wet_area_km2": 31550.376164064994,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.2460871696472168,
+          "max_amplitude_m": 5.018424987792969
+        },
+        "300": {
+          "cells": 2492,
+          "wet_area_km2": 282733.1855651989,
+          "speed_area_fraction_ge_0p2": 0.986922379439636,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.24813177108764647,
+          "max_amplitude_m": 5.21823486328125
+        },
+        "600": {
+          "cells": 9970,
+          "wet_area_km2": 1130040.3346141914,
+          "speed_area_fraction_ge_0p2": 0.7959423875937548,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.316282844543457,
+          "max_amplitude_m": 5.21823486328125
+        },
+        "1000": {
+          "cells": 27739,
+          "wet_area_km2": 3136669.162714637,
+          "speed_area_fraction_ge_0p2": 0.7069372958441141,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 1.0212657928466797,
+          "max_amplitude_m": 8.573362426757813
+        }
+      }
+    },
+    {
+      "id": "M33",
+      "category": "hiatus",
+      "region_note": "Pacific",
+      "fig5_lat": -64.19,
+      "fig5_lon_0_360": 236.52,
+      "nearest_matched_wet_km": 1.93,
+      "neighborhoods": {
+        "100": {
+          "cells": 582,
+          "wet_area_km2": 31336.07094845524,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.28650585174560544,
+          "max_amplitude_m": 6.121049194335938
+        },
+        "300": {
+          "cells": 5257,
+          "wet_area_km2": 282654.5040060249,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.36771472930908206,
+          "max_amplitude_m": 7.622352294921875
+        },
+        "600": {
+          "cells": 21109,
+          "wet_area_km2": 1129895.4565047682,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.5980123519897461,
+          "max_amplitude_m": 8.581283569335938
+        },
+        "1000": {
+          "cells": 59218,
+          "wet_area_km2": 3135249.3715509293,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 1.4313723754882812,
+          "max_amplitude_m": 16.131495361328124
+        }
+      }
+    },
+    {
+      "id": "M34",
+      "category": "hiatus",
+      "region_note": "Caribbean",
+      "fig5_lat": 8.28,
+      "fig5_lon_0_360": 276.52,
+      "nearest_matched_wet_km": 3.17,
+      "neighborhoods": {
+        "100": {
+          "cells": 257,
+          "wet_area_km2": 31444.623993918256,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.40041481018066405,
+          "max_amplitude_m": 5.29159423828125
+        },
+        "300": {
+          "cells": 2313,
+          "wet_area_km2": 282925.53641480353,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.8429595947265625,
+          "max_amplitude_m": 12.0876220703125
+        },
+        "600": {
+          "cells": 9243,
+          "wet_area_km2": 1129641.1057598926,
+          "speed_area_fraction_ge_0p2": 0.996154755635288,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 7.913253173828125,
+          "max_amplitude_m": 37.69966064453125
+        },
+        "1000": {
+          "cells": 24920,
+          "wet_area_km2": 3041838.393719807,
+          "speed_area_fraction_ge_0p2": 0.9033532281986845,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 12.383067626953125,
+          "max_amplitude_m": 41.86197265625
+        }
+      }
+    },
+    {
+      "id": "M35",
+      "category": "hiatus",
+      "region_note": "Caribbean",
+      "fig5_lat": 10.01,
+      "fig5_lon_0_360": 279.13,
+      "nearest_matched_wet_km": 3.46,
+      "neighborhoods": {
+        "100": {
+          "cells": 256,
+          "wet_area_km2": 31169.570821305722,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 1.186115493774414,
+          "max_amplitude_m": 12.858182373046875
+        },
+        "300": {
+          "cells": 2319,
+          "wet_area_km2": 282281.2843426663,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 4.180207824707031,
+          "max_amplitude_m": 26.00018310546875
+        },
+        "600": {
+          "cells": 9064,
+          "wet_area_km2": 1102859.055038608,
+          "speed_area_fraction_ge_0p2": 0.9998917594865145,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 9.906312866210937,
+          "max_amplitude_m": 38.7702197265625
+        },
+        "1000": {
+          "cells": 24039,
+          "wet_area_km2": 2923411.1131959395,
+          "speed_area_fraction_ge_0p2": 0.9412615463616637,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 12.603990478515625,
+          "max_amplitude_m": 56.18576171875
+        }
+      }
+    },
+    {
+      "id": "M36",
+      "category": "hiatus",
+      "region_note": "Caribbean",
+      "fig5_lat": 3.72,
+      "fig5_lon_0_360": 277.83,
+      "nearest_matched_wet_km": 3.35,
+      "neighborhoods": {
+        "100": {
+          "cells": 256,
+          "wet_area_km2": 31585.016295715508,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.2935676383972168,
+          "max_amplitude_m": 6.168550415039062
+        },
+        "300": {
+          "cells": 2294,
+          "wet_area_km2": 282961.7654177646,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.6139245223999024,
+          "max_amplitude_m": 10.396043701171875
+        },
+        "600": {
+          "cells": 9167,
+          "wet_area_km2": 1129794.7094708087,
+          "speed_area_fraction_ge_0p2": 0.9979220092591453,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 1.7737208557128907,
+          "max_amplitude_m": 23.2565478515625
+        },
+        "1000": {
+          "cells": 25491,
+          "wet_area_km2": 3135431.497003278,
+          "speed_area_fraction_ge_0p2": 0.9761972334494087,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 6.169542236328125,
+          "max_amplitude_m": 32.6070947265625
+        }
+      }
+    },
+    {
+      "id": "M37",
+      "category": "hiatus",
+      "region_note": "North Atlantic",
+      "fig5_lat": 28.1,
+      "fig5_lon_0_360": 290.22,
+      "nearest_matched_wet_km": 1.78,
+      "neighborhoods": {
+        "100": {
+          "cells": 286,
+          "wet_area_km2": 31190.530861759027,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 60.7424755859375,
+          "max_amplitude_m": 740.986953125
+        },
+        "300": {
+          "cells": 2591,
+          "wet_area_km2": 282481.3501195103,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 81.51939453125,
+          "max_amplitude_m": 1089.07625
+        },
+        "600": {
+          "cells": 9968,
+          "wet_area_km2": 1087257.1920352154,
+          "speed_area_fraction_ge_0p2": 0.9994277634134079,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 248.37009765625,
+          "max_amplitude_m": 2117.590625
+        },
+        "1000": {
+          "cells": 20516,
+          "wet_area_km2": 2265943.9735065163,
+          "speed_area_fraction_ge_0p2": 0.9990460274966357,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 248.37009765625,
+          "max_amplitude_m": 2117.590625
+        }
+      }
+    },
+    {
+      "id": "M38",
+      "category": "hiatus",
+      "region_note": "North Atlantic",
+      "fig5_lat": 31.89,
+      "fig5_lon_0_360": 297.39,
+      "nearest_matched_wet_km": 153.59,
+      "neighborhoods": {
+        "100": null,
+        "300": {
+          "cells": 697,
+          "wet_area_km2": 74403.43531329416,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 67.9510986328125,
+          "max_amplitude_m": 400.9760546875
+        },
+        "600": {
+          "cells": 4734,
+          "wet_area_km2": 509660.9295666039,
+          "speed_area_fraction_ge_0p2": 0.9989887585369945,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 77.3687646484375,
+          "max_amplitude_m": 561.1419921875
+        },
+        "1000": {
+          "cells": 15646,
+          "wet_area_km2": 1698590.1886938843,
+          "speed_area_fraction_ge_0p2": 0.9987273868298092,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 81.51939453125,
+          "max_amplitude_m": 1081.78640625
+        }
+      }
+    },
+    {
+      "id": "M39",
+      "category": "hiatus",
+      "region_note": "North Atlantic",
+      "fig5_lat": 37.64,
+      "fig5_lon_0_360": 323.04,
+      "nearest_matched_wet_km": 5.52,
+      "neighborhoods": {
+        "100": {
+          "cells": 320,
+          "wet_area_km2": 31329.20202947368,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 3.303802795410156,
+          "max_amplitude_m": 20.049072265625
+        },
+        "300": {
+          "cells": 2806,
+          "wet_area_km2": 274875.83472223533,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 8.02247802734375,
+          "max_amplitude_m": 23.2524462890625
+        },
+        "600": {
+          "cells": 9436,
+          "wet_area_km2": 932583.8185195992,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 8.358829345703125,
+          "max_amplitude_m": 37.77535888671875
+        },
+        "1000": {
+          "cells": 21845,
+          "wet_area_km2": 2195860.071122359,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 12.353096923828126,
+          "max_amplitude_m": 44.0384619140625
+        }
+      }
+    },
+    {
+      "id": "M40",
+      "category": "hiatus",
+      "region_note": "North Atlantic",
+      "fig5_lat": 33.36,
+      "fig5_lon_0_360": 335.0,
+      "nearest_matched_wet_km": 3.92,
+      "neighborhoods": {
+        "100": {
+          "cells": 306,
+          "wet_area_km2": 31596.82405253527,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.683521499633789,
+          "max_amplitude_m": 9.05226318359375
+        },
+        "300": {
+          "cells": 2740,
+          "wet_area_km2": 282838.162442405,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 2.1253398132324217,
+          "max_amplitude_m": 15.215599365234375
+        },
+        "600": {
+          "cells": 10960,
+          "wet_area_km2": 1130030.8661592535,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 5.571056518554688,
+          "max_amplitude_m": 22.56542236328125
+        },
+        "1000": {
+          "cells": 30150,
+          "wet_area_km2": 3102969.212232497,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 12.353096923828126,
+          "max_amplitude_m": 22.95110107421875
+        }
+      }
+    },
+    {
+      "id": "M41",
+      "category": "hiatus",
+      "region_note": "North Atlantic",
+      "fig5_lat": 24.78,
+      "fig5_lon_0_360": 335.43,
+      "nearest_matched_wet_km": 4.38,
+      "neighborhoods": {
+        "100": {
+          "cells": 281,
+          "wet_area_km2": 31545.37723010872,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.4234404754638672,
+          "max_amplitude_m": 8.44070556640625
+        },
+        "300": {
+          "cells": 2523,
+          "wet_area_km2": 283152.0898300664,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.4330417633056641,
+          "max_amplitude_m": 8.464057006835937
+        },
+        "600": {
+          "cells": 10082,
+          "wet_area_km2": 1130321.6469897472,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.4330417633056641,
+          "max_amplitude_m": 8.5899560546875
+        },
+        "1000": {
+          "cells": 28029,
+          "wet_area_km2": 3134822.375960232,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.6110097885131835,
+          "max_amplitude_m": 9.423960571289063
+        }
+      }
+    },
+    {
+      "id": "M42",
+      "category": "hiatus",
+      "region_note": "equatorial Atlantic",
+      "fig5_lat": 0.0,
+      "fig5_lon_0_360": 316.96,
+      "nearest_matched_wet_km": 12.13,
+      "neighborhoods": {
+        "100": {
+          "cells": 122,
+          "wet_area_km2": 15083.990593073238,
+          "speed_area_fraction_ge_0p2": 0.9918030744329479,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 5.20151123046875,
+          "max_amplitude_m": 18.8825341796875
+        },
+        "300": {
+          "cells": 1139,
+          "wet_area_km2": 140790.8348587352,
+          "speed_area_fraction_ge_0p2": 0.9991218011579405,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 6.008799438476562,
+          "max_amplitude_m": 22.19809326171875
+        },
+        "600": {
+          "cells": 4297,
+          "wet_area_km2": 530697.1097090947,
+          "speed_area_fraction_ge_0p2": 0.9997670189909018,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 8.090075073242188,
+          "max_amplitude_m": 25.78577880859375
+        },
+        "1000": {
+          "cells": 12159,
+          "wet_area_km2": 1498615.4359334211,
+          "speed_area_fraction_ge_0p2": 0.9990936244809026,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 10.296517333984376,
+          "max_amplitude_m": 31.1559619140625
+        }
+      }
+    },
+    {
+      "id": "M43",
+      "category": "hiatus",
+      "region_note": "South Atlantic",
+      "fig5_lat": -34.45,
+      "fig5_lon_0_360": 331.96,
+      "nearest_matched_wet_km": 6.51,
+      "neighborhoods": {
+        "100": {
+          "cells": 312,
+          "wet_area_km2": 31806.67376977682,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.16737789154052735,
+          "max_amplitude_m": 1.7286909484863282
+        },
+        "300": {
+          "cells": 2777,
+          "wet_area_km2": 283015.14541586896,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.19691781997680663,
+          "max_amplitude_m": 1.87496826171875
+        },
+        "600": {
+          "cells": 10403,
+          "wet_area_km2": 1055664.6906263132,
+          "speed_area_fraction_ge_0p2": 0.09833567575452844,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 4.386788330078125,
+          "max_amplitude_m": 2.9989968872070314
+        },
+        "1000": {
+          "cells": 23951,
+          "wet_area_km2": 2395489.1280936524,
+          "speed_area_fraction_ge_0p2": 0.10674378489089646,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 4.386788330078125,
+          "max_amplitude_m": 3.20245849609375
+        }
+      }
+    },
+    {
+      "id": "M44",
+      "category": "hiatus",
+      "region_note": "South Atlantic",
+      "fig5_lat": -43.6,
+      "fig5_lon_0_360": 326.09,
+      "nearest_matched_wet_km": 1.18,
+      "neighborhoods": {
+        "100": {
+          "cells": 351,
+          "wet_area_km2": 31421.235276805055,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.08293457984924317,
+          "max_amplitude_m": 1.342806854248047
+        },
+        "300": {
+          "cells": 3157,
+          "wet_area_km2": 282492.61189530627,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.09768742561340332,
+          "max_amplitude_m": 1.495723876953125
+        },
+        "600": {
+          "cells": 12642,
+          "wet_area_km2": 1129494.213522738,
+          "speed_area_fraction_ge_0p2": 0.014645288761736814,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.35509918212890623,
+          "max_amplitude_m": 1.75094970703125
+        },
+        "1000": {
+          "cells": 32504,
+          "wet_area_km2": 2871108.184821006,
+          "speed_area_fraction_ge_0p2": 0.0865822533369041,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 4.044777221679688,
+          "max_amplitude_m": 6.300512084960937
+        }
+      }
+    },
+    {
+      "id": "M45",
+      "category": "hiatus",
+      "region_note": "South Atlantic",
+      "fig5_lat": -57.38,
+      "fig5_lon_0_360": 333.48,
+      "nearest_matched_wet_km": 2.23,
+      "neighborhoods": {
+        "100": {
+          "cells": 469,
+          "wet_area_km2": 31256.520829170906,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.08265810012817383,
+          "max_amplitude_m": 1.4159100341796875
+        },
+        "300": {
+          "cells": 4244,
+          "wet_area_km2": 282593.52804275596,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.0828237247467041,
+          "max_amplitude_m": 1.467210693359375
+        },
+        "600": {
+          "cells": 17022,
+          "wet_area_km2": 1130101.395110142,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.09486015319824219,
+          "max_amplitude_m": 1.5141471862792968
+        },
+        "1000": {
+          "cells": 47553,
+          "wet_area_km2": 3135133.218638167,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.10462854385375976,
+          "max_amplitude_m": 1.6330648803710937
+        }
+      }
+    },
+    {
+      "id": "M46",
+      "category": "hiatus",
+      "region_note": "Southern Ocean",
+      "fig5_lat": -66.73,
+      "fig5_lon_0_360": 345.43,
+      "nearest_matched_wet_km": 3.35,
+      "neighborhoods": {
+        "100": {
+          "cells": 646,
+          "wet_area_km2": 31546.817150521438,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.06752259731292724,
+          "max_amplitude_m": 1.4602847290039063
+        },
+        "300": {
+          "cells": 5803,
+          "wet_area_km2": 282966.6972041144,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.07364972591400147,
+          "max_amplitude_m": 1.4614544677734376
+        },
+        "600": {
+          "cells": 23298,
+          "wet_area_km2": 1129950.1428199518,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.09230829238891601,
+          "max_amplitude_m": 1.5463975524902345
+        },
+        "1000": {
+          "cells": 64376,
+          "wet_area_km2": 3090740.7054481264,
+          "speed_area_fraction_ge_0p2": 0.0065343242874460515,
+          "amplitude_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 4.88783203125,
+          "max_amplitude_m": 2.82145751953125
+        }
+      }
+    }
+  ]
+}
