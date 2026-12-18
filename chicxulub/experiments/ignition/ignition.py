@@ -166,6 +166,11 @@ def run():
             res[label] = dict(allowed_if_interior_did_not_burn=fire.arcs(list(ros & ~rest.any(1))),
                               allowed_if_interior_burned=fire.arcs(list(ros & rest.all(1))),
                               el_rosario_lit=fire.arcs(list(ros)))
+        for label in ('every fit', 'any fit', '8 kW/m2 peak rule'):
+            lit = {'every fit': lit_all, 'any fit': lit_any, '8 kW/m2 peak rule': old}[label]
+            quiet = lit[:, 0] & ~lit[:, 2:].any(1)
+            res[label]['share_of_proposal_sector_fitting_interior_did_not_burn'] = {
+                n: round(sum(bool(quiet[round(c+k) % 360]) for k in range(-22, 23))/45, 2) for n, (c, _) in d.PROPOSALS.items()}
         res['proposals'] = {n: {s: dict(peak_kW_m2=round(float(peaks[round(c) % 360, i]), 1),
                                         lit_in_fits=f'{int(sum(l[round(c) % 360, i] for l in lit_by_fit))}/{len(params)}')
                                 for i, s in enumerate(names)} for n, (c, _) in d.PROPOSALS.items()}
@@ -203,9 +208,10 @@ def figure(curves, params, published, direction, path):
     fig, ax = plt.subplots(1, 3, figsize=(7.2, 2.8), gridspec_kw=dict(width_ratios=[1, 1.15, 1.2]))
     p = params[1]
     fl = np.linspace(10, 50, 81)
-    for p_, ls in ((params[0], ':'), (params[1], '-'), (params[2], '--')):
-        ax[0].plot(fl, [ignition_time(steady(f, 1200.), p_['C_J_m2_K'], p_['T_ig_C'], p_['h'])[0] for f in fl], color='#444', ls=ls, lw=1.1,
-                   label=f"fit to {p_['t30_s']:g} s at 30")
+    for p_ in params:
+        ax[0].plot(fl, [ignition_time(steady(f, 1200.), p_['C_J_m2_K'], p_['T_ig_C'], p_['h'])[0] for f in fl],
+                   color='#444' if p_['h'] == H_SET[0] else '#999', ls='-' if p_['t30_s'] == 35 else '--', lw=1.1,
+                   label=f"{p_['t30_s']:g} s at 30, h {p_['h']:g}")
     ax[0].plot([15, 30, 30], [200, 35, 50], 'o', color='#b5451b', ms=4, label='NIST pine needles')
     ax[0].plot([35], [30], 'v', color='#b5451b', ms=4)
     ax[0].set(xlabel='Steady heat (kW/m²)', ylabel='Seconds to flame', yscale='log', ylim=(10, 1000), xlim=(10, 50),
@@ -220,7 +226,8 @@ def figure(curves, params, published, direction, path):
         lo, hi = v['lowest_peak_that_ignites_kW_m2']
         ax[1].plot([lo, hi], [y, y], color='#8c8c8c', lw=4, solid_capstyle='butt')
         ok = v['ignites_in_fits']
-        ax[1].plot(v['peak_kW_m2'], y, 'o', ms=4.5, color='#b5451b' if ok.startswith('6') else 'white', mec='#b5451b')
+        n_lit, n_fit = ok.split('/')
+        ax[1].plot(v['peak_kW_m2'], y, 'o', ms=4.5, color='#b5451b' if n_lit == n_fit else 'white', mec='#b5451b')
     ax[1].set_yticks(range(len(order)))
     ax[1].set_yticklabels([('60° impact ' if n.startswith('s60') else '')+label[n.split('_')[-3]]+' km, '+'–'.join(n.split('_')[-2:])+'°' for n in order][::-1])
     ax[1].axvline(OLD_RULE, color='#6B6B6B', lw=.8, ls=(0, (3, 2)))
