@@ -49,4 +49,7 @@ The fire evidence no longer clearly favours a southwest path. Three readings rem
 ## Next
 
 1. Compare charcoal at the Colorado sites with the northern ones. On a south-southwest path Colorado is close to the edge, so any difference matters.
+   - **Status, 18 December:** no open source gives per-site values. [Belcher et al. 2003](https://doi.org/10.1130/G19989.1) report no or below-background charcoal at all six sites, Colorado to Saskatchewan, with no north–south difference stated. The only open per-site record is Figure 2A of [Belcher et al. 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2657452/), at 480 pixels too small to separate the charcoal line from the PAH line.
+   - With no difference reported, this test cannot narrow the direction further. Every direction where Colorado burns and the north does not is already excluded under both readings above.
+   - Needed: Figure 2 of Belcher et al. 2003 or the site figures of [Belcher et al. 2005](https://doi.org/10.1144/0016-764904-104), which give charcoal by site.
 2. Test litter ignition with the long, weak pulses expected behind the impact, using the [El Rosario study's](../el-rosario/README.md) fuel model.
