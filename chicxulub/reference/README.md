@@ -62,3 +62,7 @@ Range MOM6 docs explicitly identify Scotese 70 Ma paleoDEM and Muller 65 Ma bath
 ## 5. Interface and follow-up
 
 Reference entries must always identify source, native grid/datum/age, sample or cell ID, measurement or model class, units, masks, known dependency, and any transformations. For comparisons, use observation-specific support (point, interval, gridded cell, time average) and provenance; do not merge on modern coordinate or depth alone. Next: climate area summaries and record metadata audit; source clarification of map ages and vertical datum; plate-frame transformation; geographically registered K-Pg site catalogue; selective actual tsunami and transient climate fields; complete measurement QC and paired sonic data. This first integration is a reference/index layer and derived statistics only, not a new physical event simulation. No raw acquired source data altered.
+
+## Published Range et al. (2022) tsunami reference
+
+[Original-field audit](range-tsunami/README.md) adds verified acquisition of the published MOST maximum-amplitude/current grids, native 0.1° and 0.2° pre-impact bathymetry, and the original MOM6 energy arrays. The compact 10° tile register and global statistics are reproducible from the checksum-pinned raw files, which are excluded from routine Git/CI due to size. Native geography is not yet transformed to our fossil-site frame.
