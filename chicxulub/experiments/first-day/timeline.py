@@ -20,6 +20,7 @@ arrival = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(arrival)
 HEAT = {c: v['exposure']['peak_kW_m2'] for c, v in json.loads((HERE.parent/'heat-pulse'/'heat-pulse-results.json').read_text())['cases'].items()}
 TANIS_PEAK = json.loads((HERE.parent/'heat-pulse'/'direction-results.json').read_text())['pulses']['near_downrange']['exposure']['peak_kW_m2']
+TANIS_SW = [json.loads((HERE.parent/'heat-pulse'/'uprange-results.json').read_text())['by_case'][c]['proposals']['southwest']['peak_kW_m2']['Tanis'] for c in ('low', 'high')]
 HEAT_PEAK = f"peak {HEAT['no_reflection']}-{HEAT['full_reflection']} kW/m2"     # no dust to full reflection
 HEAT_START = 'starts when ejecta enters the air; end not known; '
 HEAT_BASIS = HEAT_START+'strength is for a generic distant site and may differ greatly with direction from the crater'
@@ -73,8 +74,8 @@ def rows():
     add(s, 'Ejecta', 'Ejecta enters air', fly(30), fly(60), 'calculated', 'launch at 30-60 degrees', comparison='published 13-25 min', sources=DEPALMA)
     add(s, 'Ejecta', 'Steep late ejecta', fly(70), fly(79), 'calculated', 'launch at 70-79 degrees', comparison='published 38-120 min', sources=DEPALMA)
     add(s, 'Heat', 'Heat pulse begins', fly(30), None, 'linked',
-        HEAT_START+'weak if the asteroid travelled southwest (best supported), up to the peak shown if northwest; curves for 2000-2500 and 4000-5000 km agree there',
-        strength=f'below plant ignition, or up to {TANIS_PEAK:.0f} kW/m2', strength_class='conditional model', sources=MORGAN)
+        HEAT_START+'lower value if the asteroid travelled southwest (best supported, estimated from debris mass flux), upper if northwest',
+        strength=f'{TANIS_SW[0]:.0f}-{TANIS_SW[1]:.0f} kW/m2 if southwest, about {TANIS_PEAK:.0f} if northwest', strength_class='conditional model', sources=MORGAN)
     add(s, 'Ejecta', '1.0-1.4 mm spherules land', fly(30)+fall(1.4), fly(60)+fall(1.), 'calculated', 'single-grain fall; collective fall is earlier', sources='REPORT-02.md')
     add(s, 'Ejecta', '0.3 mm spherules land', fly(30)+fall(.3), fly(60)+fall(.3), 'calculated', 'single-grain fall; collective fall is earlier', sources='REPORT-04.md')
     add(s, 'Water', 'Local surges', 13, 120, 'published', 'ballistic bounds on embedded ejecta', strength='no depth or speed registered', sources=DEPALMA)
@@ -151,7 +152,7 @@ def figure(data, path):
                 else:
                     ax.barh(y, b-a, left=a, height=.56, facecolor='white' if soft else c, edgecolor=c, lw=1.2, hatch='////' if soft else None)
                 known = r['strength_class'] != 'unknown'
-                label = {'published model': '4 m, 0.2 m/s', 'conditional model': f'weak–{TANIS_PEAK:.0f} kW/m²*', 'generic model': f"{HEAT['no_reflection']:.0f}–{HEAT['full_reflection']:.0f} kW/m²*"}
+                label = {'published model': '4 m, 0.2 m/s', 'conditional model': f'{TANIS_SW[0]:.0f}–{TANIS_PEAK:.0f} kW/m²*', 'generic model': f"{HEAT['no_reflection']:.0f}–{HEAT['full_reflection']:.0f} kW/m²*"}
                 ax.text(1.02, y, label.get(r['strength_class'], 'unknown'), transform=ax.get_yaxis_transform(),
                         va='center', color='black' if known else '#6B6B6B')
             ax.set(ylim=(len(g)-.4, -.6), xscale='log', xlim=(4.5, 3000), yticks=range(len(g)), yticklabels=[r['event'] for r in g])

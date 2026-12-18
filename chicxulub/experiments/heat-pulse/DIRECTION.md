@@ -12,11 +12,11 @@
 
 | Asteroid travelled toward | Proposed by | Tanis is | Published heat there |
 |---|---|---|---|
-| Southwest | [Collins et al. 2020](https://doi.org/10.1038/s41467-020-15269-x) | 113° off, behind | Too low to ignite any plant matter; no number given |
+| Southwest | [Collins et al. 2020](https://doi.org/10.1038/s41467-020-15269-x) | 113° off, behind | 3–17 kW/m² peak, estimated in [Report 12](UPRANGE.md) |
 | Northeast | Hildebrand et al. 1998, as described by Collins et al. | 67° off, to the side | 23–44 kW/m² peak, from the [full curves](FULL-CURVES.md) |
 | Northwest | [Schultz & D'Hondt 1996](https://digitalcommons.uri.edu/gsofacpubs/1183/) | 23° off, ahead | About 55 kW/m² peak, from curves for nearer and farther sites |
 
-2. **The best-supported direction gives weak heat at Tanis.** Collins et al. prefer travel toward the southwest. Over that whole 45° compass sector, Tanis stays behind the impact (90–135° off). Their conclusion holds only if the crater's lopsided shape was caused by the impact direction.
+2. **The best-supported direction gives weaker heat at Tanis:** 3–17 kW/m², against about 55 for northwest travel ([Report 12](UPRANGE.md)). Collins et al. prefer travel toward the southwest. Over that whole 45° compass sector, Tanis stays behind the impact (90–135° off). Their conclusion holds only if the crater's lopsided shape was caused by the impact direction.
 3. **A fierce pulse is not a deep one.** The pulse ahead of the asteroid peaks at 56 kW/m² but lasts about a minute, and carries less total heat than the 2009 no-dust curve (2.3 against 5.8 MJ/m²).
 
 | | Near, ahead | Far, 30–60° to the side |

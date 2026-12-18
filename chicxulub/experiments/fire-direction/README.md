@@ -18,7 +18,7 @@
 | Northeast (Hildebrand et al. 1998) | 109–112° off | 66–81° off | No | No |
 
 3. **The two readings allow separate ranges.** If the inland sites did not burn, the asteroid travelled toward 204–233° (south-southwest to southwest). If all of them did, 249° round through north to 25°. In between, the southern sites would burn and the northern ones would not.
-4. **The southwest fit no longer has a gap.** An earlier version noted that the heat curve for El Rosario's angle had not been read. [Report 11](../heat-pulse/FULL-CURVES.md) now has it: a peak of 44 kW/m², enough to char trunks.
+4. **Superseded by [Report 12](../heat-pulse/UPRANGE.md):** heat just behind the impact is not negligible, which narrows the southwest fit to 191–219°, and only under a steep fall-off. Earlier text: **The southwest fit no longer has a gap.** An earlier version noted that the heat curve for El Rosario's angle had not been read. [Report 11](../heat-pulse/FULL-CURVES.md) now has it: a peak of 44 kW/m², enough to char trunks.
 
 ## The dispute about the inland sites
 

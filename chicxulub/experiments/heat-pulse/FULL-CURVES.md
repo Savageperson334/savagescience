@@ -10,7 +10,7 @@
 
 1. **Heat to the side of the asteroid's path is nearly as strong as heat ahead of it.** At 2,000–2,500 km, the 60–90° curve peaks at 44 kW/m² against 56 straight ahead. It lasts longer and delivers more total heat (3.0 against 2.3 MJ/m²).
 2. **Falling debris could have charred the El Rosario trees on a southwest path.** Report 09 said it probably could not. That was wrong: it relied on a 2011 abstract that gave under 20 kW/m² away from the path. The full paper replaces that figure.
-3. **The southwest path now fits both areas without a gap.** El Rosario (68–71° off) gets enough heat, and the inland sites (99–114° off) are behind the impact. This holds only if the inland sites did not burn.
+3. ~~The southwest path now fits both areas without a gap.~~ Corrected in [Report 12](UPRANGE.md): just behind the impact, Colorado would still get 11–30 kW/m² on a straight-southwest path. An unburned interior fits only a more southerly path, and only if heat falls off steeply.
 4. **Tanis on a northwest path gets about 55 kW/m².** The curves for nearer and farther sites agree at that angle (56 and 55), so the distance of Tanis no longer matters much.
 
 | Trunk surface at 60–90° off the path | Dry | 30% moisture | 100% moisture |
@@ -40,5 +40,5 @@ Nine curves are for a 45° impact: three distances by three angles. Eight of the
 
 ## Next
 
-1. Find the paper's numbers for sites behind the impact, above all at 90–120°. They decide whether Colorado should have burned.
+1. ~~Find the paper's numbers for sites behind the impact.~~ Done in [Report 12](UPRANGE.md), from its mass flux chart.
 2. Compare charcoal at the southern and northern inland sites. Travel toward 234–248° would heat Colorado but not Saskatchewan.
