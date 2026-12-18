@@ -192,36 +192,38 @@ def figure(pulses, cases, fire, path):
     import matplotlib
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
-    fig, ax = plt.subplots(1, 3, figsize=(7.2, 2.7), gridspec_kw=dict(width_ratios=[1.15, 1, 1]))
-    shade = {'dry': '#1f4e79', '30% moisture': '#3a8fc8', '100% moisture': '#9cc7e6'}
+    fig, ax = plt.subplots(1, 3, figsize=(7.2, 2.8), gridspec_kw=dict(width_ratios=[1.15, 1, 1]))
+    shade = {'dry': '#1f4e79', '30% moisture': '#2f7fb8', '100% moisture': '#6aa6d6'}
+    dash = {'dry': '-', '30% moisture': '--', '100% moisture': ':'}
+    band = dict(color='#e8c9a0', alpha=.45, lw=0)
     for name, h in pulses['side-on (60-90°)'].items():
-        ax[0].plot(h['t']/60, h['surface'], color=shade[name], lw=1.4, label=name)
-    ax[0].axhspan(RAMAN['minimum'], RAMAN['maximum'], color='#e8c9a0', alpha=.45, lw=0)
-    ax[0].axhline(RAMAN['median'], color='#a0522d', lw=.9, ls='--')
-    ax[0].text(.2, RAMAN['median']+15, 'charcoal median 716 °C', fontsize=7, color='#7a3b14')
-    ax[0].set(xlabel='Minutes after the heat arrives', ylabel='Wood surface (°C)', ylim=(0, 1050), xlim=(0, 10),
-              title='Side-on heat alone')
-    ax[0].legend(frameon=False, fontsize=7, loc='upper right')
-    for label, mk in (('side-on (60-90°)', 'o'), ('straight ahead (0-30°)', 's')):
+        ax[0].plot(h['t']/60, h['surface'], color=shade[name], ls=dash[name], lw=1.4, label=name)
+    ax[0].text(9.8, RAMAN['median']+20, 'charcoal median', fontsize=7, color='#7a3b14', ha='right')
+    ax[0].set(xlabel='Minutes after the heat arrives', ylabel='Wood surface (°C)', xlim=(0, 10),
+              title='Debris heat alone peaks below 500 °C')
+    ax[0].legend(frameon=False, loc='center right', bbox_to_anchor=(1, .45))
+    for label, mk, face in (('side-on (60-90°)', 'o', None), ('straight ahead (0-30°)', 's', 'white')):
         for name, c in cases[label].items():
             ax[1].plot(E_KJ, [c['furnace_equivalent_surface_C'][str(E)] for E in E_KJ], marker=mk, ms=3.5,
-                       color=shade[name], lw=1.1, ls='-' if mk == 'o' else ':')
-    ax[1].axhspan(RAMAN['minimum'], RAMAN['maximum'], color='#e8c9a0', alpha=.45, lw=0)
-    ax[1].axhline(RAMAN['median'], color='#a0522d', lw=.9, ls='--')
-    ax[1].plot([], [], 'ko-', ms=3.5, lw=1.1, label='side-on'); ax[1].plot([], [], 'ks:', ms=3.5, lw=1.1, label='straight ahead')
-    ax[1].legend(frameon=False, fontsize=7, loc='upper right')
-    ax[1].set(xlabel='Assumed activation energy (kJ/mol)', ylabel='Oven-equivalent (°C)', ylim=(0, 1050),
-              title='What the thermometer would read')
+                       color=shade[name], ls=dash[name], lw=1.1, mfc=face or shade[name])
+    ax[1].plot([], [], 'o', color='#444', ms=3.5, label='side-on'); ax[1].plot([], [], 's', color='#444', mfc='white', ms=3.5, label='straight ahead')
+    ax[1].legend(frameon=False, loc='upper left', bbox_to_anchor=(0, .9))
+    ax[1].set(xlabel='Activation energy (kJ/mol)', ylabel='Thermometer reading (°C)',
+              title='Its charcoal would read 170–430 °C')
     for D, mk in zip(FIRE_DURATIONS_S, ('o', 's', '^')):
         ax[2].plot(E_KJ, [np.nan if fire[str(D)][str(E)][str(RAMAN['median'])] is None else fire[str(D)][str(E)][str(RAMAN['median'])]
                           for E in E_KJ], marker=mk, ms=3.5, lw=1.1, color='#7a3b14', label=f'{D//60} min of fire')
-    ax[2].set(xlabel='Assumed activation energy (kJ/mol)', ylabel='Extra heat needed (kW/m²)', ylim=(0, 210),
-              title='Fire needed to reach 716 °C')
-    ax[2].legend(frameon=False, fontsize=7, loc='upper right')
+    ax[2].set(xlabel='Activation energy (kJ/mol)', ylabel='Extra fire heat (kW/m²)', ylim=(0, 200),
+              title='716 °C needs 85–175 kW/m² of fire')
+    ax[2].legend(frameon=False, loc='upper right')
+    for a in ax[:2]:
+        a.axhspan(RAMAN['minimum'], RAMAN['maximum'], **band)
+        a.axhline(RAMAN['median'], color='#a0522d', lw=.9, ls=(0, (4, 2)))
+        a.set_ylim(0, 1050)
     for a, l in zip(ax, 'abc'):
         a.spines[['top', 'right']].set_visible(False)
-        a.text(-.2, 1.04, l, transform=a.transAxes, fontweight='bold', fontsize=10)
-        a.set_title(a.get_title(), loc='left', fontsize=9); a.set_title('', loc='center')
+        a.text(-.22, 1.06, l, transform=a.transAxes, fontweight='bold', fontsize=10)
+        a.set_title(a.get_title(), loc='left'); a.set_title('', loc='center')
     fig.tight_layout()
     fig.savefig(path, dpi=300, bbox_inches='tight')
     return fig
