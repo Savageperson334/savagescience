@@ -205,19 +205,18 @@ def figure(curves, params, published, direction, path):
     import matplotlib
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
-    fig, ax = plt.subplots(1, 3, figsize=(7.2, 2.8), gridspec_kw=dict(width_ratios=[1, 1.15, 1.2]))
-    p = params[1]
+    from matplotlib.patches import Patch
+    fig, ax = plt.subplots(1, 3, figsize=(7.2, 2.9), gridspec_kw=dict(width_ratios=[.9, 1.05, 1.15]))
     fl = np.linspace(10, 50, 81)
-    for p_ in params:
+    for i, p_ in enumerate(params):
         ax[0].plot(fl, [ignition_time(steady(f, 1200.), p_['C_J_m2_K'], p_['T_ig_C'], p_['h'])[0] for f in fl],
-                   color='#444' if p_['h'] == H_SET[0] else '#999', ls='-' if p_['t30_s'] == 35 else '--', lw=1.1,
-                   label=f"{p_['t30_s']:g} s at 30, h {p_['h']:g}")
-    ax[0].plot([15, 30, 30], [200, 35, 50], 'o', color='#b5451b', ms=4, label='NIST pine needles')
+                   color='#555', lw=1, ls='-' if p_['t30_s'] == 35 else '--', label='fitted fuel' if i == 0 else None)
+    ax[0].plot([15, 30, 30], [200, 35, 50], 'o', color='#b5451b', ms=4, label='NIST needles')
     ax[0].plot([35], [30], 'v', color='#b5451b', ms=4)
     ax[0].set(xlabel='Steady heat (kW/m²)', ylabel='Seconds to flame', yscale='log', ylim=(10, 1000), xlim=(10, 50),
-              title='Fit to ignition at\nsteady heat')
+              title='Fitted to pine needles\nwithout a pilot flame')
     ax[0].set_yticks([10, 30, 100, 300, 1000]); ax[0].set_yticklabels(['10', '30', '100', '300', '1k'])
-    ax[0].legend(frameon=False, fontsize=7, loc='upper right')
+    ax[0].legend(frameon=False, loc='upper right')
     order = ['near_0_30', 'near_30_60', 'near_60_90', 's60_near_0_30', 'mid_0_30', 'mid_30_60', 'mid_60_90', 's60_mid_0_30', 'far_30_60', 'far_60_90']
     label = {'near': '2,250', 'mid': '4,500', 'far': '7,500'}
     for i, n in enumerate(order):
@@ -225,35 +224,33 @@ def figure(curves, params, published, direction, path):
         y = len(order)-1-i
         lo, hi = v['lowest_peak_that_ignites_kW_m2']
         ax[1].plot([lo, hi], [y, y], color='#8c8c8c', lw=4, solid_capstyle='butt')
-        ok = v['ignites_in_fits']
-        n_lit, n_fit = ok.split('/')
+        n_lit, n_fit = v['ignites_in_fits'].split('/')
         ax[1].plot(v['peak_kW_m2'], y, 'o', ms=4.5, color='#b5451b' if n_lit == n_fit else 'white', mec='#b5451b')
     ax[1].set_yticks(range(len(order)))
-    ax[1].set_yticklabels([('60° impact ' if n.startswith('s60') else '')+label[n.split('_')[-3]]+' km, '+'–'.join(n.split('_')[-2:])+'°' for n in order][::-1])
+    ax[1].set_yticklabels([label[n.split('_')[-3]]+' km '+'–'.join(n.split('_')[-2:])+'°'+(' (60°)' if n.startswith('s60') else '') for n in order][::-1])
     ax[1].axvline(OLD_RULE, color='#6B6B6B', lw=.8, ls=(0, (3, 2)))
-    ax[1].text(OLD_RULE+1, len(order)-.4, 'old 8 kW/m² rule', fontsize=7, color='#6B6B6B', va='center')
-    ax[1].set(xlabel='Peak heat (kW/m²)', xlim=(0, 62), ylim=(-.7, len(order)-.2), title='Published curves: peak (dot)\nand peak needed (bar)')
-    tt = np.arange(360)
-    rows = [('El Rosario lit', 'el_rosario_lit'), ('Interior unburned', 'allowed_if_interior_did_not_burn'), ('Interior burned', 'allowed_if_interior_burned')]
-    y = 0
-    ticks = []
-    for case in ('low', 'high'):
-        for rule, col in (('every fit', '#b5451b'), ('8 kW/m2 peak rule', '#8c8c8c')):
-            for name, key in rows[1:]:
-                for a, b in direction[case][rule][key]:
-                    span = [(a, b-a+1)] if b >= a else [(a, 360-a), (0, b+1)]
-                    ax[2].broken_barh(span, (y-.35, .7), color=col)
-                ticks.append((y, f"{name}, {case}{' (old)' if rule.startswith('8') else ''}"))
-                y -= 1
+    ax[1].text(OLD_RULE+1.5, -.45, 'old rule', color='#6B6B6B', va='center')
+    ax[1].set(xlabel='Peak heat (kW/m²)', xlim=(0, 62), ylim=(-.8, len(order)-.4),
+              title='Peak needed (bar) is\n15–42 kW/m², not 8')
+    groups = [('Unburned, low', 'low', 'allowed_if_interior_did_not_burn'), ('Burned, low', 'low', 'allowed_if_interior_burned'),
+              ('Unburned, high', 'high', 'allowed_if_interior_did_not_burn'), ('Burned, high', 'high', 'allowed_if_interior_burned')]
     for n, (c, _) in d.PROPOSALS.items():
         ax[2].axvspan(c-22.5, c+22.5, color='#dfe8f1', zorder=0, lw=0)
-        ax[2].text(c, .9, n, ha='center', fontsize=7, color='#1f4e79')
-    ax[2].set_yticks([a for a, _ in ticks]); ax[2].set_yticklabels([b for _, b in ticks])
-    ax[2].set(xlim=(0, 360), ylim=(y+.5, 1.4), xlabel='Travel direction (degrees)', xticks=range(0, 361, 90),
-              title='Directions that fit, new rule\n(colour) and old (grey)')
+        ax[2].text(c, .55, {'southwest': 'SW', 'northeast': 'NE', 'northwest': 'NW'}[n], ha='center', color='#1f4e79')
+    for j, (name, case, key) in enumerate(groups):
+        y = -j
+        for rule, col, dy in (('every fit', '#b5451b', .17), ('8 kW/m2 peak rule', '#8c8c8c', -.17)):
+            for a, b in direction[case][rule][key]:
+                span = [(a, b-a+1)] if b >= a else [(a, 360-a), (0, b+1)]
+                ax[2].broken_barh(span, (y+dy-.15, .3), color=col)
+    ax[2].set_yticks([-j for j in range(len(groups))]); ax[2].set_yticklabels([g[0] for g in groups])
+    ax[2].set(xlim=(0, 360), ylim=(-len(groups)+.4, .85), xlabel='Travel direction (°)', xticks=range(0, 361, 90),
+              title='Unburned interior now fits\nSW in both estimates')
+    ax[2].legend(handles=[Patch(color='#b5451b', label='new'), Patch(color='#8c8c8c', label='old rule')], frameon=False,
+                 loc='upper center', bbox_to_anchor=(.5, -.28), ncol=2)
     for a, l in zip(ax, 'abc'):
         a.spines[['top', 'right']].set_visible(False)
-        a.text(-.3 if l != 'a' else -.24, 1.13, l, transform=a.transAxes, fontweight='bold', fontsize=10)
+        a.text(-.3 if l == 'a' else -.62 if l == 'b' else -.5, 1.14, l, transform=a.transAxes, fontweight='bold', fontsize=10)
         t = a.get_title('center') or a.get_title('left')
         a.set_title('', loc='center'); a.set_title(t, loc='left')
     fig.tight_layout()
