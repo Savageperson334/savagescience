@@ -216,7 +216,8 @@ def figure(curves, params, published, direction, path):
     ax[0].set(xlabel='Steady heat (kW/m²)', ylabel='Seconds to flame', yscale='log', ylim=(10, 1000), xlim=(10, 50),
               title='Fitted to pine needles\nwithout a pilot flame')
     ax[0].set_yticks([10, 30, 100, 300, 1000]); ax[0].set_yticklabels(['10', '30', '100', '300', '1k'])
-    ax[0].legend(frameon=False, loc='upper right')
+    ax[0].text(32, 50, 'NIST pine needles', color='#b5451b', va='center')
+    ax[0].text(49, 13, 'four fitted fuels', color='#555', ha='right', va='center')
     order = ['near_0_30', 'near_30_60', 'near_60_90', 's60_near_0_30', 'mid_0_30', 'mid_30_60', 'mid_60_90', 's60_mid_0_30', 'far_30_60', 'far_60_90']
     label = {'near': '2,250', 'mid': '4,500', 'far': '7,500'}
     for i, n in enumerate(order):
