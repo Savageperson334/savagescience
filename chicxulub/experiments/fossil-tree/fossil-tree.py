@@ -200,7 +200,7 @@ def figure(pulses, cases, fire, path):
         ax[0].plot(h['t']/60, h['surface'], color=shade[name], ls=dash[name], lw=1.4, label=name)
     ax[0].text(9.8, RAMAN['median']+20, 'charcoal median', fontsize=7, color='#7a3b14', ha='right')
     ax[0].set(xlabel='Minutes after the heat arrives', ylabel='Wood surface (°C)', xlim=(0, 10),
-              title='Debris heat alone peaks below 500 °C')
+              title='Debris heat alone\npeaks below 500 °C')
     ax[0].legend(frameon=False, loc='center right', bbox_to_anchor=(1, .45))
     for label, mk, face in (('side-on (60-90°)', 'o', None), ('straight ahead (0-30°)', 's', 'white')):
         for name, c in cases[label].items():
@@ -209,12 +209,12 @@ def figure(pulses, cases, fire, path):
     ax[1].plot([], [], 'o', color='#444', ms=3.5, label='side-on'); ax[1].plot([], [], 's', color='#444', mfc='white', ms=3.5, label='straight ahead')
     ax[1].legend(frameon=False, loc='upper left', bbox_to_anchor=(0, .9))
     ax[1].set(xlabel='Activation energy (kJ/mol)', ylabel='Thermometer reading (°C)',
-              title='Its charcoal would read 170–430 °C')
+              title='Its charcoal would\nread 170–430 °C')
     for D, mk in zip(FIRE_DURATIONS_S, ('o', 's', '^')):
         ax[2].plot(E_KJ, [np.nan if fire[str(D)][str(E)][str(RAMAN['median'])] is None else fire[str(D)][str(E)][str(RAMAN['median'])]
                           for E in E_KJ], marker=mk, ms=3.5, lw=1.1, color='#7a3b14', label=f'{D//60} min of fire')
     ax[2].set(xlabel='Activation energy (kJ/mol)', ylabel='Extra fire heat (kW/m²)', ylim=(0, 200),
-              title='716 °C needs at least 85 kW/m² of fire')
+              title='716 °C needs at least\n85 kW/m² of fire')
     ax[2].legend(frameon=False, loc='lower left')
     ax[2].annotate('2 and 5 min: over 200', (100, 200), xytext=(108, 188), fontsize=7, color='#6B6B6B', va='top')
     for a in ax[:2]:
@@ -223,7 +223,7 @@ def figure(pulses, cases, fire, path):
         a.set_ylim(0, 1050)
     for a, l in zip(ax, 'abc'):
         a.spines[['top', 'right']].set_visible(False)
-        a.text(-.22, 1.06, l, transform=a.transAxes, fontweight='bold', fontsize=10)
+        a.text(-.24, 1.13, l, transform=a.transAxes, fontweight='bold', fontsize=10)
         t = a.get_title('center') or a.get_title('left')
         a.set_title('', loc='center'); a.set_title(t, loc='left')
     fig.tight_layout()
