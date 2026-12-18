@@ -215,7 +215,8 @@ def figure(pulses, cases, fire, path):
                           for E in E_KJ], marker=mk, ms=3.5, lw=1.1, color='#7a3b14', label=f'{D//60} min of fire')
     ax[2].set(xlabel='Activation energy (kJ/mol)', ylabel='Extra fire heat (kW/m²)', ylim=(0, 200),
               title='716 °C needs at least 85 kW/m² of fire')
-    ax[2].legend(frameon=False, loc='upper right')
+    ax[2].legend(frameon=False, loc='lower left')
+    ax[2].annotate('2 and 5 min: over 200', (100, 200), xytext=(108, 188), fontsize=7, color='#6B6B6B', va='top')
     for a in ax[:2]:
         a.axhspan(RAMAN['minimum'], RAMAN['maximum'], **band)
         a.axhline(RAMAN['median'], color='#a0522d', lw=.9, ls=(0, (4, 2)))
@@ -223,7 +224,8 @@ def figure(pulses, cases, fire, path):
     for a, l in zip(ax, 'abc'):
         a.spines[['top', 'right']].set_visible(False)
         a.text(-.22, 1.06, l, transform=a.transAxes, fontweight='bold', fontsize=10)
-        a.set_title(a.get_title(), loc='left'); a.set_title('', loc='center')
+        t = a.get_title('center') or a.get_title('left')
+        a.set_title('', loc='center'); a.set_title(t, loc='left')
     fig.tight_layout()
     fig.savefig(path, dpi=300, bbox_inches='tight')
     return fig
