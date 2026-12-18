@@ -24,3 +24,7 @@ Senel 2023 https://doi.org/10.1038/s41561-023-01290-4 measured fine dust diamete
 
 ## Conclusion and limits
 Six mathematical checks (sphere scaling, energy bound and time-step convergence, settling monotonicity, quadrature refinement, slip effect, arrival monotonicity) all passed. These are numerical verification only. New results cover multiple domains but no full conservation ledger, geographic reconstruction, climate calculation or independent validation is claimed. Thermal radiation energy budget and mineral inventory are deliberately conditional tests, not estimates of actual global fire or atmospheric mass. The most useful next steps: acquire small actual reference files, test real spatial propagation, extract source flux and grain-size distributions, and build uncertainty/sensitivity ensembles with scenario-linked source ledgers rather than mixing outputs arbitrarily.
+
+## Mechanical propagation and coupling
+
+[Mechanical reference](mechanical/README.md) adds modern ak135 phase arrivals at approximate Tanis and antipodal distances, a source-linked shaking sensitivity analysis, and a 27-case idealized seismic-to-ocean forcing benchmark. It distinguishes direct and locally excited tsunami mechanisms, and identifies bounded published output acquisitions. These are reference calculations, not a coupled event simulation.
