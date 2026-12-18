@@ -55,6 +55,10 @@ Across native records and locations TREFHT spans 227.05–318.09 K; TS 225.54–
 
 Range MOM6 docs explicitly identify Scotese 70 Ma paleoDEM and Muller 65 Ma bathymetry inputs merged at 1/10 or 1/5 degree; PALEOMAP is shared data, not independent geographic confirmation. Ying ecosystem README identifies 10 kyr spinup, 100 yr main transient, 5 kyr Danian continuation and sensitivity cases. Senel-derived forcing remains a model dependency; no cGENIE field data acquired. Preserve Tabor separate baseline/forcings. The source-specific references are usable individually, not a common coupled scenario.
 
-## 4. Interface and follow-up
+## 4. Wood and charcoal thermal evidence
+
+[Wood-heat catalogue](wood-heat/README.md) · [site register](wood-heat/sites.csv) · [measurements](wood-heat/measurements.json) · [source register](wood-heat/sources.json). Twenty named records (not independent temperature observations), covering El Rosario, Tanis, El Mimbral, Mussel Creek, inland charcoal profiles and further vegetation or wood prospects. Thirteen modern site coordinates support locator checks only; the published approximate El Rosario paleodistance is retained separately. The audit preserves the measurement denominator, age and transport limitations; its illustrative thermal penetration cases are not inferred fossil heat histories. Use this as source-linked input for the [fire-direction experiments](../experiments/fire-direction/README.md), not additional equal-weight constraints.
+
+## 5. Interface and follow-up
 
 Reference entries must always identify source, native grid/datum/age, sample or cell ID, measurement or model class, units, masks, known dependency, and any transformations. For comparisons, use observation-specific support (point, interval, gridded cell, time average) and provenance; do not merge on modern coordinate or depth alone. Next: climate area summaries and record metadata audit; source clarification of map ages and vertical datum; plate-frame transformation; geographically registered K-Pg site catalogue; selective actual tsunami and transient climate fields; complete measurement QC and paired sonic data. This first integration is a reference/index layer and derived statistics only, not a new physical event simulation. No raw acquired source data altered.
