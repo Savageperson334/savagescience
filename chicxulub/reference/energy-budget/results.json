@@ -1,0 +1,998 @@
+{
+  "source_cases": {
+    "R22": {
+      "case": "R22",
+      "diameter_km": 14,
+      "density_kg_m3": 2650,
+      "speed_km_s": 12,
+      "angle_deg": 90,
+      "mass_kg": 3807400856640589.5,
+      "energy_J": 2.7413286167812245e+23,
+      "momentum_kg_m_s": 4.568881027968708e+19,
+      "normal_momentum_kg_m_s": 4.568881027968708e+19,
+      "tangential_momentum_kg_m_s": 2797.6327632934735,
+      "diameter_crossing_s": 1.1666666666666667,
+      "source_doi": "10.1029/2021AV000627",
+      "swept_standard_air_kg": 1590530089849.6738,
+      "swept_air_to_impactor": 0.00041774694857138245
+    },
+    "A17": {
+      "case": "A17",
+      "diameter_km": 12.2,
+      "density_kg_m3": 2600,
+      "speed_km_s": 18,
+      "angle_deg": 60,
+      "mass_kg": 2472017052628811.5,
+      "energy_J": 4.0046676252586746e+23,
+      "momentum_kg_m_s": 4.44963069473186e+19,
+      "normal_momentum_kg_m_s": 3.8534932190967914e+19,
+      "tangential_momentum_kg_m_s": 2.2248153473659306e+19,
+      "diameter_crossing_s": 0.6777777777777778,
+      "source_doi": "10.1002/2017GL074879",
+      "swept_standard_air_kg": 1394680882425.743,
+      "swept_air_to_impactor": 0.0005641874035385802
+    },
+    "C20-low": {
+      "case": "C20-low",
+      "diameter_km": 17,
+      "density_kg_m3": 2630,
+      "speed_km_s": 12,
+      "angle_deg": 60,
+      "mass_kg": 6765519263272982.0,
+      "energy_J": 4.871173869556547e+23,
+      "momentum_kg_m_s": 8.118623115927578e+19,
+      "normal_momentum_kg_m_s": 7.030933862144858e+19,
+      "tangential_momentum_kg_m_s": 4.05931155796379e+19,
+      "diameter_crossing_s": 1.4166666666666667,
+      "source_doi": "10.1038/s41467-020-15269-x",
+      "swept_standard_air_kg": 2708027244161.7827,
+      "swept_air_to_impactor": 0.0004002689429712317
+    },
+    "C20-high": {
+      "case": "C20-high",
+      "diameter_km": 13,
+      "density_kg_m3": 2650,
+      "speed_km_s": 20,
+      "angle_deg": 60,
+      "mass_kg": 3048418251472075.5,
+      "energy_J": 6.096836502944151e+23,
+      "momentum_kg_m_s": 6.096836502944151e+19,
+      "normal_momentum_kg_m_s": 5.280015294269913e+19,
+      "tangential_momentum_kg_m_s": 3.0484182514720764e+19,
+      "diameter_crossing_s": 0.65,
+      "source_doi": "10.1038/s41467-020-15269-x",
+      "swept_standard_air_kg": 1583586865963.1184,
+      "swept_air_to_impactor": 0.0005194782130694852
+    }
+  },
+  "complete_partition_available": false,
+  "global_Range_native_ocean_mass_kg": 1.3251810097037257e+21,
+  "energy_to_100C_steam_proxy_all_ocean_J": 3.406775339746338e+27,
+  "R22_native_wave_energy": [
+    {
+      "hour_post_handoff": 1,
+      "resolved_wave_energy_J": 3.2882630635015347e+20,
+      "fraction_of_R22_initial_kinetic": 0.0011995143680958986,
+      "net_decline_from_hour_one_J": 0.0
+    },
+    {
+      "hour_post_handoff": 2,
+      "resolved_wave_energy_J": 9.961979476493228e+19,
+      "fraction_of_R22_initial_kinetic": 0.0003633996820195256,
+      "net_decline_from_hour_one_J": 2.2920651158522118e+20
+    },
+    {
+      "hour_post_handoff": 3,
+      "resolved_wave_energy_J": 5.323592272701379e+19,
+      "fraction_of_R22_initial_kinetic": 0.00019419752305917126,
+      "net_decline_from_hour_one_J": 2.755903836231397e+20
+    },
+    {
+      "hour_post_handoff": 4,
+      "resolved_wave_energy_J": 3.708952719802398e+19,
+      "fraction_of_R22_initial_kinetic": 0.00013529763258216467,
+      "net_decline_from_hour_one_J": 2.917367791521295e+20
+    },
+    {
+      "hour_post_handoff": 5,
+      "resolved_wave_energy_J": 3.028656407538702e+19,
+      "fraction_of_R22_initial_kinetic": 0.00011048133335779524,
+      "net_decline_from_hour_one_J": 2.9853974227476644e+20
+    },
+    {
+      "hour_post_handoff": 6,
+      "resolved_wave_energy_J": 2.446708094962711e+19,
+      "fraction_of_R22_initial_kinetic": 8.925263757088535e-05,
+      "net_decline_from_hour_one_J": 3.043592254005264e+20
+    },
+    {
+      "hour_post_handoff": 7,
+      "resolved_wave_energy_J": 2.0915692179937055e+19,
+      "fraction_of_R22_initial_kinetic": 7.629764652037797e-05,
+      "net_decline_from_hour_one_J": 3.079106141702164e+20
+    }
+  ],
+  "target_water_phase_change_benchmark": [
+    {
+      "geometry": "flat_center",
+      "free_water_kg": 980309999999999.9,
+      "all_free_water_to_100C_steam_J": 2.520180948e+21,
+      "fraction_of_initial_kinetic": {
+        "R22": 0.009193282894186949,
+        "A17": 0.006293108901483961,
+        "C20-low": 0.005173662479490652,
+        "C20-high": 0.004133587880834609
+      }
+    },
+    {
+      "geometry": "NE_basin",
+      "free_water_kg": 1730183589262203.2,
+      "all_free_water_to_100C_steam_J": 4.447955971275272e+21,
+      "fraction_of_initial_kinetic": {
+        "R22": 0.01622554823980903,
+        "A17": 0.011106929182388673,
+        "C20-low": 0.00913117882955017,
+        "C20-high": 0.007295514598640397
+      }
+    },
+    {
+      "geometry": "range_radial",
+      "free_water_kg": 4317079802686358.5,
+      "all_free_water_to_100C_steam_J": 1.109834875674609e+22,
+      "fraction_of_initial_kinetic": {
+        "R22": 0.04048529128834396,
+        "A17": 0.027713532795444445,
+        "C20-low": 0.02278372534823201,
+        "C20-high": 0.018203454777550157
+      }
+    },
+    {
+      "geometry": "collins_NW_endmember",
+      "free_water_kg": 0.0,
+      "all_free_water_to_100C_steam_J": 0.0,
+      "fraction_of_initial_kinetic": {
+        "R22": 0.0,
+        "A17": 0.0,
+        "C20-low": 0.0,
+        "C20-high": 0.0
+      }
+    },
+    {
+      "geometry": "collins_NE_endmember",
+      "free_water_kg": 1.30708e+16,
+      "all_free_water_to_100C_steam_J": 3.360241264e+22,
+      "fraction_of_initial_kinetic": {
+        "R22": 0.12257710525582599,
+        "A17": 0.08390811868645282,
+        "C20-low": 0.0689821663932087,
+        "C20-high": 0.055114505077794786
+      }
+    }
+  ],
+  "retained_melt_complete_melt_analogue": [
+    {
+      "volume_km3": 9360,
+      "density_kg_m3": 2700,
+      "basis": "seismic_volume_low",
+      "mass_kg": 2.5272e+16,
+      "complete_melt_analogue_J": 3.9702312e+22,
+      "fraction_of_initial_kinetic": {
+        "R22": 0.14482872194511695,
+        "A17": 0.09914009279967523,
+        "C20-low": 0.08150460866964362,
+        "C20-high": 0.06511952876024775
+      }
+    },
+    {
+      "volume_km3": 10350,
+      "density_kg_m3": 2600,
+      "basis": "Collins_20km_s_pressure_criterion",
+      "mass_kg": 2.691e+16,
+      "complete_melt_analogue_J": 4.227561e+22,
+      "fraction_of_initial_kinetic": {
+        "R22": 0.154215768737856,
+        "A17": 0.10556583955520972,
+        "C20-low": 0.08678731478712053,
+        "C20-high": 0.06934023895767122
+      }
+    },
+    {
+      "volume_km3": 14500,
+      "density_kg_m3": 2700,
+      "basis": "seismic_volume_high",
+      "mass_kg": 3.915e+16,
+      "complete_melt_analogue_J": 6.150465e+22,
+      "fraction_of_initial_kinetic": {
+        "R22": 0.22436073378249954,
+        "A17": 0.15358240871744558,
+        "C20-low": 0.1262624813792556,
+        "C20-high": 0.10087961186149491
+      }
+    }
+  ],
+  "sulfur_and_CO2_parent_mineral_equivalents": {
+    "A17_high_altitude_sulfur": [
+      {
+        "reported_Gt": 195,
+        "pure_parent_mineral_equivalent_Gt": 828.0140361821585
+      },
+      {
+        "reported_Gt": 325,
+        "pure_parent_mineral_equivalent_Gt": 1380.023393636931
+      },
+      {
+        "reported_Gt": 455,
+        "pure_parent_mineral_equivalent_Gt": 1932.0327510917032
+      }
+    ],
+    "R25_fallout_inferred_sulfur": [
+      {
+        "reported_Gt": 28,
+        "pure_parent_mineral_equivalent_Gt": 118.89432314410482
+      },
+      {
+        "reported_Gt": 67,
+        "pure_parent_mineral_equivalent_Gt": 284.49713038053653
+      },
+      {
+        "reported_Gt": 106,
+        "pure_parent_mineral_equivalent_Gt": 450.09993761696825
+      }
+    ],
+    "A17_high_altitude_CO2": [
+      {
+        "reported_Gt": 265,
+        "pure_parent_mineral_equivalent_Gt": 602.6674089390807
+      },
+      {
+        "reported_Gt": 425,
+        "pure_parent_mineral_equivalent_Gt": 966.542070940035
+      },
+      {
+        "reported_Gt": 585,
+        "pure_parent_mineral_equivalent_Gt": 1330.4167329409893
+      }
+    ]
+  },
+  "target_inventory_comparisons_not_release_fractions": [
+    {
+      "geometry": "flat_center",
+      "recipe": "ward_uniform",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "sulfur_inventory_Gt": 3733.9245457920006,
+      "CO2_equivalent_inventory_Gt": 17018.428140792,
+      "A17_S_to_inventory_ratio": 0.0870397877660017,
+      "R25_S_to_inventory_ratio": 0.017943587016375735,
+      "A17_CO2_to_inventory_ratio": 0.024972929137991557
+    },
+    {
+      "geometry": "flat_center",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "sulfur_inventory_Gt": 3360.5320912128004,
+      "CO2_equivalent_inventory_Gt": 15316.585326712802,
+      "A17_S_to_inventory_ratio": 0.09671087529555744,
+      "R25_S_to_inventory_ratio": 0.01993731890708415,
+      "A17_CO2_to_inventory_ratio": 0.027747699042212835
+    },
+    {
+      "geometry": "flat_center",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "sulfur_inventory_Gt": 2721.6264394368004,
+      "CO2_equivalent_inventory_Gt": 15316.585326712802,
+      "A17_S_to_inventory_ratio": 0.11941388990446972,
+      "R25_S_to_inventory_ratio": 0.024617632687998374,
+      "A17_CO2_to_inventory_ratio": 0.027747699042212835
+    },
+    {
+      "geometry": "flat_center",
+      "recipe": "artemieva_layered",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "sulfur_inventory_Gt": 5667.56404272,
+      "CO2_equivalent_inventory_Gt": 13106.08684026,
+      "A17_S_to_inventory_ratio": 0.05734386017524819,
+      "R25_S_to_inventory_ratio": 0.01182165732843578,
+      "A17_CO2_to_inventory_ratio": 0.032427680754751415
+    },
+    {
+      "geometry": "flat_center",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "sulfur_inventory_Gt": 5100.807638448,
+      "CO2_equivalent_inventory_Gt": 11795.478156234,
+      "A17_S_to_inventory_ratio": 0.0637154001947202,
+      "R25_S_to_inventory_ratio": 0.013135174809373089,
+      "A17_CO2_to_inventory_ratio": 0.036030756394168244
+    },
+    {
+      "geometry": "flat_center",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "sulfur_inventory_Gt": 4131.040131288,
+      "CO2_equivalent_inventory_Gt": 11795.478156234,
+      "A17_S_to_inventory_ratio": 0.07867268040765064,
+      "R25_S_to_inventory_ratio": 0.016218675653269517,
+      "A17_CO2_to_inventory_ratio": 0.036030756394168244
+    },
+    {
+      "geometry": "NE_basin",
+      "recipe": "ward_uniform",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "sulfur_inventory_Gt": 3852.9333032763366,
+      "CO2_equivalent_inventory_Gt": 17560.844561513357,
+      "A17_S_to_inventory_ratio": 0.08435131740371335,
+      "R25_S_to_inventory_ratio": 0.017389348510919368,
+      "A17_CO2_to_inventory_ratio": 0.02420156949236013
+    },
+    {
+      "geometry": "NE_basin",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "sulfur_inventory_Gt": 3467.6399729487034,
+      "CO2_equivalent_inventory_Gt": 15804.760105362024,
+      "A17_S_to_inventory_ratio": 0.09372368600412592,
+      "R25_S_to_inventory_ratio": 0.01932149834546596,
+      "A17_CO2_to_inventory_ratio": 0.026890632769289033
+    },
+    {
+      "geometry": "NE_basin",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "sulfur_inventory_Gt": 2808.3709295628564,
+      "CO2_equivalent_inventory_Gt": 15804.760105362024,
+      "A17_S_to_inventory_ratio": 0.11572545370656882,
+      "R25_S_to_inventory_ratio": 0.023857247379508034,
+      "A17_CO2_to_inventory_ratio": 0.026890632769289033
+    },
+    {
+      "geometry": "NE_basin",
+      "recipe": "artemieva_layered",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "sulfur_inventory_Gt": 5848.202335330153,
+      "CO2_equivalent_inventory_Gt": 13523.80795144285,
+      "A17_S_to_inventory_ratio": 0.05557263264244645,
+      "R25_S_to_inventory_ratio": 0.011456511960135115,
+      "A17_CO2_to_inventory_ratio": 0.03142605999182774
+    },
+    {
+      "geometry": "NE_basin",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "sulfur_inventory_Gt": 5263.382101797138,
+      "CO2_equivalent_inventory_Gt": 12171.427156298567,
+      "A17_S_to_inventory_ratio": 0.061747369602718274,
+      "R25_S_to_inventory_ratio": 0.01272945773348346,
+      "A17_CO2_to_inventory_ratio": 0.03491784443536415
+    },
+    {
+      "geometry": "NE_basin",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "sulfur_inventory_Gt": 4262.705875229335,
+      "CO2_equivalent_inventory_Gt": 12171.427156298567,
+      "A17_S_to_inventory_ratio": 0.07624265185373948,
+      "R25_S_to_inventory_ratio": 0.01571771592061706,
+      "A17_CO2_to_inventory_ratio": 0.03491784443536415
+    },
+    {
+      "geometry": "range_radial",
+      "recipe": "ward_uniform",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "sulfur_inventory_Gt": 3733.9245457920006,
+      "CO2_equivalent_inventory_Gt": 17018.428140792,
+      "A17_S_to_inventory_ratio": 0.0870397877660017,
+      "R25_S_to_inventory_ratio": 0.017943587016375735,
+      "A17_CO2_to_inventory_ratio": 0.024972929137991557
+    },
+    {
+      "geometry": "range_radial",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "sulfur_inventory_Gt": 3360.5320912128004,
+      "CO2_equivalent_inventory_Gt": 15316.585326712802,
+      "A17_S_to_inventory_ratio": 0.09671087529555744,
+      "R25_S_to_inventory_ratio": 0.01993731890708415,
+      "A17_CO2_to_inventory_ratio": 0.027747699042212835
+    },
+    {
+      "geometry": "range_radial",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "sulfur_inventory_Gt": 2721.6264394368004,
+      "CO2_equivalent_inventory_Gt": 15316.585326712802,
+      "A17_S_to_inventory_ratio": 0.11941388990446972,
+      "R25_S_to_inventory_ratio": 0.024617632687998374,
+      "A17_CO2_to_inventory_ratio": 0.027747699042212835
+    },
+    {
+      "geometry": "range_radial",
+      "recipe": "artemieva_layered",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "sulfur_inventory_Gt": 5667.56404272,
+      "CO2_equivalent_inventory_Gt": 13106.08684026,
+      "A17_S_to_inventory_ratio": 0.05734386017524819,
+      "R25_S_to_inventory_ratio": 0.01182165732843578,
+      "A17_CO2_to_inventory_ratio": 0.032427680754751415
+    },
+    {
+      "geometry": "range_radial",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "sulfur_inventory_Gt": 5100.807638448,
+      "CO2_equivalent_inventory_Gt": 11795.478156234,
+      "A17_S_to_inventory_ratio": 0.0637154001947202,
+      "R25_S_to_inventory_ratio": 0.013135174809373089,
+      "A17_CO2_to_inventory_ratio": 0.036030756394168244
+    },
+    {
+      "geometry": "range_radial",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "sulfur_inventory_Gt": 4131.040131288,
+      "CO2_equivalent_inventory_Gt": 11795.478156234,
+      "A17_S_to_inventory_ratio": 0.07867268040765064,
+      "R25_S_to_inventory_ratio": 0.016218675653269517,
+      "A17_CO2_to_inventory_ratio": 0.036030756394168244
+    },
+    {
+      "geometry": "collins_NW_endmember",
+      "recipe": "ward_uniform",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "sulfur_inventory_Gt": 3733.9245457920006,
+      "CO2_equivalent_inventory_Gt": 17018.428140792,
+      "A17_S_to_inventory_ratio": 0.0870397877660017,
+      "R25_S_to_inventory_ratio": 0.017943587016375735,
+      "A17_CO2_to_inventory_ratio": 0.024972929137991557
+    },
+    {
+      "geometry": "collins_NW_endmember",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "sulfur_inventory_Gt": 3360.5320912128004,
+      "CO2_equivalent_inventory_Gt": 15316.585326712802,
+      "A17_S_to_inventory_ratio": 0.09671087529555744,
+      "R25_S_to_inventory_ratio": 0.01993731890708415,
+      "A17_CO2_to_inventory_ratio": 0.027747699042212835
+    },
+    {
+      "geometry": "collins_NW_endmember",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "sulfur_inventory_Gt": 2721.6264394368004,
+      "CO2_equivalent_inventory_Gt": 15316.585326712802,
+      "A17_S_to_inventory_ratio": 0.11941388990446972,
+      "R25_S_to_inventory_ratio": 0.024617632687998374,
+      "A17_CO2_to_inventory_ratio": 0.027747699042212835
+    },
+    {
+      "geometry": "collins_NW_endmember",
+      "recipe": "artemieva_layered",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "sulfur_inventory_Gt": 5667.56404272,
+      "CO2_equivalent_inventory_Gt": 13106.08684026,
+      "A17_S_to_inventory_ratio": 0.05734386017524819,
+      "R25_S_to_inventory_ratio": 0.01182165732843578,
+      "A17_CO2_to_inventory_ratio": 0.032427680754751415
+    },
+    {
+      "geometry": "collins_NW_endmember",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "sulfur_inventory_Gt": 5100.807638448,
+      "CO2_equivalent_inventory_Gt": 11795.478156234,
+      "A17_S_to_inventory_ratio": 0.0637154001947202,
+      "R25_S_to_inventory_ratio": 0.013135174809373089,
+      "A17_CO2_to_inventory_ratio": 0.036030756394168244
+    },
+    {
+      "geometry": "collins_NW_endmember",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "sulfur_inventory_Gt": 4131.040131288,
+      "CO2_equivalent_inventory_Gt": 11795.478156234,
+      "A17_S_to_inventory_ratio": 0.07867268040765064,
+      "R25_S_to_inventory_ratio": 0.016218675653269517,
+      "A17_CO2_to_inventory_ratio": 0.036030756394168244
+    },
+    {
+      "geometry": "collins_NE_endmember",
+      "recipe": "ward_uniform",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "sulfur_inventory_Gt": 4978.566061056001,
+      "CO2_equivalent_inventory_Gt": 22691.237521056,
+      "A17_S_to_inventory_ratio": 0.06527984082450126,
+      "R25_S_to_inventory_ratio": 0.0134576902622818,
+      "A17_CO2_to_inventory_ratio": 0.01872969685349367
+    },
+    {
+      "geometry": "collins_NE_endmember",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "sulfur_inventory_Gt": 4480.709454950401,
+      "CO2_equivalent_inventory_Gt": 20422.1137689504,
+      "A17_S_to_inventory_ratio": 0.07253315647166808,
+      "R25_S_to_inventory_ratio": 0.014952989180313112,
+      "A17_CO2_to_inventory_ratio": 0.02081077428165963
+    },
+    {
+      "geometry": "collins_NE_endmember",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "sulfur_inventory_Gt": 3628.8352525824,
+      "CO2_equivalent_inventory_Gt": 20422.1137689504,
+      "A17_S_to_inventory_ratio": 0.0895604174283523,
+      "R25_S_to_inventory_ratio": 0.018463224515998782,
+      "A17_CO2_to_inventory_ratio": 0.02081077428165963
+    },
+    {
+      "geometry": "collins_NE_endmember",
+      "recipe": "artemieva_layered",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "sulfur_inventory_Gt": 7556.75205696,
+      "CO2_equivalent_inventory_Gt": 17474.78245368,
+      "A17_S_to_inventory_ratio": 0.04300789513143614,
+      "R25_S_to_inventory_ratio": 0.008866242996326835,
+      "A17_CO2_to_inventory_ratio": 0.02432076056606356
+    },
+    {
+      "geometry": "collins_NE_endmember",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "sulfur_inventory_Gt": 6801.076851264,
+      "CO2_equivalent_inventory_Gt": 15727.304208312002,
+      "A17_S_to_inventory_ratio": 0.047786550146040156,
+      "R25_S_to_inventory_ratio": 0.009851381107029817,
+      "A17_CO2_to_inventory_ratio": 0.027023067295626178
+    },
+    {
+      "geometry": "collins_NE_endmember",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "sulfur_inventory_Gt": 5508.053508384,
+      "CO2_equivalent_inventory_Gt": 15727.304208312002,
+      "A17_S_to_inventory_ratio": 0.05900451030573798,
+      "R25_S_to_inventory_ratio": 0.012164006739952138,
+      "A17_CO2_to_inventory_ratio": 0.027023067295626178
+    }
+  ],
+  "ejecta_kinetic_only_screen": [
+    {
+      "mass_Gt": 1000,
+      "speed_km_s": 5,
+      "kinetic_J": 1.25e+22,
+      "fraction_of_initial_kinetic": {
+        "R22": 0.04559832748062535,
+        "A17": 0.031213576680268397,
+        "C20-low": 0.02566116573691087,
+        "C20-high": 0.020502435966527514
+      },
+      "exceeds_initial_kinetic": {
+        "R22": false,
+        "A17": false,
+        "C20-low": false,
+        "C20-high": false
+      }
+    },
+    {
+      "mass_Gt": 1000,
+      "speed_km_s": 7,
+      "kinetic_J": 2.45e+22,
+      "fraction_of_initial_kinetic": {
+        "R22": 0.08937272186202569,
+        "A17": 0.061178610293326066,
+        "C20-low": 0.0502958848443453,
+        "C20-high": 0.04018477449439393
+      },
+      "exceeds_initial_kinetic": {
+        "R22": false,
+        "A17": false,
+        "C20-low": false,
+        "C20-high": false
+      }
+    },
+    {
+      "mass_Gt": 1000,
+      "speed_km_s": 10,
+      "kinetic_J": 5e+22,
+      "fraction_of_initial_kinetic": {
+        "R22": 0.1823933099225014,
+        "A17": 0.12485430672107359,
+        "C20-low": 0.10264466294764348,
+        "C20-high": 0.08200974386611005
+      },
+      "exceeds_initial_kinetic": {
+        "R22": false,
+        "A17": false,
+        "C20-low": false,
+        "C20-high": false
+      }
+    },
+    {
+      "mass_Gt": 3000,
+      "speed_km_s": 5,
+      "kinetic_J": 3.75e+22,
+      "fraction_of_initial_kinetic": {
+        "R22": 0.13679498244187607,
+        "A17": 0.0936407300408052,
+        "C20-low": 0.07698349721073261,
+        "C20-high": 0.061507307899582545
+      },
+      "exceeds_initial_kinetic": {
+        "R22": false,
+        "A17": false,
+        "C20-low": false,
+        "C20-high": false
+      }
+    },
+    {
+      "mass_Gt": 3000,
+      "speed_km_s": 7,
+      "kinetic_J": 7.35e+22,
+      "fraction_of_initial_kinetic": {
+        "R22": 0.2681181655860771,
+        "A17": 0.1835358308799782,
+        "C20-low": 0.15088765453303593,
+        "C20-high": 0.12055432348318178
+      },
+      "exceeds_initial_kinetic": {
+        "R22": false,
+        "A17": false,
+        "C20-low": false,
+        "C20-high": false
+      }
+    },
+    {
+      "mass_Gt": 3000,
+      "speed_km_s": 10,
+      "kinetic_J": 1.5e+23,
+      "fraction_of_initial_kinetic": {
+        "R22": 0.5471799297675043,
+        "A17": 0.3745629201632208,
+        "C20-low": 0.30793398884293044,
+        "C20-high": 0.24602923159833018
+      },
+      "exceeds_initial_kinetic": {
+        "R22": false,
+        "A17": false,
+        "C20-low": false,
+        "C20-high": false
+      }
+    },
+    {
+      "mass_Gt": 5000,
+      "speed_km_s": 5,
+      "kinetic_J": 6.25e+22,
+      "fraction_of_initial_kinetic": {
+        "R22": 0.22799163740312678,
+        "A17": 0.156067883401342,
+        "C20-low": 0.12830582868455434,
+        "C20-high": 0.10251217983263756
+      },
+      "exceeds_initial_kinetic": {
+        "R22": false,
+        "A17": false,
+        "C20-low": false,
+        "C20-high": false
+      }
+    },
+    {
+      "mass_Gt": 5000,
+      "speed_km_s": 7,
+      "kinetic_J": 1.225e+23,
+      "fraction_of_initial_kinetic": {
+        "R22": 0.44686360931012853,
+        "A17": 0.3058930514666304,
+        "C20-low": 0.25147942422172653,
+        "C20-high": 0.20092387247196966
+      },
+      "exceeds_initial_kinetic": {
+        "R22": false,
+        "A17": false,
+        "C20-low": false,
+        "C20-high": false
+      }
+    },
+    {
+      "mass_Gt": 5000,
+      "speed_km_s": 10,
+      "kinetic_J": 2.5e+23,
+      "fraction_of_initial_kinetic": {
+        "R22": 0.9119665496125071,
+        "A17": 0.624271533605368,
+        "C20-low": 0.5132233147382174,
+        "C20-high": 0.41004871933055026
+      },
+      "exceeds_initial_kinetic": {
+        "R22": false,
+        "A17": false,
+        "C20-low": false,
+        "C20-high": false
+      }
+    },
+    {
+      "mass_Gt": 10000,
+      "speed_km_s": 5,
+      "kinetic_J": 1.25e+23,
+      "fraction_of_initial_kinetic": {
+        "R22": 0.45598327480625356,
+        "A17": 0.312135766802684,
+        "C20-low": 0.2566116573691087,
+        "C20-high": 0.20502435966527513
+      },
+      "exceeds_initial_kinetic": {
+        "R22": false,
+        "A17": false,
+        "C20-low": false,
+        "C20-high": false
+      }
+    },
+    {
+      "mass_Gt": 10000,
+      "speed_km_s": 7,
+      "kinetic_J": 2.45e+23,
+      "fraction_of_initial_kinetic": {
+        "R22": 0.8937272186202571,
+        "A17": 0.6117861029332607,
+        "C20-low": 0.5029588484434531,
+        "C20-high": 0.4018477449439393
+      },
+      "exceeds_initial_kinetic": {
+        "R22": false,
+        "A17": false,
+        "C20-low": false,
+        "C20-high": false
+      }
+    },
+    {
+      "mass_Gt": 10000,
+      "speed_km_s": 10,
+      "kinetic_J": 5e+23,
+      "fraction_of_initial_kinetic": {
+        "R22": 1.8239330992250142,
+        "A17": 1.248543067210736,
+        "C20-low": 1.0264466294764347,
+        "C20-high": 0.8200974386611005
+      },
+      "exceeds_initial_kinetic": {
+        "R22": true,
+        "A17": true,
+        "C20-low": true,
+        "C20-high": false
+      }
+    }
+  ],
+  "historical_reentry_cross_scenario_ratios_not_allocations": [
+    {
+      "energy_J": 4e+23,
+      "ratio_to_initial_kinetic": {
+        "R22": 1.4591464793800113,
+        "A17": 0.9988344537685887,
+        "C20-low": 0.8211573035811478,
+        "C20-high": 0.6560779509288804
+      }
+    },
+    {
+      "energy_J": 1e+24,
+      "ratio_to_initial_kinetic": {
+        "R22": 3.6478661984500285,
+        "A17": 2.497086134421472,
+        "C20-low": 2.0528932589528694,
+        "C20-high": 1.640194877322201
+      }
+    }
+  ],
+  "ejecta_kinetic_only_mass_caps": {
+    "R22": [
+      {
+        "speed_km_s": 5,
+        "max_mass_Gt_at_100pct": 21930.628934249795,
+        "max_mass_Gt_at_10pct": 2193.06289342498
+      },
+      {
+        "speed_km_s": 7,
+        "max_mass_Gt_at_100pct": 11189.096395025406,
+        "max_mass_Gt_at_10pct": 1118.9096395025406
+      },
+      {
+        "speed_km_s": 10,
+        "max_mass_Gt_at_100pct": 5482.657233562449,
+        "max_mass_Gt_at_10pct": 548.265723356245
+      }
+    ],
+    "A17": [
+      {
+        "speed_km_s": 5,
+        "max_mass_Gt_at_100pct": 32037.341002069395,
+        "max_mass_Gt_at_10pct": 3203.73410020694
+      },
+      {
+        "speed_km_s": 7,
+        "max_mass_Gt_at_100pct": 16345.582143912958,
+        "max_mass_Gt_at_10pct": 1634.5582143912957
+      },
+      {
+        "speed_km_s": 10,
+        "max_mass_Gt_at_100pct": 8009.335250517349,
+        "max_mass_Gt_at_10pct": 800.933525051735
+      }
+    ],
+    "C20-low": [
+      {
+        "speed_km_s": 5,
+        "max_mass_Gt_at_100pct": 38969.39095645238,
+        "max_mass_Gt_at_10pct": 3896.939095645238
+      },
+      {
+        "speed_km_s": 7,
+        "max_mass_Gt_at_100pct": 19882.3423247206,
+        "max_mass_Gt_at_10pct": 1988.2342324720603
+      },
+      {
+        "speed_km_s": 10,
+        "max_mass_Gt_at_100pct": 9742.347739113095,
+        "max_mass_Gt_at_10pct": 974.2347739113095
+      }
+    ],
+    "C20-high": [
+      {
+        "speed_km_s": 5,
+        "max_mass_Gt_at_100pct": 48774.69202355321,
+        "max_mass_Gt_at_10pct": 4877.469202355322
+      },
+      {
+        "speed_km_s": 7,
+        "max_mass_Gt_at_100pct": 24885.046950792457,
+        "max_mass_Gt_at_10pct": 2488.5046950792457
+      },
+      {
+        "speed_km_s": 10,
+        "max_mass_Gt_at_100pct": 12193.673005888302,
+        "max_mass_Gt_at_10pct": 1219.3673005888304
+      }
+    ]
+  },
+  "hypothetical_surface_fluence": {
+    "R22": [
+      {
+        "assumed_fraction_to_surface": 0.001,
+        "global_uniform_fluence_J_m2": 537447.4733590278,
+        "uniform_flux_1h_W_m2": 149.29096482195214
+      },
+      {
+        "assumed_fraction_to_surface": 0.01,
+        "global_uniform_fluence_J_m2": 5374474.733590277,
+        "uniform_flux_1h_W_m2": 1492.9096482195214
+      },
+      {
+        "assumed_fraction_to_surface": 0.1,
+        "global_uniform_fluence_J_m2": 53744747.33590277,
+        "uniform_flux_1h_W_m2": 14929.096482195215
+      }
+    ],
+    "A17": [
+      {
+        "assumed_fraction_to_surface": 0.001,
+        "global_uniform_fluence_J_m2": 785129.6935590043,
+        "uniform_flux_1h_W_m2": 218.09158154416787
+      },
+      {
+        "assumed_fraction_to_surface": 0.01,
+        "global_uniform_fluence_J_m2": 7851296.935590044,
+        "uniform_flux_1h_W_m2": 2180.9158154416787
+      },
+      {
+        "assumed_fraction_to_surface": 0.1,
+        "global_uniform_fluence_J_m2": 78512969.35590044,
+        "uniform_flux_1h_W_m2": 21809.15815441679
+      }
+    ],
+    "C20-low": [
+      {
+        "assumed_fraction_to_surface": 0.001,
+        "global_uniform_fluence_J_m2": 955011.403032611,
+        "uniform_flux_1h_W_m2": 265.2809452868364
+      },
+      {
+        "assumed_fraction_to_surface": 0.01,
+        "global_uniform_fluence_J_m2": 9550114.03032611,
+        "uniform_flux_1h_W_m2": 2652.8094528683637
+      },
+      {
+        "assumed_fraction_to_surface": 0.1,
+        "global_uniform_fluence_J_m2": 95501140.30326112,
+        "uniform_flux_1h_W_m2": 26528.094528683643
+      }
+    ],
+    "C20-high": [
+      {
+        "assumed_fraction_to_surface": 0.001,
+        "global_uniform_fluence_J_m2": 1195307.032484799,
+        "uniform_flux_1h_W_m2": 332.0297312457775
+      },
+      {
+        "assumed_fraction_to_surface": 0.01,
+        "global_uniform_fluence_J_m2": 11953070.32484799,
+        "uniform_flux_1h_W_m2": 3320.297312457775
+      },
+      {
+        "assumed_fraction_to_surface": 0.1,
+        "global_uniform_fluence_J_m2": 119530703.24847992,
+        "uniform_flux_1h_W_m2": 33202.97312457776
+      }
+    ]
+  },
+  "synthetic_transfer_test": {
+    "initial_J": 100.0,
+    "stocks_J": {
+      "unallocated": 60.0,
+      "ejecta": 10.0,
+      "atmosphere": 15.0,
+      "surface": 10.0,
+      "exported_radiation": 5.0
+    },
+    "transfers_J": [
+      {
+        "source": "unallocated",
+        "destination": "ejecta",
+        "energy_J": 40.0
+      },
+      {
+        "source": "ejecta",
+        "destination": "atmosphere",
+        "energy_J": 30.0
+      },
+      {
+        "source": "atmosphere",
+        "destination": "surface",
+        "energy_J": 10.0
+      },
+      {
+        "source": "atmosphere",
+        "destination": "exported_radiation",
+        "energy_J": 5.0
+      }
+    ],
+    "sum_of_transfers_J": 85.0
+  },
+  "unresolved": [
+    "shock/compression and release work",
+    "spatially resolved phase fractions",
+    "excavated and escaped solid/vapor masses",
+    "seismic energy spectrum",
+    "direct atmospheric blast",
+    "ejecta reentry and radiation transport",
+    "gravity and chemical energy changes",
+    "common timestamp and state vectors"
+  ]
+}
