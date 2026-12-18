@@ -66,3 +66,5 @@ Reference entries must always identify source, native grid/datum/age, sample or 
 ## Published Range et al. (2022) tsunami reference
 
 [Original-field audit](range-tsunami/README.md) adds verified acquisition of the published MOST maximum-amplitude/current grids, native 0.1° and 0.2° pre-impact bathymetry, and the original MOM6 energy arrays. The compact 10° tile register and global statistics are reproducible from the checksum-pinned raw files, which are excluded from routine Git/CI due to size. Native geography is not yet transformed to our fossil-site frame.
+
+[Conditional geological marker screen](range-site-screen/README.md) compares a manual subset of 46 Figure 5 drill-core marker positions to the original MOST current and amplitude fields over multiple neighborhood radii and coordinate offsets. The native frame match and exact site identities remain unresolved; this is not independent validation.
