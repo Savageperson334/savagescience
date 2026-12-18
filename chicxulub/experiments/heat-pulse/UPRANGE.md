@@ -6,6 +6,9 @@
 
 ![Heat just behind the impact, and the directions that fit](uprange.png)
 
+
+**Update, Report 14:** the 8 kW/m² ignition rule used here is replaced in [Report 14](../ignition/README.md) by a fuel fitted to measured ignition times. Dry litter then needs 15–42 kW/m², and an unburned interior fits a southwest path in both the low and high estimates.
+
 ## Findings
 
 1. **"Behind the impact" does not mean "no heat" near the edge.** At about 2,300 km, debris falls only three times more thinly at 97.5° off the path than at 60–90°. Carried over to heat, that gives Colorado 11–30 kW/m² on a straight-southwest path. Grass can ignite at 8.
