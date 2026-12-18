@@ -1,0 +1,581 @@
+{
+ "calibration": {
+  "source": "Pitts 2007, NIST TN 1481, sec. 4.7.2: loblolly pine needles, cone calorimeter without pilot",
+  "targets_s": {
+   "15 kW/m2": 200,
+   "30 kW/m2": [
+    35,
+    50
+   ],
+   "35 kW/m2": "under 30"
+  },
+  "fits": [
+   {
+    "h": 10.0,
+    "t30_s": 35.0,
+    "C_J_m2_K": 1983.17,
+    "T_ig_C": 393.69,
+    "critical_flux_kW_m2": 14.95,
+    "t35_s": 28.7,
+    "lab_pulse_s": [
+     41.9,
+     39.3
+    ]
+   },
+   {
+    "h": 10.0,
+    "t30_s": 50.0,
+    "C_J_m2_K": 2905.75,
+    "T_ig_C": 387.76,
+    "critical_flux_kW_m2": 14.49,
+    "t35_s": 41.1,
+    "lab_pulse_s": [
+     51.0,
+     46.7
+    ]
+   },
+   {
+    "h": 25.0,
+    "t30_s": 35.0,
+    "C_J_m2_K": 2391.0,
+    "T_ig_C": 319.18,
+    "critical_flux_kW_m2": 14.87,
+    "t35_s": 28.5,
+    "lab_pulse_s": [
+     41.7,
+     39.2
+    ]
+   },
+   {
+    "h": 25.0,
+    "t30_s": 50.0,
+    "C_J_m2_K": 3582.84,
+    "T_ig_C": 309.79,
+    "critical_flux_kW_m2": 14.18,
+    "t35_s": 40.9,
+    "lab_pulse_s": [
+     50.7,
+     46.4
+    ]
+   }
+  ],
+  "lab_check": {
+   "observed_s": {
+    "pine litter": [
+     44,
+     47
+    ],
+    "oak litter": [
+     34,
+     35
+    ]
+   },
+   "predicted_s_note": "lab_pulse_s: near 0-30 curve scaled to the 49 kW/m2 lamp peak, then unscaled"
+  }
+ },
+ "published_curves": {
+  "near_0_30": {
+   "peak_kW_m2": 55.5,
+   "ignites_in_fits": "4/4",
+   "seconds_to_flame": [
+    39.3,
+    46.7,
+    39.2,
+    46.4
+   ],
+   "lowest_peak_that_ignites_kW_m2": [
+    33.0,
+    41.9
+   ]
+  },
+  "near_30_60": {
+   "peak_kW_m2": 47.0,
+   "ignites_in_fits": "4/4",
+   "seconds_to_flame": [
+    50.3,
+    58.8,
+    50.2,
+    58.7
+   ],
+   "lowest_peak_that_ignites_kW_m2": [
+    26.2,
+    32.4
+   ]
+  },
+  "near_60_90": {
+   "peak_kW_m2": 43.6,
+   "ignites_in_fits": "4/4",
+   "seconds_to_flame": [
+    56.1,
+    65.3,
+    56.1,
+    65.2
+   ],
+   "lowest_peak_that_ignites_kW_m2": [
+    24.3,
+    29.5
+   ]
+  },
+  "mid_0_30": {
+   "peak_kW_m2": 54.7,
+   "ignites_in_fits": "4/4",
+   "seconds_to_flame": [
+    39.2,
+    46.5,
+    39.1,
+    46.3
+   ],
+   "lowest_peak_that_ignites_kW_m2": [
+    25.8,
+    31.9
+   ]
+  },
+  "mid_30_60": {
+   "peak_kW_m2": 30.2,
+   "ignites_in_fits": "4/4",
+   "seconds_to_flame": [
+    80.0,
+    94.2,
+    80.8,
+    94.7
+   ],
+   "lowest_peak_that_ignites_kW_m2": [
+    18.3,
+    20.8
+   ]
+  },
+  "mid_60_90": {
+   "peak_kW_m2": 23.1,
+   "ignites_in_fits": "4/4",
+   "seconds_to_flame": [
+    112.1,
+    131.5,
+    114.2,
+    133.3
+   ],
+   "lowest_peak_that_ignites_kW_m2": [
+    16.8,
+    18.3
+   ]
+  },
+  "far_30_60": {
+   "peak_kW_m2": 9.9,
+   "ignites_in_fits": "0/4",
+   "seconds_to_flame": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "lowest_peak_that_ignites_kW_m2": [
+    15.8,
+    16.2
+   ]
+  },
+  "far_60_90": {
+   "peak_kW_m2": 7.1,
+   "ignites_in_fits": "0/4",
+   "seconds_to_flame": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "lowest_peak_that_ignites_kW_m2": [
+    15.3,
+    15.6
+   ]
+  },
+  "s60_near_0_30": {
+   "peak_kW_m2": 35.3,
+   "ignites_in_fits": "4/4",
+   "seconds_to_flame": [
+    64.3,
+    76.8,
+    64.4,
+    76.8
+   ],
+   "lowest_peak_that_ignites_kW_m2": [
+    23.9,
+    29.2
+   ]
+  },
+  "s60_mid_0_30": {
+   "peak_kW_m2": 20.2,
+   "ignites_in_fits": "4/4",
+   "seconds_to_flame": [
+    129.0,
+    152.3,
+    132.3,
+    155.2
+   ],
+   "lowest_peak_that_ignites_kW_m2": [
+    16.4,
+    17.7
+   ]
+  }
+ },
+ "direction": {
+  "low": {
+   "every fit": {
+    "allowed_if_interior_did_not_burn": [
+     [
+      212,
+      239
+     ]
+    ],
+    "allowed_if_interior_burned": [
+     [
+      262,
+      15
+     ]
+    ],
+    "el_rosario_lit": [
+     [
+      212,
+      15
+     ]
+    ],
+    "share_of_proposal_sector_fitting_interior_did_not_burn": {
+     "southwest": 0.62,
+     "northeast": 0.0,
+     "northwest": 0.0
+    }
+   },
+   "any fit": {
+    "allowed_if_interior_did_not_burn": [
+     [
+      208,
+      236
+     ]
+    ],
+    "allowed_if_interior_burned": [
+     [
+      257,
+      18
+     ]
+    ],
+    "el_rosario_lit": [
+     [
+      208,
+      18
+     ]
+    ],
+    "share_of_proposal_sector_fitting_interior_did_not_burn": {
+     "southwest": 0.64,
+     "northeast": 0.0,
+     "northwest": 0.0
+    }
+   },
+   "8 kW/m2 peak rule": {
+    "allowed_if_interior_did_not_burn": [
+     [
+      191,
+      219
+     ]
+    ],
+    "allowed_if_interior_burned": [
+     [
+      242,
+      35
+     ]
+    ],
+    "el_rosario_lit": [
+     [
+      191,
+      35
+     ]
+    ],
+    "share_of_proposal_sector_fitting_interior_did_not_burn": {
+     "southwest": 0.38,
+     "northeast": 0.0,
+     "northwest": 0.0
+    }
+   },
+   "proposals": {
+    "southwest": {
+     "El Rosario": {
+      "peak_kW_m2": 42.5,
+      "lit_in_fits": "4/4"
+     },
+     "Tanis": {
+      "peak_kW_m2": 3.2,
+      "lit_in_fits": "0/4"
+     },
+     "Madrid East South": {
+      "peak_kW_m2": 11.5,
+      "lit_in_fits": "0/4"
+     },
+     "Berwind Canyon": {
+      "peak_kW_m2": 11.1,
+      "lit_in_fits": "0/4"
+     },
+     "Clear Creek North": {
+      "peak_kW_m2": 11.3,
+      "lit_in_fits": "0/4"
+     },
+     "Mud Buttes": {
+      "peak_kW_m2": 3.1,
+      "lit_in_fits": "0/4"
+     },
+     "Rock Creek East": {
+      "peak_kW_m2": 2.6,
+      "lit_in_fits": "0/4"
+     },
+     "Wood Mountain Creek": {
+      "peak_kW_m2": 2.5,
+      "lit_in_fits": "0/4"
+     }
+    },
+    "northeast": {
+     "El Rosario": {
+      "peak_kW_m2": 4.3,
+      "lit_in_fits": "0/4"
+     },
+     "Tanis": {
+      "peak_kW_m2": 37.8,
+      "lit_in_fits": "4/4"
+     },
+     "Madrid East South": {
+      "peak_kW_m2": 33.0,
+      "lit_in_fits": "4/4"
+     },
+     "Berwind Canyon": {
+      "peak_kW_m2": 33.3,
+      "lit_in_fits": "4/4"
+     },
+     "Clear Creek North": {
+      "peak_kW_m2": 33.4,
+      "lit_in_fits": "4/4"
+     },
+     "Mud Buttes": {
+      "peak_kW_m2": 37.8,
+      "lit_in_fits": "4/4"
+     },
+     "Rock Creek East": {
+      "peak_kW_m2": 34.3,
+      "lit_in_fits": "4/4"
+     },
+     "Wood Mountain Creek": {
+      "peak_kW_m2": 34.2,
+      "lit_in_fits": "4/4"
+     }
+    },
+    "northwest": {
+     "El Rosario": {
+      "peak_kW_m2": 47.6,
+      "lit_in_fits": "4/4"
+     },
+     "Tanis": {
+      "peak_kW_m2": 44.4,
+      "lit_in_fits": "4/4"
+     },
+     "Madrid East South": {
+      "peak_kW_m2": 59.2,
+      "lit_in_fits": "4/4"
+     },
+     "Berwind Canyon": {
+      "peak_kW_m2": 58.9,
+      "lit_in_fits": "4/4"
+     },
+     "Clear Creek North": {
+      "peak_kW_m2": 59.0,
+      "lit_in_fits": "4/4"
+     },
+     "Mud Buttes": {
+      "peak_kW_m2": 44.3,
+      "lit_in_fits": "4/4"
+     },
+     "Rock Creek East": {
+      "peak_kW_m2": 42.4,
+      "lit_in_fits": "4/4"
+     },
+     "Wood Mountain Creek": {
+      "peak_kW_m2": 42.1,
+      "lit_in_fits": "4/4"
+     }
+    }
+   }
+  },
+  "high": {
+   "every fit": {
+    "allowed_if_interior_did_not_burn": [
+     [
+      199,
+      223
+     ]
+    ],
+    "allowed_if_interior_burned": [
+     [
+      255,
+      28
+     ]
+    ],
+    "el_rosario_lit": [
+     [
+      199,
+      28
+     ]
+    ],
+    "share_of_proposal_sector_fitting_interior_did_not_burn": {
+     "southwest": 0.47,
+     "northeast": 0.0,
+     "northwest": 0.0
+    }
+   },
+   "any fit": {
+    "allowed_if_interior_did_not_burn": [
+     [
+      188,
+      212
+     ]
+    ],
+    "allowed_if_interior_burned": [
+     [
+      244,
+      38
+     ]
+    ],
+    "el_rosario_lit": [
+     [
+      188,
+      38
+     ]
+    ],
+    "share_of_proposal_sector_fitting_interior_did_not_burn": {
+     "southwest": 0.22,
+     "northeast": 0.0,
+     "northwest": 0.0
+    }
+   },
+   "8 kW/m2 peak rule": {
+    "allowed_if_interior_did_not_burn": [],
+    "allowed_if_interior_burned": [
+     [
+      199,
+      118
+     ]
+    ],
+    "el_rosario_lit": [
+     [
+      0,
+      359
+     ]
+    ],
+    "share_of_proposal_sector_fitting_interior_did_not_burn": {
+     "southwest": 0.0,
+     "northeast": 0.0,
+     "northwest": 0.0
+    }
+   },
+   "proposals": {
+    "southwest": {
+     "El Rosario": {
+      "peak_kW_m2": 42.5,
+      "lit_in_fits": "4/4"
+     },
+     "Tanis": {
+      "peak_kW_m2": 16.7,
+      "lit_in_fits": "0/4"
+     },
+     "Madrid East South": {
+      "peak_kW_m2": 30.1,
+      "lit_in_fits": "4/4"
+     },
+     "Berwind Canyon": {
+      "peak_kW_m2": 29.7,
+      "lit_in_fits": "4/4"
+     },
+     "Clear Creek North": {
+      "peak_kW_m2": 30.0,
+      "lit_in_fits": "4/4"
+     },
+     "Mud Buttes": {
+      "peak_kW_m2": 16.6,
+      "lit_in_fits": "0/4"
+     },
+     "Rock Creek East": {
+      "peak_kW_m2": 13.9,
+      "lit_in_fits": "0/4"
+     },
+     "Wood Mountain Creek": {
+      "peak_kW_m2": 13.6,
+      "lit_in_fits": "0/4"
+     }
+    },
+    "northeast": {
+     "El Rosario": {
+      "peak_kW_m2": 21.5,
+      "lit_in_fits": "0/4"
+     },
+     "Tanis": {
+      "peak_kW_m2": 37.8,
+      "lit_in_fits": "4/4"
+     },
+     "Madrid East South": {
+      "peak_kW_m2": 39.9,
+      "lit_in_fits": "4/4"
+     },
+     "Berwind Canyon": {
+      "peak_kW_m2": 39.9,
+      "lit_in_fits": "4/4"
+     },
+     "Clear Creek North": {
+      "peak_kW_m2": 40.0,
+      "lit_in_fits": "4/4"
+     },
+     "Mud Buttes": {
+      "peak_kW_m2": 37.8,
+      "lit_in_fits": "4/4"
+     },
+     "Rock Creek East": {
+      "peak_kW_m2": 34.3,
+      "lit_in_fits": "4/4"
+     },
+     "Wood Mountain Creek": {
+      "peak_kW_m2": 34.2,
+      "lit_in_fits": "4/4"
+     }
+    },
+    "northwest": {
+     "El Rosario": {
+      "peak_kW_m2": 47.6,
+      "lit_in_fits": "4/4"
+     },
+     "Tanis": {
+      "peak_kW_m2": 44.4,
+      "lit_in_fits": "4/4"
+     },
+     "Madrid East South": {
+      "peak_kW_m2": 59.2,
+      "lit_in_fits": "4/4"
+     },
+     "Berwind Canyon": {
+      "peak_kW_m2": 58.9,
+      "lit_in_fits": "4/4"
+     },
+     "Clear Creek North": {
+      "peak_kW_m2": 59.0,
+      "lit_in_fits": "4/4"
+     },
+     "Mud Buttes": {
+      "peak_kW_m2": 44.3,
+      "lit_in_fits": "4/4"
+     },
+     "Rock Creek East": {
+      "peak_kW_m2": 42.4,
+      "lit_in_fits": "4/4"
+     },
+     "Wood Mountain Creek": {
+      "peak_kW_m2": 42.1,
+      "lit_in_fits": "4/4"
+     }
+    }
+   }
+  }
+ },
+ "checks": {
+  "step_quartered_change_s": -0.05,
+  "monotonic_in_strength": true
+ }
+}
