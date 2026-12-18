@@ -1,0 +1,387 @@
+{
+  "models_are_not_a_shared_impact_scenario": true,
+  "modern_1d_ak135": {
+    "antipodal_PKPdf_s": 1212.53,
+    "distance_km": 20015.086796020572,
+    "surface_wave_minutes_3_to_4_km_s": [
+      83.39619498341905,
+      111.19492664455873
+    ]
+  },
+  "map_context": {
+    "66Ma": {
+      "approximate_source_lat_lon": [
+        25.2,
+        -71.6
+      ],
+      "approximate_tanis_lat_lon": [
+        51.9,
+        -79.0
+      ],
+      "approximate_antipode_lat_lon": [
+        -25.2,
+        108.4
+      ],
+      "tanis": {
+        "distance_km": 3034.175481552571,
+        "surface_wave_minutes_3_to_4_km_s": [
+          12.64239783980238,
+          16.85653045306984
+        ],
+        "ak135_body_wave_s": {
+          "P": 346.0829610038186,
+          "S": 626.4423566483598
+        }
+      },
+      "nearest_sea_cell_to_antipode_km": 11,
+      "prior_direct_tsunami_arrival_at_nearest_sea_h": 28.7,
+      "source_map_alignment_misfit": 0.0017
+    },
+    "69Ma": {
+      "approximate_source_lat_lon": [
+        25.7,
+        -69.7
+      ],
+      "approximate_tanis_lat_lon": [
+        52.5,
+        -76.3
+      ],
+      "approximate_antipode_lat_lon": [
+        -25.7,
+        110.3
+      ],
+      "tanis": {
+        "distance_km": 3030.9887638896644,
+        "surface_wave_minutes_3_to_4_km_s": [
+          12.629119849540269,
+          16.838826466053693
+        ],
+        "ak135_body_wave_s": {
+          "P": 345.8250314396593,
+          "S": 625.9902634400695
+        }
+      },
+      "nearest_sea_cell_to_antipode_km": 14,
+      "prior_direct_tsunami_arrival_at_nearest_sea_h": 29.2,
+      "source_map_alignment_misfit": 0.0019
+    }
+  },
+  "meschede_2011": {
+    "approximate_3d_peak_displacement_m": 4.0,
+    "approximate_spherical_peak_displacement_m": 15.0,
+    "kinematic_period_sensitivity": [
+      {
+        "period_s": 20,
+        "amplitude_m": 4.0,
+        "velocity_amplitude_m_s": 1.2566370614359172,
+        "acceleration_amplitude_m_s2": 0.3947841760435743,
+        "acceleration_amplitude_g": 0.040256782493876535
+      },
+      {
+        "period_s": 50,
+        "amplitude_m": 4.0,
+        "velocity_amplitude_m_s": 0.5026548245743669,
+        "acceleration_amplitude_m_s2": 0.0631654681669719,
+        "acceleration_amplitude_g": 0.0064410851990202465
+      },
+      {
+        "period_s": 100,
+        "amplitude_m": 4.0,
+        "velocity_amplitude_m_s": 0.25132741228718347,
+        "acceleration_amplitude_m_s2": 0.015791367041742974,
+        "acceleration_amplitude_g": 0.0016102712997550616
+      },
+      {
+        "period_s": 200,
+        "amplitude_m": 4.0,
+        "velocity_amplitude_m_s": 0.12566370614359174,
+        "acceleration_amplitude_m_s2": 0.0039478417604357436,
+        "acceleration_amplitude_g": 0.0004025678249387654
+      }
+    ]
+  },
+  "hypothetical_antipodal_bottom_excitation": [
+    {
+      "depth_m": 1000,
+      "wavelength_km": 100.0,
+      "pulse_s": 100,
+      "prescribed_bottom_amplitude_m": 4.0,
+      "free_surface_amplitude_m": 1.2333409329893652,
+      "natural_period_s": 1010.4740237573866,
+      "depth_transfer": 0.9980293208849479,
+      "linear_amplitude_ratio": 0.001233340932989365
+    },
+    {
+      "depth_m": 1000,
+      "wavelength_km": 100.0,
+      "pulse_s": 200,
+      "prescribed_bottom_amplitude_m": 4.0,
+      "free_surface_amplitude_m": 2.4202366101692543,
+      "natural_period_s": 1010.4740237573866,
+      "depth_transfer": 0.9980293208849479,
+      "linear_amplitude_ratio": 0.002420236610169254
+    },
+    {
+      "depth_m": 1000,
+      "wavelength_km": 100.0,
+      "pulse_s": 500,
+      "prescribed_bottom_amplitude_m": 4.0,
+      "free_surface_amplitude_m": 5.285780466205475,
+      "natural_period_s": 1010.4740237573866,
+      "depth_transfer": 0.9980293208849479,
+      "linear_amplitude_ratio": 0.005285780466205475
+    },
+    {
+      "depth_m": 1000,
+      "wavelength_km": 250.0,
+      "pulse_s": 100,
+      "prescribed_bottom_amplitude_m": 4.0,
+      "free_surface_amplitude_m": 0.49705895091780267,
+      "natural_period_s": 2524.790717536351,
+      "depth_transfer": 0.999684255760243,
+      "linear_amplitude_ratio": 0.0004970589509178027
+    },
+    {
+      "depth_m": 1000,
+      "wavelength_km": 250.0,
+      "pulse_s": 200,
+      "prescribed_bottom_amplitude_m": 4.0,
+      "free_surface_amplitude_m": 0.9911036328251668,
+      "natural_period_s": 2524.790717536351,
+      "depth_transfer": 0.999684255760243,
+      "linear_amplitude_ratio": 0.0009911036328251667
+    },
+    {
+      "depth_m": 1000,
+      "wavelength_km": 250.0,
+      "pulse_s": 500,
+      "prescribed_bottom_amplitude_m": 4.0,
+      "free_surface_amplitude_m": 2.425520622079424,
+      "natural_period_s": 2524.790717536351,
+      "depth_transfer": 0.999684255760243,
+      "linear_amplitude_ratio": 0.002425520622079424
+    },
+    {
+      "depth_m": 1000,
+      "wavelength_km": 500.0,
+      "pulse_s": 100,
+      "prescribed_bottom_amplitude_m": 4.0,
+      "free_surface_amplitude_m": 0.24879669725023934,
+      "natural_period_s": 5049.182825276912,
+      "depth_transfer": 0.9999210483596093,
+      "linear_amplitude_ratio": 0.00024879669725023934
+    },
+    {
+      "depth_m": 1000,
+      "wavelength_km": 500.0,
+      "pulse_s": 200,
+      "prescribed_bottom_amplitude_m": 4.0,
+      "free_surface_amplitude_m": 0.4972158583441596,
+      "natural_period_s": 5049.182825276912,
+      "depth_transfer": 0.9999210483596093,
+      "linear_amplitude_ratio": 0.0004972158583441596
+    },
+    {
+      "depth_m": 1000,
+      "wavelength_km": 500.0,
+      "pulse_s": 500,
+      "prescribed_bottom_amplitude_m": 4.0,
+      "free_surface_amplitude_m": 1.236448830870151,
+      "natural_period_s": 5049.182825276912,
+      "depth_transfer": 0.9999210483596093,
+      "linear_amplitude_ratio": 0.001236448830870151
+    },
+    {
+      "depth_m": 3000,
+      "wavelength_km": 100.0,
+      "pulse_s": 100,
+      "prescribed_bottom_amplitude_m": 4.0,
+      "free_surface_amplitude_m": 2.0660975548189646,
+      "natural_period_s": 586.4482748580896,
+      "depth_transfer": 0.9824939704116811,
+      "linear_amplitude_ratio": 0.0006886991849396549
+    },
+    {
+      "depth_m": 3000,
+      "wavelength_km": 100.0,
+      "pulse_s": 200,
+      "prescribed_bottom_amplitude_m": 4.0,
+      "free_surface_amplitude_m": 3.9040737460149795,
+      "natural_period_s": 586.4482748580896,
+      "depth_transfer": 0.9824939704116811,
+      "linear_amplitude_ratio": 0.0013013579153383266
+    },
+    {
+      "depth_m": 3000,
+      "wavelength_km": 100.0,
+      "pulse_s": 500,
+      "prescribed_bottom_amplitude_m": 4.0,
+      "free_surface_amplitude_m": 6.428720376320715,
+      "natural_period_s": 586.4482748580896,
+      "depth_transfer": 0.9824939704116811,
+      "linear_amplitude_ratio": 0.0021429067921069052
+    },
+    {
+      "depth_m": 3000,
+      "wavelength_km": 250.0,
+      "pulse_s": 100,
+      "prescribed_bottom_amplitude_m": 4.0,
+      "free_surface_amplitude_m": 0.8563084759040237,
+      "natural_period_s": 1458.9149839552695,
+      "depth_transfer": 0.9971642713191192,
+      "linear_amplitude_ratio": 0.0002854361586346746
+    },
+    {
+      "depth_m": 3000,
+      "wavelength_km": 250.0,
+      "pulse_s": 200,
+      "prescribed_bottom_amplitude_m": 4.0,
+      "free_surface_amplitude_m": 1.697096158933664,
+      "natural_period_s": 1458.9149839552695,
+      "depth_transfer": 0.9971642713191192,
+      "linear_amplitude_ratio": 0.0005656987196445547
+    },
+    {
+      "depth_m": 3000,
+      "wavelength_km": 250.0,
+      "pulse_s": 500,
+      "prescribed_bottom_amplitude_m": 4.0,
+      "free_surface_amplitude_m": 3.978936815477873,
+      "natural_period_s": 1458.9149839552695,
+      "depth_transfer": 0.9971642713191192,
+      "linear_amplitude_ratio": 0.0013263122718259576
+    },
+    {
+      "depth_m": 3000,
+      "wavelength_km": 500.0,
+      "pulse_s": 100,
+      "prescribed_bottom_amplitude_m": 4.0,
+      "free_surface_amplitude_m": 0.4303481756542908,
+      "natural_period_s": 2915.7606906302567,
+      "depth_transfer": 0.9992898090473235,
+      "linear_amplitude_ratio": 0.0001434493918847636
+    },
+    {
+      "depth_m": 3000,
+      "wavelength_km": 500.0,
+      "pulse_s": 200,
+      "prescribed_bottom_amplitude_m": 4.0,
+      "free_surface_amplitude_m": 0.8587390774089323,
+      "natural_period_s": 2915.7606906302567,
+      "depth_transfer": 0.9992898090473235,
+      "linear_amplitude_ratio": 0.0002862463591363108
+    },
+    {
+      "depth_m": 3000,
+      "wavelength_km": 500.0,
+      "pulse_s": 500,
+      "prescribed_bottom_amplitude_m": 4.0,
+      "free_surface_amplitude_m": 2.112844607773925,
+      "natural_period_s": 2915.7606906302567,
+      "depth_transfer": 0.9992898090473235,
+      "linear_amplitude_ratio": 0.0007042815359246416
+    },
+    {
+      "depth_m": 5000,
+      "wavelength_km": 100.0,
+      "pulse_s": 100,
+      "prescribed_bottom_amplitude_m": 4.0,
+      "free_surface_amplitude_m": 2.529552488071007,
+      "natural_period_s": 458.92153005499364,
+      "depth_transfer": 0.9526030169936978,
+      "linear_amplitude_ratio": 0.0005059104976142014
+    },
+    {
+      "depth_m": 5000,
+      "wavelength_km": 100.0,
+      "pulse_s": 200,
+      "prescribed_bottom_amplitude_m": 4.0,
+      "free_surface_amplitude_m": 4.608443755777224,
+      "natural_period_s": 458.92153005499364,
+      "depth_transfer": 0.9526030169936978,
+      "linear_amplitude_ratio": 0.0009216887511554449
+    },
+    {
+      "depth_m": 5000,
+      "wavelength_km": 100.0,
+      "pulse_s": 500,
+      "prescribed_bottom_amplitude_m": 4.0,
+      "free_surface_amplitude_m": 5.653771029334858,
+      "natural_period_s": 458.92153005499364,
+      "depth_transfer": 0.9526030169936978,
+      "linear_amplitude_ratio": 0.0011307542058669716
+    },
+    {
+      "depth_m": 5000,
+      "wavelength_km": 250.0,
+      "pulse_s": 100,
+      "prescribed_bottom_amplitude_m": 4.0,
+      "free_surface_amplitude_m": 1.095895906024657,
+      "natural_period_s": 1131.966287986226,
+      "depth_transfer": 0.9921559364933821,
+      "linear_amplitude_ratio": 0.0002191791812049314
+    },
+    {
+      "depth_m": 5000,
+      "wavelength_km": 250.0,
+      "pulse_s": 200,
+      "prescribed_bottom_amplitude_m": 4.0,
+      "free_surface_amplitude_m": 2.1588633682508926,
+      "natural_period_s": 1131.966287986226,
+      "depth_transfer": 0.9921559364933821,
+      "linear_amplitude_ratio": 0.0004317726736501785
+    },
+    {
+      "depth_m": 5000,
+      "wavelength_km": 250.0,
+      "pulse_s": 500,
+      "prescribed_bottom_amplitude_m": 4.0,
+      "free_surface_amplitude_m": 4.848179703071586,
+      "natural_period_s": 1131.966287986226,
+      "depth_transfer": 0.9921559364933821,
+      "linear_amplitude_ratio": 0.0009696359406143172
+    },
+    {
+      "depth_m": 5000,
+      "wavelength_km": 500.0,
+      "pulse_s": 100,
+      "prescribed_bottom_amplitude_m": 4.0,
+      "free_surface_amplitude_m": 0.5543630946287904,
+      "natural_period_s": 2259.488606619254,
+      "depth_transfer": 0.9980293208849479,
+      "linear_amplitude_ratio": 0.00011087261892575808
+    },
+    {
+      "depth_m": 5000,
+      "wavelength_km": 500.0,
+      "pulse_s": 200,
+      "prescribed_bottom_amplitude_m": 4.0,
+      "free_surface_amplitude_m": 1.1045296715467534,
+      "natural_period_s": 2259.488606619254,
+      "depth_transfer": 0.9980293208849479,
+      "linear_amplitude_ratio": 0.00022090593430935067
+    },
+    {
+      "depth_m": 5000,
+      "wavelength_km": 500.0,
+      "pulse_s": 500,
+      "prescribed_bottom_amplitude_m": 4.0,
+      "free_surface_amplitude_m": 2.688772804411096,
+      "natural_period_s": 2259.488606619254,
+      "depth_transfer": 0.9980293208849479,
+      "linear_amplitude_ratio": 0.0005377545608822192
+    }
+  ],
+  "range_2022_half_crater_4h_post_handoff": {
+    "MOM_J": 3.9e+19,
+    "MOST_J": 3.84e+19,
+    "relative_difference_to_mean": 0.015503875968992248
+  },
+  "direct_tsunami_source_anchors": {
+    "handoff_s": 600,
+    "rim_distance_km": 220,
+    "rim_height_m": 1500,
+    "hydrocode_constant_depth_m": 1000,
+    "rim_height_over_depth": 1.5
+  }
+}
