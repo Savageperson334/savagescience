@@ -169,7 +169,7 @@ def checks(curves, cases):
         wood.CURVE = curves[col]; end = float(curves[col][-1, 0])
         ref = wood.solve(m, end)['peak_surface_C']
         out[f'{col}_{m}_peak_minus_regional_C'] = round(surface_history(curves[col], m, end)['peak_surface_C']-ref, 4)
-        assert abs(out[f'{col}_{m}_peak_minus_regional_C']) < 1e-6
+        assert abs(out[f'{col}_{m}_peak_minus_regional_C']) <= .005  # regional rounds to 0.01 C
     # 2. A furnace history gives back its own set temperature.
     for E in (100, 300):
         ramp = (716-FURNACE_START_C)/RAMP_C_S
