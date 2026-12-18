@@ -1,0 +1,57 @@
+{
+ "ordinary_charcoal_years_in_the_layer": [
+  2.3,
+  35.8
+ ],
+ "upper_bound_on_share_burned_by_usual_years_between_fires": {
+  "20": [
+   0.11,
+   1.0
+  ],
+  "50": [
+   0.05,
+   0.72
+  ],
+  "70": [
+   0.03,
+   0.51
+  ],
+  "100": [
+   0.02,
+   0.36
+  ],
+  "130": [
+   0.02,
+   0.28
+  ],
+  "200": [
+   0.01,
+   0.18
+  ],
+  "350": [
+   0.01,
+   0.1
+  ]
+ },
+ "usual_interval_that_would_mean_everything_burned_years": [
+  2.3,
+  35.8
+ ],
+ "peak_heat_needed_to_char_wood_kW_m2": {
+  "0%_moisture": {
+   "300C": 25.0,
+   "395C": 36.0
+  },
+  "30%_moisture": {
+   "300C": 38.0,
+   "395C": 50.0
+  },
+  "100%_moisture": {
+   "300C": 55.0,
+   "395C": 67.0
+  }
+ },
+ "checks": {
+  "largest_gap_between_the_two_heating_codes_C": 0.66
+ }
+}

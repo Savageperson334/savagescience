@@ -8,33 +8,26 @@ What happened across the planet, where, and when? The aim is a defensible physic
 
 | | |
 |---|---|
-| [Chicxulub project overview](chicxulub/README.md) | Scope, physical anchors and coupling architecture |
-| [Current priorities](chicxulub/ROADMAP.md) | What we are working on next, with deliverables and validation gates |
+| [Chicxulub project overview](chicxulub/README.md) | Project navigation and reference links |
+| [Current priorities](chicxulub/ROADMAP.md) | Single active execution queue |
 | [Integrated physical reference](chicxulub/reference/README.md) | Source data, borehole properties, ancient geography and scenario inputs |
+| [Earth reference model](chicxulub/reference/earth/README.md) | Ocean inventories, air and water columns, Earth interior and fluid benchmarks |
 | [Evidence convergence](chicxulub/EVIDENCE-CONVERGENCE.md) | Cross-domain comparisons, conflicting estimates and open tests |
 | [Numerical experiments](chicxulub/experiments/README.md) | Reproducible reduced models and their limits |
 | [Modern crater model](chicxulub/modern-model/README.md) | Geometry, density, gravity, borehole and seismic constraints |
 
-## Research program
-
-- **Ancient Earth:** paleogeography, ocean depth, land surfaces, atmospheric and oceanic initial conditions.
-- **Collision:** impactor, target lithology, energy, momentum, crater collapse, ejecta and volatile source budgets.
-- **First day:** seismic waves, airblast, tsunami, ejecta and radiative exposure; distinguish these mechanisms and their arrival times.
-- **Aftermath:** atmospheric dust, sulfur and soot, climate, ocean chemistry and biological response.
-- **Surviving evidence:** crater structure, stratigraphy, isotope records, event deposits and 66 million years of geological evolution.
-
-We are building the inputs and numerical interfaces before attempting a global coupled simulation. Use scenario-specific source assumptions, explicit coordinates and times, conserved mass/energy budgets and independent observational comparisons wherever possible.
+Research spans ancient Earth, collision, the first day, environmental aftermath and surviving evidence. Start with source-linked reference data and separate physical fields; only couple compatible scenarios with conserved budgets and validated interfaces.
 
 ## Reproduce the bundled checks
 
 ```sh
 git clone https://github.com/Savageperson334/savagescience.git
 cd savagescience
-python -m pip install numpy scipy h5py matplotlib
+python -m pip install -r chicxulub/requirements.txt
 python chicxulub/check.py
 ```
 
-Node.js must also be installed. The runner checks 16 bundled calculations against numerical assertions or committed results, using local inputs; passing these checks is not independent validation of the actual impact. Some separate reference and acquisition scripts have additional dependencies or data requirements.
+Node.js must also be installed. The runner checks the bundled calculations against numerical assertions or committed results, using local inputs; passing these checks is not independent validation of the actual impact. The same checks run automatically on every pull request and every push to `main`. Some separate reference and acquisition scripts have additional dependencies or data requirements.
 
 ## Secondary research
 

@@ -1,0 +1,1500 @@
+{
+  "column_depths_water_sediment_km": {
+    "flat_center": {
+      "center": [
+        0.15,
+        3.0
+      ],
+      "NE100": [
+        0.15,
+        3.0
+      ],
+      "NW100": [
+        0.15,
+        3.0
+      ],
+      "SW100": [
+        0.15,
+        3.0
+      ]
+    },
+    "NE_basin": {
+      "center": [
+        0.15,
+        3.0
+      ],
+      "NE100": [
+        1.4999999999999996,
+        3.9999999999999996
+      ],
+      "NW100": [
+        0.15000000000000008,
+        3.0
+      ],
+      "SW100": [
+        5.551115123125783e-17,
+        3.0
+      ]
+    },
+    "range_radial": {
+      "center": [
+        0.15,
+        3.0
+      ],
+      "NE100": [
+        1.9999999999999998,
+        3.0
+      ],
+      "NW100": [
+        1.9999999999999998,
+        3.0
+      ],
+      "SW100": [
+        1.9999999999999998,
+        3.0
+      ]
+    },
+    "collins_NW_endmember": {
+      "center": [
+        0.0,
+        3.0
+      ],
+      "NE100": [
+        0.0,
+        3.0
+      ],
+      "NW100": [
+        0.0,
+        3.0
+      ],
+      "SW100": [
+        0.0,
+        3.0
+      ]
+    },
+    "collins_NE_endmember": {
+      "center": [
+        2.0,
+        4.0
+      ],
+      "NE100": [
+        2.0,
+        4.0
+      ],
+      "NW100": [
+        2.0,
+        4.0
+      ],
+      "SW100": [
+        2.0,
+        4.0
+      ]
+    }
+  },
+  "inventory_cases": [
+    {
+      "scenario": "flat_center",
+      "recipe": "ward_uniform",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 956.3999999999999,
+      "sediment_bulk_volume_km3": 19128.0,
+      "sediment_material_mass_kg": {
+        "dolomite": 2.180592e+16,
+        "calcite": 1.50326952e+16,
+        "anhydrite": 1.5853286400000002e+16,
+        "siliciclastic_proxy": 1520676000000000.0,
+        "gypsum": 0.0,
+        "seawater": 0.0
+      },
+      "sulfur_inventory_Gt": 3733.9245457920006,
+      "carbonate_CO2_equivalent_Gt": 17018.428140792,
+      "fraction_of_inventory_for_67_Gt": 0.017943587016375735,
+      "fraction_of_inventory_for_325_Gt": 0.0870397877660017
+    },
+    {
+      "scenario": "flat_center",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 956.3999999999999,
+      "sediment_bulk_volume_km3": 19128.0,
+      "sediment_material_mass_kg": {
+        "dolomite": 1.9625328000000004e+16,
+        "calcite": 1.352942568e+16,
+        "anhydrite": 1.4267957760000002e+16,
+        "siliciclastic_proxy": 1368608400000000.0,
+        "gypsum": 0.0,
+        "seawater": 1960620000000000.0
+      },
+      "sulfur_inventory_Gt": 3360.5320912128004,
+      "carbonate_CO2_equivalent_Gt": 15316.585326712802,
+      "fraction_of_inventory_for_67_Gt": 0.01993731890708415,
+      "fraction_of_inventory_for_325_Gt": 0.09671087529555744
+    },
+    {
+      "scenario": "flat_center",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 956.3999999999999,
+      "sediment_bulk_volume_km3": 19128.0,
+      "sediment_material_mass_kg": {
+        "dolomite": 1.9625328000000004e+16,
+        "calcite": 1.352942568e+16,
+        "anhydrite": 7133978880000001.0,
+        "siliciclastic_proxy": 1368608400000000.0,
+        "gypsum": 5591496960000001.0,
+        "seawater": 1960620000000000.0
+      },
+      "sulfur_inventory_Gt": 2721.6264394368004,
+      "carbonate_CO2_equivalent_Gt": 15316.585326712802,
+      "fraction_of_inventory_for_67_Gt": 0.02461763268799837,
+      "fraction_of_inventory_for_325_Gt": 0.11941388990446972
+    },
+    {
+      "scenario": "flat_center",
+      "recipe": "ward_uniform",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 3817.199999999999,
+      "sediment_bulk_volume_km3": 76344.0,
+      "sediment_material_mass_kg": {
+        "dolomite": 8.703216e+16,
+        "calcite": 5.99987496e+16,
+        "anhydrite": 6.327390720000001e+16,
+        "siliciclastic_proxy": 6069348000000000.0,
+        "gypsum": 0.0,
+        "seawater": 0.0
+      },
+      "sulfur_inventory_Gt": 14902.903362816001,
+      "carbonate_CO2_equivalent_Gt": 67924.240797816,
+      "fraction_of_inventory_for_67_Gt": 0.004495768265341546,
+      "fraction_of_inventory_for_325_Gt": 0.021807831137850786
+    },
+    {
+      "scenario": "flat_center",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 3817.199999999999,
+      "sediment_bulk_volume_km3": 76344.0,
+      "sediment_material_mass_kg": {
+        "dolomite": 7.832894400000002e+16,
+        "calcite": 5.399887464e+16,
+        "anhydrite": 5.694651648000001e+16,
+        "siliciclastic_proxy": 5462413200000000.0,
+        "gypsum": 0.0,
+        "seawater": 7825260000000000.0
+      },
+      "sulfur_inventory_Gt": 13412.613026534402,
+      "carbonate_CO2_equivalent_Gt": 61131.81671803441,
+      "fraction_of_inventory_for_67_Gt": 0.0049952980726017185,
+      "fraction_of_inventory_for_325_Gt": 0.024230923486500872
+    },
+    {
+      "scenario": "flat_center",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 3817.199999999999,
+      "sediment_bulk_volume_km3": 76344.0,
+      "sediment_material_mass_kg": {
+        "dolomite": 7.832894400000002e+16,
+        "calcite": 5.399887464e+16,
+        "anhydrite": 2.8473258240000004e+16,
+        "siliciclastic_proxy": 5462413200000000.0,
+        "gypsum": 2.2316878080000004e+16,
+        "seawater": 7825260000000000.0
+      },
+      "sulfur_inventory_Gt": 10862.601886886401,
+      "carbonate_CO2_equivalent_Gt": 61131.81671803441,
+      "fraction_of_inventory_for_67_Gt": 0.006167951352510123,
+      "fraction_of_inventory_for_325_Gt": 0.029919167008444627
+    },
+    {
+      "scenario": "flat_center",
+      "recipe": "artemieva_layered",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 956.3999999999999,
+      "sediment_bulk_volume_km3": 19128.0,
+      "sediment_material_mass_kg": {
+        "calcite": 2.9806206e+16,
+        "anhydrite": 2.4063024e+16,
+        "gypsum": 0.0,
+        "seawater": 0.0
+      },
+      "sulfur_inventory_Gt": 5667.56404272,
+      "carbonate_CO2_equivalent_Gt": 13106.08684026,
+      "fraction_of_inventory_for_67_Gt": 0.01182165732843578,
+      "fraction_of_inventory_for_325_Gt": 0.05734386017524818
+    },
+    {
+      "scenario": "flat_center",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 956.3999999999999,
+      "sediment_bulk_volume_km3": 19128.0,
+      "sediment_material_mass_kg": {
+        "calcite": 2.68255854e+16,
+        "anhydrite": 2.16567216e+16,
+        "gypsum": 0.0,
+        "seawater": 1960620000000000.0
+      },
+      "sulfur_inventory_Gt": 5100.807638448,
+      "carbonate_CO2_equivalent_Gt": 11795.478156234,
+      "fraction_of_inventory_for_67_Gt": 0.013135174809373089,
+      "fraction_of_inventory_for_325_Gt": 0.0637154001947202
+    },
+    {
+      "scenario": "flat_center",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 956.3999999999999,
+      "sediment_bulk_volume_km3": 19128.0,
+      "sediment_material_mass_kg": {
+        "calcite": 2.68255854e+16,
+        "anhydrite": 1.08283608e+16,
+        "gypsum": 8487093600000000.0,
+        "seawater": 1960620000000000.0
+      },
+      "sulfur_inventory_Gt": 4131.040131288,
+      "carbonate_CO2_equivalent_Gt": 11795.478156234,
+      "fraction_of_inventory_for_67_Gt": 0.016218675653269517,
+      "fraction_of_inventory_for_325_Gt": 0.07867268040765064
+    },
+    {
+      "scenario": "flat_center",
+      "recipe": "artemieva_layered",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 3817.199999999999,
+      "sediment_bulk_volume_km3": 76344.0,
+      "sediment_material_mass_kg": {
+        "calcite": 1.18963038e+17,
+        "anhydrite": 9.6040752e+16,
+        "gypsum": 0.0,
+        "seawater": 0.0
+      },
+      "sulfur_inventory_Gt": 22620.47831856,
+      "carbonate_CO2_equivalent_Gt": 52309.23743898,
+      "fraction_of_inventory_for_67_Gt": 0.002961917915989725,
+      "fraction_of_inventory_for_325_Gt": 0.014367512279054638
+    },
+    {
+      "scenario": "flat_center",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 3817.199999999999,
+      "sediment_bulk_volume_km3": 76344.0,
+      "sediment_material_mass_kg": {
+        "calcite": 1.070667342e+17,
+        "anhydrite": 8.64366768e+16,
+        "gypsum": 0.0,
+        "seawater": 7825260000000000.0
+      },
+      "sulfur_inventory_Gt": 20358.430486704,
+      "carbonate_CO2_equivalent_Gt": 47078.313695082,
+      "fraction_of_inventory_for_67_Gt": 0.0032910199066552505,
+      "fraction_of_inventory_for_325_Gt": 0.01596390253228293
+    },
+    {
+      "scenario": "flat_center",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 3817.199999999999,
+      "sediment_bulk_volume_km3": 76344.0,
+      "sediment_material_mass_kg": {
+        "calcite": 1.070667342e+17,
+        "anhydrite": 4.32183384e+16,
+        "gypsum": 3.38738328e+16,
+        "seawater": 7825260000000000.0
+      },
+      "sulfur_inventory_Gt": 16487.877864024,
+      "carbonate_CO2_equivalent_Gt": 47078.313695082,
+      "fraction_of_inventory_for_67_Gt": 0.0040635914793007875,
+      "fraction_of_inventory_for_325_Gt": 0.019711451205563522
+    },
+    {
+      "scenario": "NE_basin",
+      "recipe": "ward_uniform",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 1687.983989524101,
+      "sediment_bulk_volume_km3": 19737.653324603412,
+      "sediment_material_mass_kg": {
+        "dolomite": 2.2500924790047892e+16,
+        "calcite": 1.551182174780582e+16,
+        "anhydrite": 1.635856707543131e+16,
+        "siliciclastic_proxy": 1569143439305971.5,
+        "gypsum": 0.0,
+        "seawater": 0.0
+      },
+      "sulfur_inventory_Gt": 3852.9333032763366,
+      "carbonate_CO2_equivalent_Gt": 17560.844561513357,
+      "fraction_of_inventory_for_67_Gt": 0.017389348510919368,
+      "fraction_of_inventory_for_325_Gt": 0.08435131740371335
+    },
+    {
+      "scenario": "NE_basin",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 1687.983989524101,
+      "sediment_bulk_volume_km3": 19737.653324603412,
+      "sediment_material_mass_kg": {
+        "dolomite": 2.0250832311043104e+16,
+        "calcite": 1.3960639573025242e+16,
+        "anhydrite": 1.4722710367888182e+16,
+        "siliciclastic_proxy": 1412229095375374.2,
+        "gypsum": 0.0,
+        "seawater": 2023109465771850.0
+      },
+      "sulfur_inventory_Gt": 3467.6399729487034,
+      "carbonate_CO2_equivalent_Gt": 15804.760105362024,
+      "fraction_of_inventory_for_67_Gt": 0.01932149834546596,
+      "fraction_of_inventory_for_325_Gt": 0.09372368600412592
+    },
+    {
+      "scenario": "NE_basin",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 1687.983989524101,
+      "sediment_bulk_volume_km3": 19737.653324603412,
+      "sediment_material_mass_kg": {
+        "dolomite": 2.0250832311043104e+16,
+        "calcite": 1.3960639573025242e+16,
+        "anhydrite": 7361355183944091.0,
+        "siliciclastic_proxy": 1412229095375374.2,
+        "gypsum": 5769710819848071.0,
+        "seawater": 2023109465771850.0
+      },
+      "sulfur_inventory_Gt": 2808.3709295628564,
+      "carbonate_CO2_equivalent_Gt": 15804.760105362024,
+      "fraction_of_inventory_for_67_Gt": 0.023857247379508034,
+      "fraction_of_inventory_for_325_Gt": 0.11572545370656882
+    },
+    {
+      "scenario": "NE_basin",
+      "recipe": "ward_uniform",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 9649.15085907692,
+      "sediment_bulk_volume_km3": 81203.95904923076,
+      "sediment_material_mass_kg": {
+        "dolomite": 9.257251331612307e+16,
+        "calcite": 6.3818191416790456e+16,
+        "anhydrite": 6.730184126000246e+16,
+        "siliciclastic_proxy": 6455714744413846.0,
+        "gypsum": 0.0,
+        "seawater": 0.0
+      },
+      "sulfur_inventory_Gt": 15851.60267196838,
+      "carbonate_CO2_equivalent_Gt": 72248.2090039288,
+      "fraction_of_inventory_for_67_Gt": 0.004226701954779709,
+      "fraction_of_inventory_for_325_Gt": 0.02050265873587172
+    },
+    {
+      "scenario": "NE_basin",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 9649.15085907692,
+      "sediment_bulk_volume_km3": 81203.95904923076,
+      "sediment_material_mass_kg": {
+        "dolomite": 8.331526198451077e+16,
+        "calcite": 5.7436372275111416e+16,
+        "anhydrite": 6.057165713400222e+16,
+        "siliciclastic_proxy": 5810143269972461.0,
+        "gypsum": 0.0,
+        "seawater": 8323405802546154.0
+      },
+      "sulfur_inventory_Gt": 14266.442404771544,
+      "carbonate_CO2_equivalent_Gt": 65023.38810353592,
+      "fraction_of_inventory_for_67_Gt": 0.0046963355053107865,
+      "fraction_of_inventory_for_325_Gt": 0.022780731928746353
+    },
+    {
+      "scenario": "NE_basin",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 9649.15085907692,
+      "sediment_bulk_volume_km3": 81203.95904923076,
+      "sediment_material_mass_kg": {
+        "dolomite": 8.331526198451077e+16,
+        "calcite": 5.7436372275111416e+16,
+        "anhydrite": 3.028582856700111e+16,
+        "siliciclastic_proxy": 5810143269972461.0,
+        "gypsum": 2.373754130927114e+16,
+        "seawater": 8323405802546154.0
+      },
+      "sulfur_inventory_Gt": 11554.100895824427,
+      "carbonate_CO2_equivalent_Gt": 65023.38810353592,
+      "fraction_of_inventory_for_67_Gt": 0.0057988069001728496,
+      "fraction_of_inventory_for_325_Gt": 0.028128540933674274
+    },
+    {
+      "scenario": "NE_basin",
+      "recipe": "artemieva_layered",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 1687.983989524101,
+      "sediment_bulk_volume_km3": 19737.653324603412,
+      "sediment_material_mass_kg": {
+        "calcite": 3.0756198293063268e+16,
+        "anhydrite": 2.4829967882351096e+16,
+        "gypsum": 0.0,
+        "seawater": 0.0
+      },
+      "sulfur_inventory_Gt": 5848.202335330153,
+      "carbonate_CO2_equivalent_Gt": 13523.80795144285,
+      "fraction_of_inventory_for_67_Gt": 0.011456511960135113,
+      "fraction_of_inventory_for_325_Gt": 0.05557263264244645
+    },
+    {
+      "scenario": "NE_basin",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 1687.983989524101,
+      "sediment_bulk_volume_km3": 19737.653324603412,
+      "sediment_material_mass_kg": {
+        "calcite": 2.7680578463756944e+16,
+        "anhydrite": 2.2346971094115988e+16,
+        "gypsum": 0.0,
+        "seawater": 2023109465771850.0
+      },
+      "sulfur_inventory_Gt": 5263.382101797138,
+      "carbonate_CO2_equivalent_Gt": 12171.427156298567,
+      "fraction_of_inventory_for_67_Gt": 0.01272945773348346,
+      "fraction_of_inventory_for_325_Gt": 0.06174736960271827
+    },
+    {
+      "scenario": "NE_basin",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 1687.983989524101,
+      "sediment_bulk_volume_km3": 19737.653324603412,
+      "sediment_material_mass_kg": {
+        "calcite": 2.7680578463756944e+16,
+        "anhydrite": 1.1173485547057994e+16,
+        "gypsum": 8757596780126536.0,
+        "seawater": 2023109465771850.0
+      },
+      "sulfur_inventory_Gt": 4262.705875229335,
+      "carbonate_CO2_equivalent_Gt": 12171.427156298567,
+      "fraction_of_inventory_for_67_Gt": 0.015717715920617062,
+      "fraction_of_inventory_for_325_Gt": 0.07624265185373948
+    },
+    {
+      "scenario": "NE_basin",
+      "recipe": "artemieva_layered",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 9649.15085907692,
+      "sediment_bulk_volume_km3": 81203.95904923078,
+      "sediment_material_mass_kg": {
+        "calcite": 1.2653606918846386e+17,
+        "anhydrite": 1.021545804839323e+17,
+        "gypsum": 0.0,
+        "seawater": 0.0
+      },
+      "sulfur_inventory_Gt": 24060.468341380576,
+      "carbonate_CO2_equivalent_Gt": 55639.17498285944,
+      "fraction_of_inventory_for_67_Gt": 0.002784650699619573,
+      "fraction_of_inventory_for_325_Gt": 0.013507633990691957
+    },
+    {
+      "scenario": "NE_basin",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 9649.15085907692,
+      "sediment_bulk_volume_km3": 81203.95904923076,
+      "sediment_material_mass_kg": {
+        "calcite": 1.1388246226961746e+17,
+        "anhydrite": 9.193912243553907e+16,
+        "gypsum": 0.0,
+        "seawater": 8323405802546154.0
+      },
+      "sulfur_inventory_Gt": 21654.421507242518,
+      "carbonate_CO2_equivalent_Gt": 50075.257484573485,
+      "fraction_of_inventory_for_67_Gt": 0.0030940563329106365,
+      "fraction_of_inventory_for_325_Gt": 0.015008482211879955
+    },
+    {
+      "scenario": "NE_basin",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 9649.15085907692,
+      "sediment_bulk_volume_km3": 81203.95904923076,
+      "sediment_material_mass_kg": {
+        "calcite": 1.1388246226961746e+17,
+        "anhydrite": 4.596956121776954e+16,
+        "gypsum": 3.60301966301437e+16,
+        "seawater": 8323405802546154.0
+      },
+      "sulfur_inventory_Gt": 17537.47457401922,
+      "carbonate_CO2_equivalent_Gt": 50075.257484573485,
+      "fraction_of_inventory_for_67_Gt": 0.003820390428349172,
+      "fraction_of_inventory_for_325_Gt": 0.01853174461512658
+    },
+    {
+      "scenario": "range_radial",
+      "recipe": "ward_uniform",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 4211.785173352545,
+      "sediment_bulk_volume_km3": 19128.0,
+      "sediment_material_mass_kg": {
+        "dolomite": 2.180592e+16,
+        "calcite": 1.50326952e+16,
+        "anhydrite": 1.5853286400000002e+16,
+        "siliciclastic_proxy": 1520676000000000.0,
+        "gypsum": 0.0,
+        "seawater": 0.0
+      },
+      "sulfur_inventory_Gt": 3733.9245457920006,
+      "carbonate_CO2_equivalent_Gt": 17018.428140792,
+      "fraction_of_inventory_for_67_Gt": 0.017943587016375735,
+      "fraction_of_inventory_for_325_Gt": 0.0870397877660017
+    },
+    {
+      "scenario": "range_radial",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 4211.785173352545,
+      "sediment_bulk_volume_km3": 19128.0,
+      "sediment_material_mass_kg": {
+        "dolomite": 1.9625328000000004e+16,
+        "calcite": 1.352942568e+16,
+        "anhydrite": 1.4267957760000002e+16,
+        "siliciclastic_proxy": 1368608400000000.0,
+        "gypsum": 0.0,
+        "seawater": 1960620000000000.0
+      },
+      "sulfur_inventory_Gt": 3360.5320912128004,
+      "carbonate_CO2_equivalent_Gt": 15316.585326712802,
+      "fraction_of_inventory_for_67_Gt": 0.01993731890708415,
+      "fraction_of_inventory_for_325_Gt": 0.09671087529555744
+    },
+    {
+      "scenario": "range_radial",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 4211.785173352545,
+      "sediment_bulk_volume_km3": 19128.0,
+      "sediment_material_mass_kg": {
+        "dolomite": 1.9625328000000004e+16,
+        "calcite": 1.352942568e+16,
+        "anhydrite": 7133978880000001.0,
+        "siliciclastic_proxy": 1368608400000000.0,
+        "gypsum": 5591496960000001.0,
+        "seawater": 1960620000000000.0
+      },
+      "sulfur_inventory_Gt": 2721.6264394368004,
+      "carbonate_CO2_equivalent_Gt": 15316.585326712802,
+      "fraction_of_inventory_for_67_Gt": 0.02461763268799837,
+      "fraction_of_inventory_for_325_Gt": 0.11941388990446972
+    },
+    {
+      "scenario": "range_radial",
+      "recipe": "ward_uniform",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 30930.937543018623,
+      "sediment_bulk_volume_km3": 76344.0,
+      "sediment_material_mass_kg": {
+        "dolomite": 8.703216e+16,
+        "calcite": 5.99987496e+16,
+        "anhydrite": 6.327390720000001e+16,
+        "siliciclastic_proxy": 6069348000000000.0,
+        "gypsum": 0.0,
+        "seawater": 0.0
+      },
+      "sulfur_inventory_Gt": 14902.903362816001,
+      "carbonate_CO2_equivalent_Gt": 67924.240797816,
+      "fraction_of_inventory_for_67_Gt": 0.004495768265341546,
+      "fraction_of_inventory_for_325_Gt": 0.021807831137850786
+    },
+    {
+      "scenario": "range_radial",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 30930.937543018623,
+      "sediment_bulk_volume_km3": 76344.0,
+      "sediment_material_mass_kg": {
+        "dolomite": 7.832894400000002e+16,
+        "calcite": 5.399887464e+16,
+        "anhydrite": 5.694651648000001e+16,
+        "siliciclastic_proxy": 5462413200000000.0,
+        "gypsum": 0.0,
+        "seawater": 7825260000000000.0
+      },
+      "sulfur_inventory_Gt": 13412.613026534402,
+      "carbonate_CO2_equivalent_Gt": 61131.81671803441,
+      "fraction_of_inventory_for_67_Gt": 0.0049952980726017185,
+      "fraction_of_inventory_for_325_Gt": 0.024230923486500872
+    },
+    {
+      "scenario": "range_radial",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 30930.937543018623,
+      "sediment_bulk_volume_km3": 76344.0,
+      "sediment_material_mass_kg": {
+        "dolomite": 7.832894400000002e+16,
+        "calcite": 5.399887464e+16,
+        "anhydrite": 2.8473258240000004e+16,
+        "siliciclastic_proxy": 5462413200000000.0,
+        "gypsum": 2.2316878080000004e+16,
+        "seawater": 7825260000000000.0
+      },
+      "sulfur_inventory_Gt": 10862.601886886401,
+      "carbonate_CO2_equivalent_Gt": 61131.81671803441,
+      "fraction_of_inventory_for_67_Gt": 0.006167951352510123,
+      "fraction_of_inventory_for_325_Gt": 0.029919167008444627
+    },
+    {
+      "scenario": "range_radial",
+      "recipe": "artemieva_layered",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 4211.785173352545,
+      "sediment_bulk_volume_km3": 19128.0,
+      "sediment_material_mass_kg": {
+        "calcite": 2.9806206e+16,
+        "anhydrite": 2.4063024e+16,
+        "gypsum": 0.0,
+        "seawater": 0.0
+      },
+      "sulfur_inventory_Gt": 5667.56404272,
+      "carbonate_CO2_equivalent_Gt": 13106.08684026,
+      "fraction_of_inventory_for_67_Gt": 0.01182165732843578,
+      "fraction_of_inventory_for_325_Gt": 0.05734386017524818
+    },
+    {
+      "scenario": "range_radial",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 4211.785173352545,
+      "sediment_bulk_volume_km3": 19128.0,
+      "sediment_material_mass_kg": {
+        "calcite": 2.68255854e+16,
+        "anhydrite": 2.16567216e+16,
+        "gypsum": 0.0,
+        "seawater": 1960620000000000.0
+      },
+      "sulfur_inventory_Gt": 5100.807638448,
+      "carbonate_CO2_equivalent_Gt": 11795.478156234,
+      "fraction_of_inventory_for_67_Gt": 0.013135174809373089,
+      "fraction_of_inventory_for_325_Gt": 0.0637154001947202
+    },
+    {
+      "scenario": "range_radial",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 4211.785173352545,
+      "sediment_bulk_volume_km3": 19128.0,
+      "sediment_material_mass_kg": {
+        "calcite": 2.68255854e+16,
+        "anhydrite": 1.08283608e+16,
+        "gypsum": 8487093600000000.0,
+        "seawater": 1960620000000000.0
+      },
+      "sulfur_inventory_Gt": 4131.040131288,
+      "carbonate_CO2_equivalent_Gt": 11795.478156234,
+      "fraction_of_inventory_for_67_Gt": 0.016218675653269517,
+      "fraction_of_inventory_for_325_Gt": 0.07867268040765064
+    },
+    {
+      "scenario": "range_radial",
+      "recipe": "artemieva_layered",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 30930.937543018623,
+      "sediment_bulk_volume_km3": 76344.0,
+      "sediment_material_mass_kg": {
+        "calcite": 1.18963038e+17,
+        "anhydrite": 9.6040752e+16,
+        "gypsum": 0.0,
+        "seawater": 0.0
+      },
+      "sulfur_inventory_Gt": 22620.47831856,
+      "carbonate_CO2_equivalent_Gt": 52309.23743898,
+      "fraction_of_inventory_for_67_Gt": 0.002961917915989725,
+      "fraction_of_inventory_for_325_Gt": 0.014367512279054638
+    },
+    {
+      "scenario": "range_radial",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 30930.937543018623,
+      "sediment_bulk_volume_km3": 76344.0,
+      "sediment_material_mass_kg": {
+        "calcite": 1.070667342e+17,
+        "anhydrite": 8.64366768e+16,
+        "gypsum": 0.0,
+        "seawater": 7825260000000000.0
+      },
+      "sulfur_inventory_Gt": 20358.430486704,
+      "carbonate_CO2_equivalent_Gt": 47078.313695082,
+      "fraction_of_inventory_for_67_Gt": 0.0032910199066552505,
+      "fraction_of_inventory_for_325_Gt": 0.01596390253228293
+    },
+    {
+      "scenario": "range_radial",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 30930.937543018623,
+      "sediment_bulk_volume_km3": 76344.0,
+      "sediment_material_mass_kg": {
+        "calcite": 1.070667342e+17,
+        "anhydrite": 4.32183384e+16,
+        "gypsum": 3.38738328e+16,
+        "seawater": 7825260000000000.0
+      },
+      "sulfur_inventory_Gt": 16487.877864024,
+      "carbonate_CO2_equivalent_Gt": 47078.313695082,
+      "fraction_of_inventory_for_67_Gt": 0.0040635914793007875,
+      "fraction_of_inventory_for_325_Gt": 0.019711451205563522
+    },
+    {
+      "scenario": "collins_NW_endmember",
+      "recipe": "ward_uniform",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 0.0,
+      "sediment_bulk_volume_km3": 19128.0,
+      "sediment_material_mass_kg": {
+        "dolomite": 2.180592e+16,
+        "calcite": 1.50326952e+16,
+        "anhydrite": 1.5853286400000002e+16,
+        "siliciclastic_proxy": 1520676000000000.0,
+        "gypsum": 0.0,
+        "seawater": 0.0
+      },
+      "sulfur_inventory_Gt": 3733.9245457920006,
+      "carbonate_CO2_equivalent_Gt": 17018.428140792,
+      "fraction_of_inventory_for_67_Gt": 0.017943587016375735,
+      "fraction_of_inventory_for_325_Gt": 0.0870397877660017
+    },
+    {
+      "scenario": "collins_NW_endmember",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 0.0,
+      "sediment_bulk_volume_km3": 19128.0,
+      "sediment_material_mass_kg": {
+        "dolomite": 1.9625328000000004e+16,
+        "calcite": 1.352942568e+16,
+        "anhydrite": 1.4267957760000002e+16,
+        "siliciclastic_proxy": 1368608400000000.0,
+        "gypsum": 0.0,
+        "seawater": 1960620000000000.0
+      },
+      "sulfur_inventory_Gt": 3360.5320912128004,
+      "carbonate_CO2_equivalent_Gt": 15316.585326712802,
+      "fraction_of_inventory_for_67_Gt": 0.01993731890708415,
+      "fraction_of_inventory_for_325_Gt": 0.09671087529555744
+    },
+    {
+      "scenario": "collins_NW_endmember",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 0.0,
+      "sediment_bulk_volume_km3": 19128.0,
+      "sediment_material_mass_kg": {
+        "dolomite": 1.9625328000000004e+16,
+        "calcite": 1.352942568e+16,
+        "anhydrite": 7133978880000001.0,
+        "siliciclastic_proxy": 1368608400000000.0,
+        "gypsum": 5591496960000001.0,
+        "seawater": 1960620000000000.0
+      },
+      "sulfur_inventory_Gt": 2721.6264394368004,
+      "carbonate_CO2_equivalent_Gt": 15316.585326712802,
+      "fraction_of_inventory_for_67_Gt": 0.02461763268799837,
+      "fraction_of_inventory_for_325_Gt": 0.11941388990446972
+    },
+    {
+      "scenario": "collins_NW_endmember",
+      "recipe": "ward_uniform",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 0.0,
+      "sediment_bulk_volume_km3": 76344.0,
+      "sediment_material_mass_kg": {
+        "dolomite": 8.703216e+16,
+        "calcite": 5.99987496e+16,
+        "anhydrite": 6.327390720000001e+16,
+        "siliciclastic_proxy": 6069348000000000.0,
+        "gypsum": 0.0,
+        "seawater": 0.0
+      },
+      "sulfur_inventory_Gt": 14902.903362816001,
+      "carbonate_CO2_equivalent_Gt": 67924.240797816,
+      "fraction_of_inventory_for_67_Gt": 0.004495768265341546,
+      "fraction_of_inventory_for_325_Gt": 0.021807831137850786
+    },
+    {
+      "scenario": "collins_NW_endmember",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 0.0,
+      "sediment_bulk_volume_km3": 76344.0,
+      "sediment_material_mass_kg": {
+        "dolomite": 7.832894400000002e+16,
+        "calcite": 5.399887464e+16,
+        "anhydrite": 5.694651648000001e+16,
+        "siliciclastic_proxy": 5462413200000000.0,
+        "gypsum": 0.0,
+        "seawater": 7825260000000000.0
+      },
+      "sulfur_inventory_Gt": 13412.613026534402,
+      "carbonate_CO2_equivalent_Gt": 61131.81671803441,
+      "fraction_of_inventory_for_67_Gt": 0.0049952980726017185,
+      "fraction_of_inventory_for_325_Gt": 0.024230923486500872
+    },
+    {
+      "scenario": "collins_NW_endmember",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 0.0,
+      "sediment_bulk_volume_km3": 76344.0,
+      "sediment_material_mass_kg": {
+        "dolomite": 7.832894400000002e+16,
+        "calcite": 5.399887464e+16,
+        "anhydrite": 2.8473258240000004e+16,
+        "siliciclastic_proxy": 5462413200000000.0,
+        "gypsum": 2.2316878080000004e+16,
+        "seawater": 7825260000000000.0
+      },
+      "sulfur_inventory_Gt": 10862.601886886401,
+      "carbonate_CO2_equivalent_Gt": 61131.81671803441,
+      "fraction_of_inventory_for_67_Gt": 0.006167951352510123,
+      "fraction_of_inventory_for_325_Gt": 0.029919167008444627
+    },
+    {
+      "scenario": "collins_NW_endmember",
+      "recipe": "artemieva_layered",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 0.0,
+      "sediment_bulk_volume_km3": 19128.0,
+      "sediment_material_mass_kg": {
+        "calcite": 2.9806206e+16,
+        "anhydrite": 2.4063024e+16,
+        "gypsum": 0.0,
+        "seawater": 0.0
+      },
+      "sulfur_inventory_Gt": 5667.56404272,
+      "carbonate_CO2_equivalent_Gt": 13106.08684026,
+      "fraction_of_inventory_for_67_Gt": 0.01182165732843578,
+      "fraction_of_inventory_for_325_Gt": 0.05734386017524818
+    },
+    {
+      "scenario": "collins_NW_endmember",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 0.0,
+      "sediment_bulk_volume_km3": 19128.0,
+      "sediment_material_mass_kg": {
+        "calcite": 2.68255854e+16,
+        "anhydrite": 2.16567216e+16,
+        "gypsum": 0.0,
+        "seawater": 1960620000000000.0
+      },
+      "sulfur_inventory_Gt": 5100.807638448,
+      "carbonate_CO2_equivalent_Gt": 11795.478156234,
+      "fraction_of_inventory_for_67_Gt": 0.013135174809373089,
+      "fraction_of_inventory_for_325_Gt": 0.0637154001947202
+    },
+    {
+      "scenario": "collins_NW_endmember",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 0.0,
+      "sediment_bulk_volume_km3": 19128.0,
+      "sediment_material_mass_kg": {
+        "calcite": 2.68255854e+16,
+        "anhydrite": 1.08283608e+16,
+        "gypsum": 8487093600000000.0,
+        "seawater": 1960620000000000.0
+      },
+      "sulfur_inventory_Gt": 4131.040131288,
+      "carbonate_CO2_equivalent_Gt": 11795.478156234,
+      "fraction_of_inventory_for_67_Gt": 0.016218675653269517,
+      "fraction_of_inventory_for_325_Gt": 0.07867268040765064
+    },
+    {
+      "scenario": "collins_NW_endmember",
+      "recipe": "artemieva_layered",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 0.0,
+      "sediment_bulk_volume_km3": 76344.0,
+      "sediment_material_mass_kg": {
+        "calcite": 1.18963038e+17,
+        "anhydrite": 9.6040752e+16,
+        "gypsum": 0.0,
+        "seawater": 0.0
+      },
+      "sulfur_inventory_Gt": 22620.47831856,
+      "carbonate_CO2_equivalent_Gt": 52309.23743898,
+      "fraction_of_inventory_for_67_Gt": 0.002961917915989725,
+      "fraction_of_inventory_for_325_Gt": 0.014367512279054638
+    },
+    {
+      "scenario": "collins_NW_endmember",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 0.0,
+      "sediment_bulk_volume_km3": 76344.0,
+      "sediment_material_mass_kg": {
+        "calcite": 1.070667342e+17,
+        "anhydrite": 8.64366768e+16,
+        "gypsum": 0.0,
+        "seawater": 7825260000000000.0
+      },
+      "sulfur_inventory_Gt": 20358.430486704,
+      "carbonate_CO2_equivalent_Gt": 47078.313695082,
+      "fraction_of_inventory_for_67_Gt": 0.0032910199066552505,
+      "fraction_of_inventory_for_325_Gt": 0.01596390253228293
+    },
+    {
+      "scenario": "collins_NW_endmember",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 0.0,
+      "sediment_bulk_volume_km3": 76344.0,
+      "sediment_material_mass_kg": {
+        "calcite": 1.070667342e+17,
+        "anhydrite": 4.32183384e+16,
+        "gypsum": 3.38738328e+16,
+        "seawater": 7825260000000000.0
+      },
+      "sulfur_inventory_Gt": 16487.877864024,
+      "carbonate_CO2_equivalent_Gt": 47078.313695082,
+      "fraction_of_inventory_for_67_Gt": 0.0040635914793007875,
+      "fraction_of_inventory_for_325_Gt": 0.019711451205563522
+    },
+    {
+      "scenario": "collins_NE_endmember",
+      "recipe": "ward_uniform",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 12752.0,
+      "sediment_bulk_volume_km3": 25504.0,
+      "sediment_material_mass_kg": {
+        "dolomite": 2.907456e+16,
+        "calcite": 2.0043593599999996e+16,
+        "anhydrite": 2.1137715200000004e+16,
+        "siliciclastic_proxy": 2027568000000000.0,
+        "gypsum": 0.0,
+        "seawater": 0.0
+      },
+      "sulfur_inventory_Gt": 4978.566061056001,
+      "carbonate_CO2_equivalent_Gt": 22691.237521056,
+      "fraction_of_inventory_for_67_Gt": 0.0134576902622818,
+      "fraction_of_inventory_for_325_Gt": 0.06527984082450126
+    },
+    {
+      "scenario": "collins_NE_endmember",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 12752.0,
+      "sediment_bulk_volume_km3": 25504.000000000004,
+      "sediment_material_mass_kg": {
+        "dolomite": 2.6167104000000004e+16,
+        "calcite": 1.803923424e+16,
+        "anhydrite": 1.9023943680000004e+16,
+        "siliciclastic_proxy": 1824811200000000.0,
+        "gypsum": 0.0,
+        "seawater": 2614160000000000.0
+      },
+      "sulfur_inventory_Gt": 4480.709454950401,
+      "carbonate_CO2_equivalent_Gt": 20422.1137689504,
+      "fraction_of_inventory_for_67_Gt": 0.014952989180313112,
+      "fraction_of_inventory_for_325_Gt": 0.07253315647166808
+    },
+    {
+      "scenario": "collins_NE_endmember",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 12752.0,
+      "sediment_bulk_volume_km3": 25504.000000000004,
+      "sediment_material_mass_kg": {
+        "dolomite": 2.6167104000000004e+16,
+        "calcite": 1.803923424e+16,
+        "anhydrite": 9511971840000002.0,
+        "siliciclastic_proxy": 1824811200000000.0,
+        "gypsum": 7455329280000001.0,
+        "seawater": 2614160000000000.0
+      },
+      "sulfur_inventory_Gt": 3628.8352525824,
+      "carbonate_CO2_equivalent_Gt": 20422.1137689504,
+      "fraction_of_inventory_for_67_Gt": 0.018463224515998782,
+      "fraction_of_inventory_for_325_Gt": 0.0895604174283523
+    },
+    {
+      "scenario": "collins_NE_endmember",
+      "recipe": "ward_uniform",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 50896.0,
+      "sediment_bulk_volume_km3": 101792.0,
+      "sediment_material_mass_kg": {
+        "dolomite": 1.1604288e+17,
+        "calcite": 7.999833279999998e+16,
+        "anhydrite": 8.436520960000002e+16,
+        "siliciclastic_proxy": 8092464000000000.0,
+        "gypsum": 0.0,
+        "seawater": 0.0
+      },
+      "sulfur_inventory_Gt": 19870.537817088003,
+      "carbonate_CO2_equivalent_Gt": 90565.654397088,
+      "fraction_of_inventory_for_67_Gt": 0.0033718261990061597,
+      "fraction_of_inventory_for_325_Gt": 0.01635587335338809
+    },
+    {
+      "scenario": "collins_NE_endmember",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 50896.0,
+      "sediment_bulk_volume_km3": 101792.00000000001,
+      "sediment_material_mass_kg": {
+        "dolomite": 1.0443859200000002e+17,
+        "calcite": 7.199849952e+16,
+        "anhydrite": 7.592868864000002e+16,
+        "siliciclastic_proxy": 7283217600000000.0,
+        "gypsum": 0.0,
+        "seawater": 1.043368e+16
+      },
+      "sulfur_inventory_Gt": 17883.484035379202,
+      "carbonate_CO2_equivalent_Gt": 81509.0889573792,
+      "fraction_of_inventory_for_67_Gt": 0.003746473554451289,
+      "fraction_of_inventory_for_325_Gt": 0.018173192614875655
+    },
+    {
+      "scenario": "collins_NE_endmember",
+      "recipe": "ward_uniform",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 50896.0,
+      "sediment_bulk_volume_km3": 101792.00000000001,
+      "sediment_material_mass_kg": {
+        "dolomite": 1.0443859200000002e+17,
+        "calcite": 7.199849952e+16,
+        "anhydrite": 3.796434432000001e+16,
+        "siliciclastic_proxy": 7283217600000000.0,
+        "gypsum": 2.9755837440000004e+16,
+        "seawater": 1.043368e+16
+      },
+      "sulfur_inventory_Gt": 14483.4691825152,
+      "carbonate_CO2_equivalent_Gt": 81509.0889573792,
+      "fraction_of_inventory_for_67_Gt": 0.004625963514382593,
+      "fraction_of_inventory_for_325_Gt": 0.022439375256333476
+    },
+    {
+      "scenario": "collins_NE_endmember",
+      "recipe": "artemieva_layered",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 12752.0,
+      "sediment_bulk_volume_km3": 25504.0,
+      "sediment_material_mass_kg": {
+        "calcite": 3.9741608e+16,
+        "anhydrite": 3.2084032e+16,
+        "gypsum": 0.0,
+        "seawater": 0.0
+      },
+      "sulfur_inventory_Gt": 7556.75205696,
+      "carbonate_CO2_equivalent_Gt": 17474.78245368,
+      "fraction_of_inventory_for_67_Gt": 0.008866242996326835,
+      "fraction_of_inventory_for_325_Gt": 0.04300789513143614
+    },
+    {
+      "scenario": "collins_NE_endmember",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 12752.0,
+      "sediment_bulk_volume_km3": 25504.0,
+      "sediment_material_mass_kg": {
+        "calcite": 3.5767447200000004e+16,
+        "anhydrite": 2.88756288e+16,
+        "gypsum": 0.0,
+        "seawater": 2614160000000000.0
+      },
+      "sulfur_inventory_Gt": 6801.076851264,
+      "carbonate_CO2_equivalent_Gt": 15727.304208312002,
+      "fraction_of_inventory_for_67_Gt": 0.009851381107029817,
+      "fraction_of_inventory_for_325_Gt": 0.04778655014604015
+    },
+    {
+      "scenario": "collins_NE_endmember",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "radius_km": 45,
+      "cell_km": 1.0,
+      "area_km2": 6376.0,
+      "free_water_volume_km3": 12752.0,
+      "sediment_bulk_volume_km3": 25504.0,
+      "sediment_material_mass_kg": {
+        "calcite": 3.5767447200000004e+16,
+        "anhydrite": 1.44378144e+16,
+        "gypsum": 1.13161248e+16,
+        "seawater": 2614160000000000.0
+      },
+      "sulfur_inventory_Gt": 5508.053508384,
+      "carbonate_CO2_equivalent_Gt": 15727.304208312002,
+      "fraction_of_inventory_for_67_Gt": 0.01216400673995214,
+      "fraction_of_inventory_for_325_Gt": 0.05900451030573799
+    },
+    {
+      "scenario": "collins_NE_endmember",
+      "recipe": "artemieva_layered",
+      "porosity": 0,
+      "gypsum_share": 0,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 50896.0,
+      "sediment_bulk_volume_km3": 101792.0,
+      "sediment_material_mass_kg": {
+        "calcite": 1.58617384e+17,
+        "anhydrite": 1.28054336e+17,
+        "gypsum": 0.0,
+        "seawater": 0.0
+      },
+      "sulfur_inventory_Gt": 30160.63775808,
+      "carbonate_CO2_equivalent_Gt": 69745.64991864,
+      "fraction_of_inventory_for_67_Gt": 0.002221438436992294,
+      "fraction_of_inventory_for_325_Gt": 0.010775634209290978
+    },
+    {
+      "scenario": "collins_NE_endmember",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 50896.0,
+      "sediment_bulk_volume_km3": 101792.0,
+      "sediment_material_mass_kg": {
+        "calcite": 1.4275564560000002e+17,
+        "anhydrite": 1.152489024e+17,
+        "gypsum": 0.0,
+        "seawater": 1.043368e+16
+      },
+      "sulfur_inventory_Gt": 27144.573982272,
+      "carbonate_CO2_equivalent_Gt": 62771.084926776006,
+      "fraction_of_inventory_for_67_Gt": 0.0024682649299914376,
+      "fraction_of_inventory_for_325_Gt": 0.011972926899212198
+    },
+    {
+      "scenario": "collins_NE_endmember",
+      "recipe": "artemieva_layered",
+      "porosity": 0.1,
+      "gypsum_share": 0.5,
+      "radius_km": 90,
+      "cell_km": 1.0,
+      "area_km2": 25448.0,
+      "free_water_volume_km3": 50896.0,
+      "sediment_bulk_volume_km3": 101792.0,
+      "sediment_material_mass_kg": {
+        "calcite": 1.4275564560000002e+17,
+        "anhydrite": 5.76244512e+16,
+        "gypsum": 4.51651104e+16,
+        "seawater": 1.043368e+16
+      },
+      "sulfur_inventory_Gt": 21983.837152032,
+      "carbonate_CO2_equivalent_Gt": 62771.084926776006,
+      "fraction_of_inventory_for_67_Gt": 0.003047693609475591,
+      "fraction_of_inventory_for_325_Gt": 0.014783588404172642
+    }
+  ],
+  "example_center_column": [
+    {
+      "top_km": 0.0,
+      "bottom_km": 0.15,
+      "volume_fractions": {
+        "seawater": 1
+      },
+      "density_kg_m3": 1025,
+      "top_total_overburden_Pa": 101325,
+      "bottom_total_overburden_Pa": 1609097.4375
+    },
+    {
+      "top_km": 0.15,
+      "bottom_km": 1.65,
+      "volume_fractions": {
+        "calcite": 0.675,
+        "anhydrite": 0.225,
+        "gypsum": 0.0,
+        "seawater": 0.1
+      },
+      "density_kg_m3": 2597.75,
+      "top_total_overburden_Pa": 1609097.4375,
+      "bottom_total_overburden_Pa": 39821934.99374999
+    },
+    {
+      "top_km": 1.65,
+      "bottom_km": 3.15,
+      "volume_fractions": {
+        "calcite": 0.36000000000000004,
+        "anhydrite": 0.54,
+        "gypsum": 0.0,
+        "seawater": 0.1
+      },
+      "density_kg_m3": 2676.5,
+      "top_total_overburden_Pa": 39821934.99374999,
+      "bottom_total_overburden_Pa": 79193183.08124998
+    },
+    {
+      "top_km": 3.15,
+      "bottom_km": 8.15,
+      "volume_fractions": {
+        "upper_crust": 1
+      },
+      "density_kg_m3": 2700,
+      "top_total_overburden_Pa": 79193183.08124998,
+      "bottom_total_overburden_Pa": 211582958.08124998
+    },
+    {
+      "top_km": 8.15,
+      "bottom_km": 15.15,
+      "volume_fractions": {
+        "middle_crust": 1
+      },
+      "density_kg_m3": 2850,
+      "top_total_overburden_Pa": 211582958.08124998,
+      "bottom_total_overburden_Pa": 407225625.58124995
+    },
+    {
+      "top_km": 15.15,
+      "bottom_km": 34.65,
+      "volume_fractions": {
+        "lower_crust": 1
+      },
+      "density_kg_m3": 3000,
+      "top_total_overburden_Pa": 407225625.58124995,
+      "bottom_total_overburden_Pa": 980914650.5812498
+    },
+    {
+      "top_km": 34.65,
+      "bottom_km": 50.0,
+      "volume_fractions": {
+        "mantle": 1
+      },
+      "density_kg_m3": 3300,
+      "top_total_overburden_Pa": 980914650.5812498,
+      "bottom_total_overburden_Pa": 1477670506.33125
+    }
+  ],
+  "circle_resolution": [
+    6446.313799621928,
+    6388.0,
+    6376.0,
+    6362.0
+  ]
+}

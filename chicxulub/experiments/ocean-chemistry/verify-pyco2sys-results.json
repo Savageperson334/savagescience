@@ -1,0 +1,58 @@
+{
+ "pyco2sys_version": "1.8.3.4",
+ "equilibrium": {
+  "cases": 74,
+  "max_delta_pH_difference": 0.0006,
+  "max_pCO2_difference_pct": 0.05
+ },
+ "transient": {
+  "cases": 72,
+  "max_peak_difference": 0.008,
+  "max_difference_at_year": {
+   "1": 0.007,
+   "10": 0.002,
+   "100": 0.0,
+   "1000": 0.0
+  },
+  "cases_reaching_drop": {
+   "committed": 46,
+   "pyco2sys": 46
+  }
+ },
+ "time_with_pH_at_least_0_25_lower": {
+  "50m_67Gt": {
+   "cases_reaching": 9,
+   "of": 18,
+   "median_years": 0.5,
+   "longest_years": 1.2
+  },
+  "50m_325Gt": {
+   "cases_reaching": 17,
+   "of": 18,
+   "median_years": 2.86,
+   "longest_years": 28.4
+  },
+  "100m_67Gt": {
+   "cases_reaching": 6,
+   "of": 18,
+   "median_years": 0.12,
+   "longest_years": 0.5
+  },
+  "100m_325Gt": {
+   "cases_reaching": 14,
+   "of": 18,
+   "median_years": 1.39,
+   "longest_years": 8.4
+  }
+ },
+ "slowest_rain_efold_days_for_67Gt_to_reach_drop": {
+  "50m": [
+   68,
+   440
+  ],
+  "100m": [
+   9,
+   73
+  ]
+ }
+}

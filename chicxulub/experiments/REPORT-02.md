@@ -97,5 +97,5 @@ The +10.7 result is not a validated model. It is one of nine cases, it leaves ou
 ## Next
 
 1. Read the DePalma supplement for grain size by height in the deposit.
-2. Get the flux curve from Johnson et al. 2026 and rerun GEX06 with it.
+2. Get the flux curve from Johnson et al. 2026 and rerun GEX06 with it. Partly done in [Report 06](heat-pulse/README.md), with the 2009 curves that paper builds on.
 3. Find density or porosity measurements of the central melt sheet (wells C-1 and S-1) before changing the crater model again.

@@ -1,0 +1,35 @@
+{
+ "corrected_over_printed": {
+  "Cousineau_Coulee_model | Coulee | clay_only": 1.44,
+  "Cousineau_Coulee_model | Coulee | clay_plus_2cm": 1.27,
+  "Cousineau_Coulee_model | Coulee | clay_plus_8cm": 1.25,
+  "Cousineau_Coulee_model | Coulee | full_postboundary": 1.29,
+  "local_preboundary_sample_medians | Coulee | clay_only": 1.76,
+  "local_preboundary_sample_medians | Coulee | clay_plus_2cm": 1.66,
+  "local_preboundary_sample_medians | Coulee | clay_plus_8cm": 1.65,
+  "local_preboundary_sample_medians | Coulee | full_postboundary": 1.46,
+  "Cousineau_Coulee_model | Farm | clay_only": 1.22,
+  "Cousineau_Coulee_model | Farm | clay_plus_2cm": 1.23,
+  "Cousineau_Coulee_model | Farm | clay_plus_8cm": 1.22,
+  "Cousineau_Coulee_model | Farm | full_postboundary": 1.27,
+  "local_preboundary_sample_medians | Farm | clay_only": 1.38,
+  "local_preboundary_sample_medians | Farm | clay_plus_2cm": 1.4,
+  "local_preboundary_sample_medians | Farm | clay_plus_8cm": 1.38,
+  "local_preboundary_sample_medians | Farm | full_postboundary": 1.44
+ },
+ "range": [
+  1.22,
+  1.76
+ ],
+ "published_Gt": 67.0,
+ "if_the_same_factor_held_everywhere_Gt": [
+  82,
+  118
+ ],
+ "hydrocode_Gt": [
+  325.0,
+  130.0
+ ],
+ "still_below_the_hydrocode_range": true,
+ "impact_share_at_which_the_formula_is_exact_for_background_minus_10_per_mil": 0.65
+}

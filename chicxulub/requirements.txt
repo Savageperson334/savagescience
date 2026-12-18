@@ -1,0 +1,7 @@
+# Everything chicxulub/check.py needs (plus Node.js)
+numpy
+scipy
+h5py
+matplotlib
+PyCO2SYS==1.8.3.4
+obspy

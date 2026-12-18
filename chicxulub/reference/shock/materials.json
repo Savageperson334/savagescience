@@ -1,0 +1,308 @@
+{
+  "units": {
+    "density": "g/cm^3",
+    "velocity": "km/s",
+    "pressure": "GPa",
+    "specific_energy": "MJ/kg"
+  },
+  "sources": {
+    "meteorites": "https://web.gps.caltech.edu/~asimow/TJA_LindhurstLabWebsite/ListPublications/Papers_pdf/Seismo_1935.pdf",
+    "calcite": "https://doi.org/10.1016/j.icarus.2022.114901",
+    "anhydrite": "https://doi.org/10.1016/S0012-821X(98)00006-5",
+    "anhydrite_phase": "https://www.clemensprescher.com/wp-content/uploads/2017/01/Prescher-et-al.-2011-Shock-experiments-on-anhydrite-and-new-constraints-on-the-impact-induced-SOx-release-at-the-K-Pg-boundary.pdf",
+    "anhydrite_reanalysis": "https://authors.library.caltech.edu/records/1hk8g-01q87",
+    "water": "https://calhoun.nps.edu/server/api/core/bitstreams/ea93469a-9cd5-496e-ab78-af03059c16e4/content",
+    "dolomite": "https://artefacts-discovery.researcher.life/full_text/DA-2/e1/e1d54a77eb4d3688afbb87e931d59674/full_text/f64e03f5b65e5ec88300fe39f7432d34.pdf",
+    "forsterite": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4972465/"
+  },
+  "curves": {
+    "murchison": {
+      "rho0": 2.244,
+      "c0": 1.87,
+      "s": 1.48,
+      "up_range": [
+        2.163,
+        4.503
+      ],
+      "source": "meteorites",
+      "basis": "Single-shock shots in Table 1; porous CM2 terrestrial meteorite analog, not established Chicxulub bulk density."
+    },
+    "bruderheim": {
+      "rho0": 3.337,
+      "c0": 3.11,
+      "s": 1.62,
+      "up_range": [
+        1.967,
+        3.913
+      ],
+      "source": "meteorites",
+      "basis": "Single-shock shots in Table 1; L6 ordinary chondrite comparison, not preferred composition."
+    },
+    "calcite_low": {
+      "rho0": 2.71,
+      "c0": 3.71,
+      "s": 1.43,
+      "p_range": [
+        10,
+        100
+      ],
+      "source": "calcite",
+      "basis": "Earlier low pressure fit reported in 2022 paper, conservative working lower bound 10 GPa; not a validated phase-resolved model."
+    },
+    "calcite_high": {
+      "rho0": 2.71,
+      "c0": 3.79,
+      "s": 1.26,
+      "p_range": [
+        200,
+        960
+      ],
+      "source": "calcite",
+      "basis": "2022 laser-shocked natural single crystal. Deliberate 100-200 GPa gap between fits."
+    },
+    "anhydrite_dense_low": {
+      "rho0": 2.97,
+      "c0": 3.6,
+      "s": 1.75,
+      "p_range": [
+        10,
+        30
+      ],
+      "gamma": 2.5,
+      "source": "anhydrite",
+      "basis": "1998 Table 1 from Simakov et al.; conservative working band below reported transition near 33 GPa, not verified full measurement range. High phase reference density 3.68 is NOT the unshocked crystal density."
+    },
+    "anhydrite_porous": {
+      "rho0": 2.09,
+      "c0": 2.41,
+      "s": 2.16,
+      "p_range": [
+        13,
+        76
+      ],
+      "gamma": 2.5,
+      "source": "anhydrite",
+      "basis": "1998 Table 1 and Table 3; roughly 30% porous samples, reported four shots spanning 13-76 GPa."
+    },
+    "dolomite": {
+      "rho0": 2.84,
+      "c0": 5.29,
+      "s": 1.16,
+      "p_range": [
+        15,
+        45
+      ],
+      "source": "dolomite",
+      "basis": "Grady synthesis Fig. 1 fit, density proxy from earlier dolomite rock experiment; conservative range of 1976 experiment, not entire compiled fit range."
+    },
+    "water_low": {
+      "rho0": 0.9982032341784788,
+      "c0": 1.483,
+      "s": 1.794,
+      "up_range": [
+        0,
+        3.5
+      ],
+      "source": "water",
+      "basis": "Fusheng fit as tabulated by Shin et al. Table 2, freshwater near room temperature."
+    },
+    "water_high": {
+      "rho0": 0.9982032341784788,
+      "c0": 2.404,
+      "s": 1.337,
+      "up_range": [
+        3.5,
+        7.5
+      ],
+      "source": "water",
+      "basis": "Fusheng second segment, Table 2. Not seawater or a general EOS."
+    },
+    "forsterite_melt": {
+      "rho0": 3.226,
+      "c0": 2.7782,
+      "s": 1.86,
+      "up_range": [
+        4.1,
+        6.9
+      ],
+      "source": "forsterite",
+      "basis": "2016 single-crystal Mg2SiO4 fit; phase-dependent branch. Pure silicate proxy only; not bulk carbonaceous chondrite. No interpolation across discontinuities."
+    },
+    "forsterite_mid": {
+      "rho0": 3.226,
+      "c0": 12.42801,
+      "s": 0.47,
+      "up_range": [
+        6.9,
+        8.8
+      ],
+      "source": "forsterite",
+      "basis": "2016 single-crystal Mg2SiO4 fit; phase-dependent branch. Pure silicate proxy only; not bulk carbonaceous chondrite. No interpolation across discontinuities."
+    },
+    "forsterite_high": {
+      "rho0": 3.226,
+      "c0": 6.76739,
+      "s": 1.19,
+      "up_range": [
+        8.8,
+        13.35
+      ],
+      "source": "forsterite",
+      "basis": "2016 single-crystal Mg2SiO4 fit; phase-dependent branch. Pure silicate proxy only; not bulk carbonaceous chondrite. No interpolation across discontinuities."
+    }
+  },
+  "water_table": [
+    [
+      0,
+      1.483,
+      0
+    ],
+    [
+      0.25,
+      2.008,
+      0.5
+    ],
+    [
+      0.426,
+      2.352,
+      1
+    ],
+    [
+      0.698,
+      2.871,
+      2
+    ],
+    [
+      0.918,
+      3.273,
+      3
+    ],
+    [
+      1.11,
+      3.611,
+      4
+    ],
+    [
+      1.44,
+      4.173,
+      6
+    ],
+    [
+      1.728,
+      4.639,
+      8
+    ],
+    [
+      1.986,
+      5.045,
+      10
+    ],
+    [
+      2.225,
+      5.404,
+      12
+    ],
+    [
+      2.554,
+      5.883,
+      15
+    ],
+    [
+      3.051,
+      6.567,
+      20
+    ],
+    [
+      3.502,
+      7.151,
+      25
+    ],
+    [
+      3.92,
+      7.668,
+      30
+    ],
+    [
+      4.685,
+      8.552,
+      40
+    ]
+  ],
+  "meteorite_shots": [
+    [
+      "murchison",
+      "1016",
+      2.1761,
+      2.163,
+      5.057,
+      23.8,
+      3.802
+    ],
+    [
+      "murchison",
+      "LGG255",
+      2.1852,
+      3.046,
+      6.386,
+      42.51,
+      4.178
+    ],
+    [
+      "murchison",
+      "LGG254",
+      2.2242,
+      4.503,
+      8.458,
+      84.72,
+      4.757
+    ],
+    [
+      "bruderheim",
+      "897",
+      3.349,
+      1.967,
+      6.571,
+      43.29,
+      4.78
+    ],
+    [
+      "bruderheim",
+      "LGG309",
+      3.3293,
+      2.416,
+      6.99,
+      56.22,
+      5.088
+    ],
+    [
+      "bruderheim",
+      "LGG306",
+      3.3465,
+      3.913,
+      9.433,
+      123.53,
+      5.719
+    ]
+  ],
+  "reaction_reference": {
+    "note": "Source-specific modeled incipient/complete vaporization criteria on release, NOT universal shock phase boundaries or atmospheric sulfur yields.",
+    "yang_ahrens_1998_dense": {
+      "onset_GPa": 81,
+      "onset_uncertainty_GPa": 6.5,
+      "complete_GPa": 155,
+      "complete_uncertainty_GPa": 13
+    },
+    "yang_ahrens_1998_porous": {
+      "onset_GPa": 26.9,
+      "onset_uncertainty_GPa": 1.1,
+      "complete_GPa": 67,
+      "complete_uncertainty_GPa": 6
+    },
+    "gupta_et_al_2001_dense": {
+      "onset_GPa": 32.5,
+      "onset_uncertainty_GPa": 2.5,
+      "complete_GPa": 122,
+      "complete_uncertainty_GPa": 13
+    }
+  }
+}

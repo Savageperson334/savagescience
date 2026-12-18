@@ -1,0 +1,190 @@
+{
+ "geometry": {
+  "El Rosario": {
+   "bearing": 293.3,
+   "km": 2517
+  },
+  "Madrid East South": {
+   "bearing": 323.6,
+   "km": 2286
+  },
+  "Berwind Canyon": {
+   "bearing": 324.0,
+   "km": 2298
+  },
+  "Clear Creek North": {
+   "bearing": 323.9,
+   "km": 2281
+  },
+  "Mud Buttes": {
+   "bearing": 338.0,
+   "km": 3038
+  },
+  "Rock Creek East": {
+   "bearing": 338.0,
+   "km": 3437
+  },
+  "Wood Mountain Creek": {
+   "bearing": 338.6,
+   "km": 3461
+  },
+  "Tanis": {
+   "bearing": 337.7,
+   "km": 3036
+  }
+ },
+ "colorado_peak_by_degrees_off_path_kW_m2": {
+  "90": [
+   19.8,
+   34.8
+  ],
+  "99": [
+   11.2,
+   29.9
+  ],
+  "105": [
+   7.5,
+   26.8
+  ],
+  "110": [
+   5.3,
+   24.5
+  ],
+  "120": [
+   2.1,
+   19.0
+  ],
+  "135": [
+   0.6,
+   13.4
+  ],
+  "150": [
+   0.3,
+   11.2
+  ]
+ },
+ "degrees_off_path_where_colorado_falls_below_8_kW_m2": {
+  "low": 104,
+  "high": null
+ },
+ "by_case": {
+  "low": {
+   "allowed_if_interior_did_not_burn": [
+    [
+     191,
+     219
+    ]
+   ],
+   "allowed_if_interior_burned": [
+    [
+     242,
+     35
+    ]
+   ],
+   "proposals": {
+    "southwest": {
+     "peak_kW_m2": {
+      "El Rosario": 42.5,
+      "Tanis": 3.2,
+      "Madrid East South": 11.5,
+      "Berwind Canyon": 11.1,
+      "Clear Creek North": 11.3,
+      "Mud Buttes": 3.1,
+      "Rock Creek East": 2.6,
+      "Wood Mountain Creek": 2.5
+     },
+     "share_of_sector_fitting_interior_did_not_burn": 0.38
+    },
+    "northeast": {
+     "peak_kW_m2": {
+      "El Rosario": 4.3,
+      "Tanis": 37.8,
+      "Madrid East South": 33.0,
+      "Berwind Canyon": 33.3,
+      "Clear Creek North": 33.4,
+      "Mud Buttes": 37.8,
+      "Rock Creek East": 34.3,
+      "Wood Mountain Creek": 34.2
+     },
+     "share_of_sector_fitting_interior_did_not_burn": 0.0
+    },
+    "northwest": {
+     "peak_kW_m2": {
+      "El Rosario": 47.6,
+      "Tanis": 44.4,
+      "Madrid East South": 59.2,
+      "Berwind Canyon": 58.9,
+      "Clear Creek North": 59.0,
+      "Mud Buttes": 44.3,
+      "Rock Creek East": 42.4,
+      "Wood Mountain Creek": 42.1
+     },
+     "share_of_sector_fitting_interior_did_not_burn": 0.0
+    }
+   }
+  },
+  "high": {
+   "allowed_if_interior_did_not_burn": [],
+   "allowed_if_interior_burned": [
+    [
+     199,
+     118
+    ]
+   ],
+   "proposals": {
+    "southwest": {
+     "peak_kW_m2": {
+      "El Rosario": 42.5,
+      "Tanis": 16.7,
+      "Madrid East South": 30.1,
+      "Berwind Canyon": 29.7,
+      "Clear Creek North": 30.0,
+      "Mud Buttes": 16.6,
+      "Rock Creek East": 13.9,
+      "Wood Mountain Creek": 13.6
+     },
+     "share_of_sector_fitting_interior_did_not_burn": 0.0
+    },
+    "northeast": {
+     "peak_kW_m2": {
+      "El Rosario": 21.5,
+      "Tanis": 37.8,
+      "Madrid East South": 39.9,
+      "Berwind Canyon": 39.9,
+      "Clear Creek North": 40.0,
+      "Mud Buttes": 37.8,
+      "Rock Creek East": 34.3,
+      "Wood Mountain Creek": 34.2
+     },
+     "share_of_sector_fitting_interior_did_not_burn": 0.0
+    },
+    "northwest": {
+     "peak_kW_m2": {
+      "El Rosario": 47.6,
+      "Tanis": 44.4,
+      "Madrid East South": 59.2,
+      "Berwind Canyon": 58.9,
+      "Clear Creek North": 59.0,
+      "Mud Buttes": 44.3,
+      "Rock Creek East": 42.4,
+      "Wood Mountain Creek": 42.1
+     },
+     "share_of_sector_fitting_interior_did_not_burn": 0.0
+    }
+   }
+  }
+ },
+ "checks": {
+  "fitted_exponents": {
+   "near": 0.27,
+   "mid": 0.37,
+   "far": 0.27
+  },
+  "largest_misfit_of_fit_log": {
+   "near": 0.017,
+   "mid": 0.022,
+   "far": 0.0
+  },
+  "near_60_90_mass_flux": 0.332
+ }
+}

@@ -1,5 +1,5 @@
 """Re-run the bundled Chicxulub numerical checks and compare committed results.
-Run from anywhere: python chicxulub/check.py (numpy, scipy, h5py; Node.js).
+Run from anywhere: python chicxulub/check.py (pip install -r chicxulub/requirements.txt; Node.js).
 Requires bundled original inputs; no downloads or working-tree output writes.
 Not a complete scientific validation suite.
 """
@@ -14,6 +14,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 PY, NODE = [sys.executable, '-B'], [shutil.which('node')]
 JOBS = [  # command, script, committed results (None: rely on the script's own assertions)
+    (PY, 'reference/earth/earth.py', 'reference/earth/results.json'),
+    (PY, 'reference/earth/test_earth.py', None),
+    (PY, 'reference/target/test_target.py', None),
+    (PY, 'reference/shock/test_shock.py', None),
+    (PY, 'reference/wood-heat/audit.py', 'reference/wood-heat/results.json'),
+    (PY, 'reference/wood-heat/test_audit.py', None),
     (PY, 'collision-baseline.py', None),
     (PY, 'collins-2020/fetch-small.py', None),
     (PY, 'modern-model/model.py', None),
@@ -30,6 +36,18 @@ JOBS = [  # command, script, committed results (None: rely on the script's own a
     (PY, 'experiments/tsunami-travel.py', 'experiments/tsunami-travel-results.json'),
     (NODE, 'experiments/ocean-chemistry/carbonate-box.js', 'experiments/ocean-chemistry/carbonate-box-results.json'),
     (PY, 'experiments/ocean-chemistry/transient-box.py', 'experiments/ocean-chemistry/transient-results.json'),
+    (PY, 'experiments/ocean-chemistry/verify-pyco2sys.py', 'experiments/ocean-chemistry/verify-pyco2sys-results.json'),
+    (PY, 'experiments/heat-pulse/heat-pulse.py', 'experiments/heat-pulse/heat-pulse-results.json'),
+    (PY, 'experiments/heat-pulse/direction.py', 'experiments/heat-pulse/direction-results.json'),
+    (PY, 'experiments/heat-pulse/full-curves.py', 'experiments/heat-pulse/full-curves-results.json'),
+    (PY, 'experiments/heat-pulse/uprange.py', 'experiments/heat-pulse/uprange-results.json'),
+    (PY, 'experiments/fire-direction/fire-direction.py', 'experiments/fire-direction/fire-direction-results.json'),
+    (PY, 'experiments/el-rosario/evaluate.py', 'experiments/el-rosario/results.json'),
+    (PY, 'experiments/el-rosario/regional.py', 'experiments/el-rosario/regional-results.json'),
+    (PY, 'experiments/fire-direction/burn-share.py', 'experiments/fire-direction/burn-share-results.json'),
+    (PY, 'experiments/sulfur-isotopes/test_audit.py', None),
+    (PY, 'experiments/sulfur-isotopes/formula.py', 'experiments/sulfur-isotopes/formula-results.json'),
+    (PY, 'experiments/first-day/timeline.py', 'experiments/first-day/timeline-results.json'),
 ]
 
 
@@ -53,6 +71,8 @@ def differences(new, old, path=''):
             return [] if abs(new-old) <= 1e-7 else [f'{path}: {new} vs committed {old}']
         if path.endswith('/max_relative_alkalinity_anomaly_residual'):
             return [] if abs(new-old) <= 1e-5 else [f'{path}: {new} vs committed {old}']
+        if path.endswith(('/relative_energy_closure', '/maximum_relative_energy_residual')):
+            return [] if max(abs(new), abs(old)) <= 1e-9 else [f'{path}: {new} vs committed {old}']
         tiny = 'difference' in path or 'error' in path or 'coarse_fine' in path
         return [] if tiny or math.isclose(new, old, rel_tol=1e-3, abs_tol=.011 if abs(old) < 10 and 'mgal' in path else 0) else [f'{path}: {new} vs committed {old}']
     return [] if new == old else [f'{path}: {new!r} vs committed {old!r}']
