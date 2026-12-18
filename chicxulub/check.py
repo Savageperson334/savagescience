@@ -18,6 +18,8 @@ JOBS = [  # command, script, committed results (None: rely on the script's own a
     (PY, 'reference/earth/test_earth.py', None),
     (PY, 'reference/target/test_target.py', None),
     (PY, 'reference/shock/test_shock.py', None),
+    (PY, 'reference/wood-heat/audit.py', 'reference/wood-heat/results.json'),
+    (PY, 'reference/wood-heat/test_audit.py', None),
     (PY, 'collision-baseline.py', None),
     (PY, 'collins-2020/fetch-small.py', None),
     (PY, 'modern-model/model.py', None),
