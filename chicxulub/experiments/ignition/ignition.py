@@ -216,7 +216,7 @@ def figure(curves, params, published, direction, path):
     ax[0].set(xlabel='Steady heat (kW/m²)', ylabel='Seconds to flame', yscale='log', ylim=(10, 1000), xlim=(10, 50),
               title='Fitted to pine needles\nwithout a pilot flame')
     ax[0].set_yticks([10, 30, 100, 300, 1000]); ax[0].set_yticklabels(['10', '30', '100', '300', '1k'])
-    ax[0].legend(frameon=False, loc='upper right')
+    ax[0].legend(frameon=False, loc='lower left')
     order = ['near_0_30', 'near_30_60', 'near_60_90', 's60_near_0_30', 'mid_0_30', 'mid_30_60', 'mid_60_90', 's60_mid_0_30', 'far_30_60', 'far_60_90']
     label = {'near': '2,250', 'mid': '4,500', 'far': '7,500'}
     for i, n in enumerate(order):
@@ -229,8 +229,8 @@ def figure(curves, params, published, direction, path):
     ax[1].set_yticks(range(len(order)))
     ax[1].set_yticklabels([label[n.split('_')[-3]]+' km '+'–'.join(n.split('_')[-2:])+'°'+(' (60°)' if n.startswith('s60') else '') for n in order][::-1])
     ax[1].axvline(OLD_RULE, color='#6B6B6B', lw=.8, ls=(0, (3, 2)))
-    ax[1].text(OLD_RULE+1.5, -.45, 'old rule', color='#6B6B6B', va='center')
-    ax[1].set(xlabel='Peak heat (kW/m²)', xlim=(0, 62), ylim=(-.8, len(order)-.4),
+    ax[1].text(OLD_RULE+1.5, len(order)-.35, 'old rule', color='#6B6B6B', va='center')
+    ax[1].set(xlabel='Peak heat (kW/m²)', xlim=(0, 62), ylim=(-.6, len(order)+.1),
               title='Peak needed (bar) is\n15–42 kW/m², not 8')
     groups = [('Unburned, low', 'low', 'allowed_if_interior_did_not_burn'), ('Burned, low', 'low', 'allowed_if_interior_burned'),
               ('Unburned, high', 'high', 'allowed_if_interior_did_not_burn'), ('Burned, high', 'high', 'allowed_if_interior_burned')]
