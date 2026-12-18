@@ -49,6 +49,7 @@ JOBS = [  # command, script, committed results (None: rely on the script's own a
     (PY, 'experiments/sulfur-isotopes/test_audit.py', None),
     (PY, 'experiments/sulfur-isotopes/formula.py', 'experiments/sulfur-isotopes/formula-results.json'),
     (PY, 'experiments/first-day/timeline.py', 'experiments/first-day/timeline-results.json'),
+    (PY, 'experiments/mechanical/model.py', 'experiments/mechanical/results.json'),
 ]
 
 
