@@ -66,3 +66,7 @@ Reference entries must always identify source, native grid/datum/age, sample or 
 ## Published Range et al. (2022) tsunami reference
 
 [Original-field audit](range-tsunami/README.md) adds verified acquisition of the published MOST maximum-amplitude/current grids, native 0.1° and 0.2° pre-impact bathymetry, and the original MOM6 energy arrays. The compact 10° tile register and global statistics are reproducible from the checksum-pinned raw files, which are excluded from routine Git/CI due to size. Native geography is not yet transformed to our fossil-site frame.
+
+## Impact energy and material budget
+
+[Energy and material budget](energy-budget/README.md) connects initial collision kinetic energy to source-specific wave energies, crater melt and local free-water enthalpy analogues, sulfur/carbon mineral-equivalent inventories and kinetic-only ejecta feasibility screens. Source cases and transfer histories remain distinct; a complete partition is not yet supported. The offline calculation and unit tests are registered in `check.py`.
