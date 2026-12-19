@@ -1,0 +1,431 @@
+{
+ "age_ma": 66.0,
+ "crater_modern": [
+  21.3,
+  -89.5
+ ],
+ "frame": "anchor plate = the crater block; present-day coordinates of that block",
+ "pygplates": "1.1.0",
+ "assets": {
+  "PALEOMAP_PlateModel.rot": {
+   "bytes": 80411,
+   "git_blob_sha1": "3516689abb5e0e950542de12fc03cff3de31bf3b",
+   "sha256": "e9f86ee5a64917fb01695d3461fc19fde20437f3b5c4520a696f72c42d36c2b8"
+  },
+  "PALEOMAP_PlatePolygons.gpml": {
+   "bytes": 5398873,
+   "git_blob_sha1": "869702f051cf88f1537f935ef48c70ef69b9bc55",
+   "sha256": "5f5656c3a8be580bbb28af00b60248126b24438f099835b62f6c4ddd130137a3"
+  },
+  "Seton_etal_ESR2012_2012.1.rot": {
+   "bytes": 408506,
+   "git_blob_sha1": "dffa8e731a7c4d7451c1861cc16e9bac2c64eb55",
+   "sha256": "3cc55ff7c3f302b984b79820d01f38103c1996e446fad7b6db8d24241e81b971"
+  },
+  "Seton_etal_ESR2012_StaticPolygons_2012.1.gpmlz": {
+   "bytes": 1319130,
+   "git_blob_sha1": "51213c51a83093dfd70d0baee715e639c07f9f51",
+   "sha256": "535db4d1eca1e7d82f2f0ccd8bdbc893be6d663bea86bdbc64fac220ba1ac961"
+  }
+ },
+ "models": {
+  "PALEOMAP": {
+   "crater_plate_id": 205,
+   "sites": {
+    "Tanis": {
+     "modern_lat_lon": [
+      45.9,
+      -104.0
+     ],
+     "source": "Reports 07-14",
+     "plate_id": 101,
+     "status": "ok",
+     "lat_lon": [
+      45.45553012289755,
+      -104.83427676050542
+     ],
+     "moved_relative_to_crater_block_km": 81.5
+    },
+    "El Rosario | Reports 08-14": {
+     "modern_lat_lon": [
+      30.06,
+      -115.73
+     ],
+     "source": "fire-direction/sites.csv",
+     "plate_id": 105,
+     "status": "ok",
+     "lat_lon": [
+      26.778109375990887,
+      -112.69083956146257
+     ],
+     "moved_relative_to_crater_block_km": 470.6
+    },
+    "Madrid East South | Reports 08-14": {
+     "modern_lat_lon": [
+      37.12,
+      -104.64
+     ],
+     "source": "fire-direction/sites.csv",
+     "plate_id": 101,
+     "status": "ok",
+     "lat_lon": [
+      36.67398095077688,
+      -105.43078545709373
+     ],
+     "moved_relative_to_crater_block_km": 86.0
+    },
+    "Berwind Canyon | Reports 08-14": {
+     "modern_lat_lon": [
+      37.3,
+      -104.6
+     ],
+     "source": "fire-direction/sites.csv",
+     "plate_id": 101,
+     "status": "ok",
+     "lat_lon": [
+      36.854078473305414,
+      -105.39171335601486
+     ],
+     "moved_relative_to_crater_block_km": 86.0
+    },
+    "Clear Creek North | Reports 08-14": {
+     "modern_lat_lon": [
+      37.15,
+      -104.53
+     ],
+     "source": "fire-direction/sites.csv",
+     "plate_id": 101,
+     "status": "ok",
+     "lat_lon": [
+      36.704251879182934,
+      -105.32154276409123
+     ],
+     "moved_relative_to_crater_block_km": 86.1
+    },
+    "Mud Buttes | Reports 08-14": {
+     "modern_lat_lon": [
+      46.0,
+      -103.8
+     ],
+     "source": "fire-direction/sites.csv",
+     "plate_id": 101,
+     "status": "ok",
+     "lat_lon": [
+      45.55603968905834,
+      -104.63638587565877
+     ],
+     "moved_relative_to_crater_block_km": 81.5
+    },
+    "Rock Creek East | Reports 08-14": {
+     "modern_lat_lon": [
+      49.05,
+      -106.6
+     ],
+     "source": "fire-direction/sites.csv",
+     "plate_id": 101,
+     "status": "ok",
+     "lat_lon": [
+      48.59937169545885,
+      -107.42850173425418
+     ],
+     "moved_relative_to_crater_block_km": 78.7
+    },
+    "Wood Mountain Creek | Reports 08-14": {
+     "modern_lat_lon": [
+      49.42,
+      -106.33
+     ],
+     "source": "fire-direction/sites.csv",
+     "plate_id": 101,
+     "status": "ok",
+     "lat_lon": [
+      48.96996417584075,
+      -107.1628283378623
+     ],
+     "moved_relative_to_crater_block_km": 78.5
+    },
+    "Madrid East South | catalogue": {
+     "modern_lat_lon": [
+      37.12282548,
+      -104.6243658
+     ],
+     "source": "reference/paleocoordinates/sites.csv",
+     "plate_id": 101,
+     "status": "ok",
+     "lat_lon": [
+      36.676844844998904,
+      -105.41525329389567
+     ],
+     "moved_relative_to_crater_block_km": 86.1
+    },
+    "Berwind Canyon | catalogue": {
+     "modern_lat_lon": [
+      37.31504628,
+      -104.6088131
+     ],
+     "source": "reference/paleocoordinates/sites.csv",
+     "plate_id": 101,
+     "status": "ok",
+     "lat_lon": [
+      36.86910298712639,
+      -105.40053291900993
+     ],
+     "moved_relative_to_crater_block_km": 86.0
+    },
+    "Clear Creek North | catalogue": {
+     "modern_lat_lon": [
+      37.84030045,
+      -107.1437421
+     ],
+     "source": "reference/paleocoordinates/sites.csv",
+     "plate_id": 133,
+     "status": "ok",
+     "lat_lon": [
+      37.324262795410505,
+      -108.472254631145
+     ],
+     "moved_relative_to_crater_block_km": 130.4
+    },
+    "Mud Buttes | catalogue": {
+     "modern_lat_lon": [
+      46.02671193,
+      -103.7787052
+     ],
+     "source": "reference/paleocoordinates/sites.csv",
+     "plate_id": 101,
+     "status": "ok",
+     "lat_lon": [
+      45.58280607935766,
+      -104.615401148511
+     ],
+     "moved_relative_to_crater_block_km": 81.5
+    },
+    "Rock Creek East | catalogue": {
+     "modern_lat_lon": [
+      50.03366055,
+      -106.8859008
+     ],
+     "source": "reference/paleocoordinates/sites.csv",
+     "plate_id": 101,
+     "status": "ok",
+     "lat_lon": [
+      49.582408048424824,
+      -107.71680510975119
+     ],
+     "moved_relative_to_crater_block_km": 77.9
+    },
+    "Wood Mountain Creek | catalogue": {
+     "modern_lat_lon": [
+      49.51282664,
+      -106.3467431
+     ],
+     "source": "reference/paleocoordinates/sites.csv",
+     "plate_id": 101,
+     "status": "ok",
+     "lat_lon": [
+      49.06275311803231,
+      -107.17990276233064
+     ],
+     "moved_relative_to_crater_block_km": 78.5
+    }
+   }
+  },
+  "Seton 2012": {
+   "crater_plate_id": 205,
+   "sites": {
+    "Tanis": {
+     "modern_lat_lon": [
+      45.9,
+      -104.0
+     ],
+     "source": "Reports 07-14",
+     "plate_id": 101,
+     "status": "ok",
+     "lat_lon": [
+      45.9,
+      -104.0
+     ],
+     "moved_relative_to_crater_block_km": 0.0
+    },
+    "El Rosario | Reports 08-14": {
+     "modern_lat_lon": [
+      30.06,
+      -115.73
+     ],
+     "source": "fire-direction/sites.csv",
+     "plate_id": 901,
+     "status": "polygon_not_valid_at_age",
+     "lat_lon": null
+    },
+    "Madrid East South | Reports 08-14": {
+     "modern_lat_lon": [
+      37.12,
+      -104.64
+     ],
+     "source": "fire-direction/sites.csv",
+     "plate_id": 101,
+     "status": "ok",
+     "lat_lon": [
+      37.12,
+      -104.64
+     ],
+     "moved_relative_to_crater_block_km": 0.0
+    },
+    "Berwind Canyon | Reports 08-14": {
+     "modern_lat_lon": [
+      37.3,
+      -104.6
+     ],
+     "source": "fire-direction/sites.csv",
+     "plate_id": 101,
+     "status": "ok",
+     "lat_lon": [
+      37.300000000000004,
+      -104.6
+     ],
+     "moved_relative_to_crater_block_km": 0.0
+    },
+    "Clear Creek North | Reports 08-14": {
+     "modern_lat_lon": [
+      37.15,
+      -104.53
+     ],
+     "source": "fire-direction/sites.csv",
+     "plate_id": 101,
+     "status": "ok",
+     "lat_lon": [
+      37.15,
+      -104.53
+     ],
+     "moved_relative_to_crater_block_km": 0.0
+    },
+    "Mud Buttes | Reports 08-14": {
+     "modern_lat_lon": [
+      46.0,
+      -103.8
+     ],
+     "source": "fire-direction/sites.csv",
+     "plate_id": 101,
+     "status": "ok",
+     "lat_lon": [
+      45.99999999999999,
+      -103.8
+     ],
+     "moved_relative_to_crater_block_km": 0.0
+    },
+    "Rock Creek East | Reports 08-14": {
+     "modern_lat_lon": [
+      49.05,
+      -106.6
+     ],
+     "source": "fire-direction/sites.csv",
+     "plate_id": 101,
+     "status": "ok",
+     "lat_lon": [
+      49.05,
+      -106.6
+     ],
+     "moved_relative_to_crater_block_km": 0.0
+    },
+    "Wood Mountain Creek | Reports 08-14": {
+     "modern_lat_lon": [
+      49.42,
+      -106.33
+     ],
+     "source": "fire-direction/sites.csv",
+     "plate_id": 101,
+     "status": "ok",
+     "lat_lon": [
+      49.42000000000001,
+      -106.33
+     ],
+     "moved_relative_to_crater_block_km": 0.0
+    },
+    "Madrid East South | catalogue": {
+     "modern_lat_lon": [
+      37.12282548,
+      -104.6243658
+     ],
+     "source": "reference/paleocoordinates/sites.csv",
+     "plate_id": 101,
+     "status": "ok",
+     "lat_lon": [
+      37.12282548000001,
+      -104.6243658
+     ],
+     "moved_relative_to_crater_block_km": 0.0
+    },
+    "Berwind Canyon | catalogue": {
+     "modern_lat_lon": [
+      37.31504628,
+      -104.6088131
+     ],
+     "source": "reference/paleocoordinates/sites.csv",
+     "plate_id": 101,
+     "status": "ok",
+     "lat_lon": [
+      37.31504628,
+      -104.6088131
+     ],
+     "moved_relative_to_crater_block_km": 0.0
+    },
+    "Clear Creek North | catalogue": {
+     "modern_lat_lon": [
+      37.84030045,
+      -107.1437421
+     ],
+     "source": "reference/paleocoordinates/sites.csv",
+     "plate_id": 101,
+     "status": "ok",
+     "lat_lon": [
+      37.84030045000001,
+      -107.1437421
+     ],
+     "moved_relative_to_crater_block_km": 0.0
+    },
+    "Mud Buttes | catalogue": {
+     "modern_lat_lon": [
+      46.02671193,
+      -103.7787052
+     ],
+     "source": "reference/paleocoordinates/sites.csv",
+     "plate_id": 101,
+     "status": "ok",
+     "lat_lon": [
+      46.02671193,
+      -103.7787052
+     ],
+     "moved_relative_to_crater_block_km": 0.0
+    },
+    "Rock Creek East | catalogue": {
+     "modern_lat_lon": [
+      50.03366055,
+      -106.8859008
+     ],
+     "source": "reference/paleocoordinates/sites.csv",
+     "plate_id": 101,
+     "status": "ok",
+     "lat_lon": [
+      50.03366055000001,
+      -106.88590080000002
+     ],
+     "moved_relative_to_crater_block_km": 0.0
+    },
+    "Wood Mountain Creek | catalogue": {
+     "modern_lat_lon": [
+      49.51282664,
+      -106.3467431
+     ],
+     "source": "reference/paleocoordinates/sites.csv",
+     "plate_id": 101,
+     "status": "ok",
+     "lat_lon": [
+      49.51282663999999,
+      -106.3467431
+     ],
+     "moved_relative_to_crater_block_km": 0.0
+    }
+   }
+  }
+ }
+}
