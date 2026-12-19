@@ -73,3 +73,6 @@ Reference entries must always identify source, native grid/datum/age, sample or 
 
 [Plate-model coordinate reference](paleocoordinates/README.md) reconstructs 21 named or regional locations with two pinned published rotation scenarios, spanning 65–70 Ma. The source-linked site register and derived results preserve invalid polygon ages and distinct reference frames. The conditional five-hole Range comparison is a diagnostic only, not a calibrated geographic match. The offline consistency test is registered in `check.py`.
 
+## Impact energy and material budget
+
+[Energy and material budget](energy-budget/README.md) connects initial collision kinetic energy to source-specific wave energies, crater melt and local free-water enthalpy analogues, sulfur/carbon mineral-equivalent inventories and kinetic-only ejecta feasibility screens. Source cases and transfer histories remain distinct; a complete partition is not yet supported. The offline calculation and unit tests are registered in `check.py`.
