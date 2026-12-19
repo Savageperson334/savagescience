@@ -1,0 +1,12 @@
+location,apparent_distance_km,apparent_azimuth_deg,mean_grains_per_g,reported_count_variance,mean_size_um,sampled_interval_cm,estimated_grains_per_cm2,mean_planar_deformation_features,reported_pdf_variance
+USA,1150,323,1623,25,62,0.3,973,1.71,0.37
+Canada,2650,341,1413,61,57,0.3,848,1.65,0.33
+ODP 207-1258A,4000,108,51,15,50,3,307,2.17,0.34
+LL44-GPC3,4850,250,28,12,50,7,390,1.88,0.36
+Spain,7200,76,44,12,37,2,119,1.78,0.33
+Italy,7700,81,55,18,47,2,134,1.98,0.44
+Denmark,8250,67,34,5,49,2,68,1.8,0.26
+ODP 198-1209,9200,260,7,2,28,3,40,1.9,0.19
+ODP 208-1262,9700,123,17,9,38,3,102,2,0.12
+ODP 130-803D,10350,218,8,3,31,4,64,1.94,0.18
+New Zealand,10600,191,5,5,27,1,10,1.9,0.49
