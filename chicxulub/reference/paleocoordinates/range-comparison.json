@@ -1,0 +1,250 @@
+{
+  "frame_equivalence_assumed_only_for_screen": true,
+  "sites": {
+    "U1403": {
+      "status": "conditional_label_match",
+      "seton_lat_lon": [
+        35.96895196791981,
+        -28.51252170201193
+      ],
+      "nearest_matched_wet_cell_lat_lon": [
+        36.0,
+        331.5
+      ],
+      "nearest_matched_wet_km": 3.631570899834079,
+      "nearest_preimpact_depth_m": 2103.549476498608,
+      "nearest_max_amp_m": 10.196648559570313,
+      "nearest_max_speed_m_s": 0.5421590805053711,
+      "neighborhoods": {
+        "100": {
+          "cells": 313,
+          "wet_area_km2": 31319.88884572048,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amp_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 1.045955581665039,
+          "max_amp_m": 11.359461669921876
+        },
+        "300": {
+          "cells": 2826,
+          "wet_area_km2": 282683.3595809191,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amp_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 5.029286499023438,
+          "max_amp_m": 22.4159326171875
+        },
+        "600": {
+          "cells": 11040,
+          "wet_area_km2": 1104621.9341549173,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amp_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 12.353096923828126,
+          "max_amp_m": 22.95110107421875
+        },
+        "1000": {
+          "cells": 29013,
+          "wet_area_km2": 2910278.0497115073,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amp_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 12.353096923828126,
+          "max_amp_m": 23.2524462890625
+        }
+      }
+    },
+    "1259A": {
+      "status": "conditional_label_match",
+      "seton_lat_lon": [
+        6.189198814504141,
+        -36.93513470356339
+      ],
+      "nearest_matched_wet_cell_lat_lon": [
+        6.2,
+        323.1
+      ],
+      "nearest_matched_wet_km": 4.065447636537522,
+      "nearest_preimpact_depth_m": 3601.1541841300204,
+      "nearest_max_amp_m": 10.130949096679688,
+      "nearest_max_speed_m_s": 0.6850377655029297,
+      "neighborhoods": {
+        "100": {
+          "cells": 255,
+          "wet_area_km2": 31344.5514463333,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amp_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.7807703399658203,
+          "max_amp_m": 12.013604736328125
+        },
+        "300": {
+          "cells": 2294,
+          "wet_area_km2": 281905.2394468322,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amp_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.9333946990966797,
+          "max_amp_m": 16.04612548828125
+        },
+        "600": {
+          "cells": 9201,
+          "wet_area_km2": 1129748.4860743105,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amp_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 1.0413866424560547,
+          "max_amp_m": 16.17321533203125
+        },
+        "1000": {
+          "cells": 25182,
+          "wet_area_km2": 3085377.6206236286,
+          "speed_area_fraction_ge_0p2": 0.9998398019998237,
+          "amp_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 6.163377685546875,
+          "max_amp_m": 21.2590576171875
+        }
+      }
+    },
+    "1260A": {
+      "status": "conditional_label_match",
+      "seton_lat_lon": [
+        6.162895233275258,
+        -37.277237309037865
+      ],
+      "nearest_matched_wet_cell_lat_lon": [
+        6.2,
+        322.7
+      ],
+      "nearest_matched_wet_km": 4.832690977637884,
+      "nearest_preimpact_depth_m": 3462.5869289459893,
+      "nearest_max_amp_m": 10.33022216796875,
+      "nearest_max_speed_m_s": 0.7011910247802734,
+      "neighborhoods": {
+        "100": {
+          "cells": 257,
+          "wet_area_km2": 31591.637671503984,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amp_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.7992497253417968,
+          "max_amp_m": 11.769229736328125
+        },
+        "300": {
+          "cells": 2300,
+          "wet_area_km2": 282656.735378178,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amp_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.9354864501953125,
+          "max_amp_m": 16.04612548828125
+        },
+        "600": {
+          "cells": 9205,
+          "wet_area_km2": 1130289.1510390786,
+          "speed_area_fraction_ge_0p2": 1.0,
+          "amp_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 1.096687774658203,
+          "max_amp_m": 16.17321533203125
+        },
+        "1000": {
+          "cells": 25012,
+          "wet_area_km2": 3064520.014998423,
+          "speed_area_fraction_ge_0p2": 0.999838711667017,
+          "amp_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 6.553624267578125,
+          "max_amp_m": 22.19809326171875
+        }
+      }
+    },
+    "803": {
+      "status": "conditional_label_match",
+      "seton_lat_lon": [
+        -13.12652690981063,
+        -158.39674237503365
+      ],
+      "nearest_matched_wet_cell_lat_lon": [
+        -13.1,
+        201.6
+      ],
+      "nearest_matched_wet_km": 2.9706798517345248,
+      "nearest_preimpact_depth_m": 5181.767438832455,
+      "nearest_max_amp_m": 2.3146624755859375,
+      "nearest_max_speed_m_s": 0.14497708320617675,
+      "neighborhoods": {
+        "100": {
+          "cells": 264,
+          "wet_area_km2": 31786.867778493783,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amp_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.14960317611694335,
+          "max_amp_m": 2.706986083984375
+        },
+        "300": {
+          "cells": 2350,
+          "wet_area_km2": 282887.9243654461,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amp_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.19218942642211914,
+          "max_amp_m": 3.0176101684570313
+        },
+        "600": {
+          "cells": 9394,
+          "wet_area_km2": 1129826.2548357085,
+          "speed_area_fraction_ge_0p2": 0.06775409695293858,
+          "amp_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.40580326080322265,
+          "max_amp_m": 6.055140380859375
+        },
+        "1000": {
+          "cells": 26124,
+          "wet_area_km2": 3135400.8097550264,
+          "speed_area_fraction_ge_0p2": 0.1448129511676081,
+          "amp_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.8604127502441407,
+          "max_amp_m": 11.983404541015625
+        }
+      }
+    },
+    "807C": {
+      "status": "conditional_label_match",
+      "seton_lat_lon": [
+        -11.369739567680256,
+        -162.1687136042655
+      ],
+      "nearest_matched_wet_cell_lat_lon": [
+        -11.4,
+        197.8
+      ],
+      "nearest_matched_wet_km": 4.7909282530050135,
+      "nearest_preimpact_depth_m": 5187.370444969019,
+      "nearest_max_amp_m": 3.1065814208984377,
+      "nearest_max_speed_m_s": 0.13924962043762207,
+      "neighborhoods": {
+        "100": {
+          "cells": 261,
+          "wet_area_km2": 31637.19786360463,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amp_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.14980348587036132,
+          "max_amp_m": 3.225702819824219
+        },
+        "300": {
+          "cells": 2333,
+          "wet_area_km2": 282720.8133852521,
+          "speed_area_fraction_ge_0p2": 0.0,
+          "amp_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.18616880416870119,
+          "max_amp_m": 3.349916687011719
+        },
+        "600": {
+          "cells": 9338,
+          "wet_area_km2": 1130618.9223072159,
+          "speed_area_fraction_ge_0p2": 0.02497893585445402,
+          "amp_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.2575977325439453,
+          "max_amp_m": 5.5942236328125
+        },
+        "1000": {
+          "cells": 25949,
+          "wet_area_km2": 3135364.3786231526,
+          "speed_area_fraction_ge_0p2": 0.10570588126043724,
+          "amp_area_fraction_ge_1": 1.0,
+          "max_speed_m_s": 0.8419754028320312,
+          "max_amp_m": 11.023795166015624
+        }
+      }
+    }
+  }
+}

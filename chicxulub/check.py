@@ -19,6 +19,8 @@ JOBS = [  # command, script, committed results (None: rely on the script's own a
     (PY, 'reference/range-tsunami/test_audit.py', None),
     (PY, 'reference/energy-budget/budget.py', 'reference/energy-budget/results.json'),
     (PY, 'reference/energy-budget/test_budget.py', None),
+    (PY, 'reference/paleocoordinates/test_reference.py', None),
+    (PY, 'reference/range-site-screen/test_screen.py', None),
     (PY, 'reference/target/test_target.py', None),
     (PY, 'reference/shock/test_shock.py', None),
     (PY, 'reference/wood-heat/audit.py', 'reference/wood-heat/results.json'),

@@ -67,6 +67,12 @@ Reference entries must always identify source, native grid/datum/age, sample or 
 
 [Original-field audit](range-tsunami/README.md) adds verified acquisition of the published MOST maximum-amplitude/current grids, native 0.1° and 0.2° pre-impact bathymetry, and the original MOM6 energy arrays. The compact 10° tile register and global statistics are reproducible from the checksum-pinned raw files, which are excluded from routine Git/CI due to size. Native geography is not yet transformed to our fossil-site frame.
 
+[Conditional geological marker screen](range-site-screen/README.md) compares a manual subset of 46 Figure 5 drill-core marker positions to the original MOST current and amplitude fields over multiple neighborhood radii and coordinate offsets. The native frame match and exact site identities remain unresolved; this is not independent validation.
+
+## K–Pg plate-model site reference
+
+[Plate-model coordinate reference](paleocoordinates/README.md) reconstructs 21 named or regional locations with two pinned published rotation scenarios, spanning 65–70 Ma. The source-linked site register and derived results preserve invalid polygon ages and distinct reference frames. The conditional five-hole Range comparison is a diagnostic only, not a calibrated geographic match. The offline consistency test is registered in `check.py`.
+
 ## Impact energy and material budget
 
 [Energy and material budget](energy-budget/README.md) connects initial collision kinetic energy to source-specific wave energies, crater melt and local free-water enthalpy analogues, sulfur/carbon mineral-equivalent inventories and kinetic-only ejecta feasibility screens. Source cases and transfer histories remain distinct; a complete partition is not yet supported. The offline calculation and unit tests are registered in `check.py`.
