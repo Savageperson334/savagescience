@@ -22,6 +22,54 @@ fractions above 0.2 m/s, not instantaneous tsunami speed. Tabor native
 control (DOI 10.1594/PANGAEA.909529) is 12-record equal-mean TREFHT,
 not impact heating.
 
+## Heat from the reports (evidence layer)
+
+Collection **12 · Heat | from the reports** replaces the illustrative heat
+shell, which is now hidden by default (collection 03, kept for sensitivity
+tests). It shows what Reports 12–15 found, not adjustable guesses:
+
+- **Peak heat** (kW/m²) by distance from the crater and degrees off the
+  asteroid's path, from Report 12's debris-mass-flux fit
+  (`../experiments/heat-pulse/uprange.py`, built on the Morgan et al. 2013
+  curves for a 45° impact). Low and high estimates differ only behind the
+  impact, where no curve is published.
+- **Unknown stays unknown.** The curves cover 2,000–8,000 km from the crater.
+  Nearer and farther the shell is grey (`show_unknown_heat`), not filled in.
+- **Onset** is when ejecta launched at 30° re-enters the air, as in the
+  first-day timeline. The pulse's length is display only: a triangle with the
+  published curves' median peak and dose (about 3.4 min; they range 1.4–12.7).
+- **Placed in the right frame.** The directions are measured in the crater
+  block's present-day frame. `scene_frame.py` (pyGPlates) finds the rotation
+  onto the 66 Ma globe; local north at the crater turns 13° clockwise in
+  PALEOMAP (11° in Seton), so a southwest path appears at about 238° on the
+  globe. The rotation puts the crater exactly on the atlas position.
+
+Controls on **SIM CONTROLS** (all live, no rebuild):
+
+| Control | Values |
+|---|---|
+| `travel_direction` | 0 southwest (Collins et al. 2020; best supported), 1 northwest, 2 northeast. The chosen path's line lights up in collection 13. |
+| `heat_estimate` | 0 low, 1 high; values between blend |
+| `heat_view` | 0 the pulse over time, 1 a map of peak heat |
+| `show_unknown_heat` | 1 grey where no estimate exists, 0 hidden |
+| `evidence_pulse_s`, `evidence_display_kW_m2` | display only |
+
+Brighter emission marks heat at or above 8 kW/m², Report 12's ignition
+screen. Report 14's fuel fits are stricter: at Tanis a southwest path gives
+3.6–17.4 kW/m² here, yet dry litter stays unlit.
+
+**Tanis** and a new **antipode** marker carry the first-day timeline
+(`first_day_timeline`, also in the Text Editor as FIRST_DAY_TIMELINE.txt)
+and the peak heat for each path. Its events within the three hours are
+timeline markers, so scrubbing stops at them. Most strengths there remain
+unknown and are labelled so.
+
+![Peak heat if the asteroid travelled southwest (top left) or northwest (top right), high estimate; the pulse 15 minutes after impact for the same two paths (bottom). Grey: no published estimate.](evidence-heat.png)
+
+Rebuild the tables with `python prepare_evidence.py > evidence.json` (NumPy);
+`python scene_frame.py <plate-cache> > scene-frame.json` needs pyGPlates and
+the pinned plate files of `../reference/paleocoordinates`.
+
 ## Edit and rebuild
 
 - Live custom properties: radial relief, heat fraction/duration/speed/delay,
@@ -80,6 +128,12 @@ Source data preserved; existing atlas/source model branch prerequisite.
 
     python test_model.py
     blender -b Chicxulub.blend --python verify_blend.py
+
+The evidence layer was built, reopened, verified and rendered with Blender 4.3.0
+run as a Python module (`bpy`, NumPy 1.26) on 19 December 2026. `verify_blend.py`
+also checks its attributes and controls, that switching `travel_direction`
+lights exactly one path, the Tanis timeline markers, and that Tanis gets less
+than 8 kW/m² on a southwest path (low estimate) and more on a northwest one.
 
 The reference 1° scene was generated, reopened and rendered with Blender
 4.3.2; Blender 5.x has not been directly tested here. The model tests

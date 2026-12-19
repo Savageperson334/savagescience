@@ -1,0 +1,93 @@
+{
+ "age_ma": 66.0,
+ "crater_modern": [
+  21.3,
+  -89.5
+ ],
+ "pygplates": "1.1.0",
+ "frame": "columns: crater-frame x, y, z axes expressed in absolute 66 Ma coordinates",
+ "assets": {
+  "PALEOMAP_PlateModel.rot": {
+   "bytes": 80411,
+   "git_blob_sha1": "3516689abb5e0e950542de12fc03cff3de31bf3b",
+   "sha256": "e9f86ee5a64917fb01695d3461fc19fde20437f3b5c4520a696f72c42d36c2b8"
+  },
+  "PALEOMAP_PlatePolygons.gpml": {
+   "bytes": 5398873,
+   "git_blob_sha1": "869702f051cf88f1537f935ef48c70ef69b9bc55",
+   "sha256": "5f5656c3a8be580bbb28af00b60248126b24438f099835b62f6c4ddd130137a3"
+  },
+  "Seton_etal_ESR2012_2012.1.rot": {
+   "bytes": 408506,
+   "git_blob_sha1": "dffa8e731a7c4d7451c1861cc16e9bac2c64eb55",
+   "sha256": "3cc55ff7c3f302b984b79820d01f38103c1996e446fad7b6db8d24241e81b971"
+  },
+  "Seton_etal_ESR2012_StaticPolygons_2012.1.gpmlz": {
+   "bytes": 1319130,
+   "git_blob_sha1": "51213c51a83093dfd70d0baee715e639c07f9f51",
+   "sha256": "535db4d1eca1e7d82f2f0ccd8bdbc893be6d663bea86bdbc64fac220ba1ac961"
+  }
+ },
+ "models": {
+  "scotese2016_m15g60_v2d3": {
+   "crater_plate_id": 205,
+   "crater_to_scene_matrix": [
+    [
+     0.9551785758909259,
+     -0.23673227808613553,
+     0.177740588136566
+    ],
+    [
+     0.21657857763397534,
+     0.9681536506959344,
+     0.12558753263831543
+    ],
+    [
+     -0.20181082198194406,
+     -0.08146371680867755,
+     0.9760307653832889
+    ]
+   ],
+   "crater_on_globe": [
+    25.391410608430043,
+    -71.08279527817373
+   ],
+   "atlas_crater": [
+    25.391410608430043,
+    -71.08279527817373
+   ],
+   "km_from_atlas_crater": 0.0,
+   "north_turns_clockwise_deg": 12.95
+  },
+  "seton2012_2012.1": {
+   "crater_plate_id": 205,
+   "crater_to_scene_matrix": [
+    [
+     0.9501648170319317,
+     -0.27373578945506927,
+     0.14918290131944523
+    ],
+    [
+     0.25966031779123944,
+     0.9597313347780874,
+     0.10720207278604704
+    ],
+    [
+     -0.1725205490346871,
+     -0.06312275830857189,
+     0.9829812701899713
+    ]
+   ],
+   "crater_on_globe": [
+    24.486269749745855,
+    -69.61867536757951
+   ],
+   "atlas_crater": [
+    24.486269749745855,
+    -69.61867536757951
+   ],
+   "km_from_atlas_crater": 0.0,
+   "north_turns_clockwise_deg": 10.96
+  }
+ }
+}

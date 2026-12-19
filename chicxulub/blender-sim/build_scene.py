@@ -16,6 +16,7 @@ def options():
     p=argparse.ArgumentParser()
     p.add_argument('--config',type=Path,default=HERE/'scenario.json')
     p.add_argument('--data',type=Path,default=HERE/'data.json.gz')
+    p.add_argument('--evidence',type=Path,default=HERE/'evidence.json')
     p.add_argument('--output',type=Path,default=HERE/'Chicxulub.blend')
     return p.parse_args(sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else [])
 
@@ -127,6 +128,55 @@ def pulse_mat(ctrl,kind):
     out=n.new('ShaderNodeOutputMaterial');l.new(mix.outputs[0],out.inputs[0])
     layout_nodes(n);return m
 
+DIRECTIONS=['southwest','northwest','northeast']   # travel_direction 0, 1, 2
+
+def evidence_mat(ctrl,litter):
+    """Peak heat from the reports (kW/m2) for the chosen path and estimate, as a timed pulse or a map."""
+    m=bpy.data.materials.new('Heat from the reports | procedural shader');m.use_nodes=True
+    if hasattr(m,'surface_render_method'):m.surface_render_method='DITHERED'
+    n=m.node_tree.nodes;n.clear();l=m.node_tree.links
+    direction=driven_value(n,ctrl,'travel_direction');e=mathnode(n,l,'MINIMUM',mathnode(n,l,'MAXIMUM',driven_value(n,ctrl,'heat_estimate'),0.),1.)
+    peak=None
+    for k,name in enumerate(DIRECTIONS):
+        w=mathnode(n,l,'COMPARE',direction,float(k),label=f'{name} chosen');w.node.inputs[2].default_value=.5
+        lo,hi=attr(n,f'peak_kW_m2_{name}_low'),attr(n,f'peak_kW_m2_{name}_high')
+        v=mathnode(n,l,'ADD',lo,mathnode(n,l,'MULTIPLY',e,mathnode(n,l,'SUBTRACT',hi,lo)))
+        v=mathnode(n,l,'MULTIPLY',w,v);peak=v if peak is None else mathnode(n,l,'ADD',peak,v)
+    t=time_value(n,ctrl);duration=mathnode(n,l,'MAXIMUM',driven_value(n,ctrl,'evidence_pulse_s'),1.)
+    u=mathnode(n,l,'DIVIDE',mathnode(n,l,'SUBTRACT',t,attr(n,'heat_onset_s')),duration)
+    tri=mathnode(n,l,'MAXIMUM',0.,mathnode(n,l,'SUBTRACT',1.,mathnode(n,l,'ABSOLUTE',mathnode(n,l,'SUBTRACT',mathnode(n,l,'MULTIPLY',u,2.),1.))))
+    flux=mathnode(n,l,'MULTIPLY',peak,tri,label='Incident flux kW/m² (display pulse)')
+    view=mathnode(n,l,'MINIMUM',mathnode(n,l,'MAXIMUM',driven_value(n,ctrl,'heat_view'),0.),1.)
+    shown=mathnode(n,l,'ADD',flux,mathnode(n,l,'MULTIPLY',view,mathnode(n,l,'SUBTRACT',peak,flux)),label='Shown kW/m²')
+    value=mathnode(n,l,'MINIMUM',1.,mathnode(n,l,'DIVIDE',shown,mathnode(n,l,'MAXIMUM',driven_value(n,ctrl,'evidence_display_kW_m2'),.1)))
+    ramp=n.new('ShaderNodeValToRGB');l.new(value,ramp.inputs[0]);cr=ramp.color_ramp
+    cr.elements[0].position=0.;cr.elements[0].color=(.30,.02,.0,1.);cr.elements[1].position=1.;cr.elements[1].color=(1.,.86,.42,1.)
+    mid=cr.elements.new(.45);mid.color=(1.,.24,.02,1.)
+    ignite=mathnode(n,l,'GREATER_THAN',shown,litter-1e-6,label=f'≥ {litter:g} kW/m²: passes Report 12 ignition screen (Report 14 fuel fits are stricter)')
+    strength=mathnode(n,l,'ADD',1.2,mathnode(n,l,'MULTIPLY',ignite,2.5))
+    em=n.new('ShaderNodeEmission');l.new(ramp.outputs['Color'],em.inputs['Color']);l.new(strength,em.inputs['Strength'])
+    known=attr(n,'heat_known')
+    opacity=mathnode(n,l,'MULTIPLY',mathnode(n,l,'MULTIPLY',value,.8),known)
+    tr=n.new('ShaderNodeBsdfTransparent');mix=n.new('ShaderNodeMixShader')
+    l.new(opacity,mix.inputs[0]);l.new(tr.outputs[0],mix.inputs[1]);l.new(em.outputs[0],mix.inputs[2])
+    grey=n.new('ShaderNodeEmission');grey.inputs['Color'].default_value=(.42,.44,.48,1.);grey.inputs['Strength'].default_value=.5;grey.label='No published estimate'
+    unknown=mathnode(n,l,'MULTIPLY',mathnode(n,l,'MULTIPLY',driven_value(n,ctrl,'show_unknown_heat'),.22),mathnode(n,l,'SUBTRACT',1.,known))
+    mix2=n.new('ShaderNodeMixShader');l.new(unknown,mix2.inputs[0]);l.new(mix.outputs[0],mix2.inputs[1]);l.new(grey.outputs[0],mix2.inputs[2])
+    out=n.new('ShaderNodeOutputMaterial');l.new(mix2.outputs[0],out.inputs[0])
+    layout_nodes(n);return m
+
+def path_mat(ctrl,k,name):
+    m=material(f'Travel path | {name}',(.95,.95,.9),1.)
+    bsdf=m.node_tree.nodes.get('Principled BSDF');bsdf.inputs['Base Color'].default_value=(.03,.03,.03,1.)
+    socket=bsdf.inputs['Emission Strength']
+    d=socket.driver_add('default_value').driver;d.type='SCRIPTED'
+    v=d.variables.new();v.name='d';v.type='SINGLE_PROP';v.targets[0].id=ctrl;v.targets[0].data_path='["travel_direction"]'
+    d.expression=f'6.0 if abs(d-{k})<0.5 else 0.15';return m
+
+def timeline_text(rows,site):
+    fmt=lambda r:(f"{r['start_min']:g}" if r['start_min'] is not None else '?')+('' if r['end_min'] is None else f"-{r['end_min']:g}")
+    return '\n'.join(f"{fmt(r)} min · {r['hazard']}: {r['event']} · {r['strength'] or 'strength unknown'} [{r['strength_class']}]" for r in rows if r['site']==site)
+
 def relief_nodes(ctrl,radius):
     g=bpy.data.node_groups.new('Radial relief from native elevation_m','GeometryNodeTree')
     g.interface.new_socket(name='Geometry',in_out='INPUT',socket_type='NodeSocketGeometry')
@@ -184,6 +234,7 @@ def build(args):
     dem=np.frombuffer(base64.b64decode(data['grids'][str(cfg['dem_file_age_Ma'])]['values']),dtype='<i2').reshape(181,361)
     z=dem[np.rint(lat+90).astype(int),np.rint(lon+180).astype(int)].astype(float)
     f=model.fields(lat,lon,area,source,cfg)
+    ev=json.loads(args.evidence.read_text());E=model.evidence_fields(lat,lon,ev,cfg['plate_model'])
     c0=coll(scene,'00 · EDIT SIM CONTROLS');ctrl=bpy.data.objects.new('SIM CONTROLS — Object Properties',None);c0.objects.link(ctrl);ctrl.empty_display_size=.5
     h=cfg['heat'];front=cfg['fronts']
     for key,value,lo,hi,desc in [
@@ -196,8 +247,16 @@ def build(args):
         ('heat_display_W_m2',float(h['display_scale_W_m2']),1.,1e6,'Color/opacity display scale; no physics change'),
         ('surface_speed_km_s',front['surface_speed_km_s'],.01,20.,'Illustrative constant surface propagation speed'),
         ('air_speed_km_s',front['air_speed_km_s'],.01,5.,'Illustrative constant air propagation speed'),
-        ('front_width_s',float(front['display_width_s']),1.,3000.,'Display half-width only')]:
+        ('front_width_s',float(front['display_width_s']),1.,3000.,'Display half-width only'),
+        ('travel_direction',0,0,2,'Asteroid travel direction for the heat from the reports: 0 southwest (best supported), 1 northwest, 2 northeast'),
+        ('heat_estimate',0.,0.,1.,'0 low, 1 high estimate of heat behind the impact (Report 12); values between blend'),
+        ('heat_view',0.,0.,1.,'0 heat pulse over time, 1 map of peak heat'),
+        ('show_unknown_heat',1.,0.,1.,'1 shows grey where no published heat estimate exists (under 2000 km or over 8000 km from the crater)'),
+        ('evidence_pulse_s',float(ev['pulse']['display_triangle_s']),10.,2000.,'Display pulse length: triangle with the published curves\' median peak and dose; not a modelled duration'),
+        ('evidence_display_kW_m2',50.,1.,500.,'Colour scale for the heat from the reports; no physics change')]:
         prop(ctrl,key,value,lo,hi,desc)
+    ctrl['travel_direction_names']='0 southwest (Collins et al. 2020, best supported) | 1 northwest (Schultz & D\'Hondt 1996) | 2 northeast (Hildebrand et al. 1998)'
+    ctrl['evidence_status']='Heat from the reports: Report 12 peak heat by distance and angle off the path (Morgan et al. 2013 curves, 45 degree impact), 2000-8000 km only; onset when ejecta re-enters at 30 degree launch; pulse shape is display only'
     ctrl['science_status']='Exploratory forcing; no coupled hydrocode or predicted global fire map'
     ctrl['plate_frame']=cfg['plate_model'];ctrl['terrain_age_note']='PaleoDEM filename 65/70 Ma; internal 66/69 age labels; provisional overlay'
     ctrl['initial_energy_J']=cfg['impact_energy_J'];ctrl['baked_ejecta_seconds_per_frame']=cfg['seconds_per_frame']
@@ -219,7 +278,18 @@ def build(args):
         obj=mesh_obj(kind+' shell',verts,faces,c);scalar(obj.data,'native_elevation_m',z)
         scalar(obj.data,'distance_km',f['distance_km']);scalar(obj.data,'full_budget_fluence_J_m2',f['full_budget_fluence_J_m2'])
         apply_relief(obj,g,ctrl,.018+i*.01);obj.data.materials.append(pulse_mat(ctrl,kind))
-        if kind!='Heat':c.hide_viewport=True;c.hide_render=True
+        c.hide_viewport=True;c.hide_render=True   # superseded by the heat from the reports; kept for sensitivity tests
+    c=coll(scene,'12 · Heat | from the reports (Reports 12-15)')
+    obj=mesh_obj('Heat from the reports shell',verts,faces,c);scalar(obj.data,'native_elevation_m',z)
+    for name,arr in E.items():scalar(obj.data,name,arr)
+    for name,arr in E.items():scalar(terrain.data,'evidence_'+name,arr)
+    apply_relief(obj,g,ctrl,.02);obj.data.materials.append(evidence_mat(ctrl,ev['heat']['litter_ignites_kW_m2']))
+    M=ev['frame'][cfg['plate_model']]['matrix'];c=coll(scene,'13 · Proposed travel directions')
+    for k,name in enumerate(DIRECTIONS):
+        p=ev['paths']['proposals'][name]
+        la,lo=model.to_scene(*model.destination(ev['paths']['crater_modern'],p['bearing_deg'],np.linspace(0,1800,46)),M)
+        o=orbit_curve(f'Travel {name} ({p["source"]})',model.unit(la,lo)*(Rb+.14),c,path_mat(ctrl,k,name))
+        o.data.bevel_depth=.022;o['travel_direction_index']=k;o['bearing_in_crater_frame_deg']=p['bearing_deg']
     c=coll(scene,'06 · Ejecta tracers | gravity-only');paths=coll(scene,'07 · Ejecta paths (future trajectories)');paths.hide_viewport=True;paths.hide_render=True
     mat=material('Ejecta warm tracer',(1,.42,.06),3);pathmat=material('Trajectory line',(.5,.20,.05),.6)
     ballistic_summary=[];e=cfg['ejecta'];spf=cfg['seconds_per_frame']
@@ -251,6 +321,15 @@ def build(args):
         cu=bpy.data.curves.new(s['name']+' label','FONT');cu.body=s['name'];cu.size=.16;cu.align_x='CENTER'
         label=bpy.data.objects.new(s['name']+' label',cu);labs.objects.link(label);label.location=n*(Rb+.36)
         label.rotation_euler=Vector(n).to_track_quat('Z','Y').to_euler();cu.materials.append(mats[s['category']])
+    # First-day timeline on Tanis and the antipode; heat there for each path from the evidence layer.
+    anti=(-source[0],(source[1]+360)%360-180);amat=material('Site | Antipode',(.85,.85,.95),.8)
+    o=sphere('Antipode of the crater',model.unit(*anti)*(Rb+.20),.075,amat,sites);o['lat_lon']=list(anti)
+    for site,objname in (('Tanis','Tanis'),('Antipode','Antipode of the crater')):
+        o=scene.objects[objname];o['first_day_timeline']=timeline_text(ev['timeline'],site)
+        here=model.evidence_fields(np.atleast_1d(o['lat_lon'][0]),np.atleast_1d(o['lat_lon'][1]),ev,cfg['plate_model'])
+        o['heat_known_here']=bool(here['heat_known'][0])
+        for name in DIRECTIONS:o[f'peak_heat_kW_m2_{name}']=[round(float(here[f'peak_kW_m2_{name}_{c}'][0]),1) for c in ('low','high')]
+        scene[f'{site.lower()}_crater_frame_km']=float(here['crater_frame_distance_km'][0])
     # Separate native field globe for Range. No site alignment or simultaneity claimed.
     c=coll(scene,'10 · Range tsunami native grid — solo view');c.hide_render=True;c.hide_viewport=True
     vs=[];fs=[];cs=[]
@@ -285,6 +364,9 @@ def build(args):
     scene.frame_start=1;scene.frame_end=1+math.ceil(cfg['end_time_s']/spf);scene.render.fps=24
     for sec in (0,60,300,600,900,1800,3600,7200,10800):
         if sec<=cfg['end_time_s']:scene.timeline_markers.new(f'T+{sec/60:g} min',frame=round(1+sec/spf))
+    for r in ev['timeline']:
+        if r['start_min'] is not None and r['start_min']*60<=cfg['end_time_s']:
+            scene.timeline_markers.new(f"{r['site']} · {r['event']}",frame=round(1+r['start_min']*60/spf))
     scene.frame_set(round(1+cfg['start_view_time_s']/spf))
     bpy.ops.object.select_all(action='DESELECT');ctrl.select_set(True);bpy.context.view_layer.objects.active=ctrl
     for screen in bpy.data.screens:
@@ -292,13 +374,18 @@ def build(args):
             if ar.type=='VIEW_3D':
                 sp=ar.spaces.active;sp.region_3d.view_distance=30;sp.region_3d.view_location=(0,0,0);sp.region_3d.view_rotation=cam.rotation_euler.to_quaternion();sp.shading.type='MATERIAL';sp.shading.color_type='MATERIAL';sp.overlay.show_floor=False
     # Embedded configuration and source metadata are inspectable in Text Editor.
-    for name,body in [('SCENARIO.json',json.dumps(cfg,indent=2)),('PROVENANCE.json',json.dumps(data['provenance'],indent=2)),('EJECTA_DIAGNOSTICS.json',json.dumps(ballistic_summary,indent=2)),('READ ME.txt',(HERE/'README.md').read_text())]:
+    for name,body in [('SCENARIO.json',json.dumps(cfg,indent=2)),('PROVENANCE.json',json.dumps(data['provenance'],indent=2)),('EJECTA_DIAGNOSTICS.json',json.dumps(ballistic_summary,indent=2)),
+                      ('FIRST_DAY_TIMELINE.txt','\n\n'.join(s+'\n'+timeline_text(ev['timeline'],s) for s in ('Tanis','Antipode'))),
+                      ('EVIDENCE.json',json.dumps({k:v for k,v in ev.items() if k in ('paths','pulse','checks')}|dict(heat_basis=ev['heat']['basis'],frame=ev['frame'][cfg['plate_model']]),indent=2)),('READ ME.txt',(HERE/'README.md').read_text())]:
         bpy.data.texts.new(name).write(body)
     # Explicit validation before saving.
     assert math.isclose(float(np.sum(f['heat_fluence_J_m2']*area)),cfg['impact_energy_J']*h['surface_energy_fraction'],rel_tol=1e-12)
     assert len(terrain.data.vertices)==len(lat)
     assert max(x['energy_relative_drift'] for x in ballistic_summary)<1e-4
     scene['heat_energy_integral_J']=float(np.sum(f['heat_fluence_J_m2']*area))
+    known=E['heat_known']>0
+    assert np.all(E['peak_kW_m2_southwest_low'][~known]==0) and np.all(E['peak_kW_m2_southwest_low'][known]>0)
+    scene['heat_known_area_fraction']=float(np.sum(area[known])/np.sum(area))
     scene['maximum_ballistic_energy_relative_drift']=max(x['energy_relative_drift'] for x in ballistic_summary)
     args.output.parent.mkdir(parents=True,exist_ok=True);bpy.ops.wm.save_as_mainfile(filepath=str(args.output.resolve()),compress=True)
     print('Built',len(lat),'terrain nodes;',len(ballistic_summary),'tracers;',len(sites.objects),'mapped evidence markers.')
