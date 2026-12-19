@@ -75,3 +75,16 @@ stored initial-scenario attributes do not silently update. Do not interpret
 exaggerated relief or marker positions as precise paleoelevation.
 
 Source data preserved; existing atlas/source model branch prerequisite.
+
+## Verification
+
+    python test_model.py
+    blender -b Chicxulub.blend --python verify_blend.py
+
+The reference 1° scene was generated, reopened and rendered with Blender
+4.3.2; Blender 5.x has not been directly tested here. The model tests
+check spherical area, face orientation, pulse energy and ballistic return
+and convergence. The saved-file check verifies the live relief driver
+and recorded energy diagnostics. Generated .blend and gzip are excluded
+from Git; the portable export includes them. A passing result checks
+implementation, not real event accuracy.
