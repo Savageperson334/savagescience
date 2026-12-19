@@ -52,6 +52,7 @@ JOBS = [  # command, script, committed results (None: rely on the script's own a
     (PY, 'experiments/fire-direction/burn-share.py', 'experiments/fire-direction/burn-share-results.json'),
     (PY, 'experiments/fossil-tree/fossil-tree.py', 'experiments/fossil-tree/fossil-tree-results.json'),
     (PY, 'experiments/ignition/ignition.py', 'experiments/ignition/ignition-results.json'),
+    (PY, 'experiments/plate-frames/plate-frames.py', 'experiments/plate-frames/plate-frames-results.json'),
     (PY, 'experiments/sulfur-isotopes/test_audit.py', None),
     (PY, 'experiments/sulfur-isotopes/formula.py', 'experiments/sulfur-isotopes/formula-results.json'),
     (PY, 'experiments/first-day/timeline.py', 'experiments/first-day/timeline-results.json'),

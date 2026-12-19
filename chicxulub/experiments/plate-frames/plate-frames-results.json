@@ -1,0 +1,702 @@
+{
+ "geometries": {
+  "Reports 08-14": {
+   "note": "El Rosario moved 300 km toward 125 deg (Reports 08-14)",
+   "sites": {
+    "El Rosario": {
+     "lat_lon": [
+      28.489,
+      -113.216
+     ],
+     "bearing_deg": 293.3,
+     "distance_km": 2517
+    },
+    "Tanis": {
+     "lat_lon": [
+      45.9,
+      -104.0
+     ],
+     "bearing_deg": 337.7,
+     "distance_km": 3036
+    },
+    "Madrid East South": {
+     "lat_lon": [
+      37.12,
+      -104.64
+     ],
+     "bearing_deg": 323.6,
+     "distance_km": 2286
+    },
+    "Berwind Canyon": {
+     "lat_lon": [
+      37.3,
+      -104.6
+     ],
+     "bearing_deg": 324.0,
+     "distance_km": 2298
+    },
+    "Clear Creek North": {
+     "lat_lon": [
+      37.15,
+      -104.53
+     ],
+     "bearing_deg": 323.9,
+     "distance_km": 2281
+    },
+    "Mud Buttes": {
+     "lat_lon": [
+      46.0,
+      -103.8
+     ],
+     "bearing_deg": 338.0,
+     "distance_km": 3038
+    },
+    "Rock Creek East": {
+     "lat_lon": [
+      49.05,
+      -106.6
+     ],
+     "bearing_deg": 338.0,
+     "distance_km": 3437
+    },
+    "Wood Mountain Creek": {
+     "lat_lon": [
+      49.42,
+      -106.33
+     ],
+     "bearing_deg": 338.6,
+     "distance_km": 3461
+    }
+   },
+   "direction": {
+    "low": {
+     "allowed_if_interior_did_not_burn": [
+      [
+       212,
+       239
+      ]
+     ],
+     "allowed_if_interior_burned": [
+      [
+       262,
+       15
+      ]
+     ],
+     "share_of_proposal_sector_fitting_interior_did_not_burn": {
+      "southwest": 0.62,
+      "northeast": 0.0,
+      "northwest": 0.0
+     },
+     "tanis_lit_on_southwest": false
+    },
+    "high": {
+     "allowed_if_interior_did_not_burn": [
+      [
+       199,
+       223
+      ]
+     ],
+     "allowed_if_interior_burned": [
+      [
+       255,
+       28
+      ]
+     ],
+     "share_of_proposal_sector_fitting_interior_did_not_burn": {
+      "southwest": 0.47,
+      "northeast": 0.0,
+      "northwest": 0.0
+     },
+     "tanis_lit_on_southwest": false
+    }
+   }
+  },
+  "PALEOMAP, Report coordinates": {
+   "note": "El Rosario from the model (plate 105)",
+   "sites": {
+    "El Rosario": {
+     "lat_lon": [
+      26.778,
+      -112.691
+     ],
+     "bearing_deg": 289.1,
+     "distance_km": 2429
+    },
+    "Tanis": {
+     "lat_lon": [
+      45.456,
+      -104.834
+     ],
+     "bearing_deg": 336.1,
+     "distance_km": 3028
+    },
+    "Madrid East South": {
+     "lat_lon": [
+      36.674,
+      -105.431
+     ],
+     "bearing_deg": 321.5,
+     "distance_km": 2300
+    },
+    "Berwind Canyon": {
+     "lat_lon": [
+      36.854,
+      -105.392
+     ],
+     "bearing_deg": 321.9,
+     "distance_km": 2312
+    },
+    "Clear Creek North": {
+     "lat_lon": [
+      36.704,
+      -105.322
+     ],
+     "bearing_deg": 321.7,
+     "distance_km": 2296
+    },
+    "Mud Buttes": {
+     "lat_lon": [
+      45.556,
+      -104.636
+     ],
+     "bearing_deg": 336.5,
+     "distance_km": 3029
+    },
+    "Rock Creek East": {
+     "lat_lon": [
+      48.599,
+      -107.429
+     ],
+     "bearing_deg": 336.6,
+     "distance_km": 3428
+    },
+    "Wood Mountain Creek": {
+     "lat_lon": [
+      48.97,
+      -107.163
+     ],
+     "bearing_deg": 337.3,
+     "distance_km": 3452
+    }
+   },
+   "direction": {
+    "low": {
+     "allowed_if_interior_did_not_burn": [
+      [
+       207,
+       237
+      ]
+     ],
+     "allowed_if_interior_burned": [
+      [
+       260,
+       11
+      ]
+     ],
+     "share_of_proposal_sector_fitting_interior_did_not_burn": {
+      "southwest": 0.69,
+      "northeast": 0.0,
+      "northwest": 0.0
+     },
+     "tanis_lit_on_southwest": false
+    },
+    "high": {
+     "allowed_if_interior_did_not_burn": [
+      [
+       193,
+       221
+      ]
+     ],
+     "allowed_if_interior_burned": [
+      [
+       253,
+       25
+      ]
+     ],
+     "share_of_proposal_sector_fitting_interior_did_not_burn": {
+      "southwest": 0.42,
+      "northeast": 0.0,
+      "northwest": 0.0
+     },
+     "tanis_lit_on_southwest": false
+    }
+   },
+   "change_from_reports": {
+    "El Rosario": {
+     "bearing_deg": -4.2,
+     "distance_km": -88
+    },
+    "Tanis": {
+     "bearing_deg": -1.6,
+     "distance_km": -8
+    },
+    "Madrid East South": {
+     "bearing_deg": -2.1,
+     "distance_km": 14
+    },
+    "Berwind Canyon": {
+     "bearing_deg": -2.1,
+     "distance_km": 14
+    },
+    "Clear Creek North": {
+     "bearing_deg": -2.2,
+     "distance_km": 15
+    },
+    "Mud Buttes": {
+     "bearing_deg": -1.5,
+     "distance_km": -9
+    },
+    "Rock Creek East": {
+     "bearing_deg": -1.4,
+     "distance_km": -9
+    },
+    "Wood Mountain Creek": {
+     "bearing_deg": -1.3,
+     "distance_km": -9
+    }
+   }
+  },
+  "PALEOMAP, catalogue coordinates": {
+   "note": "El Rosario from the model (plate 105)",
+   "sites": {
+    "El Rosario": {
+     "lat_lon": [
+      26.778,
+      -112.691
+     ],
+     "bearing_deg": 289.1,
+     "distance_km": 2429
+    },
+    "Tanis": {
+     "lat_lon": [
+      45.456,
+      -104.834
+     ],
+     "bearing_deg": 336.1,
+     "distance_km": 3028
+    },
+    "Madrid East South": {
+     "lat_lon": [
+      36.677,
+      -105.415
+     ],
+     "bearing_deg": 321.5,
+     "distance_km": 2300
+    },
+    "Berwind Canyon": {
+     "lat_lon": [
+      36.869,
+      -105.401
+     ],
+     "bearing_deg": 321.9,
+     "distance_km": 2314
+    },
+    "Clear Creek North": {
+     "lat_lon": [
+      37.324,
+      -108.472
+     ],
+     "bearing_deg": 318.5,
+     "distance_km": 2551
+    },
+    "Mud Buttes": {
+     "lat_lon": [
+      45.583,
+      -104.615
+     ],
+     "bearing_deg": 336.5,
+     "distance_km": 3031
+    },
+    "Rock Creek East": {
+     "lat_lon": [
+      49.582,
+      -107.717
+     ],
+     "bearing_deg": 337.3,
+     "distance_km": 3530
+    },
+    "Wood Mountain Creek": {
+     "lat_lon": [
+      49.063,
+      -107.18
+     ],
+     "bearing_deg": 337.4,
+     "distance_km": 3461
+    }
+   },
+   "direction": {
+    "low": {
+     "allowed_if_interior_did_not_burn": [
+      [
+       207,
+       236
+      ]
+     ],
+     "allowed_if_interior_burned": [
+      [
+       260,
+       11
+      ]
+     ],
+     "share_of_proposal_sector_fitting_interior_did_not_burn": {
+      "southwest": 0.67,
+      "northeast": 0.0,
+      "northwest": 0.0
+     },
+     "tanis_lit_on_southwest": false
+    },
+    "high": {
+     "allowed_if_interior_did_not_burn": [
+      [
+       193,
+       221
+      ]
+     ],
+     "allowed_if_interior_burned": [
+      [
+       253,
+       25
+      ]
+     ],
+     "share_of_proposal_sector_fitting_interior_did_not_burn": {
+      "southwest": 0.42,
+      "northeast": 0.0,
+      "northwest": 0.0
+     },
+     "tanis_lit_on_southwest": false
+    }
+   },
+   "change_from_reports": {
+    "El Rosario": {
+     "bearing_deg": -4.2,
+     "distance_km": -88
+    },
+    "Tanis": {
+     "bearing_deg": -1.6,
+     "distance_km": -8
+    },
+    "Madrid East South": {
+     "bearing_deg": -2.1,
+     "distance_km": 14
+    },
+    "Berwind Canyon": {
+     "bearing_deg": -2.1,
+     "distance_km": 16
+    },
+    "Clear Creek North": {
+     "bearing_deg": -5.4,
+     "distance_km": 270
+    },
+    "Mud Buttes": {
+     "bearing_deg": -1.5,
+     "distance_km": -7
+    },
+    "Rock Creek East": {
+     "bearing_deg": -0.7,
+     "distance_km": 93
+    },
+    "Wood Mountain Creek": {
+     "bearing_deg": -1.2,
+     "distance_km": 0
+    }
+   }
+  },
+  "Seton, Report coordinates": {
+   "note": "model has no 66 Ma El Rosario (polygon_not_valid_at_age); Reports 08-14 position kept",
+   "sites": {
+    "El Rosario": {
+     "lat_lon": [
+      28.489,
+      -113.216
+     ],
+     "bearing_deg": 293.3,
+     "distance_km": 2517
+    },
+    "Tanis": {
+     "lat_lon": [
+      45.9,
+      -104.0
+     ],
+     "bearing_deg": 337.7,
+     "distance_km": 3036
+    },
+    "Madrid East South": {
+     "lat_lon": [
+      37.12,
+      -104.64
+     ],
+     "bearing_deg": 323.6,
+     "distance_km": 2286
+    },
+    "Berwind Canyon": {
+     "lat_lon": [
+      37.3,
+      -104.6
+     ],
+     "bearing_deg": 324.0,
+     "distance_km": 2298
+    },
+    "Clear Creek North": {
+     "lat_lon": [
+      37.15,
+      -104.53
+     ],
+     "bearing_deg": 323.9,
+     "distance_km": 2281
+    },
+    "Mud Buttes": {
+     "lat_lon": [
+      46.0,
+      -103.8
+     ],
+     "bearing_deg": 338.0,
+     "distance_km": 3038
+    },
+    "Rock Creek East": {
+     "lat_lon": [
+      49.05,
+      -106.6
+     ],
+     "bearing_deg": 338.0,
+     "distance_km": 3437
+    },
+    "Wood Mountain Creek": {
+     "lat_lon": [
+      49.42,
+      -106.33
+     ],
+     "bearing_deg": 338.6,
+     "distance_km": 3461
+    }
+   },
+   "direction": {
+    "low": {
+     "allowed_if_interior_did_not_burn": [
+      [
+       212,
+       239
+      ]
+     ],
+     "allowed_if_interior_burned": [
+      [
+       262,
+       15
+      ]
+     ],
+     "share_of_proposal_sector_fitting_interior_did_not_burn": {
+      "southwest": 0.62,
+      "northeast": 0.0,
+      "northwest": 0.0
+     },
+     "tanis_lit_on_southwest": false
+    },
+    "high": {
+     "allowed_if_interior_did_not_burn": [
+      [
+       199,
+       223
+      ]
+     ],
+     "allowed_if_interior_burned": [
+      [
+       255,
+       28
+      ]
+     ],
+     "share_of_proposal_sector_fitting_interior_did_not_burn": {
+      "southwest": 0.47,
+      "northeast": 0.0,
+      "northwest": 0.0
+     },
+     "tanis_lit_on_southwest": false
+    }
+   },
+   "change_from_reports": {
+    "El Rosario": {
+     "bearing_deg": -0.0,
+     "distance_km": 0
+    },
+    "Tanis": {
+     "bearing_deg": -0.0,
+     "distance_km": 0
+    },
+    "Madrid East South": {
+     "bearing_deg": 0.0,
+     "distance_km": 0
+    },
+    "Berwind Canyon": {
+     "bearing_deg": 0.0,
+     "distance_km": 0
+    },
+    "Clear Creek North": {
+     "bearing_deg": -0.0,
+     "distance_km": 0
+    },
+    "Mud Buttes": {
+     "bearing_deg": 0.0,
+     "distance_km": 0
+    },
+    "Rock Creek East": {
+     "bearing_deg": -0.0,
+     "distance_km": 0
+    },
+    "Wood Mountain Creek": {
+     "bearing_deg": 0.0,
+     "distance_km": 0
+    }
+   }
+  },
+  "Seton, catalogue coordinates": {
+   "note": "model has no 66 Ma El Rosario (polygon_not_valid_at_age); Reports 08-14 position kept",
+   "sites": {
+    "El Rosario": {
+     "lat_lon": [
+      28.489,
+      -113.216
+     ],
+     "bearing_deg": 293.3,
+     "distance_km": 2517
+    },
+    "Tanis": {
+     "lat_lon": [
+      45.9,
+      -104.0
+     ],
+     "bearing_deg": 337.7,
+     "distance_km": 3036
+    },
+    "Madrid East South": {
+     "lat_lon": [
+      37.123,
+      -104.624
+     ],
+     "bearing_deg": 323.7,
+     "distance_km": 2285
+    },
+    "Berwind Canyon": {
+     "lat_lon": [
+      37.315,
+      -104.609
+     ],
+     "bearing_deg": 324.1,
+     "distance_km": 2299
+    },
+    "Clear Creek North": {
+     "lat_lon": [
+      37.84,
+      -107.144
+     ],
+     "bearing_deg": 321.2,
+     "distance_km": 2500
+    },
+    "Mud Buttes": {
+     "lat_lon": [
+      46.027,
+      -103.779
+     ],
+     "bearing_deg": 338.1,
+     "distance_km": 3040
+    },
+    "Rock Creek East": {
+     "lat_lon": [
+      50.034,
+      -106.886
+     ],
+     "bearing_deg": 338.7,
+     "distance_km": 3540
+    },
+    "Wood Mountain Creek": {
+     "lat_lon": [
+      49.513,
+      -106.347
+     ],
+     "bearing_deg": 338.7,
+     "distance_km": 3471
+    }
+   },
+   "direction": {
+    "low": {
+     "allowed_if_interior_did_not_burn": [
+      [
+       212,
+       239
+      ]
+     ],
+     "allowed_if_interior_burned": [
+      [
+       262,
+       15
+      ]
+     ],
+     "share_of_proposal_sector_fitting_interior_did_not_burn": {
+      "southwest": 0.62,
+      "northeast": 0.0,
+      "northwest": 0.0
+     },
+     "tanis_lit_on_southwest": false
+    },
+    "high": {
+     "allowed_if_interior_did_not_burn": [
+      [
+       199,
+       223
+      ]
+     ],
+     "allowed_if_interior_burned": [
+      [
+       255,
+       28
+      ]
+     ],
+     "share_of_proposal_sector_fitting_interior_did_not_burn": {
+      "southwest": 0.47,
+      "northeast": 0.0,
+      "northwest": 0.0
+     },
+     "tanis_lit_on_southwest": false
+    }
+   },
+   "change_from_reports": {
+    "El Rosario": {
+     "bearing_deg": -0.0,
+     "distance_km": 0
+    },
+    "Tanis": {
+     "bearing_deg": -0.0,
+     "distance_km": 0
+    },
+    "Madrid East South": {
+     "bearing_deg": 0.1,
+     "distance_km": -1
+    },
+    "Berwind Canyon": {
+     "bearing_deg": 0.1,
+     "distance_km": 1
+    },
+    "Clear Creek North": {
+     "bearing_deg": -2.7,
+     "distance_km": 219
+    },
+    "Mud Buttes": {
+     "bearing_deg": 0.1,
+     "distance_km": 2
+    },
+    "Rock Creek East": {
+     "bearing_deg": 0.7,
+     "distance_km": 103
+    },
+    "Wood Mountain Creek": {
+     "bearing_deg": 0.1,
+     "distance_km": 10
+    }
+   }
+  }
+ },
+ "checks": {
+  "reproduces_report14": true,
+  "crater_plate_ids": {
+   "PALEOMAP": 205,
+   "Seton 2012": 205
+  }
+ }
+}
