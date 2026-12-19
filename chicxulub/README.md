@@ -10,6 +10,7 @@ The primary SavageScience project reconstructs the 66 Ma impact, immediate globa
 | Coverage, gaps and data | [Facet inventory](facet-inventory.csv) · [acquisition](data-acquisition/README.md) · [evidence catalogue](evidence/README.md) |
 | Independent comparisons and contradictions | [Evidence convergence](EVIDENCE-CONVERGENCE.md) |
 | Which way the asteroid travelled | [Direction summary](DIRECTION-SYNTHESIS.md): where Reports 07–15 stand and what would settle it |
+| Literature candidates | [Unscreened pool](literature/README.md) of 8,731 search hits across the 40 facets, parked for screening |
 | Numerical results | [Experiment index](experiments/README.md) · [first-day timeline](experiments/first-day/README.md) · [ocean chemistry](experiments/ocean-chemistry/TRANSIENT.md) |
 | Collision, crater and evolution | [Collision reconstruction](collision-reconstruction.md) · [modern crater](modern-model/README.md) · [two-stage reconstruction](two-stage-reconstruction.md) |
 | Historical designs and plans | [Planning archive](archive/planning/README.md) |
