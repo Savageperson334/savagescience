@@ -6,6 +6,9 @@
 
 **a.** Seconds to flame under steady heat for the four fitted fuels (solid: fitted to 35 s at 30 kW/m²; dashed: 50 s), with the NIST pine-needle measurements (triangle: "under 30 s" at 35 kW/m², not used in the fit). **b.** Each published heat curve (Morgan et al. 2013, 45° impact unless marked 60°): its peak (filled dot: litter lights in all four fits; open: in none) and the lowest peak at which its shape lights litter (bar, range over the fits). Dashed line: the 8 kW/m² rule of Reports 11–12. **c.** Travel directions in which El Rosario lights and the six inland sites either all stay unlit ("unburned") or all light ("burned"), for the low and high estimates of heat behind the impact from Report 12. Upper bar: new test, all four fits agreeing; lower grey bar: the old 8 kW/m² rule. The high estimate with the old rule allows no direction for an unburned interior. Shaded columns: the three proposed travel directions, ±22.5°.
 
+
+**Update, Report 15:** the direction result holds with site positions from two plate models ([Report 15](../plate-frames/README.md)).
+
 ## The question
 
 Reports 11 and 12 counted litter as lit wherever peak heat reached 8 kW/m², a figure quoted from Johnson et al. in Report 06. A peak says nothing about how long the heat lasts, and the strongest debris pulses last about a minute. Dry litter with no flame nearby needs much more. In NIST cone tests without a pilot flame, loblolly pine needles flamed after about 200 s at 15 kW/m², after 35–50 s at 30 kW/m², and in under 30 s at 35 kW/m² ([Pitts 2007, NIST TN 1481](https://nvlpubs.nist.gov/nistpubs/Legacy/TN/nbstechnicalnote1481.pdf), section 4.7.2). This report replaces the peak rule with a fuel model fitted to those times. It then checks the model against debris-style lab heating and reruns the direction test.
