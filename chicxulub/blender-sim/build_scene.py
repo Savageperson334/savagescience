@@ -114,12 +114,12 @@ def pulse_mat(ctrl,kind):
         peak=mathnode(n,l,'DIVIDE',mathnode(n,l,'MULTIPLY',fluence,2.),duration)
         W=mathnode(n,l,'MULTIPLY',peak,pulse,label='Incident flux W/m²')
         value=mathnode(n,l,'MINIMUM',1.,mathnode(n,l,'DIVIDE',W,mathnode(n,l,'MAXIMUM',driven_value(n,ctrl,'heat_display_W_m2'),1.)))
-        opacity=mathnode(n,l,'MULTIPLY',value,.85)
-        col=(1.,.16,.012,1.);strength=2.5
+        opacity=mathnode(n,l,'MULTIPLY',value,.65)
+        col=(1.,.12,.012,1.);strength=1.6
     else:
         w=mathnode(n,l,'MAXIMUM',driven_value(n,ctrl,'front_width_s'),1.)
         value=mathnode(n,l,'MAXIMUM',0.,mathnode(n,l,'SUBTRACT',1.,mathnode(n,l,'DIVIDE',mathnode(n,l,'ABSOLUTE',mathnode(n,l,'SUBTRACT',t,arrival)),w)))
-        opacity=mathnode(n,l,'MULTIPLY',value,.85)
+        opacity=mathnode(n,l,'MULTIPLY',value,.65)
         col=(.1,.7,1.,1.) if kind=='Seismic front' else (.58,.22,1.,1.);strength=2.
     em=n.new('ShaderNodeEmission');em.inputs['Color'].default_value=col;em.inputs['Strength'].default_value=strength
     tr=n.new('ShaderNodeBsdfTransparent');mix=n.new('ShaderNodeMixShader')
@@ -173,7 +173,7 @@ def build(args):
     # Create a new scene; do not delete the user's existing scene or objects.
     scene=bpy.data.scenes.new('Chicxulub | editable experiment')
     bpy.context.window.scene=scene
-    scene.render.engine='CYCLES';scene.cycles.samples=16;scene.cycles.use_denoising=False
+    scene.render.engine='CYCLES';scene.cycles.samples=32;scene.cycles.use_denoising=False
     scene.render.resolution_x=1100;scene.render.resolution_y=900;scene.render.resolution_percentage=100
     scene.world=bpy.data.worlds.new('Deep space');scene.world.use_nodes=True;scene.world.node_tree.nodes['Background'].inputs[0].default_value=(.025,.035,.045,1);scene.world.node_tree.nodes['Background'].inputs[1].default_value=.35
     scene.view_settings.view_transform='AgX'
