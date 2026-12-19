@@ -15,3 +15,7 @@ The primary SavageScience project reconstructs the 66 Ma impact, immediate globa
 | Historical designs and plans | [Planning archive](archive/planning/README.md) |
 
 Run `python chicxulub/check.py` from the repository root; see [installation instructions](../README.md). Distinguish observation, model output, derived calculation and conjecture. Preserve uncertainties, units, source compatibility, raw data and negative results. Reduced numerical checks are not independent validation of an actual impact history.
+
+## Interactive 3D evidence atlas
+
+[Atlas guide](atlas/README.md) · [Offline globe](atlas/index.html). Download the raw HTML and open in a browser. Source-linked geology, paleo site positions, original terrain, native tsunami and climate views remain distinct.

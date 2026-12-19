@@ -76,3 +76,7 @@ Reference entries must always identify source, native grid/datum/age, sample or 
 ## Impact energy and material budget
 
 [Energy and material budget](energy-budget/README.md) connects initial collision kinetic energy to source-specific wave energies, crater melt and local free-water enthalpy analogues, sulfur/carbon mineral-equivalent inventories and kinetic-only ejecta feasibility screens. Source cases and transfer histories remain distinct; a complete partition is not yet supported. The offline calculation and unit tests are registered in `check.py`.
+
+## 3D evidence atlas
+
+[Interactive offline atlas](../atlas/README.md) visualizes original elevation grids, plate-model scenarios, geological evidence, native tsunami summaries and the Tabor pre-impact control separately. Model coordinate labels are not a validated common frame; unlocated records remain in the catalogue.
