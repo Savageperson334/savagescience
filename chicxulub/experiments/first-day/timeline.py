@@ -19,12 +19,15 @@ spec = importlib.util.spec_from_file_location('arrival', HERE.parent/'ejecta-arr
 arrival = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(arrival)
 HEAT = {c: v['exposure']['peak_kW_m2'] for c, v in json.loads((HERE.parent/'heat-pulse'/'heat-pulse-results.json').read_text())['cases'].items()}
-TANIS_PEAK = json.loads((HERE.parent/'heat-pulse'/'direction-results.json').read_text())['pulses']['near_downrange']['exposure']['peak_kW_m2']
+TANIS_NW = [json.loads((HERE.parent/'heat-pulse'/'uprange-results.json').read_text())['by_case'][c]['proposals']['northwest']['peak_kW_m2']['Tanis'] for c in ('low', 'high')]
+TANIS_PEAK = max(TANIS_NW)       # Report 12: by distance and angle off the path (Report 07's 56 kW/m2 was the nearest curve's peak)
 TANIS_SW = [json.loads((HERE.parent/'heat-pulse'/'uprange-results.json').read_text())['by_case'][c]['proposals']['southwest']['peak_kW_m2']['Tanis'] for c in ('low', 'high')]
 HEAT_PEAK = f"peak {HEAT['no_reflection']}-{HEAT['full_reflection']} kW/m2"     # no dust to full reflection
 HEAT_START = 'starts when ejecta enters the air; end not known; '
 HEAT_BASIS = HEAT_START+'strength is for a generic distant site and may differ greatly with direction from the crater'
 TSUNAMI = json.loads((HERE.parent/'tsunami-travel-results.json').read_text())['maps']
+MECH = json.loads((HERE.parent/'mechanical'/'results.json').read_text())
+AK135 = dict(MECH['map_context']['66Ma']['tanis']['ak135_body_wave_s'], PKPdf=MECH['modern_1d_ak135']['antipodal_PKPdf_s'])
 
 TANIS_KM, ANTIPODE_KM = arrival.TANIS_KM, pi*6371
 CRATER_LAT = TSUNAMI['66Ma']['paleo_lat_lon']['Chicxulub'][0]
@@ -38,10 +41,28 @@ DEPALMA = 'https://doi.org/10.1073/pnas.1817407116'
 MESCHEDE = 'https://doi.org/10.1111/j.1365-246X.2011.05170.x'
 WRIGHT = 'https://doi.org/10.1038/s41586-022-05012-5'
 GOLDIN = 'https://www.lpi.usra.edu/meetings/lpsc2009/pdf/2342.pdf; heat-pulse/README.md'
-MORGAN = 'https://meetingorganizer.copernicus.org/EPSC2013/EPSC2013-586-1.pdf; heat-pulse/DIRECTION.md'
+MORGAN = 'https://doi.org/10.1002/2013JG002428; heat-pulse/UPRANGE.md'
+IGNITION = 'ignition/README.md; plate-frames/README.md; https://nvlpubs.nist.gov/nistpubs/Legacy/TN/nbstechnicalnote1481.pdf'
 JOHNSON = 'https://doi.org/10.1029/2026JG009837'
 COLUMNS = ['site', 'hazard', 'event', 'start_min', 'end_min', 'time_class', 'strength',
            'strength_class', 'basis', 'comparison', 'sources']
+
+
+def tanis_flaming():
+    """Seconds to flaming of dry litter at Tanis on each proposed path (Report 14 fuel fits, low and high heat)."""
+    ig_spec = importlib.util.spec_from_file_location('ignition', HERE.parent/'ignition'/'ignition.py')
+    ig = importlib.util.module_from_spec(ig_spec); ig_spec.loader.exec_module(ig)
+    sh = ig.shapes(ig.fc.load())
+    params = [ig.calibrate(h, t30) for h in ig.H_SET for t30 in ig.NIST['seconds'][1]]
+    b, km = ig.d.bearing(ig.d.CRATER, ig.d.TANIS), ig.d.distance_km(ig.d.CRATER, ig.d.TANIS)
+    out = {}
+    for name, (c, _) in ig.d.PROPOSALS.items():
+        q = [ig.on_grid(ig.site_pulse(sh, km, ig.d.off(b, c), case)) for case in ('low', 'high')]
+        out[name] = [float(ig.ignition_time(x, p['C_J_m2_K'], p['T_ig_C'], p['h'])[0]) for x in q for p in params]
+    return out
+
+
+FLAME = tanis_flaming()
 
 
 def antipode_flight(angle):
@@ -68,14 +89,19 @@ def rows():
     # --- Tanis
     s, psi = 'Tanis', TANIS_KM*1e3/arrival.R
     fly = lambda a: arrival.flight(psi, radians(a))[1]/60
-    add(s, 'Seismic', 'First P wave', TAUP[s, 'P'], None, 'calculated', 'iasp91 modern Earth model, 3050 km', comparison='published 6 min', sources=DEPALMA)
-    add(s, 'Seismic', 'First S wave', TAUP[s, 'S'], None, 'calculated', 'iasp91 modern Earth model, 3050 km', comparison='published 10 min', sources=DEPALMA)
+    add(s, 'Seismic', 'First P wave', TAUP[s, 'P'], None, 'calculated', 'iasp91 modern Earth model, 3050 km', comparison=f"published 6 min; ak135 {AK135['P']/60:.1f} min", sources=DEPALMA+'; mechanical/README.md')
+    add(s, 'Seismic', 'First S wave', TAUP[s, 'S'], None, 'calculated', 'iasp91 modern Earth model, 3050 km', comparison=f"published 10 min; ak135 {AK135['S']/60:.1f} min", sources=DEPALMA+'; mechanical/README.md')
     add(s, 'Seismic', 'Surface waves', *rayleigh(TANIS_KM), 'calculated', 'group speed 3.5-4.0 km/s', comparison='published 13 min', sources=DEPALMA)
     add(s, 'Ejecta', 'Ejecta enters air', fly(30), fly(60), 'calculated', 'launch at 30-60 degrees', comparison='published 13-25 min', sources=DEPALMA)
     add(s, 'Ejecta', 'Steep late ejecta', fly(70), fly(79), 'calculated', 'launch at 70-79 degrees', comparison='published 38-120 min', sources=DEPALMA)
     add(s, 'Heat', 'Heat pulse begins', fly(30), None, 'linked',
         HEAT_START+'lower value if the asteroid travelled southwest (best supported, estimated from debris mass flux), upper if northwest',
         strength=f'{TANIS_SW[0]:.0f}-{TANIS_SW[1]:.0f} kW/m2 if southwest, about {TANIS_PEAK:.0f} if northwest', strength_class='conditional model', sources=MORGAN)
+    lit = [t for n in ('northwest', 'northeast') for t in FLAME[n]]
+    assert all(t == t for t in lit) and all(t != t for t in FLAME['southwest'])   # lit on NW and NE, never on SW
+    add(s, 'Heat', 'Dry litter flames', fly(30)+min(lit)/60, fly(30)+max(lit)/60, 'conditional',
+        'only if the asteroid travelled northwest or northeast; dry litter stays unlit on a southwest path (Reports 14-15); time after the heat arrives from the fitted fuel',
+        strength='flames if NW or NE; unlit if SW', strength_class='conditional outcome', sources=IGNITION)
     add(s, 'Ejecta', '1.0-1.4 mm spherules land', fly(30)+fall(1.4), fly(60)+fall(1.), 'calculated', 'single-grain fall; collective fall is earlier', sources='REPORT-02.md')
     add(s, 'Ejecta', '0.3 mm spherules land', fly(30)+fall(.3), fly(60)+fall(.3), 'calculated', 'single-grain fall; collective fall is earlier', sources='REPORT-04.md')
     add(s, 'Water', 'Local surges', 13, 120, 'published', 'ballistic bounds on embedded ejecta', strength='no depth or speed registered', sources=DEPALMA)
@@ -87,7 +113,7 @@ def rows():
     # --- Antipode
     s = 'Antipode'
     lo, hi = (antipode_flight(a) for a in CURTAIN[s])
-    add(s, 'Seismic', 'First P wave', TAUP[s, 'PKIKP'], None, 'calculated', 'PKIKP through the core, iasp91')
+    add(s, 'Seismic', 'First P wave', TAUP[s, 'PKIKP'], None, 'calculated', 'PKIKP through the core, iasp91', comparison=f"ak135 {AK135['PKPdf']/60:.1f} min", sources='mechanical/README.md')
     add(s, 'Seismic', 'Focused surface waves', *rayleigh(ANTIPODE_KM), 'calculated', 'group speed 3.5-4.0 km/s',
         strength='about 4 m peak displacement, 0.2 m/s', strength_class='published model', sources=MESCHEDE)
     add(s, 'Water', 'Waves made by the shaking', rayleigh(ANTIPODE_KM)[0], None, 'conditional',
@@ -152,7 +178,7 @@ def figure(data, path):
                 else:
                     ax.barh(y, b-a, left=a, height=.56, facecolor='white' if soft else c, edgecolor=c, lw=1.2, hatch='////' if soft else None)
                 known = r['strength_class'] != 'unknown'
-                label = {'published model': '4 m, 0.2 m/s', 'conditional model': f'{TANIS_SW[0]:.0f}–{TANIS_PEAK:.0f} kW/m²*', 'generic model': f"{HEAT['no_reflection']:.0f}–{HEAT['full_reflection']:.0f} kW/m²*"}
+                label = {'published model': '4 m, 0.2 m/s', 'conditional model': f'{TANIS_SW[0]:.0f}–{TANIS_PEAK:.0f} kW/m²*', 'generic model': f"{HEAT['no_reflection']:.0f}–{HEAT['full_reflection']:.0f} kW/m²*", 'conditional outcome': 'not if SW*'}
                 ax.text(1.02, y, label.get(r['strength_class'], 'unknown'), transform=ax.get_yaxis_transform(),
                         va='center', color='black' if known else '#6B6B6B')
             ax.set(ylim=(len(g)-.4, -.6), xscale='log', xlim=(4.5, 3000), yticks=range(len(g)), yticklabels=[r['event'] for r in g])
@@ -182,7 +208,7 @@ def main():
     if args.figure:
         figure(data, args.figure)
     count = lambda c: sum(r['strength_class'] == c for r in data)
-    print(json.dumps(dict(rows=data, summary=dict(rows=len(data), strength_for_this_site=count('published model'), conditional_strength=count('conditional model'), strength_for_a_generic_site_only=count('generic model')),
+    print(json.dumps(dict(rows=data, summary=dict(rows=len(data), strength_for_this_site=count('published model'), conditional_strength=count('conditional model')+count('conditional outcome'), strength_for_a_generic_site_only=count('generic model')),
                           antipode_flight_by_launch_angle_min={str(a): round(antipode_flight(a), 1) for a in (1, 10, 20, 30, 40, 45)},
                           antipode_flight_without_rotation_min={str(a): round(arrival.flight(pi-1e-9, radians(a))[1]/60, 1) for a in (1, 10, 20, 30, 40)},
                           checks=tests), indent=1))
