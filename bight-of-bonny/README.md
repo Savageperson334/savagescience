@@ -4,6 +4,12 @@
 
 [Evidence and next experiments](RESEARCH.md) · [Published frequencies](results/frequencies.csv) · [Reproduction code](run.py) · [All three projects](../README.md)
 
+## Worldwide location tests
+
+The [seven-continent study](seven-continents/README.md) screened 277 stations. A global timing search using 42 stations outside the original Cameroon and Greece arrays favoured a broad area in the Gulf. The [map](seven-continents/results/Guinea-world.png) shows why a shared signal can still give an unreliable direction. The [earlier estimates](seven-continents/previous/README.md) and the separate 2011 Namibia seabed pilot provide comparisons.
+
+Run `python seven-continents/replay.py` from this directory to check the 2006 and 2011 tables offline.
+
 ## The strongest result
 
 Both intervals show their highest mean phase consistency near **37.8 mHz**, corresponding to a period of about **26.5 seconds**. Each station pair can have a different phase offset. We ask whether its offset repeats across many windows.

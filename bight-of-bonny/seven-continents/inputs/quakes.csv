@@ -1,0 +1,12 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+2006-08-12T18:39:17.240Z,28.789,130.016,22,5.5,mwc,346,63.4,,0.74,us,usp000eqtp,2022-07-14T10:17:27.552Z,"70 km NE of Naze, Japan",earthquake,,,,,reviewed,us,hrv
+2006-08-11T20:54:14.370Z,2.403,96.348,22,6.2,mwc,290,39.5,,0.79,us,usp000eqr2,2022-05-02T15:34:48.484Z,"9 km SSW of Sinabang, Indonesia",earthquake,,,,,reviewed,us,hrv
+2006-08-11T14:30:40.150Z,18.541,-101.048,56,6.1,mwb,532,19.5,,1.02,us,usp000eqqe,2022-07-14T10:19:14.166Z,"10 km NW of Zirándaro de los Chávez, Mexico",earthquake,,,,,reviewed,us,us
+2006-08-07T22:18:55.090Z,-15.798,167.789,150,6.8,mwb,551,26.2,,1.08,us,usp000eqf9,2022-07-14T10:20:53.972Z,"51 km NE of Norsup, Vanuatu",earthquake,,,,,reviewed,us,us
+2006-08-06T18:16:39.720Z,26.119,144.011,20,5.9,mwc,448,25.1,,0.72,us,usp000eqcc,2022-05-02T18:25:36.449Z,"Bonin Islands, Japan region",earthquake,,,,,reviewed,us,hrv
+2006-08-06T14:26:19.340Z,37.367,74.733,11,5.6,mwb,284,42.8,,0.99,us,usp000eqc0,2022-05-02T15:34:47.204Z,"111 km SE of Murghob, Tajikistan",earthquake,,,,,reviewed,us,us
+2006-08-05T14:03:44.230Z,-33.126,-68.719,25,5.6,mwc,354,27.9,,0.81,us,usp000eq9x,2022-07-14T10:22:34.713Z,"23 km WSW of San Martín, Argentina",earthquake,,,,,reviewed,us,hrv
+2006-08-04T07:45:47.740Z,52.121,171.035,10,5.5,mwc,415,39.5,,0.81,us,usp000eq7a,2022-05-02T15:34:44.744Z,"166 km WSW of Attu Station, Alaska",earthquake,,,,,reviewed,us,hrv
+2006-08-02T14:45:04.630Z,-11.167,116.85,15,5.9,mwc,318,29.8,,0.83,us,usp000eq36,2022-07-14T10:25:57.562Z,"279 km SSE of Praya, Indonesia",earthquake,,,,,reviewed,us,hrv
+2006-08-02T00:47:03.210Z,-31.342,179.57,446.6,5.7,mwc,140,33.2,,1.27,us,usp000eq1u,2022-05-02T15:34:43.042Z,"Kermadec Islands region",earthquake,,,,,reviewed,us,hrv
+2006-07-31T01:24:15.770Z,10.166,-103.863,10,5.5,mwb,56,84.3,,1.06,us,usp000epxv,2025-12-22T16:17:46.686Z,"northern East Pacific Rise",earthquake,,,,,reviewed,us,us

@@ -39,7 +39,7 @@ Node.js must also be installed. The runner checks the bundled calculations again
 
 ## Bight of Bonny
 
-The [seismic study](bight-of-bonny/README.md) compares simultaneous station recordings from April 2013 and August 2023. It includes a [phase comparison](bight-of-bonny/results/Station-comparison.png), a catalogue timing experiment and a [plan for testing source locations](bight-of-bonny/RESEARCH.md). The scripts run separately from the Chicxulub checks.
+The [seismic study](bight-of-bonny/README.md) compares the Gulf of Guinea’s 26-second signal across distant stations. The [seven-continent analysis](bight-of-bonny/seven-continents/README.md) includes a 2006 timing search, a separate 2011 seabed pilot and an offline replay. The [2013 and 2023 phase comparison](bight-of-bonny/results/Station-comparison.png) and [research notes](bight-of-bonny/RESEARCH.md) cover the earlier experiments.
 
 ## Atomic research
 
