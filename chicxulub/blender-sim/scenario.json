@@ -1,0 +1,37 @@
+{
+  "name": "Chicxulub — illustrative first three hours",
+  "source_case": "C20-high energy scale, independent illustrative forcing",
+  "impact_energy_J": 6.096836502944151e23,
+  "plate_model": "scotese2016_m15g60_v2d3",
+  "dem_file_age_Ma": 65,
+  "grid_step_deg": 1,
+  "globe_radius_BU": 10,
+  "relief_exaggeration": 16,
+  "seconds_per_frame": 10,
+  "end_time_s": 10800,
+  "start_view_time_s": 900,
+  "heat": {
+    "surface_energy_fraction": 0.01,
+    "global_background_weight": 0.25,
+    "distance_scale_km": 3500,
+    "directional_amplitude": 0.0,
+    "downrange_bearing_deg": 225,
+    "delay_s": 120,
+    "pattern_speed_km_s": 5.0,
+    "duration_s": 600,
+    "display_scale_W_m2": 100000
+  },
+  "fronts": {
+    "surface_speed_km_s": 3.5,
+    "air_speed_km_s": 0.314,
+    "display_width_s": 100
+  },
+  "ejecta": {
+    "speeds_km_s": [3, 5, 7, 9],
+    "bearings_deg": [45, 135, 225, 315],
+    "elevation_deg": 40,
+    "launch_height_m": 1000,
+    "integration_step_s": 2,
+    "sample_interval_s": 20
+  }
+}

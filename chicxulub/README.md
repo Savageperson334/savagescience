@@ -19,3 +19,7 @@ Run `python chicxulub/check.py` from the repository root; see [installation inst
 ## Interactive 3D evidence atlas
 
 [Atlas guide](atlas/README.md) · [Offline globe](atlas/index.html). Download the raw HTML and open in a browser. Source-linked geology, paleo site positions, original terrain, native tsunami and climate views remain distinct.
+
+## Editable Blender experiment
+
+[Blender simulation guide](blender-sim/README.md): modular NumPy core, original 1° terrain, named mesh attributes, live Geometry Nodes relief and shader-based prescribed heat/kinematic fronts, independently integrated gravity-only tracer animation and source-linked geological markers. Rebuildable source; generated blend and gzip excluded from Git.
