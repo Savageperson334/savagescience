@@ -23,7 +23,7 @@ class ModelTest(unittest.TestCase):
         for duration in (30,600,1800):
             t=np.linspace(0,duration,501)
             y=model.flux(t,0,duration,1e6)
-            self.assertAlmostEqual(np.trapz(y,t),1e6,places=5)
+            self.assertAlmostEqual(np.sum((y[1:]+y[:-1])*.5*np.diff(t)),1e6,places=5)
             self.assertEqual(model.flux(-1,0,duration,1e6),0)
             self.assertEqual(model.flux(duration+1,0,duration,1e6),0)
     def test_ballistic(self):
