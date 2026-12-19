@@ -1,4 +1,29 @@
-# General physical consistency experiments v0.1
+# Numerical experiments
+
+Reduced, scenario-conditional models, each with a script, committed results and a job in [check.py](../check.py). For where the impact-direction question stands across Reports 07–15, see the [direction summary](../DIRECTION-SYNTHESIS.md).
+
+| Report | Experiment | Topic |
+|---|---|---|
+| [01](REPORT-01.md) | GEX01–04 | First cross-domain physical consistency tests |
+| [02](REPORT-02.md) | GEX05–06 | Ejecta arrival, ground heating and the missing gravity high |
+| [03](REPORT-03.md) | GEX07 | Tsunami arrival on the 66 Ma map |
+| [04](REPORT-04.md) | GEX08 | Spherule size and layer order at Tanis |
+| [05](first-day/README.md) | — | First-day timeline for Tanis and the antipode |
+| [06](heat-pulse/README.md) | GEX09 | Heat pulse and ground warming |
+| [07](heat-pulse/DIRECTION.md) | GEX10 | Heat at Tanis depends on the asteroid's direction |
+| [08](fire-direction/README.md) | GEX11 | Can fire evidence show which way the asteroid came? |
+| [09](fire-direction/BURN-SHARE.md) | GEX12 | How much burned, and what charred El Rosario? |
+| [10](sulfur-isotopes/FORMULA.md) | GEX13 | Does the sulfur formula change the answer? |
+| [11](heat-pulse/FULL-CURVES.md) | GEX14 | The full heat curves reverse one conclusion |
+| [12](heat-pulse/UPRANGE.md) | GEX15 | Heat just behind the impact |
+| [13](fossil-tree/README.md) | GEX16 | The El Rosario charcoal points to fires, not falling debris alone |
+| [14](ignition/README.md) | GEX17 | When falling-debris heat lights dry litter |
+| [15](plate-frames/README.md) | GEX18 | The southwest result survives two plate models |
+
+Other experiment folders: [El Rosario regional heating](el-rosario/README.md) and [mechanical reference](mechanical/README.md) (both GPT), [ocean chemistry](ocean-chemistry/TRANSIENT.md).
+
+## Original v0.1 experiments (GEX01–04)
+
 
 For a concise research summary and interpretation, see [Report 01](REPORT-01.md). [Report 02](REPORT-02.md) adds GEX05 (ejecta arrival) and GEX06 (conducting ground, which supersedes the GEX03 slabs). [Report 03](REPORT-03.md) adds GEX07 (tsunami arrival on the 66 Ma map). [Report 04](REPORT-04.md) adds GEX08 (spherule size against layer order at Tanis). The Node command line was run on 2026-12-16 and reproduces general-results.json. The [ocean chemistry work](ocean-chemistry/README.md) adds equilibrium budgets, and its [transient report](ocean-chemistry/TRANSIENT.md) tests deposition, gas exchange and ocean mixing. The [first-day timeline](first-day/README.md) (Report 05) combines seismic, ejecta, heat, air and water arrivals at Tanis and the antipode. The [heat pulse report](heat-pulse/README.md) (Report 06) adds GEX09, published flux curves on the GEX06 ground, and [Report 07](heat-pulse/DIRECTION.md) adds GEX10, heat at Tanis by impact direction. [Report 08](fire-direction/README.md) adds GEX11, fire evidence against impact direction. The [El Rosario study](el-rosario/README.md) covers one burned site in detail, and [Report 09](fire-direction/BURN-SHARE.md) adds GEX12, which combines the two. [Report 11](heat-pulse/FULL-CURVES.md) adds GEX14, the full published heat curves, and reverses one finding of Report 09. [Report 12](heat-pulse/UPRANGE.md) adds GEX15, heat just behind the impact. [Report 13](fossil-tree/README.md) adds GEX16, which converts the modelled El Rosario wood heating into charcoal thermometer readings. [Report 14](ignition/README.md) adds GEX17, litter ignition fitted to measured ignition times, which revises the direction test of Report 12. [Report 15](plate-frames/README.md) adds GEX18, which reruns that test with site positions from two plate models. The [sulfur isotope audit](sulfur-isotopes/README.md) tests a published sulfur estimate, and [Report 10](sulfur-isotopes/FORMULA.md) adds GEX13, the size of the effect. These are complementary preliminary experiments.
 

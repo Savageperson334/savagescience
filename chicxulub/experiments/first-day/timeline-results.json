@@ -10,8 +10,8 @@
    "strength": "",
    "strength_class": "unknown",
    "basis": "iasp91 modern Earth model, 3050 km",
-   "comparison": "published 6 min",
-   "sources": "https://doi.org/10.1073/pnas.1817407116"
+   "comparison": "published 6 min; ak135 5.8 min",
+   "sources": "https://doi.org/10.1073/pnas.1817407116; mechanical/README.md"
   },
   {
    "site": "Tanis",
@@ -23,8 +23,8 @@
    "strength": "",
    "strength_class": "unknown",
    "basis": "iasp91 modern Earth model, 3050 km",
-   "comparison": "published 10 min",
-   "sources": "https://doi.org/10.1073/pnas.1817407116"
+   "comparison": "published 10 min; ak135 10.4 min",
+   "sources": "https://doi.org/10.1073/pnas.1817407116; mechanical/README.md"
   },
   {
    "site": "Tanis",
@@ -72,11 +72,24 @@
    "start_min": 13.0,
    "end_min": null,
    "time_class": "linked",
-   "strength": "3-17 kW/m2 if southwest, about 56 if northwest",
+   "strength": "3-17 kW/m2 if southwest, 44-55 if northwest",
    "strength_class": "conditional model",
    "basis": "starts when ejecta enters the air; end not known; lower value if the asteroid travelled southwest (best supported, estimated from debris mass flux), upper if northwest",
    "comparison": "",
-   "sources": "https://meetingorganizer.copernicus.org/EPSC2013/EPSC2013-586-1.pdf; heat-pulse/DIRECTION.md"
+   "sources": "https://doi.org/10.1002/2013JG002428; heat-pulse/UPRANGE.md"
+  },
+  {
+   "site": "Tanis",
+   "hazard": "Heat",
+   "event": "Dry litter flames",
+   "start_min": 13.7,
+   "end_min": 14.2,
+   "time_class": "conditional",
+   "strength": "flames if NW or NE; unlit if SW",
+   "strength_class": "conditional outcome",
+   "basis": "only if the asteroid travelled northwest or northeast; dry litter stays unlit on a southwest path (Reports 14-15); time after the heat arrives from the fitted fuel, with Report 12 peaks (the lower northwest value, so flaming may come sooner)",
+   "comparison": "",
+   "sources": "ignition/README.md; plate-frames/README.md; https://nvlpubs.nist.gov/nistpubs/Legacy/TN/nbstechnicalnote1481.pdf"
   },
   {
    "site": "Tanis",
@@ -153,8 +166,8 @@
    "strength": "",
    "strength_class": "unknown",
    "basis": "PKIKP through the core, iasp91",
-   "comparison": "",
-   "sources": ""
+   "comparison": "ak135 20.2 min",
+   "sources": "mechanical/README.md"
   },
   {
    "site": "Antipode",
@@ -249,9 +262,9 @@
   }
  ],
  "summary": {
-  "rows": 19,
+  "rows": 20,
   "strength_for_this_site": 1,
-  "conditional_strength": 1,
+  "conditional_strength": 2,
   "strength_for_a_generic_site_only": 1
  },
  "antipode_flight_by_launch_angle_min": {
