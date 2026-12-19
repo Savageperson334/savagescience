@@ -1,16 +1,17 @@
 site,hazard,event,start_min,end_min,time_class,strength,strength_class,basis,comparison,sources
-Tanis,Seismic,First P wave,5.8,,calculated,,unknown,"iasp91 modern Earth model, 3050 km",published 6 min,https://doi.org/10.1073/pnas.1817407116
-Tanis,Seismic,First S wave,10.5,,calculated,,unknown,"iasp91 modern Earth model, 3050 km",published 10 min,https://doi.org/10.1073/pnas.1817407116
+Tanis,Seismic,First P wave,5.8,,calculated,,unknown,"iasp91 modern Earth model, 3050 km",published 6 min; ak135 5.8 min,https://doi.org/10.1073/pnas.1817407116; mechanical/README.md
+Tanis,Seismic,First S wave,10.5,,calculated,,unknown,"iasp91 modern Earth model, 3050 km",published 10 min; ak135 10.4 min,https://doi.org/10.1073/pnas.1817407116; mechanical/README.md
 Tanis,Seismic,Surface waves,12.7,14.5,calculated,,unknown,group speed 3.5-4.0 km/s,published 13 min,https://doi.org/10.1073/pnas.1817407116
 Tanis,Ejecta,Ejecta enters air,13.0,25.0,calculated,,unknown,launch at 30-60 degrees,published 13-25 min,https://doi.org/10.1073/pnas.1817407116
 Tanis,Ejecta,Steep late ejecta,38.7,113.3,calculated,,unknown,launch at 70-79 degrees,published 38-120 min,https://doi.org/10.1073/pnas.1817407116
-Tanis,Heat,Heat pulse begins,13.0,,linked,"3-17 kW/m2 if southwest, about 56 if northwest",conditional model,"starts when ejecta enters the air; end not known; lower value if the asteroid travelled southwest (best supported, estimated from debris mass flux), upper if northwest",,https://meetingorganizer.copernicus.org/EPSC2013/EPSC2013-586-1.pdf; heat-pulse/DIRECTION.md
+Tanis,Heat,Heat pulse begins,13.0,,linked,"3-17 kW/m2 if southwest, 44-55 if northwest",conditional model,"starts when ejecta enters the air; end not known; lower value if the asteroid travelled southwest (best supported, estimated from debris mass flux), upper if northwest",,https://doi.org/10.1002/2013JG002428; heat-pulse/UPRANGE.md
+Tanis,Heat,Dry litter flames,13.7,14.2,conditional,flames if NW or NE; unlit if SW,conditional outcome,"only if the asteroid travelled northwest or northeast; dry litter stays unlit on a southwest path (Reports 14-15); time after the heat arrives from the fitted fuel, with Report 12 peaks (the lower northwest value, so flaming may come sooner)",,ignition/README.md; plate-frames/README.md; https://nvlpubs.nist.gov/nistpubs/Legacy/TN/nbstechnicalnote1481.pdf
 Tanis,Ejecta,1.0-1.4 mm spherules land,47.1,71.3,calculated,,unknown,single-grain fall; collective fall is earlier,,REPORT-02.md
 Tanis,Ejecta,0.3 mm spherules land,187.8,199.8,calculated,,unknown,single-grain fall; collective fall is earlier,,REPORT-04.md
 Tanis,Water,Local surges,13,120,published,no depth or speed registered,unknown,ballistic bounds on embedded ejecta,,https://doi.org/10.1073/pnas.1817407116
 Tanis,Air,Air pressure wave,156.8,162.8,calculated,,unknown,"observed modern far-field speed; a strong blast starts faster, so the front may be earlier",,https://doi.org/10.1038/s41586-022-05012-5
 Tanis,Water,Direct tsunami,930.0,1728.0,conditional,,unknown,only if a 50-200 m deep seaway reached Tanis; the 66 Ma map shows land,published minimum 18 h,REPORT-03.md; https://doi.org/10.1073/pnas.1817407116
-Antipode,Seismic,First P wave,20.2,,calculated,,unknown,"PKIKP through the core, iasp91",,
+Antipode,Seismic,First P wave,20.2,,calculated,,unknown,"PKIKP through the core, iasp91",ak135 20.2 min,mechanical/README.md
 Antipode,Seismic,Focused surface waves,83.4,95.3,calculated,"about 4 m peak displacement, 0.2 m/s",published model,group speed 3.5-4.0 km/s,,https://doi.org/10.1111/j.1365-246X.2011.05170.x
 Antipode,Water,Waves made by the shaking,83.4,,conditional,,unknown,published model says metre-scale motion over ~500 km could excite them; not modelled here,,https://doi.org/10.1111/j.1365-246X.2011.05170.x
 Antipode,Ejecta,Ejecta enters air,92.9,184.8,calculated,,unknown,"launch at 30-45 degrees, with modern rotation; shallower launches arrive sooner",,

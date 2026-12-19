@@ -1,0 +1,7 @@
+feature,low_mHz,high_mHz,role,reference
+Weak stationary peak,36,36,Approximate center called 27 or 28 s,10.1093/gji/ggt076
+Strong stationary peak,38,38,Approximate center called 26 s,10.1029/2020GL088137
+High stationary peak,62,62,Approximate center called 16 s,10.1029/2020GL088137
+Moving ridge,38,50,Visible to at least 50 mHz; continuation masked,10.1038/s43247-023-00837-y
+Moving overtone,76,100,Approximate doubled track inferred from fundamental; not independent stationary peaks,10.1038/s43247-023-00837-y
+Vanuatu comparison,40,41.667,24 to 25 s converted; separate geographic source,10.1029/2024GL113290
