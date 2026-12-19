@@ -1,0 +1,22 @@
+id,name,modern_lat,modern_lon,coordinate_status,source,notes
+CR,Chicxulub crater,21.3,-89.5,approximate_crater_center,../../experiments/tsunami-travel.py,existing model anchor; not borehole
+TA,Tanis,45.9,-104,regional_proxy,../../experiments/tsunami-travel.py,regional approximate location; not specimen coordinates
+ER,El Rosario town proxy,30.06,-115.73,regional_proxy,../../experiments/el-rosario/REGIONAL.md,town not Arroyo San Fernando logs
+U1403,IODP U1403,39.9433333333,-51.8033333333,drill_site,https://publications.iodp.org/proceedings/342/104/104_.htm,39°56.60 N 51°48.20 W
+1259A,ODP 1259A,9.299980,-54.199960,drill_hole,https://doi.org/10.1594/PANGAEA.256479,hole coordinates
+1260A,ODP 1260A,9.265800,-54.543880,drill_hole,https://doi.org/10.1594/PANGAEA.817208,hole coordinates
+803,ODP 803,2.4333333333,160.5416666667,drill_site,https://www-odp.tamu.edu/publications/130_IR/VOLUME/CHAPTERS/ir130_10.pdf,2°26.0 N 160°32.5 E
+807C,ODP 807C,3.606000,156.625000,drill_hole,https://doi.org/10.1594/PANGAEA.779663,hole coordinates
+EM,Arroyo El Mimbral,23.21,-98.6667,existing_catalogue_coordinate,../wood-heat/sites.csv#EM,source key FIELD; Obtain polished-mount point counts and source catchment bounds
+MC,Mussel Creek,31.97176,-86.70414,existing_catalogue_coordinate,../wood-heat/sites.csv#MC,source key MCLOC; Acquire images and verify woody cell structure and preservation of original exterior
+MD,Madrid East South,37.12282548,-104.6243658,existing_catalogue_coordinate,../wood-heat/sites.csv#MD,source key DB23; Acquire original coordinates and charcoal counts
+BW,Berwind Canyon,37.31504628,-104.6088131,existing_catalogue_coordinate,../wood-heat/sites.csv#BW,source key DB23; Acquire counts and depositional duration
+CN,Clear Creek North,37.84030045,-107.1437421,existing_catalogue_coordinate,../wood-heat/sites.csv#CN,source key DB23; Verify questionable secondary coordinates and relationship to Clear Creek South
+TD,Teapot Dome,43.23028939,-106.3118994,existing_catalogue_coordinate,../wood-heat/sites.csv#TD,source key DB23; Digitize full profile including adjacent beds
+RP,Rick's Place,47.5167,-107,existing_catalogue_coordinate,../wood-heat/sites.csv#RP,source key DB23; Digitize full profile
+MB,Mud Buttes,46.02671193,-103.7787052,existing_catalogue_coordinate,../wood-heat/sites.csv#MB,source key DB23; Digitize full profile
+RC,Rock Creek East,50.03366055,-106.8859008,existing_catalogue_coordinate,../wood-heat/sites.csv#RC,source key DB23; Digitize full profile
+WM,Wood Mountain Creek,49.51282664,-106.3467431,existing_catalogue_coordinate,../wood-heat/sites.csv#WM,source key DB23; Digitize full profile
+ST,Starkville North,37.11588193,-104.5199244,existing_catalogue_coordinate,../wood-heat/sites.csv#ST,source key DB23; Recover primary location and sampling data before counting as independent evidence
+SU,Sugarite coal,36.94782887,-104.3824263,existing_catalogue_coordinate,../wood-heat/sites.csv#SU,source key DB23; Get original maceral and particle abundance profiles
+MO,Moody Creek Mine,-42.388333,171.277778,existing_catalogue_coordinate,../wood-heat/sites.csv#MO,source key NZF; Screen specimens for charcoal and wood anatomy

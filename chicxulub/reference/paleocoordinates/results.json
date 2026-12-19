@@ -1,0 +1,2201 @@
+{
+  "mirror_commit": "62dec92af0d07d7de8d5510f512f8932444687ac",
+  "assets": {
+    "PALEOMAP_PlateModel.rot": {
+      "bytes": 80411,
+      "git_blob_sha1": "3516689abb5e0e950542de12fc03cff3de31bf3b",
+      "sha256": "e9f86ee5a64917fb01695d3461fc19fde20437f3b5c4520a696f72c42d36c2b8"
+    },
+    "PALEOMAP_PlatePolygons.gpml": {
+      "bytes": 5398873,
+      "git_blob_sha1": "869702f051cf88f1537f935ef48c70ef69b9bc55",
+      "sha256": "5f5656c3a8be580bbb28af00b60248126b24438f099835b62f6c4ddd130137a3"
+    },
+    "Seton_etal_ESR2012_2012.1.rot": {
+      "bytes": 408506,
+      "git_blob_sha1": "dffa8e731a7c4d7451c1861cc16e9bac2c64eb55",
+      "sha256": "3cc55ff7c3f302b984b79820d01f38103c1996e446fad7b6db8d24241e81b971"
+    },
+    "Seton_etal_ESR2012_StaticPolygons_2012.1.gpmlz": {
+      "bytes": 1319130,
+      "git_blob_sha1": "51213c51a83093dfd70d0baee715e639c07f9f51",
+      "sha256": "535db4d1eca1e7d82f2f0ccd8bdbc893be6d663bea86bdbc64fac220ba1ac961"
+    }
+  },
+  "pygplates_version": "1.1.0",
+  "site_count": 21,
+  "grid_reference": {
+    "file_sha256": "7014767a168c28d3762f55117ebafcd0f6b6b90029a495e2d14fd23f94abc16d",
+    "member": "Scotese_Wright_2018_Maps_1-88_1degX1deg_PaleoDEMS_nc_v2/Map16_PALEOMAP_1deg_KT_Boundary_65Ma.nc",
+    "history": "grdsample /Users/nickywright/PhD/scotese/paleogeographyconversion/outputgrids/Map16_PALEOMAP_KT_Boundary_66Ma.nc -I1d -G/Users/nickywright/PhD/scotese/paleogeographyconversion/outputgrids/Map16_PALEOMAP_KT_Boundary_66Ma_1deg.nc -V"
+  },
+  "models": {
+    "scotese2016_m15g60_v2d3": {
+      "anchor_plate_id": 0,
+      "records": {
+        "CR": {
+          "plate_id": 205,
+          "polygon_valid_time_ma": [
+            600.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                25.118537500664203,
+                -71.54981375936556
+              ],
+              "distance_from_impact_km": 0.0,
+              "initial_bearing_from_impact_deg": null
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                25.391410608430043,
+                -71.08279527817373
+              ],
+              "distance_from_impact_km": 0.0,
+              "initial_bearing_from_impact_deg": null,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  24.999999999993463,
+                  -71.0000000000062
+                ],
+                "elevation_m": 400.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                25.807425779054235,
+                -69.47303398634303
+              ],
+              "distance_from_impact_km": 0.0,
+              "initial_bearing_from_impact_deg": null
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                25.794128552624738,
+                -68.86057858391106
+              ],
+              "distance_from_impact_km": 0.0,
+              "initial_bearing_from_impact_deg": null
+            }
+          }
+        },
+        "TA": {
+          "plate_id": 101,
+          "polygon_valid_time_ma": [
+            4500.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                51.59611631150724,
+                -79.87795121309271
+              ],
+              "distance_from_impact_km": 3027.8270793971396,
+              "initial_bearing_from_impact_deg": 348.6593209726349
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                51.91586586384594,
+                -79.19252604938873
+              ],
+              "distance_from_impact_km": 3027.9154616844717,
+              "initial_bearing_from_impact_deg": 349.03765231853566,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  51.99999999999193,
+                  -79.00000000000574
+                ],
+                "elevation_m": 320.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                52.42048460263408,
+                -77.1336012685355
+              ],
+              "distance_from_impact_km": 3028.1831477968494,
+              "initial_bearing_from_impact_deg": 349.7667888894405
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                52.41827789313921,
+                -76.45744108449797
+              ],
+              "distance_from_impact_km": 3028.2732227923793,
+              "initial_bearing_from_impact_deg": 349.852054374742
+            }
+          }
+        },
+        "ER": {
+          "plate_id": 105,
+          "polygon_valid_time_ma": [
+            4500.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                34.81243587108811,
+                -94.24190247629163
+              ],
+              "distance_from_impact_km": 2429.338449240457,
+              "initial_bearing_from_impact_deg": 301.6664464990637
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                35.19332907966929,
+                -93.78089220393831
+              ],
+              "distance_from_impact_km": 2428.5383326730876,
+              "initial_bearing_from_impact_deg": 302.0437109034765,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  34.999999999992895,
+                  -94.00000000000489
+                ],
+                "elevation_m": -2520.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                35.822039679308894,
+                -92.1434863219422
+              ],
+              "distance_from_impact_km": 2426.1397635351245,
+              "initial_bearing_from_impact_deg": 302.76973354896813
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                35.836410127409145,
+                -91.50519202758268
+              ],
+              "distance_from_impact_km": 2425.3408349903543,
+              "initial_bearing_from_impact_deg": 302.8539900722756
+            }
+          }
+        },
+        "U1403": {
+          "plate_id": 101,
+          "polygon_valid_time_ma": [
+            0.0,
+            0.0
+          ],
+          "ages": {
+            "65": {
+              "status": "polygon_not_valid_at_age",
+              "lat_lon": null
+            },
+            "66": {
+              "status": "polygon_not_valid_at_age",
+              "lat_lon": null
+            },
+            "69": {
+              "status": "polygon_not_valid_at_age",
+              "lat_lon": null
+            },
+            "70": {
+              "status": "polygon_not_valid_at_age",
+              "lat_lon": null
+            }
+          }
+        },
+        "1259A": {
+          "plate_id": 201,
+          "polygon_valid_time_ma": [
+            0.0,
+            0.0
+          ],
+          "ages": {
+            "65": {
+              "status": "polygon_not_valid_at_age",
+              "lat_lon": null
+            },
+            "66": {
+              "status": "polygon_not_valid_at_age",
+              "lat_lon": null
+            },
+            "69": {
+              "status": "polygon_not_valid_at_age",
+              "lat_lon": null
+            },
+            "70": {
+              "status": "polygon_not_valid_at_age",
+              "lat_lon": null
+            }
+          }
+        },
+        "1260A": {
+          "plate_id": 201,
+          "polygon_valid_time_ma": [
+            0.0,
+            0.0
+          ],
+          "ages": {
+            "65": {
+              "status": "polygon_not_valid_at_age",
+              "lat_lon": null
+            },
+            "66": {
+              "status": "polygon_not_valid_at_age",
+              "lat_lon": null
+            },
+            "69": {
+              "status": "polygon_not_valid_at_age",
+              "lat_lon": null
+            },
+            "70": {
+              "status": "polygon_not_valid_at_age",
+              "lat_lon": null
+            }
+          }
+        },
+        "803": {
+          "plate_id": 901,
+          "polygon_valid_time_ma": [
+            0.0,
+            0.0
+          ],
+          "ages": {
+            "65": {
+              "status": "polygon_not_valid_at_age",
+              "lat_lon": null
+            },
+            "66": {
+              "status": "polygon_not_valid_at_age",
+              "lat_lon": null
+            },
+            "69": {
+              "status": "polygon_not_valid_at_age",
+              "lat_lon": null
+            },
+            "70": {
+              "status": "polygon_not_valid_at_age",
+              "lat_lon": null
+            }
+          }
+        },
+        "807C": {
+          "plate_id": 901,
+          "polygon_valid_time_ma": [
+            0.0,
+            0.0
+          ],
+          "ages": {
+            "65": {
+              "status": "polygon_not_valid_at_age",
+              "lat_lon": null
+            },
+            "66": {
+              "status": "polygon_not_valid_at_age",
+              "lat_lon": null
+            },
+            "69": {
+              "status": "polygon_not_valid_at_age",
+              "lat_lon": null
+            },
+            "70": {
+              "status": "polygon_not_valid_at_age",
+              "lat_lon": null
+            }
+          }
+        },
+        "EM": {
+          "plate_id": 135,
+          "polygon_valid_time_ma": [
+            155.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                28.52248017729075,
+                -81.28846596142171
+              ],
+              "distance_from_impact_km": 1037.4201211815468,
+              "initial_bearing_from_impact_deg": 293.5408967061706
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                28.84965750582511,
+                -80.81344587501363
+              ],
+              "distance_from_impact_km": 1036.5012205999278,
+              "initial_bearing_from_impact_deg": 293.9395688368485,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  28.999999999993236,
+                  -81.00000000000563
+                ],
+                "elevation_m": 360.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                29.371577813913262,
+                -79.16637454816052
+              ],
+              "distance_from_impact_km": 1033.7477318064573,
+              "initial_bearing_from_impact_deg": 294.73017359845505
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                29.371651537657762,
+                -78.5369822681698
+              ],
+              "distance_from_impact_km": 1032.8309779515569,
+              "initial_bearing_from_impact_deg": 294.8360776185879
+            }
+          }
+        },
+        "MC": {
+          "plate_id": 109,
+          "polygon_valid_time_ma": [
+            600.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                34.732467258941305,
+                -66.87315601370491
+              ],
+              "distance_from_impact_km": 1159.7175350494656,
+              "initial_bearing_from_impact_deg": 21.72416950350241
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                34.98022099095743,
+                -66.30604302254125
+              ],
+              "distance_from_impact_km": 1160.4366582014468,
+              "initial_bearing_from_impact_deg": 22.12786179223734,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  34.999999999992895,
+                  -66.00000000000648
+                ],
+                "elevation_m": 80.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                35.350665372139005,
+                -64.49954474734692
+              ],
+              "distance_from_impact_km": 1162.598544271722,
+              "initial_bearing_from_impact_deg": 22.93274536009241
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                35.334639820212736,
+                -63.86230774154705
+              ],
+              "distance_from_impact_km": 1163.320673836185,
+              "initial_bearing_from_impact_deg": 23.0431480761921
+            }
+          }
+        },
+        "MD": {
+          "plate_id": 101,
+          "polygon_valid_time_ma": [
+            4500.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                43.211678689040994,
+                -83.791380262389
+              ],
+              "distance_from_impact_km": 2299.8564315866233,
+              "initial_bearing_from_impact_deg": 334.0533813228255
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                43.55039979209354,
+                -83.21982043355064
+              ],
+              "distance_from_impact_km": 2299.643983759172,
+              "initial_bearing_from_impact_deg": 334.43883466308637,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  43.99999999999238,
+                  -83.00000000000551
+                ],
+                "elevation_m": 840.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                44.09343978922747,
+                -81.37794787098098
+              ],
+              "distance_from_impact_km": 2299.0100163686416,
+              "initial_bearing_from_impact_deg": 335.1893761842803
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                44.09595184868463,
+                -80.72279485254458
+              ],
+              "distance_from_impact_km": 2298.7998197872867,
+              "initial_bearing_from_impact_deg": 335.2817896202243
+            }
+          }
+        },
+        "BW": {
+          "plate_id": 101,
+          "polygon_valid_time_ma": [
+            4500.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                43.395909030647516,
+                -83.71411714683127
+              ],
+              "distance_from_impact_km": 2313.7160815373413,
+              "initial_bearing_from_impact_deg": 334.4679751002026
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                43.73427149694631,
+                -83.14051762481256
+              ],
+              "distance_from_impact_km": 2313.5120751464583,
+              "initial_bearing_from_impact_deg": 334.85328220429744,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  43.99999999999238,
+                  -83.00000000000551
+                ],
+                "elevation_m": 840.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                44.276583204289324,
+                -81.29473435040845
+              ],
+              "distance_from_impact_km": 2312.9034184927136,
+              "initial_bearing_from_impact_deg": 335.60338343717353
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                44.27900280456243,
+                -80.63918314135282
+              ],
+              "distance_from_impact_km": 2312.701654273662,
+              "initial_bearing_from_impact_deg": 335.6956495839805
+            }
+          }
+        },
+        "CN": {
+          "plate_id": 133,
+          "polygon_valid_time_ma": [
+            4500.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                44.399930442322436,
+                -86.82151508903723
+              ],
+              "distance_from_impact_km": 2548.3438937673964,
+              "initial_bearing_from_impact_deg": 331.10087279368446
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                44.75559435058907,
+                -86.3137668053268
+              ],
+              "distance_from_impact_km": 2551.0895994404273,
+              "initial_bearing_from_impact_deg": 331.4070660180687,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  44.999999999992326,
+                  -86.00000000000534
+                ],
+                "elevation_m": 600.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                45.33751687700067,
+                -84.65121709725682
+              ],
+              "distance_from_impact_km": 2559.3407374678904,
+              "initial_bearing_from_impact_deg": 331.92048014201157
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                45.347657230651876,
+                -84.05045153399648
+              ],
+              "distance_from_impact_km": 2562.0957659705005,
+              "initial_bearing_from_impact_deg": 331.93406788993184
+            }
+          }
+        },
+        "TD": {
+          "plate_id": 101,
+          "polygon_valid_time_ma": [
+            4500.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                49.44959688163243,
+                -83.47677389952732
+              ],
+              "distance_from_impact_km": 2895.7377431993705,
+              "initial_bearing_from_impact_deg": 342.17988304558423
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                49.786728195801025,
+                -82.8423023379432
+              ],
+              "distance_from_impact_km": 2895.692196170917,
+              "initial_bearing_from_impact_deg": 342.55935652238486,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  49.99999999999204,
+                  -83.00000000000551
+                ],
+                "elevation_m": 600.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                50.32581261356601,
+                -80.87515348058113
+              ],
+              "distance_from_impact_km": 2895.5582416073007,
+              "initial_bearing_from_impact_deg": 343.29193129484946
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                50.32775892492033,
+                -80.20494008899873
+              ],
+              "distance_from_impact_km": 2895.514485662717,
+              "initial_bearing_from_impact_deg": 343.3783467800912
+            }
+          }
+        },
+        "RP": {
+          "plate_id": 101,
+          "polygon_valid_time_ma": [
+            4500.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                53.71241694065918,
+                -82.41411041572978
+              ],
+              "distance_from_impact_km": 3305.087643733331,
+              "initial_bearing_from_impact_deg": 346.9978454940553
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                54.04444690259764,
+                -81.71948440517349
+              ],
+              "distance_from_impact_km": 3305.141699145638,
+              "initial_bearing_from_impact_deg": 347.37417119826137,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  53.999999999991815,
+                  -82.00000000000557
+                ],
+                "elevation_m": 160.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                54.57275055400491,
+                -79.63459687708185
+              ],
+              "distance_from_impact_km": 3305.3061605273274,
+              "initial_bearing_from_impact_deg": 348.09729454268546
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                54.57331395272879,
+                -78.95163425846214
+              ],
+              "distance_from_impact_km": 3305.3617459721936,
+              "initial_bearing_from_impact_deg": 348.1805568566721
+            }
+          }
+        },
+        "MB": {
+          "plate_id": 101,
+          "polygon_valid_time_ma": [
+            4500.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                51.67624164272599,
+                -79.58394097098902
+              ],
+              "distance_from_impact_km": 3030.6650670293516,
+              "initial_bearing_from_impact_deg": 349.09110588328014
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                51.99451626448945,
+                -78.89538910203372
+              ],
+              "distance_from_impact_km": 3030.7623534517033,
+              "initial_bearing_from_impact_deg": 349.4694023856941,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  51.99999999999193,
+                  -79.00000000000574
+                ],
+                "elevation_m": 320.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                52.49624474893168,
+                -76.83108698699336
+              ],
+              "distance_from_impact_km": 3031.056746130596,
+              "initial_bearing_from_impact_deg": 350.19843368743096
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                52.49370258165669,
+                -76.15471744852147
+              ],
+              "distance_from_impact_km": 3031.155721356712,
+              "initial_bearing_from_impact_deg": 350.28366383694777
+            }
+          }
+        },
+        "RC": {
+          "plate_id": 101,
+          "polygon_valid_time_ma": [
+            4500.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                56.105617331156765,
+                -81.0510859178705
+              ],
+              "distance_from_impact_km": 3530.3834255392676,
+              "initial_bearing_from_impact_deg": 349.92497639822943
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                56.43100210937402,
+                -80.31006724986531
+              ],
+              "distance_from_impact_km": 3530.497856603967,
+              "initial_bearing_from_impact_deg": 350.29979646543865,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  55.9999999999917,
+                  -80.00000000000568
+                ],
+                "elevation_m": 200.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                56.94573406862115,
+                -78.13656944279674
+              ],
+              "distance_from_impact_km": 3530.843250489812,
+              "initial_bearing_from_impact_deg": 351.01839967090086
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                56.944631172873564,
+                -77.44529772169594
+              ],
+              "distance_from_impact_km": 3530.9590819002965,
+              "initial_bearing_from_impact_deg": 351.10015419929306
+            }
+          }
+        },
+        "WM": {
+          "plate_id": 101,
+          "polygon_valid_time_ma": [
+            4500.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                55.50617499636048,
+                -80.7269942237108
+              ],
+              "distance_from_impact_km": 3460.7227885639268,
+              "initial_bearing_from_impact_deg": 349.9362825238404
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                55.829994671861,
+                -79.99263519021605
+              ],
+              "distance_from_impact_km": 3460.8374568006534,
+              "initial_bearing_from_impact_deg": 350.3115287264486,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  55.9999999999917,
+                  -80.00000000000568
+                ],
+                "elevation_m": 200.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                56.34178635377273,
+                -77.83358985162234
+              ],
+              "distance_from_impact_km": 3461.1836147926406,
+              "initial_bearing_from_impact_deg": 351.0314100210744
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                56.34034866760025,
+                -77.14454453861893
+              ],
+              "distance_from_impact_km": 3461.299718429764,
+              "initial_bearing_from_impact_deg": 351.11359047271236
+            }
+          }
+        },
+        "ST": {
+          "plate_id": 101,
+          "polygon_valid_time_ma": [
+            4500.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                43.18580528724324,
+                -83.682376052646
+              ],
+              "distance_from_impact_km": 2292.6498041602085,
+              "initial_bearing_from_impact_deg": 334.20297341191184
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                43.52402594408072,
+                -83.1104334505083
+              ],
+              "distance_from_impact_km": 2292.4404025213234,
+              "initial_bearing_from_impact_deg": 334.5885352796752,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  43.99999999999238,
+                  -83.00000000000551
+                ],
+                "elevation_m": 840.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                44.06608279721859,
+                -81.26802738249609
+              ],
+              "distance_from_impact_km": 2291.815588541619,
+              "initial_bearing_from_impact_deg": 335.3394021450074
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                44.068473043720324,
+                -80.61292870577915
+              ],
+              "distance_from_impact_km": 2291.6084480419413,
+              "initial_bearing_from_impact_deg": 335.43192394892577
+            }
+          }
+        },
+        "SU": {
+          "plate_id": 101,
+          "polygon_valid_time_ma": [
+            4500.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                42.99704899447269,
+                -83.58888525854246
+              ],
+              "distance_from_impact_km": 2270.889613081433,
+              "initial_bearing_from_impact_deg": 334.0755873812442
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                43.33484277208441,
+                -83.01806348746013
+              ],
+              "distance_from_impact_km": 2270.677621144826,
+              "initial_bearing_from_impact_deg": 334.46142960884805,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  42.99999999999244,
+                  -83.00000000000551
+                ],
+                "elevation_m": 720.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                43.87608079139681,
+                -81.17809229691257
+              ],
+              "distance_from_impact_km": 2270.045069183055,
+              "initial_bearing_from_impact_deg": 335.21313854632183
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                43.878371564895765,
+                -80.52339685465505
+              ],
+              "distance_from_impact_km": 2269.8353603428304,
+              "initial_bearing_from_impact_deg": 335.3059413707182
+            }
+          }
+        },
+        "MO": {
+          "plate_id": 806,
+          "polygon_valid_time_ma": [
+            270.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                -59.53118604362836,
+                -175.0550763443617
+              ],
+              "distance_from_impact_km": 13147.152594774032,
+              "initial_bearing_from_impact_deg": 214.03073942296353
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                -59.82760079615347,
+                -174.40459858128833
+              ],
+              "distance_from_impact_km": 13163.329041612604,
+              "initial_bearing_from_impact_deg": 213.7721993836131,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  -60.000000000001705,
+                  -174.00000000000034
+                ],
+                "elevation_m": -320.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                -60.82257007768761,
+                -172.73128710532902
+              ],
+              "distance_from_impact_km": 13202.765011449452,
+              "initial_bearing_from_impact_deg": 212.76306686726264
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                -61.56560018501468,
+                -173.09174236864234
+              ],
+              "distance_from_impact_km": 13255.727528287845,
+              "initial_bearing_from_impact_deg": 211.92372573493782
+            }
+          }
+        }
+      },
+      "antipode_66_lat_lon": [
+        -25.391410608430043,
+        108.91720472182624
+      ],
+      "antipode_paleodem_65_label_sample": {
+        "native_cell_lat_lon": [
+          -25.000000000003695,
+          108.99999999998357
+        ],
+        "elevation_m": -5000.0,
+        "coordinate_labels_only": true
+      },
+      "old_map_fit_comparison_km": {
+        "CR": 56.18356276561671,
+        "TA": 13.324427823467655
+      },
+      "valid_66_count": 16
+    },
+    "seton2012_2012.1": {
+      "anchor_plate_id": 0,
+      "records": {
+        "CR": {
+          "plate_id": 205,
+          "polygon_valid_time_ma": [
+            200.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                24.41321809604485,
+                -69.98869723023363
+              ],
+              "distance_from_impact_km": 0.0,
+              "initial_bearing_from_impact_deg": null
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                24.486269749745855,
+                -69.61867536757951
+              ],
+              "distance_from_impact_km": 0.0,
+              "initial_bearing_from_impact_deg": null,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  23.99999999999352,
+                  -70.00000000000625
+                ],
+                "elevation_m": 0.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                24.43003738288361,
+                -68.41809354627803
+              ],
+              "distance_from_impact_km": 0.0,
+              "initial_bearing_from_impact_deg": null
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                24.29275620225101,
+                -67.97943009476732
+              ],
+              "distance_from_impact_km": 0.0,
+              "initial_bearing_from_impact_deg": null
+            }
+          }
+        },
+        "TA": {
+          "plate_id": 101,
+          "polygon_valid_time_ma": [
+            600.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                50.95417996201322,
+                -78.30469182491719
+              ],
+              "distance_from_impact_km": 3036.085753947676,
+              "initial_bearing_from_impact_deg": 348.5437075817364
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                51.03887290616947,
+                -77.88166825099803
+              ],
+              "distance_from_impact_km": 3036.085753947676,
+              "initial_bearing_from_impact_deg": 348.63822101629574,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  50.999999999991985,
+                  -78.0000000000058
+                ],
+                "elevation_m": 320.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                50.993103669755044,
+                -76.61811859093241
+              ],
+              "distance_from_impact_km": 3036.0857539475833,
+              "initial_bearing_from_impact_deg": 348.7140605412305
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                50.848447047241656,
+                -76.20241253944391
+              ],
+              "distance_from_impact_km": 3036.0857539475865,
+              "initial_bearing_from_impact_deg": 348.6465571568018
+            }
+          }
+        },
+        "ER": {
+          "plate_id": 901,
+          "polygon_valid_time_ma": [
+            10.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "polygon_not_valid_at_age",
+              "lat_lon": null
+            },
+            "66": {
+              "status": "polygon_not_valid_at_age",
+              "lat_lon": null
+            },
+            "69": {
+              "status": "polygon_not_valid_at_age",
+              "lat_lon": null
+            },
+            "70": {
+              "status": "polygon_not_valid_at_age",
+              "lat_lon": null
+            }
+          }
+        },
+        "U1403": {
+          "plate_id": 101,
+          "polygon_valid_time_ma": [
+            120.4,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                35.97043210794823,
+                -28.925329735676918
+              ],
+              "distance_from_impact_km": 4116.477933820775,
+              "initial_bearing_from_impact_deg": 62.00307750000868
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                35.96895196791981,
+                -28.51252170201193
+              ],
+              "distance_from_impact_km": 4116.477933820775,
+              "initial_bearing_from_impact_deg": 62.09759093456801,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  35.99999999999284,
+                  -29.000000000008583
+                ],
+                "elevation_m": -3920.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                35.88119716336745,
+                -27.3324265045618
+              ],
+              "distance_from_impact_km": 4116.477933820792,
+              "initial_bearing_from_impact_deg": 62.17343045950414
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                35.818052502546905,
+                -26.96456653281154
+              ],
+              "distance_from_impact_km": 4116.477933820792,
+              "initial_bearing_from_impact_deg": 62.105927075075456
+            }
+          }
+        },
+        "1259A": {
+          "plate_id": 201,
+          "polygon_valid_time_ma": [
+            83.5,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                6.160941029841493,
+                -37.237862890848476
+              ],
+              "distance_from_impact_km": 4038.1053563284677,
+              "initial_bearing_from_impact_deg": 114.74288664437094
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                6.189198814504141,
+                -36.93513470356339
+              ],
+              "distance_from_impact_km": 4033.5820256076167,
+              "initial_bearing_from_impact_deg": 114.8563382091071,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  5.999999999994543,
+                  -37.00000000000813
+                ],
+                "elevation_m": -3520.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                6.185218853094983,
+                -35.87213098552535
+              ],
+              "distance_from_impact_km": 4018.565050553542,
+              "initial_bearing_from_impact_deg": 114.92121109888221
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                6.147185390059457,
+                -35.45030591841296
+              ],
+              "distance_from_impact_km": 4012.9483281765374,
+              "initial_bearing_from_impact_deg": 114.81993180222791
+            }
+          }
+        },
+        "1260A": {
+          "plate_id": 201,
+          "polygon_valid_time_ma": [
+            83.5,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                6.134119944066626,
+                -37.579906462799656
+              ],
+              "distance_from_impact_km": 4008.3583284486604,
+              "initial_bearing_from_impact_deg": 115.1014379342671
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                6.162895233275258,
+                -37.277237309037865
+              ],
+              "distance_from_impact_km": 4003.850004188965,
+              "initial_bearing_from_impact_deg": 115.21552642608692,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  5.999999999994543,
+                  -37.00000000000813
+                ],
+                "elevation_m": -3520.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                6.158636777709716,
+                -36.214209151684436
+              ],
+              "distance_from_impact_km": 3988.855740557388,
+              "initial_bearing_from_impact_deg": 115.2820005941672
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                6.119709022266026,
+                -35.79228782840815
+              ],
+              "distance_from_impact_km": 3983.2365530016755,
+              "initial_bearing_from_impact_deg": 115.18111219719361
+            }
+          }
+        },
+        "803": {
+          "plate_id": 901,
+          "polygon_valid_time_ma": [
+            147.7,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                -12.588716535948487,
+                -158.67368260765787
+              ],
+              "distance_from_impact_km": 10451.881495141073,
+              "initial_bearing_from_impact_deg": 257.98152035453234
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                -13.12652690981063,
+                -158.39674237503365
+              ],
+              "distance_from_impact_km": 10487.275178642169,
+              "initial_bearing_from_impact_deg": 257.53188044313976,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  -13.000000000004377,
+                  -158.00000000000125
+                ],
+                "elevation_m": -4120.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                -14.740249136858983,
+                -157.3746521262716
+              ],
+              "distance_from_impact_km": 10576.569158915563,
+              "initial_bearing_from_impact_deg": 256.11955722565267
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                -15.278506450018803,
+                -156.94996681782848
+              ],
+              "distance_from_impact_km": 10598.416944430053,
+              "initial_bearing_from_impact_deg": 255.61854939444464
+            }
+          }
+        },
+        "807C": {
+          "plate_id": 901,
+          "polygon_valid_time_ma": [
+            147.7,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                -10.846903732640055,
+                -162.44549513463895
+              ],
+              "distance_from_impact_km": 10748.989102374446,
+              "initial_bearing_from_impact_deg": 261.0827804929853
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                -11.369739567680256,
+                -162.1687136042655
+              ],
+              "distance_from_impact_km": 10782.928446110227,
+              "initial_bearing_from_impact_deg": 260.64608712437797,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  -11.00000000000449,
+                  -162.00000000000102
+                ],
+                "elevation_m": -3960.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                -12.932640315547143,
+                -161.14555564459565
+              ],
+              "distance_from_impact_km": 10868.897006715466,
+              "initial_bearing_from_impact_deg": 259.26387035608553
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                -13.451292813870097,
+                -160.7195667752629
+              ],
+              "distance_from_impact_km": 10890.051552051993,
+              "initial_bearing_from_impact_deg": 258.769347989344
+            }
+          }
+        },
+        "EM": {
+          "plate_id": 104,
+          "polygon_valid_time_ma": [
+            600.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                27.860529554021358,
+                -78.88360160195127
+              ],
+              "distance_from_impact_km": 966.7675380139145,
+              "initial_bearing_from_impact_deg": 295.2682743037528
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                27.946006115066876,
+                -78.51366677291689
+              ],
+              "distance_from_impact_km": 966.76753801391,
+              "initial_bearing_from_impact_deg": 295.36278773831214,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  27.999999999993292,
+                  -79.00000000000574
+                ],
+                "elevation_m": -1760.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                27.90111806723355,
+                -77.30373040255083
+              ],
+              "distance_from_impact_km": 966.76753801391,
+              "initial_bearing_from_impact_deg": 295.43862726324693
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                27.75598848403978,
+                -76.85810472054206
+              ],
+              "distance_from_impact_km": 966.76753801391,
+              "initial_bearing_from_impact_deg": 295.37112387881825
+            }
+          }
+        },
+        "MC": {
+          "plate_id": 101,
+          "polygon_valid_time_ma": [
+            600.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                34.374597763959244,
+                -64.73178007763217
+              ],
+              "distance_from_impact_km": 1218.5878713905274,
+              "initial_bearing_from_impact_deg": 23.439674675269497
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                34.43943973607378,
+                -64.33760437439787
+              ],
+              "distance_from_impact_km": 1218.5878713905313,
+              "initial_bearing_from_impact_deg": 23.5341881098288,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  33.99999999999295,
+                  -64.0000000000066
+                ],
+                "elevation_m": 120.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                34.37708533465994,
+                -63.12488931426342
+              ],
+              "distance_from_impact_km": 1218.5878713905051,
+              "initial_bearing_from_impact_deg": 23.610027634764936
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                34.24604788902911,
+                -62.70879356836486
+              ],
+              "distance_from_impact_km": 1218.5878713905051,
+              "initial_bearing_from_impact_deg": 23.542524250336264
+            }
+          }
+        },
+        "MD": {
+          "plate_id": 101,
+          "polygon_valid_time_ma": [
+            600.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                42.49603986343289,
+                -81.80661466799603
+              ],
+              "distance_from_impact_km": 2284.8517101757,
+              "initial_bearing_from_impact_deg": 334.5183643329286
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                42.58514904974949,
+                -81.41214490954518
+              ],
+              "distance_from_impact_km": 2284.8517101756984,
+              "initial_bearing_from_impact_deg": 334.61287776748793,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  42.99999999999244,
+                  -81.00000000000563
+                ],
+                "elevation_m": 520.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                42.54418474881194,
+                -80.170357909211
+              ],
+              "distance_from_impact_km": 2284.851710175652,
+              "initial_bearing_from_impact_deg": 334.6887172924224
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                42.39725594911564,
+                -79.73336246182961
+              ],
+              "distance_from_impact_km": 2284.851710175654,
+              "initial_bearing_from_impact_deg": 334.62121390799376
+            }
+          }
+        },
+        "BW": {
+          "plate_id": 101,
+          "polygon_valid_time_ma": [
+            600.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                42.68170264391099,
+                -81.73693685891391
+              ],
+              "distance_from_impact_km": 2299.3690243867864,
+              "initial_bearing_from_impact_deg": 334.9206343493492
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                42.77072721047541,
+                -81.34195206066518
+              ],
+              "distance_from_impact_km": 2299.3690243867823,
+              "initial_bearing_from_impact_deg": 335.0151477839085,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  42.99999999999244,
+                  -81.00000000000563
+                ],
+                "elevation_m": 520.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                42.7296657959565,
+                -80.09973832983529
+              ],
+              "distance_from_impact_km": 2299.3690243867327,
+              "initial_bearing_from_impact_deg": 335.09098730884295
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                42.58277674381383,
+                -79.66310170886129
+              ],
+              "distance_from_impact_km": 2299.3690243867363,
+              "initial_bearing_from_impact_deg": 335.02348392441434
+            }
+          }
+        },
+        "CN": {
+          "plate_id": 101,
+          "polygon_valid_time_ma": [
+            600.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                43.60282833853105,
+                -84.28759279936865
+              ],
+              "distance_from_impact_km": 2499.740103774743,
+              "initial_bearing_from_impact_deg": 332.1128130700413
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                43.69485332791741,
+                -83.89435239921933
+              ],
+              "distance_from_impact_km": 2499.7401037747413,
+              "initial_bearing_from_impact_deg": 332.2073265046006,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  43.99999999999238,
+                  -84.00000000000546
+                ],
+                "elevation_m": 680.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                43.65734809670081,
+                -82.6480649898079
+              ],
+              "distance_from_impact_km": 2499.7401037746954,
+              "initial_bearing_from_impact_deg": 332.283166029535
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                43.509163994557845,
+                -82.20617321881332
+              ],
+              "distance_from_impact_km": 2499.7401037747004,
+              "initial_bearing_from_impact_deg": 332.21566264510636
+            }
+          }
+        },
+        "TD": {
+          "plate_id": 101,
+          "polygon_valid_time_ma": [
+            600.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                48.73758750979897,
+                -81.74760146957222
+              ],
+              "distance_from_impact_km": 2893.522442695112,
+              "initial_bearing_from_impact_deg": 342.16021682394404
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                48.826615845410416,
+                -81.33750061994863
+              ],
+              "distance_from_impact_km": 2893.522442695112,
+              "initial_bearing_from_impact_deg": 342.2547302585034,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  48.9999999999921,
+                  -81.00000000000563
+                ],
+                "elevation_m": 360.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                48.7855364150126,
+                -80.07806363773284
+              ],
+              "distance_from_impact_km": 2893.5224426950394,
+              "initial_bearing_from_impact_deg": 342.3305697834379
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                48.638657623093906,
+                -79.64852828462246
+              ],
+              "distance_from_impact_km": 2893.5224426950394,
+              "initial_bearing_from_impact_deg": 342.2630663990093
+            }
+          }
+        },
+        "RP": {
+          "plate_id": 101,
+          "polygon_valid_time_ma": [
+            600.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                53.019009819356626,
+                -80.9139829227205
+              ],
+              "distance_from_impact_km": 3310.5181164015175,
+              "initial_bearing_from_impact_deg": 346.726181810987
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                53.10701026712958,
+                -80.48907551241513
+              ],
+              "distance_from_impact_km": 3310.5181164015135,
+              "initial_bearing_from_impact_deg": 346.82069524554635,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  52.99999999999187,
+                  -80.00000000000568
+                ],
+                "elevation_m": 240.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                53.064756004829825,
+                -79.21556372099921
+              ],
+              "distance_from_impact_km": 3310.5181164014148,
+              "initial_bearing_from_impact_deg": 346.8965347704809
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                52.91837985155149,
+                -78.79504125400972
+              ],
+              "distance_from_impact_km": 3310.518116401418,
+              "initial_bearing_from_impact_deg": 346.8290313860523
+            }
+          }
+        },
+        "MB": {
+          "plate_id": 101,
+          "polygon_valid_time_ma": [
+            600.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                51.04018564877077,
+                -78.01903343508181
+              ],
+              "distance_from_impact_km": 3039.622130734537,
+              "initial_bearing_from_impact_deg": 348.9723736806522
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                51.124505049466215,
+                -77.59520466443782
+              ],
+              "distance_from_impact_km": 3039.622130734539,
+              "initial_bearing_from_impact_deg": 349.0668871152115,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  50.999999999991985,
+                  -78.0000000000058
+                ],
+                "elevation_m": 320.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                51.07835453593236,
+                -76.33165149755891
+              ],
+              "distance_from_impact_km": 3039.6221307344467,
+              "initial_bearing_from_impact_deg": 349.1427266401463
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                50.93390560325208,
+                -75.91699145311756
+              ],
+              "distance_from_impact_km": 3039.6221307344467,
+              "initial_bearing_from_impact_deg": 349.0752232557176
+            }
+          }
+        },
+        "RC": {
+          "plate_id": 101,
+          "polygon_valid_time_ma": [
+            600.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                55.43765615152076,
+                -79.71478880727467
+              ],
+              "distance_from_impact_km": 3540.4710222804347,
+              "initial_bearing_from_impact_deg": 349.5330976130718
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                55.52415098752634,
+                -79.27845797292966
+              ],
+              "distance_from_impact_km": 3540.471022280436,
+              "initial_bearing_from_impact_deg": 349.62761104763115,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  55.9999999999917,
+                  -79.00000000000574
+                ],
+                "elevation_m": 240.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                55.480244642360844,
+                -77.99656202830997
+              ],
+              "distance_from_impact_km": 3540.471022280318,
+              "initial_bearing_from_impact_deg": 349.7034505725658
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                55.33463614679802,
+                -77.58480289700732
+              ],
+              "distance_from_impact_km": 3540.4710222803205,
+              "initial_bearing_from_impact_deg": 349.63594718813715
+            }
+          }
+        },
+        "WM": {
+          "plate_id": 101,
+          "polygon_valid_time_ma": [
+            600.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                54.84502634876608,
+                -79.3592418535916
+              ],
+              "distance_from_impact_km": 3470.855807514118,
+              "initial_bearing_from_impact_deg": 349.57780313999257
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                54.93107054522959,
+                -78.92445314451754
+              ],
+              "distance_from_impact_km": 3470.8558075141195,
+              "initial_bearing_from_impact_deg": 349.6723165745519,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  54.99999999999176,
+                  -79.00000000000574
+                ],
+                "elevation_m": 200.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                54.8866883732187,
+                -77.64540735281118
+              ],
+              "distance_from_impact_km": 3470.855807514001,
+              "initial_bearing_from_impact_deg": 349.7481560994866
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                54.74131399993244,
+                -77.23371740899165
+              ],
+              "distance_from_impact_km": 3470.855807514005,
+              "initial_bearing_from_impact_deg": 349.680652715058
+            }
+          }
+        },
+        "ST": {
+          "plate_id": 101,
+          "polygon_valid_time_ma": [
+            600.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                42.472289235200115,
+                -81.69796885482985
+              ],
+              "distance_from_impact_km": 2277.8926146981735,
+              "initial_bearing_from_impact_deg": 334.67637250710504
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                42.56126684411972,
+                -81.30339723458172
+              ],
+              "distance_from_impact_km": 2277.892614698171,
+              "initial_bearing_from_impact_deg": 334.7708859416644,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  42.99999999999244,
+                  -81.00000000000563
+                ],
+                "elevation_m": 520.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                42.52015266143843,
+                -80.06174258156666
+              ],
+              "distance_from_impact_km": 2277.892614698127,
+              "initial_bearing_from_impact_deg": 334.84672546659885
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                42.373285178263075,
+                -79.62497675065273
+              ],
+              "distance_from_impact_km": 2277.892614698129,
+              "initial_bearing_from_impact_deg": 334.7792220821702
+            }
+          }
+        },
+        "SU": {
+          "plate_id": 101,
+          "polygon_valid_time_ma": [
+            600.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                42.285414602289094,
+                -81.59878607040412
+              ],
+              "distance_from_impact_km": 2255.945485391412,
+              "initial_bearing_from_impact_deg": 334.57155947297986
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                42.37427203835124,
+                -81.2044902158866
+              ],
+              "distance_from_impact_km": 2255.945485391408,
+              "initial_bearing_from_impact_deg": 334.66607290753916,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  41.9999999999925,
+                  -81.00000000000563
+                ],
+                "elevation_m": 520.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                42.333021953076894,
+                -79.96337375375599
+              ],
+              "distance_from_impact_km": 2255.9454853913635,
+              "initial_bearing_from_impact_deg": 334.74191243247367
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                42.18621050610835,
+                -79.52664251049329
+              ],
+              "distance_from_impact_km": 2255.945485391367,
+              "initial_bearing_from_impact_deg": 334.674409048045
+            }
+          }
+        },
+        "MO": {
+          "plate_id": 806,
+          "polygon_valid_time_ma": [
+            280.0,
+            "distant_future"
+          ],
+          "ages": {
+            "65": {
+              "status": "ok",
+              "lat_lon": [
+                -61.584152486271826,
+                -166.87864333392406
+              ],
+              "distance_from_impact_km": 12737.463557416493,
+              "initial_bearing_from_impact_deg": 211.29113630758394
+            },
+            "66": {
+              "status": "ok",
+              "lat_lon": [
+                -62.213540599572774,
+                -166.95911682122062
+              ],
+              "distance_from_impact_km": 12775.249575618564,
+              "initial_bearing_from_impact_deg": 210.6439524653076,
+              "paleodem_65_label_sample": {
+                "native_cell_lat_lon": [
+                  -62.00000000000159,
+                  -167.00000000000074
+                ],
+                "elevation_m": -400.0,
+                "coordinate_labels_only": true
+              }
+            },
+            "69": {
+              "status": "ok",
+              "lat_lon": [
+                -64.17048511644657,
+                -167.87861682516993
+              ],
+              "distance_from_impact_km": 12892.190886822706,
+              "initial_bearing_from_impact_deg": 208.55010652067972
+            },
+            "70": {
+              "status": "ok",
+              "lat_lon": [
+                -64.82632476826242,
+                -168.46913250162274
+              ],
+              "distance_from_impact_km": 12930.82215182141,
+              "initial_bearing_from_impact_deg": 207.80781543722293
+            }
+          }
+        }
+      },
+      "antipode_66_lat_lon": [
+        -24.486269749745855,
+        110.3813246324205
+      ],
+      "antipode_paleodem_65_label_sample": {
+        "native_cell_lat_lon": [
+          -24.00000000000375,
+          109.99999999998352
+        ],
+        "elevation_m": -5000.0,
+        "coordinate_labels_only": true
+      },
+      "old_map_fit_comparison_km": {
+        "CR": 215.0982993510974,
+        "TA": 123.16020850032508
+      },
+      "valid_66_count": 20
+    }
+  },
+  "model_spread": {
+    "CR": {
+      "model_position_difference_km": 178.66544785276838
+    },
+    "TA": {
+      "model_position_difference_km": 133.2293221253335
+    },
+    "ER": {
+      "model_position_difference_km": null
+    },
+    "U1403": {
+      "model_position_difference_km": null
+    },
+    "1259A": {
+      "model_position_difference_km": null
+    },
+    "1260A": {
+      "model_position_difference_km": null
+    },
+    "803": {
+      "model_position_difference_km": null
+    },
+    "807C": {
+      "model_position_difference_km": null
+    },
+    "EM": {
+      "model_position_difference_km": 246.3661120623878
+    },
+    "MC": {
+      "model_position_difference_km": 189.70766304722633
+    },
+    "MD": {
+      "model_position_difference_km": 181.87943989897343
+    },
+    "BW": {
+      "model_position_difference_km": 180.81481066464056
+    },
+    "CN": {
+      "model_position_difference_km": 225.9898937532056
+    },
+    "TD": {
+      "model_position_difference_km": 152.6377647201197
+    },
+    "RP": {
+      "model_position_difference_km": 132.1501669627423
+    },
+    "MB": {
+      "model_position_difference_km": 132.04704280264343
+    },
+    "RC": {
+      "model_position_difference_km": 119.5272344679808
+    },
+    "WM": {
+      "model_position_difference_km": 120.59807994092358
+    },
+    "ST": {
+      "model_position_difference_km": 181.72276477475546
+    },
+    "SU": {
+      "model_position_difference_km": 182.37483246090343
+    },
+    "MO": {
+      "model_position_difference_km": 480.4736793759396
+    }
+  }
+}
