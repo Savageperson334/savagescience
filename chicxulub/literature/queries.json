@@ -1,0 +1,202 @@
+{
+ "F01": [
+  "Late Cretaceous paleogeography plate reconstruction",
+  "Cretaceous-Paleogene paleogeography continents shorelines",
+  "Maastrichtian paleogeography Western Interior Seaway"
+ ],
+ "F02": [
+  "Late Cretaceous ocean bathymetry paleobathymetry",
+  "Maastrichtian sea level eustatic",
+  "Cretaceous ocean gateways circulation paleobathymetry"
+ ],
+ "F03": [
+  "Chicxulub target rocks stratigraphy evaporite carbonate",
+  "Yucatan platform Cretaceous anhydrite stratigraphy",
+  "Chicxulub drill core lithology Yaxcopoil Y6"
+ ],
+ "F04": [
+  "Chicxulub crust structure seismic velocity",
+  "Yucatan crustal structure Moho seismic refraction",
+  "Chicxulub gravity magnetic crustal model"
+ ],
+ "F05": [
+  "Late Cretaceous atmospheric CO2 proxy",
+  "Maastrichtian atmospheric oxygen pCO2",
+  "Cretaceous atmosphere composition stomatal paleosol CO2"
+ ],
+ "F06": [
+  "Maastrichtian climate temperature proxy",
+  "Cretaceous-Paleogene boundary season of impact",
+  "Late Cretaceous climate model simulation"
+ ],
+ "F07": [
+  "Maastrichtian vegetation floras North America",
+  "Late Cretaceous terrestrial ecosystems Hell Creek",
+  "Maastrichtian marine plankton productivity"
+ ],
+ "F08": [
+  "Deccan Traps eruption timing Cretaceous-Paleogene",
+  "Deccan volcanism volatile emissions climate",
+  "Deccan Traps geochronology U-Pb Ar-Ar"
+ ],
+ "F09": [
+  "Chicxulub impactor composition carbonaceous chondrite",
+  "K-Pg boundary chromium ruthenium isotopes impactor",
+  "Chicxulub projectile meteorite fragment"
+ ],
+ "F10": [
+  "Chicxulub impactor size diameter energy",
+  "Chicxulub asteroid mass iridium inventory",
+  "K-Pg impactor size estimate platinum group elements"
+ ],
+ "F11": [
+  "Chicxulub impact angle trajectory direction",
+  "Chicxulub oblique impact numerical simulation",
+  "Chicxulub impactor velocity asteroid comet"
+ ],
+ "F12": [
+  "large impactor atmospheric entry ablation",
+  "asteroid atmospheric entry fragmentation airburst model",
+  "meteoroid entry heating deceleration model"
+ ],
+ "F13": [
+  "shocked quartz Chicxulub planar deformation features",
+  "shock metamorphism Chicxulub peak ring",
+  "impact shock physics equation of state hydrocode"
+ ],
+ "F14": [
+  "Chicxulub impact melt rock volume",
+  "Chicxulub impact vaporization target",
+  "impact melt sheet Chicxulub geochemistry"
+ ],
+ "F15": [
+  "Chicxulub ejecta distribution spherules",
+  "K-Pg boundary ejecta layer thickness distribution",
+  "Chicxulub ejecta curtain model"
+ ],
+ "F16": [
+  "Chicxulub peak ring formation",
+  "Chicxulub crater structure collapse dynamic",
+  "Chicxulub IODP Expedition 364 peak ring"
+ ],
+ "F17": [
+  "Chicxulub impact seismic waves global",
+  "impact generated seismic shaking K-Pg",
+  "Chicxulub seismically induced deposits"
+ ],
+ "F18": [
+  "Chicxulub impact air blast pressure wave",
+  "large impact atmospheric shock wave model",
+  "impact plume atmospheric blast K-Pg"
+ ],
+ "F19": [
+  "Chicxulub tsunami",
+  "K-Pg boundary tsunami deposits Gulf of Mexico",
+  "Chicxulub impact tsunami simulation global"
+ ],
+ "F20": [
+  "K-Pg boundary mass wasting Gulf of Mexico",
+  "Chicxulub seiche deposit",
+  "Cretaceous-Paleogene boundary slope failure megabed"
+ ],
+ "F21": [
+  "Chicxulub impact fireball thermal radiation",
+  "impact fireball radiation large impact",
+  "impact vapor plume expansion thermal"
+ ],
+ "F22": [
+  "K-Pg ejecta reentry thermal pulse",
+  "impact ejecta reentry heating atmosphere",
+  "Chicxulub thermal radiation ejecta spherules"
+ ],
+ "F23": [
+  "Cretaceous-Paleogene surface heating temperature impact",
+  "impact induced heating ground surface model",
+  "K-Pg heat pulse terrestrial survival"
+ ],
+ "F24": [
+  "K-Pg boundary wildfires charcoal",
+  "Cretaceous-Paleogene global wildfire soot",
+  "K-Pg charcoal fusain boundary clay"
+ ],
+ "F25": [
+  "Chicxulub sulfur aerosol climate",
+  "K-Pg impact sulfate aerosol cooling model",
+  "Chicxulub sulfur release evaporite"
+ ],
+ "F26": [
+  "Chicxulub carbon dioxide release carbonate",
+  "impact water vapor injection stratosphere K-Pg",
+  "K-Pg impact CO2 warming"
+ ],
+ "F27": [
+  "K-Pg boundary dust silicate fine particles",
+  "impact dust climate K-Pg",
+  "Chicxulub dust ejecta optical depth"
+ ],
+ "F28": [
+  "K-Pg soot black carbon climate model",
+  "Cretaceous-Paleogene ozone depletion impact",
+  "K-Pg boundary polycyclic aromatic hydrocarbons"
+ ],
+ "F29": [
+  "impact winter darkness photosynthesis",
+  "K-Pg photosynthesis shutdown sunlight",
+  "K-Pg impact winter model"
+ ],
+ "F30": [
+  "K-Pg boundary temperature change proxy",
+  "Cretaceous-Paleogene impact winter cooling TEX86",
+  "Paleocene earliest warming recovery temperature"
+ ],
+ "F31": [
+  "K-Pg boundary hydrological change precipitation",
+  "Cretaceous-Paleogene acid rain",
+  "K-Pg boundary weathering runoff"
+ ],
+ "F32": [
+  "K-Pg ocean acidification boron isotope",
+  "Cretaceous-Paleogene ocean carbon cycle export productivity",
+  "K-Pg marine anoxia ocean circulation"
+ ],
+ "F33": [
+  "K-Pg mass extinction selectivity mortality",
+  "dinosaur extinction Cretaceous-Paleogene",
+  "K-Pg extinction marine invertebrates"
+ ],
+ "F34": [
+  "K-Pg food web collapse",
+  "Cretaceous-Paleogene plankton extinction foraminifera",
+  "K-Pg extinction detritus feeding survival"
+ ],
+ "F35": [
+  "K-Pg survival refugia",
+  "Cretaceous-Paleogene mammal survival body size",
+  "K-Pg plant extinction geographic pattern"
+ ],
+ "F36": [
+  "Paleocene recovery after K-Pg extinction",
+  "K-Pg recovery marine productivity Paleocene",
+  "Cretaceous-Paleogene fern spike recovery flora"
+ ],
+ "F37": [
+  "K-Pg boundary sedimentation hiatus",
+  "Chicxulub crater postimpact sediments",
+  "Cretaceous-Paleogene boundary section stratigraphy"
+ ],
+ "F38": [
+  "Chicxulub hydrothermal system",
+  "Chicxulub impact hydrothermal alteration duration",
+  "impact crater hydrothermal microbial Chicxulub"
+ ],
+ "F39": [
+  "Chicxulub crater compaction subsidence basin",
+  "Chicxulub postimpact basin infill burial",
+  "impact crater sediment compaction porosity"
+ ],
+ "F40": [
+  "Chicxulub gravity anomaly structure",
+  "Chicxulub crater seismic reflection imaging",
+  "Gulf of Mexico Yucatan tectonic evolution"
+ ]
+}
