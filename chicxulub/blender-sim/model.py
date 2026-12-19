@@ -108,3 +108,53 @@ def ballistic(source,bearing_deg,speed_km_s,elevation_deg,launch_height_m,dt,sam
         if t>=limit and traj[-1][0]!=t:traj.append((t,p.copy()))
     return dict(bearing_deg=bearing_deg,speed_km_s=speed_km_s,status=status,
                 energy_relative_drift=err,trajectory=traj,initial_specific_energy_J_kg=en)
+
+
+# --- Evidence layer: the reports' results, read from evidence.json (prepare_evidence.py) ---
+
+def latlon(v):
+    v=np.asarray(v)
+    return np.degrees(np.arcsin(np.clip(v[...,2],-1,1))),np.degrees(np.arctan2(v[...,1],v[...,0]))
+
+
+def to_crater_frame(lat,lon,matrix):
+    """Scene (absolute 66 Ma) coordinates into the crater block's present-day frame."""
+    return latlon(unit(lat,lon)@np.asarray(matrix))
+
+
+def to_scene(lat,lon,matrix):
+    """Crater-frame coordinates onto the scene's 66 Ma globe."""
+    return latlon(unit(lat,lon)@np.asarray(matrix).T)
+
+
+def destination(start,bearing_deg,km):
+    """Points along a great circle from start (degrees), km may be an array."""
+    a,b=np.deg2rad(start);c=np.deg2rad(bearing_deg);d=np.asarray(km,dtype=float)*1000/R
+    la=np.arcsin(np.sin(a)*np.cos(d)+np.cos(a)*np.sin(d)*np.cos(c))
+    lo=b+np.arctan2(np.sin(c)*np.sin(d)*np.cos(a),np.cos(d)-np.sin(a)*np.sin(la))
+    return np.degrees(la),(np.degrees(lo)+180)%360-180
+
+
+def log_table(xs,ys,z,x,y):
+    """Bilinear interpolation of log z on a regular table; x and y are clipped to its edges."""
+    xs,ys,lz=np.asarray(xs,float),np.asarray(ys,float),np.log(np.asarray(z,float))
+    x,y=np.clip(x,xs[0],xs[-1]),np.clip(y,ys[0],ys[-1])
+    i=np.clip(np.searchsorted(xs,x)-1,0,len(xs)-2);j=np.clip(np.searchsorted(ys,y)-1,0,len(ys)-2)
+    tx=(x-xs[i])/(xs[i+1]-xs[i]);ty=(y-ys[j])/(ys[j+1]-ys[j])
+    return np.exp((1-tx)*(1-ty)*lz[i,j]+tx*(1-ty)*lz[i+1,j]+(1-tx)*ty*lz[i,j+1]+tx*ty*lz[i+1,j+1])
+
+
+def evidence_fields(lat,lon,ev,plate_model):
+    """Peak heat (kW/m2) for each proposed path and estimate, where the reports give one.
+    heat_known is 0 outside the published distances; there the peaks are set to 0 and mean unknown."""
+    lc,oc=to_crater_frame(lat,lon,ev['frame'][plate_model]['matrix'])
+    dist,bearing=distance_bearing(lc,oc,ev['paths']['crater_modern'])
+    b=np.degrees(bearing)%360;h=ev['heat']
+    known=(dist>=h['valid_km'][0])&(dist<=h['valid_km'][1])
+    out=dict(crater_frame_distance_km=dist,crater_frame_bearing_deg=b,heat_known=known.astype(float))
+    for name,p in ev['paths']['proposals'].items():
+        off=np.abs((b-p['bearing_deg']+180)%360-180)
+        for case in ('low','high'):
+            out[f'peak_kW_m2_{name}_{case}']=np.where(known,log_table(h['km'],h['degrees_off_path'],h[case],dist,off),0.)
+    o=ev['onset'];out['heat_onset_s']=60*np.interp(dist,o['km'],o['launch_30_deg'])
+    return out

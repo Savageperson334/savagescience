@@ -25,6 +25,7 @@ JOBS = [  # command, script, committed results (None: rely on the script's own a
     (PY, 'atlas/test_atlas.py', None),
     (NODE, 'atlas/test_viewer.js', None),
     (PY, 'blender-sim/test_model.py', None),
+    (PY, 'blender-sim/prepare_evidence.py', 'blender-sim/evidence.json'),
     (PY, 'reference/target/test_target.py', None),
     (PY, 'reference/shock/test_shock.py', None),
     (PY, 'reference/wood-heat/audit.py', 'reference/wood-heat/results.json'),
