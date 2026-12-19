@@ -1,0 +1,47 @@
+id,x_crop_px,y_crop_px,category,region_note
+M01,208,474,complete,Indian Ocean
+M02,316,623,complete,Indian Ocean
+M03,170,692,complete,Indian Ocean
+M04,175,711,complete,Indian Ocean
+M05,200,741,complete,Indian Ocean
+M06,212,786,complete,Indian Ocean
+M07,706,385,complete,Pacific
+M08,786,386,complete,Pacific
+M09,678,517,complete,Pacific
+M10,695,526,complete,Pacific
+M11,1354,262,complete,North Atlantic
+M12,1316,408,complete,equatorial Atlantic
+M13,1377,591,complete,South Atlantic
+M14,1407,602,complete,South Atlantic
+M15,1495,570,complete,South Atlantic
+M16,1484,846,complete,Southern Ocean
+M17,198,504,hiatus,Indian Ocean
+M18,213,524,hiatus,Indian Ocean
+M19,295,637,hiatus,Indian Ocean
+M20,215,754,hiatus,Indian Ocean
+M21,571,791,hiatus,Pacific
+M22,751,298,hiatus,Pacific
+M23,727,360,hiatus,Pacific
+M24,686,467,hiatus,Pacific
+M25,722,479,hiatus,Pacific
+M26,807,506,hiatus,Pacific
+M27,698,561,hiatus,Pacific
+M28,587,637,hiatus,Pacific
+M29,638,695,hiatus,Pacific
+M30,702,682,hiatus,Pacific
+M31,897,510,hiatus,Pacific
+M32,908,530,hiatus,Pacific
+M33,992,806,hiatus,Pacific
+M34,1176,382,hiatus,Caribbean
+M35,1188,374,hiatus,Caribbean
+M36,1182,403,hiatus,Caribbean
+M37,1239,286,hiatus,North Atlantic
+M38,1272,266,hiatus,North Atlantic
+M39,1390,234,hiatus,North Atlantic
+M40,1445,258,hiatus,North Atlantic
+M41,1447,303,hiatus,North Atlantic
+M42,1362,420,hiatus,equatorial Atlantic
+M43,1431,588,hiatus,South Atlantic
+M44,1404,642,hiatus,South Atlantic
+M45,1438,742,hiatus,South Atlantic
+M46,1493,834,hiatus,Southern Ocean
