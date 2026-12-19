@@ -70,3 +70,5 @@ Reference entries must always identify source, native grid/datum/age, sample or 
 ## K–Pg plate-model site reference
 
 [Plate-model coordinate reference](paleocoordinates/README.md) reconstructs 21 named or regional locations with two pinned published rotation scenarios, spanning 65–70 Ma. The source-linked site register and derived results preserve invalid polygon ages and distinct reference frames. The conditional five-hole Range comparison is a diagnostic only, not a calibrated geographic match. The offline consistency test is registered in `check.py`.
+
+[Conditional geological marker screen](range-site-screen/README.md) compares a manual subset of 46 Figure 5 drill-core marker positions to the original MOST current and amplitude fields over multiple neighborhood radii and coordinate offsets. The native frame match and exact site identities remain unresolved; this is not independent validation.
