@@ -1,0 +1,637 @@
+{
+  "inventory": {
+    "study_records": 28,
+    "provisional_dependency_groups": 26,
+    "stages": {
+      "field_integrated": 5,
+      "parameter_integrated": 1,
+      "summary": 18,
+      "provisional": 1,
+      "raw_acquired": 1,
+      "table_ingested": 2
+    },
+    "classes": {
+      "reconstruction": 3,
+      "model": 8,
+      "proxy": 4,
+      "experiment": 3,
+      "observation": 6,
+      "inference": 1,
+      "analogue": 1,
+      "proxy_model": 1,
+      "compilation": 1
+    },
+    "warning": "Groups track known sharing only, not verified statistical independence. Study records include model releases and summaries."
+  },
+  "studies": [
+    {
+      "id": "dem",
+      "study": "Scotese and Wright 2018",
+      "source": "https://doi.org/10.5281/zenodo.5460860",
+      "evidence_class": "reconstruction",
+      "family": "paleodem",
+      "stage": "field_integrated",
+      "quantitative_anchor": "1 degree paleo elevation grid",
+      "locator": "atlas and original DEM archive",
+      "limitation": "Age-label discrepancy and uncertain datum"
+    },
+    {
+      "id": "scotese",
+      "study": "Scotese 2016",
+      "source": "https://github.com/sc66cc/rotation-features/tree/62dec92af0d07d7de8d5510f512f8932444687ac",
+      "evidence_class": "reconstruction",
+      "family": "plate_models",
+      "stage": "field_integrated",
+      "quantitative_anchor": "66 Ma site rotations",
+      "locator": "reference/paleocoordinates/results.json",
+      "limitation": "Alternative model not independent geology"
+    },
+    {
+      "id": "seton",
+      "study": "Seton et al. 2012",
+      "source": "https://doi.org/10.1016/j.earscirev.2012.03.002",
+      "evidence_class": "reconstruction",
+      "family": "plate_models",
+      "stage": "field_integrated",
+      "quantitative_anchor": "66 Ma site rotations",
+      "locator": "reference/paleocoordinates/results.json",
+      "limitation": "Alternative model not independent geology"
+    },
+    {
+      "id": "tabor",
+      "study": "Tabor et al. 2020",
+      "source": "https://doi.org/10.1029/2019GL085572",
+      "evidence_class": "model",
+      "family": "climate_tabor",
+      "stage": "field_integrated",
+      "quantitative_anchor": "12 monthly control TREFHT records; soot case precipitation reduction >82% at month 52",
+      "locator": "atlas climate and gap-evidence G13",
+      "limitation": "Control and perturbation distinct; not observation"
+    },
+    {
+      "id": "range",
+      "study": "Range et al. 2022",
+      "source": "https://doi.org/10.1029/2021AV000627",
+      "evidence_class": "model",
+      "family": "tsunami_range",
+      "stage": "field_integrated",
+      "quantitative_anchor": "10 degree wet-area fractions exceeding 0.2 m/s",
+      "locator": "reference/range-tsunami/tiles-10deg.csv",
+      "limitation": "Not instantaneous local velocity or runup"
+    },
+    {
+      "id": "collins",
+      "study": "Collins et al. 2020",
+      "source": "https://doi.org/10.1038/s41467-020-15269-x",
+      "evidence_class": "model",
+      "family": "impact_collins",
+      "stage": "parameter_integrated",
+      "quantitative_anchor": "8 decks at 12 and 20 km/s and 30 45 60 90 degrees",
+      "locator": "collins-2020/input-register.json",
+      "limitation": "Energy derived from scenarios not measured"
+    },
+    {
+      "id": "art17",
+      "study": "Artemieva and Morgan 2017",
+      "source": "https://doi.org/10.1002/2017GL074879",
+      "evidence_class": "model",
+      "family": "gas_art17",
+      "stage": "summary",
+      "quantitative_anchor": "325 +/-130 Gt S and 425 +/-160 Gt CO2",
+      "locator": "abstract; physical-reference F25-F26",
+      "limitation": "gases reaching >25 km; do not average with proxy"
+    },
+    {
+      "id": "rod25",
+      "study": "Rodiouchkina et al. 2025",
+      "source": "https://doi.org/10.1038/s41467-024-55145-6",
+      "evidence_class": "proxy",
+      "family": "sulfur_profiles",
+      "stage": "summary",
+      "quantitative_anchor": "67 +/-39 Gt elemental S (2SD)",
+      "locator": "experiments/sulfur-isotopes/results.json",
+      "limitation": "Five regional profiles; global extrapolation; four reused profiles"
+    },
+    {
+      "id": "er22",
+      "study": "Santa Catharina et al. 2022",
+      "source": "https://doi.org/10.1038/s41598-022-17292-y",
+      "evidence_class": "proxy",
+      "family": "el_rosario",
+      "stage": "summary",
+      "quantitative_anchor": "395 to 1022 C median 716 C; 50 fragments",
+      "locator": "experiments/el-rosario/inputs.json",
+      "limitation": "Raman char formation proxy not air temperature"
+    },
+    {
+      "id": "raman22",
+      "study": "Raman charcoal calibration 2022",
+      "source": "https://doi.org/10.3389/feart.2022.827933",
+      "evidence_class": "experiment",
+      "family": "raman_calibration",
+      "stage": "summary",
+      "quantitative_anchor": "400 to 1000 C furnace usable calibration; 90 min dwell",
+      "locator": "experiments/el-rosario/inputs.json",
+      "limitation": "Species and heating history differ"
+    },
+    {
+      "id": "bel15",
+      "study": "Belcher et al. 2015",
+      "source": "https://doi.org/10.1144/jgs2014-082",
+      "evidence_class": "experiment",
+      "family": "belcher_pulse",
+      "stage": "summary",
+      "quantitative_anchor": "10 proximal lab runs; dry litter flaming 34 to 47 s",
+      "locator": "experiments/el-rosario/inputs.json",
+      "limitation": "Prescribed pulse and fuel-specific"
+    },
+    {
+      "id": "bel18",
+      "study": "Belcher et al. 2018",
+      "source": "https://doi.org/10.3389/feart.2018.00169",
+      "evidence_class": "experiment",
+      "family": "belcher_reflectance",
+      "stage": "summary",
+      "quantitative_anchor": "Thuja Ro 2.39% after 300 s versus 3.07% after 1200 s",
+      "locator": "reference/wood-heat/measurements.json",
+      "limitation": "Equal approximate surface temperature not identical heat history"
+    },
+    {
+      "id": "kruge",
+      "study": "Kruge et al. 1994",
+      "source": "https://doi.org/10.1016/0016-7037(94)90394-8",
+      "evidence_class": "observation",
+      "family": "mimbral_organic",
+      "stage": "provisional",
+      "quantitative_anchor": "Semifusinite Ro 2.6% and pyrofusinite Ro 4.9%",
+      "locator": "reference/wood-heat/measurements.json",
+      "limitation": "Preprint mirror only; transported organic concentrate"
+    },
+    {
+      "id": "hart",
+      "study": "Hart et al. 2013",
+      "source": "https://stri-apps.si.edu/docs/publications/pdfs/STRI-W_Hart_et_al_2013_TheCretaceous_Paleogene_Boundary_Events.pdf",
+      "evidence_class": "observation",
+      "family": "mussel_creek",
+      "stage": "summary",
+      "quantitative_anchor": "Stem diameter about 0.1 m",
+      "locator": "reference/wood-heat/measurements.json",
+      "limitation": "Transported; no quantified heat"
+    },
+    {
+      "id": "jones",
+      "study": "Jones and Lim 2000",
+      "source": "https://orca.cardiff.ac.uk/id/eprint/21852/",
+      "evidence_class": "observation",
+      "family": "decay_fragments",
+      "stage": "summary",
+      "quantitative_anchor": "53% of examined charcoal fragments prechar biodegraded; 5 pooled sites",
+      "locator": "reference/wood-heat/measurements.json",
+      "limitation": "Unknown denominator and individual sites"
+    },
+    {
+      "id": "morgan13",
+      "study": "Morgan et al. 2013",
+      "source": "https://doi.org/10.1002/2013JG002428",
+      "evidence_class": "model",
+      "family": "ejecta_morgan13",
+      "stage": "summary",
+      "quantitative_anchor": "Approx 10 min first top-of-atmosphere arrival in 2000 to 2500 km bin",
+      "locator": "experiments/el-rosario/inputs.json",
+      "limitation": "Not surface heating onset"
+    },
+    {
+      "id": "gulick",
+      "study": "Gulick et al. 2019",
+      "source": "https://doi.org/10.1073/pnas.1909479116",
+      "evidence_class": "observation",
+      "family": "iodp364",
+      "stage": "summary",
+      "quantitative_anchor": "Approx 130 m impact melt rock and suevite",
+      "locator": "abstract; modern-model/constraints.json",
+      "limitation": "First-day timing interpreted"
+    },
+    {
+      "id": "iodp",
+      "study": "IODP Expedition 364 Scientists 2017",
+      "source": "https://doi.org/10.1594/PANGAEA.883308",
+      "evidence_class": "observation",
+      "family": "iodp364",
+      "stage": "raw_acquired",
+      "quantitative_anchor": "Unit 1G 616.58 to 617.33 mbsf",
+      "locator": "modern-model/constraints.json and original lithostratigraphy",
+      "limitation": "Same core as Gulick and Lyons proximal sample"
+    },
+    {
+      "id": "meschede",
+      "study": "Meschede et al. 2011",
+      "source": "https://doi.org/10.1111/j.1365-246X.2011.05170.x",
+      "evidence_class": "model",
+      "family": "seismic_meschede",
+      "stage": "summary",
+      "quantitative_anchor": "Approx 4 m antipodal peak displacement in model",
+      "locator": "physical-reference F17",
+      "limitation": "Not measured ground motion"
+    },
+    {
+      "id": "leveque",
+      "study": "LeVeque et al. 2024",
+      "source": "https://doi.org/10.1029/2023JB027643",
+      "evidence_class": "inference",
+      "family": "tanis_surge",
+      "stage": "summary",
+      "quantitative_anchor": "Two approx 10 m surges inferred in 1 to 2 h",
+      "locator": "gap-evidence G17",
+      "limitation": "Timing and surge heights inferred not measured"
+    },
+    {
+      "id": "wright",
+      "study": "Wright et al. 2022",
+      "source": "https://doi.org/10.1038/s41586-022-05012-5",
+      "evidence_class": "analogue",
+      "family": "tonga_2022",
+      "stage": "summary",
+      "quantitative_anchor": "318.2 +/-6 m/s observed Lamb wave phase speed",
+      "locator": "gap-evidence G05",
+      "limitation": "Modern analogue only; not Chicxulub amplitude"
+    },
+    {
+      "id": "senel",
+      "study": "Senel et al. 2023",
+      "source": "https://doi.org/10.1038/s41561-023-01290-4",
+      "evidence_class": "proxy_model",
+      "family": "tanis_dust",
+      "stage": "summary",
+      "quantitative_anchor": "0.8 to 8 micrometre fine silicate diameter; approx 15 year modeled persistence",
+      "locator": "physical-reference F27 and OSF metadata",
+      "limitation": "Single sediment grain distribution not global injection; raw files not acquired"
+    },
+    {
+      "id": "bardeen",
+      "study": "Bardeen et al. 2017",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5594694/",
+      "evidence_class": "model",
+      "family": "soot_bardeen",
+      "stage": "summary",
+      "quantitative_anchor": "15000 Tg soot injection scenario",
+      "locator": "physical-reference F28",
+      "limitation": "Scenario not emission measurement; modern baseline"
+    },
+    {
+      "id": "henehan",
+      "study": "Henehan et al. 2019",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/31636204/",
+      "evidence_class": "proxy",
+      "family": "boron_proxy",
+      "stage": "summary",
+      "quantitative_anchor": "Approx 0.25 pH decline from proxy",
+      "locator": "physical-reference F32",
+      "limitation": "Local and temporally averaged"
+    },
+    {
+      "id": "morgan06",
+      "study": "Morgan et al. 2006",
+      "source": "https://doi.org/10.1016/j.epsl.2006.09.009",
+      "evidence_class": "observation",
+      "family": "quartz_morgan06",
+      "stage": "table_ingested",
+      "quantitative_anchor": "11 geographic aggregates of SEM grain counts and shock features",
+      "locator": "Table 4b; quartz-morgan2006.csv",
+      "limitation": "Apparent distances/azimuths model-dependent; grouped samples"
+    },
+    {
+      "id": "lyons",
+      "study": "Lyons et al. 2020",
+      "source": "https://doi.org/10.1073/pnas.2004596117",
+      "evidence_class": "proxy",
+      "family": "pah_lyons",
+      "stage": "table_ingested",
+      "quantitative_anchor": "5 pyrene APDI interval summaries and 750 to 2500 Tg target black carbon inferred",
+      "locator": "Results; pah-lyons2020.csv",
+      "limitation": "APDI not temperature or burned area; proximal samples share IODP core"
+    },
+    {
+      "id": "art20",
+      "study": "Artemieva and Morgan 2020",
+      "source": "https://doi.org/10.1029/2019GL086562",
+      "evidence_class": "model",
+      "family": "atmos_ejecta_art20",
+      "stage": "summary",
+      "quantitative_anchor": "One vertical model: curtain 4.8e16 kg and fast plume about 1e14 kg",
+      "locator": "physical-reference F15",
+      "limitation": "Not interchangeable with oblique simulations; no full fields acquired"
+    },
+    {
+      "id": "kring02",
+      "study": "Kring and Durda 2002",
+      "source": "https://doi.org/10.1029/2001JE001532",
+      "evidence_class": "compilation",
+      "family": "quartz_prior_compilation",
+      "stage": "summary",
+      "quantitative_anchor": "Woodside Creek max shocked quartz 110 micrometres at reconstructed 13900 to 14100 km",
+      "locator": "Table 1",
+      "limitation": "Multiple prior papers; overlap with later geographic work possible; do not pool without provenance"
+    }
+  ],
+  "quartz": {
+    "frame": "Morgan 2006 apparent impact-relative geometry only; cannot overlay other plate frames without alignment",
+    "rows": [
+      {
+        "location": "USA",
+        "apparent_distance_km": 1150.0,
+        "apparent_azimuth_deg": 323.0,
+        "mean_grains_per_g": 1623.0,
+        "reported_count_variance": 25.0,
+        "mean_size_um": 62.0,
+        "sampled_interval_cm": 0.3,
+        "estimated_grains_per_cm2": 973.0,
+        "mean_planar_deformation_features": 1.71,
+        "reported_pdf_variance": 0.37,
+        "relative_unit_xyz": [
+          0.143376477531812,
+          -0.10804192533356921,
+          0.9837530828723157
+        ],
+        "source_id": "morgan06"
+      },
+      {
+        "location": "Canada",
+        "apparent_distance_km": 2650.0,
+        "apparent_azimuth_deg": 341.0,
+        "mean_grains_per_g": 1413.0,
+        "reported_count_variance": 61.0,
+        "mean_size_um": 57.0,
+        "sampled_interval_cm": 0.3,
+        "estimated_grains_per_cm2": 848.0,
+        "mean_planar_deformation_features": 1.65,
+        "reported_pdf_variance": 0.33,
+        "relative_unit_xyz": [
+          0.38204302409813606,
+          -0.13154796266167726,
+          0.9147339838759206
+        ],
+        "source_id": "morgan06"
+      },
+      {
+        "location": "ODP 207-1258A",
+        "apparent_distance_km": 4000.0,
+        "apparent_azimuth_deg": 108.0,
+        "mean_grains_per_g": 51.0,
+        "reported_count_variance": 15.0,
+        "mean_size_um": 50.0,
+        "sampled_interval_cm": 3.0,
+        "estimated_grains_per_cm2": 307.0,
+        "mean_planar_deformation_features": 2.17,
+        "reported_pdf_variance": 0.34,
+        "relative_unit_xyz": [
+          -0.18151720953144113,
+          0.5586525274889076,
+          0.8092952836722664
+        ],
+        "source_id": "morgan06"
+      },
+      {
+        "location": "LL44-GPC3",
+        "apparent_distance_km": 4850.0,
+        "apparent_azimuth_deg": 250.0,
+        "mean_grains_per_g": 28.0,
+        "reported_count_variance": 12.0,
+        "mean_size_um": 50.0,
+        "sampled_interval_cm": 7.0,
+        "estimated_grains_per_cm2": 390.0,
+        "mean_planar_deformation_features": 1.88,
+        "reported_pdf_variance": 0.36,
+        "relative_unit_xyz": [
+          -0.23593767637718807,
+          -0.6482334382449169,
+          0.7239660367772144
+        ],
+        "source_id": "morgan06"
+      },
+      {
+        "location": "Spain",
+        "apparent_distance_km": 7200.0,
+        "apparent_azimuth_deg": 76.0,
+        "mean_grains_per_g": 44.0,
+        "reported_count_variance": 12.0,
+        "mean_size_um": 37.0,
+        "sampled_interval_cm": 2.0,
+        "estimated_grains_per_cm2": 119.0,
+        "mean_planar_deformation_features": 1.78,
+        "reported_pdf_variance": 0.33,
+        "relative_unit_xyz": [
+          0.21880958464488803,
+          0.8775973101686146,
+          0.42655049742362755
+        ],
+        "source_id": "morgan06"
+      },
+      {
+        "location": "Italy",
+        "apparent_distance_km": 7700.0,
+        "apparent_azimuth_deg": 81.0,
+        "mean_grains_per_g": 55.0,
+        "reported_count_variance": 18.0,
+        "mean_size_um": 47.0,
+        "sampled_interval_cm": 2.0,
+        "estimated_grains_per_cm2": 134.0,
+        "mean_planar_deformation_features": 1.98,
+        "reported_pdf_variance": 0.44,
+        "relative_unit_xyz": [
+          0.14628521289651078,
+          0.9236084844999057,
+          0.35432753752370116
+        ],
+        "source_id": "morgan06"
+      },
+      {
+        "location": "Denmark",
+        "apparent_distance_km": 8250.0,
+        "apparent_azimuth_deg": 67.0,
+        "mean_grains_per_g": 34.0,
+        "reported_count_variance": 5.0,
+        "mean_size_um": 49.0,
+        "sampled_interval_cm": 2.0,
+        "estimated_grains_per_cm2": 68.0,
+        "mean_planar_deformation_features": 1.8,
+        "reported_pdf_variance": 0.26,
+        "relative_unit_xyz": [
+          0.37595743978647783,
+          0.885700223970015,
+          0.2723804631919519
+        ],
+        "source_id": "morgan06"
+      },
+      {
+        "location": "ODP 198-1209",
+        "apparent_distance_km": 9200.0,
+        "apparent_azimuth_deg": 260.0,
+        "mean_grains_per_g": 7.0,
+        "reported_count_variance": 2.0,
+        "mean_size_um": 28.0,
+        "sampled_interval_cm": 3.0,
+        "estimated_grains_per_cm2": 40.0,
+        "mean_planar_deformation_features": 1.9,
+        "reported_pdf_variance": 0.19,
+        "relative_unit_xyz": [
+          -0.17225510032510752,
+          -0.976907218810207,
+          0.1264138688929877
+        ],
+        "source_id": "morgan06"
+      },
+      {
+        "location": "ODP 208-1262",
+        "apparent_distance_km": 9700.0,
+        "apparent_azimuth_deg": 123.0,
+        "mean_grains_per_g": 17.0,
+        "reported_count_variance": 9.0,
+        "mean_size_um": 38.0,
+        "sampled_interval_cm": 3.0,
+        "estimated_grains_per_cm2": 102.0,
+        "mean_planar_deformation_features": 2.0,
+        "reported_pdf_variance": 0.12,
+        "relative_unit_xyz": [
+          -0.5440045928469547,
+          0.8376936126792428,
+          0.048253644813813716
+        ],
+        "source_id": "morgan06"
+      },
+      {
+        "location": "ODP 130-803D",
+        "apparent_distance_km": 10350.0,
+        "apparent_azimuth_deg": 218.0,
+        "mean_grains_per_g": 8.0,
+        "reported_count_variance": 3.0,
+        "mean_size_um": 31.0,
+        "sampled_interval_cm": 4.0,
+        "estimated_grains_per_cm2": 64.0,
+        "mean_planar_deformation_features": 1.94,
+        "reported_pdf_variance": 0.18,
+        "relative_unit_xyz": [
+          -0.7868726194585528,
+          -0.6147722674746571,
+          -0.05372652874050469
+        ],
+        "source_id": "morgan06"
+      },
+      {
+        "location": "New Zealand",
+        "apparent_distance_km": 10600.0,
+        "apparent_azimuth_deg": 191.0,
+        "mean_grains_per_g": 5.0,
+        "reported_count_variance": 5.0,
+        "mean_size_um": 27.0,
+        "sampled_interval_cm": 1.0,
+        "estimated_grains_per_cm2": 10.0,
+        "mean_planar_deformation_features": 1.9,
+        "reported_pdf_variance": 0.49,
+        "relative_unit_xyz": [
+          -0.9773858592907925,
+          -0.18998456547577877,
+          -0.09285874724213522
+        ],
+        "source_id": "morgan06"
+      }
+    ],
+    "descriptive_pearson_r": {
+      "distance_mean_size": -0.8969145177526499,
+      "distance_log_grains_per_g": -0.8942793154134382,
+      "distance_mean_PDF_all": 0.3653250157381449,
+      "distance_mean_PDF_excluding_ODP_207_1258A": 0.7741760164072398
+    },
+    "warning": "Unweighted descriptive comparisons of 11 regional aggregates; no causal fit, no calibrated thermal intensity or trajectory. PDF stands for planar deformation features. Exclusion reproduces the published sensitivity, not an objectively rejected point."
+  },
+  "pah": {
+    "rows": [
+      {
+        "site": "M0077",
+        "interval": "K-Pg",
+        "pyrene_apdi": -20.9,
+        "reported_sd": 2.5,
+        "interpretation": "fossil carbon",
+        "source_id": "lyons"
+      },
+      {
+        "site": "1262",
+        "interval": "elevated PAH K-Pg",
+        "pyrene_apdi": -28.0,
+        "reported_sd": 3.6,
+        "interpretation": "fossil carbon",
+        "source_id": "lyons"
+      },
+      {
+        "site": "1262",
+        "interval": "overlying Paleocene",
+        "pyrene_apdi": -1.3,
+        "reported_sd": 17.8,
+        "interpretation": "mixed",
+        "source_id": "lyons"
+      },
+      {
+        "site": "738",
+        "interval": "K-Pg PAH peak",
+        "pyrene_apdi": 4.1,
+        "reported_sd": null,
+        "interpretation": "mixed",
+        "source_id": "lyons"
+      },
+      {
+        "site": "738",
+        "interval": "below K-Pg",
+        "pyrene_apdi": 36.1,
+        "reported_sd": 9.0,
+        "interpretation": "biomass combustion",
+        "source_id": "lyons"
+      }
+    ],
+    "warning": "Blank SD means not reported, not zero. APDI is source-sensitive, not a quantitative fraction or temperature.",
+    "inferred_target_black_carbon_Tg": [
+      750,
+      2500
+    ]
+  },
+  "sulfur": {
+    "rows": [
+      {
+        "site": "Tanis",
+        "global_equivalent_S_Gt": 58.0,
+        "reported_2sd_Gt": 9.0,
+        "source_data_origin": "new in Rodiouchkina 2025",
+        "source_id": "rod25"
+      },
+      {
+        "site": "Dogie Creek",
+        "global_equivalent_S_Gt": 48.0,
+        "reported_2sd_Gt": 14.0,
+        "source_data_origin": "previously published",
+        "source_id": "rod25"
+      },
+      {
+        "site": "Brownie Butte",
+        "global_equivalent_S_Gt": 104.0,
+        "reported_2sd_Gt": 13.0,
+        "source_data_origin": "previously published",
+        "source_id": "rod25"
+      },
+      {
+        "site": "Knudsen's Coulee",
+        "global_equivalent_S_Gt": 71.0,
+        "reported_2sd_Gt": 11.0,
+        "source_data_origin": "previously published",
+        "source_id": "rod25"
+      },
+      {
+        "site": "Knudsen's Farm",
+        "global_equivalent_S_Gt": 57.0,
+        "reported_2sd_Gt": 5.0,
+        "source_data_origin": "previously published",
+        "source_id": "rod25"
+      }
+    ],
+    "published_global_estimate_Gt_S": 67,
+    "published_2sd_Gt_S": 39,
+    "warning": "Each site's estimate is a GLOBAL equivalent under the authors' assumptions; never sum as local emissions or deposit masses."
+  }
+}
