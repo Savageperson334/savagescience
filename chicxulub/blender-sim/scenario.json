@@ -19,7 +19,7 @@
     "delay_s": 120,
     "pattern_speed_km_s": 5.0,
     "duration_s": 600,
-    "display_scale_W_m2": 12000
+    "display_scale_W_m2": 100000
   },
   "fronts": {
     "surface_speed_km_s": 3.5,
