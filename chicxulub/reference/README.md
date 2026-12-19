@@ -73,3 +73,7 @@ Reference entries must always identify source, native grid/datum/age, sample or 
 
 [Plate-model coordinate reference](paleocoordinates/README.md) reconstructs 21 named or regional locations with two pinned published rotation scenarios, spanning 65–70 Ma. The source-linked site register and derived results preserve invalid polygon ages and distinct reference frames. The conditional five-hole Range comparison is a diagnostic only, not a calibrated geographic match. The offline consistency test is registered in `check.py`.
 
+
+## 3D evidence atlas
+
+[Interactive offline atlas](../atlas/README.md) visualizes original elevation grids, plate-model scenarios, geological evidence, native tsunami summaries and the Tabor pre-impact control separately. Model coordinate labels are not a validated common frame; unlocated records remain in the catalogue.
