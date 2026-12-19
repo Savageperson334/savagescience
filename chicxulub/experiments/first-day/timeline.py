@@ -20,7 +20,9 @@ arrival = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(arrival)
 HEAT = {c: v['exposure']['peak_kW_m2'] for c, v in json.loads((HERE.parent/'heat-pulse'/'heat-pulse-results.json').read_text())['cases'].items()}
 TANIS_NW = [json.loads((HERE.parent/'heat-pulse'/'uprange-results.json').read_text())['by_case'][c]['proposals']['northwest']['peak_kW_m2']['Tanis'] for c in ('low', 'high')]
-TANIS_PEAK = max(TANIS_NW)       # Report 12: by distance and angle off the path (Report 07's 56 kW/m2 was the nearest curve's peak)
+_PUB = json.loads((HERE.parent/'ignition'/'ignition-results.json').read_text())['published_curves']
+TANIS_BAND = min(_PUB[c]['peak_kW_m2'] for c in ('near_0_30', 'mid_0_30'))   # published 0-30 deg curves either side of Tanis's distance
+TANIS_PEAK = TANIS_BAND          # upper end for northwest; the lower end, min(TANIS_NW), is Report 12's smoothed fit across angles
 TANIS_SW = [json.loads((HERE.parent/'heat-pulse'/'uprange-results.json').read_text())['by_case'][c]['proposals']['southwest']['peak_kW_m2']['Tanis'] for c in ('low', 'high')]
 HEAT_PEAK = f"peak {HEAT['no_reflection']}-{HEAT['full_reflection']} kW/m2"     # no dust to full reflection
 HEAT_START = 'starts when ejecta enters the air; end not known; '
@@ -96,11 +98,11 @@ def rows():
     add(s, 'Ejecta', 'Steep late ejecta', fly(70), fly(79), 'calculated', 'launch at 70-79 degrees', comparison='published 38-120 min', sources=DEPALMA)
     add(s, 'Heat', 'Heat pulse begins', fly(30), None, 'linked',
         HEAT_START+'lower value if the asteroid travelled southwest (best supported, estimated from debris mass flux), upper if northwest',
-        strength=f'{TANIS_SW[0]:.0f}-{TANIS_SW[1]:.0f} kW/m2 if southwest, about {TANIS_PEAK:.0f} if northwest', strength_class='conditional model', sources=MORGAN)
+        strength=f'{TANIS_SW[0]:.0f}-{TANIS_SW[1]:.0f} kW/m2 if southwest, {min(TANIS_NW):.0f}-{TANIS_BAND:.0f} if northwest', strength_class='conditional model', sources=MORGAN)
     lit = [t for n in ('northwest', 'northeast') for t in FLAME[n]]
     assert all(t == t for t in lit) and all(t != t for t in FLAME['southwest'])   # lit on NW and NE, never on SW
     add(s, 'Heat', 'Dry litter flames', fly(30)+min(lit)/60, fly(30)+max(lit)/60, 'conditional',
-        'only if the asteroid travelled northwest or northeast; dry litter stays unlit on a southwest path (Reports 14-15); time after the heat arrives from the fitted fuel',
+        'only if the asteroid travelled northwest or northeast; dry litter stays unlit on a southwest path (Reports 14-15); time after the heat arrives from the fitted fuel, with Report 12 peaks (the lower northwest value, so flaming may come sooner)',
         strength='flames if NW or NE; unlit if SW', strength_class='conditional outcome', sources=IGNITION)
     add(s, 'Ejecta', '1.0-1.4 mm spherules land', fly(30)+fall(1.4), fly(60)+fall(1.), 'calculated', 'single-grain fall; collective fall is earlier', sources='REPORT-02.md')
     add(s, 'Ejecta', '0.3 mm spherules land', fly(30)+fall(.3), fly(60)+fall(.3), 'calculated', 'single-grain fall; collective fall is earlier', sources='REPORT-04.md')
