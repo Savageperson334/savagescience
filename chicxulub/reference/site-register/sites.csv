@@ -17,7 +17,7 @@ CACA,"Cacarajícara, Cuba",Southern Mexico and Cuba,bathyal,ejecta,,22.8264,-83.
 CARA,"Caravaca, Spain","Europe, Africa, Asia",bathyal,ejecta,,38.076775,-1.878181,atlas,outcrop,8200,schulte10,8368,54.4,304,30.566,-3.28,6583.6,55.2
 CCN,"Clear Creek North, Colorado",Western Interior,terrestrial,as_reported,,37.84030045,-107.1437421,atlas,outcrop,,,2500,321.2,133,44.756,-86.314,2551.1,318.5
 CHAN,"Chancet Rocks, New Zealand",Pacific Ocean,marine,as_reported,,-41.8379,174.1977,osm,place,,,12073,231.4,806,-58.306,-171.22,12969.8,202.4
-CIDR,"Cidra, Cuba",Southern Mexico and Cuba,bathyal,ejecta,,,,,missing,400,schulte10,,,,,,,
+CIDR,"Cidra, Cuba",Southern Mexico and Cuba,bathyal,ejecta,,22.9214,-81.54,osm,place,400,schulte10,839,76.1,206,22.652,-65.565,637.7,104.4
 COXQ,"Coxquihui, Mexico",Gulf of Mexico,deep water (600-3000 m),as_reported,,20.2163,-97.559,osm,place,,,846,263.3,135,25.708,-80.377,932.9,261.2
 DOGI,"Dogie Creek, Powder River Basin, Wyoming",Western Interior,terrestrial,ejecta,yes,,,,missing,2500,schulte10,,,,,,,
 DSDP465,DSDP Site 465 (Hess Rise),Pacific Ocean,lower bathyal,ejecta,,33.8205,178.919,pangaea_events,hole,7900,schulte10,8849,302.4,901,20.987,-149.488,7911.4,271.9
@@ -37,11 +37,11 @@ FRON,"Frontale, Italy","Europe, Africa, Asia",marine,as_reported,,43.35,13.103,o
 GORG,"Gorgonilla Island, Colombia",Pacific margin of South America,bathyal,ejecta,,2.9381,-78.2147,osm,place,,,2379,147.6,203,0.747,-64.317,2834.9,151.2
 GUAY,"Guayal, Tabasco",Southern Mexico and Cuba,bathyal,ejecta,,,,,missing,300,schulte10,,,,,,,
 GUBB,"Gubbio, Italy","Europe, Africa, Asia",bathyal,ejecta,,43.365383,12.582633,atlas,outcrop,9200,schulte10,9320,45.6,307,32.297,11.341,7866.3,49.6
-KAWA,"Kawaruppu, Hokkaido, Japan",Pacific margin of Asia,marine,as_reported,,,,,missing,,,,,,,,,
+KAWA,"Kawaruppu, Hokkaido, Japan",Pacific margin of Asia,marine,as_reported,,43.0747,143.6615,osm,place,,,11031,323.7,609,47.462,132.581,11574.4,330.8
 KNUD,"Knudsen's Farm, Alberta",Western Interior,terrestrial,ejecta,yes,51.9,-113.1,atlas,outcrop,3400,schulte10,3963,334.9,101,59.379,-86.297,3959.3,333.8
 LAJI,"La Lajilla, Mexico",Gulf of Mexico,lower bathyal,ejecta,,26.7686,-99.6206,osm,uncertain,750,schulte10,1193,302.6,135,32.511,-80.921,1241.0,298.9
 LCAN,"Long Canyon, Raton Basin, Colorado",Western Interior,terrestrial,ejecta,yes,,,,missing,2250,schulte10,,,,,,,
-LCAP,"Loma Capiro, Cuba",Southern Mexico and Cuba,bathyal,ejecta,,,,,missing,400,schulte10,,,,,,,
+LCAP,"Loma Capiro, Cuba",Southern Mexico and Cuba,bathyal,ejecta,,22.3923,-79.9631,osm,place,400,schulte10,992,81.2,206,21.735,-64.218,809.0,105.8
 LCEI,"La Ceiba, Mexico",Gulf of Mexico,lower bathyal,ejecta,,20.8037,-97.6019,osm,uncertain,700,schulte10,842,267.7,135,26.291,-80.287,926.3,265.2
 LL44,"LL44-GPC3 core, North Pacific",Pacific Ocean,abyssal,ejecta,,30.3317,-157.8317,morgan06,hole,7200,schulte10,6815,293.9,901,17.925,-128.551,5953.7,261.2
 M0077,"IODP M0077, Chicxulub peak ring",Chicxulub crater,marine (crater),iridium,,21.45015,-89.949367,atlas,outcrop,,,49,289.8,205,25.631,-71.497,49.4,289.8
@@ -86,13 +86,13 @@ RATO,Raton Basin (general sample),Western Interior,terrestrial,ejecta,,37.25,-10
 RCE,"Rock Creek East, Saskatchewan",Western Interior,terrestrial,ejecta,,50.03366055,-106.8859008,atlas,outcrop,,,3540,338.7,101,56.431,-80.31,3530.5,337.3
 REDD,"Red Deer River, Alberta",Western Interior,terrestrial,ejecta,,,,,missing,,,,,,,,,
 RICK,"Rick's Place, Montana",Western Interior,terrestrial,as_reported,,47.5167,-107.0,atlas,outcrop,,,3311,335.9,101,54.044,-81.719,3305.1,334.4
-SEVB,"Seven Blackfoot coulee, Montana",Western Interior,terrestrial,ejecta,,,,,missing,,,,,,,,,
+SEVB,"Seven Blackfoot coulee, Montana",Western Interior,terrestrial,ejecta,,47.5409,-107.3877,osm,place,,,3329,335.5,101,54.141,-82.136,3324.6,334.0
 SHEL,"Shell Creek, Alabama",Gulf of Mexico,neritic,ejecta,,32.1154,-87.4064,osm,place,900,schulte10,1220,9.4,101,35.265,-66.969,1166.4,5.8
 SIER,"La Sierrita, Mexico",Gulf of Mexico,middle bathyal,ejecta,,,,,missing,800,schulte10,,,,,,,
 SISA,"Santa Isabel, Cuba",Southern Mexico and Cuba,bathyal,ejecta,,,,,missing,400,schulte10,,,,,,,
 STEV,"Stevns Klint, Denmark","Europe, Africa, Asia",neritic,ejecta,,55.2787,12.4461,osm,place,10200,schulte10,8798,34.6,301,47.967,9.481,7262.4,33.7
 STKN,"Starkville North, Raton Basin, Colorado",Western Interior,terrestrial,ejecta,yes,37.11588193,-104.5199244,atlas,outcrop,2250,schulte10,2278,323.8,101,43.524,-83.11,2292.4,321.6
-STKS,"Starkville South, Raton Basin, Colorado",Western Interior,terrestrial,ejecta,yes,,,,missing,2250,schulte10,,,,,,,
+STKS,"Starkville South, Raton Basin, Colorado",Western Interior,terrestrial,ejecta,yes,37.1153,-104.5242,osm,place,2250,schulte10,2278,323.8,101,43.524,-83.115,2292.7,321.6
 STOD,"Stoddard County, Missouri",Gulf of Mexico,neritic,ejecta,,36.8557,-89.9452,osm,place,900,schulte10,1730,358.7,101,40.379,-68.024,1690.5,356.0
 SUGA,"Sugarite, Raton Basin, New Mexico",Western Interior,terrestrial,ejecta,yes,36.94782887,-104.3824263,atlas,outcrop,2100,schulte10,2256,323.7,101,43.335,-83.018,2270.7,321.5
 SUMB,"Sumbar, Turkmenistan","Europe, Africa, Asia",marine,as_reported,,38.4143,56.1379,osm,uncertain,,,12470,28.5,513,32.676,49.377,10992.4,34.3

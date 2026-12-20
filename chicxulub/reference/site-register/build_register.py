@@ -79,6 +79,11 @@ for sid, (la, lo, q) in {'BOCH': (16.9955, -92.8935, 'place'), 'ALBI': (18.1389,
     at(sid, la, lo, 'osm', q)
 at('RATO', 37.25, -104.75, 'morgan06', 'place')
 at('GORG', 2.9381, -78.2147, 'osm', 'place')      # Isla Gorgonilla
+# Added 20 Dec 2026 (gazetteer, place level): Cidra village (Matanzas), Kawaryufu (Urahoro, Tokachi), Capiro district of
+# Santa Clara, Seven Blackfoot Wilderness Study Area, Starkville town.
+for sid, la, lo in (('CIDR', 22.9214, -81.54), ('KAWA', 43.0747, 143.6615), ('LCAP', 22.3923, -79.9631),
+                    ('SEVB', 47.5409, -107.3877), ('STKS', 37.1153, -104.5242)):
+    at(sid, la, lo, 'osm', 'place')
 
 # Sites: id -> (name, region, setting, age_control)
 S = {}
