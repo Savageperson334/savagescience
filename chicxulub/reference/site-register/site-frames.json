@@ -419,6 +419,19 @@
    "crater_frame_km": 7908.2,
    "crater_frame_bearing_deg": 49.6
   },
+  "GORG": {
+   "plate_id": 203,
+   "paleomap_66ma": [
+    0.747,
+    -64.317
+   ],
+   "crater_frame": [
+    -1.342,
+    -77.514
+   ],
+   "crater_frame_km": 2834.9,
+   "crater_frame_bearing_deg": 151.2
+  },
   "GUBB": {
    "plate_id": 307,
    "paleomap_66ma": [

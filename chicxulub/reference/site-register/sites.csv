@@ -34,6 +34,7 @@ ELROS,"El Rosario, Baja California",Pacific margin of Mexico,continental slope,r
 FLAX,"Flaxbourne River, New Zealand",Pacific Ocean,upper-middle bathyal,ejecta,,-41.7992,174.0516,osm,place,10500,schulte10,12084,231.4,806,-58.325,-171.437,12982.6,202.4
 FREN,"Frenchman River, Saskatchewan",Western Interior,terrestrial,ejecta,,49.3941,-108.0428,osm,uncertain,3400,schulte10,3526,336.8,101,56.041,-81.936,3519.3,335.5
 FRON,"Frontale, Italy","Europe, Africa, Asia",marine,as_reported,,43.35,13.103,osm,place,,,9360,45.5,307,32.215,11.778,7908.2,49.6
+GORG,"Gorgonilla Island, Colombia",Pacific margin of South America,bathyal,ejecta,,2.9381,-78.2147,osm,place,,,2379,147.6,203,0.747,-64.317,2834.9,151.2
 GUAY,"Guayal, Tabasco",Southern Mexico and Cuba,bathyal,ejecta,,,,,missing,300,schulte10,,,,,,,
 GUBB,"Gubbio, Italy","Europe, Africa, Asia",bathyal,ejecta,,43.365383,12.582633,atlas,outcrop,9200,schulte10,9320,45.6,307,32.297,11.341,7866.3,49.6
 KAWA,"Kawaruppu, Hokkaido, Japan",Pacific margin of Asia,marine,as_reported,,,,,missing,,,,,,,,,
@@ -55,6 +56,7 @@ MUDB,"Mud Buttes, Williston Basin, North Dakota",Western Interior,terrestrial,ej
 MULA,"El Mulato, Mexico",Gulf of Mexico,lower bathyal,ejecta,,24.8944,-98.9532,osm,place,780,schulte10,1046,294.3,135,30.551,-80.701,1104.4,290.5
 MUSS,"Mussel Creek, Alabama",Gulf of Mexico,neritic,ejecta,,31.97176,-86.70414,atlas,outcrop,900,schulte10,1219,12.6,109,34.98,-66.306,1160.4,9.2
 MWAI,"Mid-Waipara, New Zealand",Pacific Ocean,neritic,ejecta,yes,-43.0687,172.6996,osm,uncertain,10500,schulte10,12221,230.3,807,-55.885,-155.772,12003.0,203.0
+NEUQ,"Jagüel Formation, Neuquén Basin, Argentina (section not located)",South Atlantic margin,neritic shelf,biostratigraphy,,,,,missing,,,,,,,,,
 NYEK,"Nye Kløv, Denmark","Europe, Africa, Asia",neritic,ejecta,,,,,missing,10200,schulte10,,,,,,,
 ODP1001,ODP Site 1001,Caribbean Sea,bathyal,ejecta,,15.75705,-74.91045,pangaea_events,hole,600,schulte10,1656,109.4,223,15.868,-70.328,1061.8,162.7
 ODP1049,ODP Site 1049 (Blake Nose),Northwest Atlantic,lower bathyal,ejecta,,30.14227,-76.11211,pangaea_events,hole,2400,schulte10,1661,51.0,101,30.982,-56.351,1570.2,50.4

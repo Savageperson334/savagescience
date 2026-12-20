@@ -245,56 +245,59 @@ O0243,COXQ,tsunami,deposit_thickness_cm,90,,,cm,present,smit99,p. 99,automatic_r
 O0244,BOCH,tsunami,deposit_thickness_cm,7000,,,cm,present,smit99,"p. 98, 70 m",automatic_reader,,graded mass flow
 O0245,DSDP540,tsunami,deposit_thickness_cm,260,,,cm,present,smit99,"p. 104, 2.6 m",automatic_reader,,melt-clast breccia unit
 O0246,ALVA,tsunami,deposit_thickness_cm,3000,,,cm,present,smit99,"p. 104, at least 30 m",automatic_reader,,diamictite
-O0247,POTY,tsunami,deposit_kind,tsunami deposit <500 m water depth,,,,qualitative,morgan06,"Table 1 (PANGAEA.723766), description",direct_table,,
-O0248,M0077,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0249,M0077,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0250,ODP738,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0251,ODP738,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0252,ODP1262,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0253,ODP1262,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0254,DSDP605,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0255,MEGH,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0256,CARA,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0257,CARA,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0258,STEV,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0259,STEV,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0260,STEV,fire,cenospheres,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0261,GUBB,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0262,GUBB,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0263,WOOD,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0264,WOOD,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0265,WOOD,fire,cenospheres,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0266,WOOD,fire,fullerenes,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0267,KAWA,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0268,MIMB,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0269,MIMB,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0270,MUDB,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0271,MADR,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0272,CCN,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0273,BERW,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0274,BELO,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0275,CHAN,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0276,FLAX,fire,fullerenes,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0277,BRAZ,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0278,BRAZ,fire,fullerenes,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0279,ELKE,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0280,AGOS,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0281,SUMB,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0282,DSDP465,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0283,RCE,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0284,RCE,fire,cenospheres,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0285,WMC,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0286,WMC,fire,cenospheres,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
-O0287,MADR,fire,charcoal,,,,,below_background,firedir,"sites.csv (Belcher et al. 2009, PNAS)",repo,,charcoal below background in the boundary layer; much uncharred plant matter; disputed
-O0288,BERW,fire,charcoal,,,,,below_background,firedir,"sites.csv (Belcher et al. 2009, PNAS)",repo,,charcoal below background in the boundary layer; much uncharred plant matter; disputed
-O0289,CCN,fire,charcoal,,,,,below_background,firedir,"sites.csv (Belcher et al. 2009, PNAS)",repo,,charcoal below background in the boundary layer; much uncharred plant matter; disputed
-O0290,MUDB,fire,charcoal,,,,,below_background,firedir,"sites.csv (Belcher et al. 2009, PNAS)",repo,,charcoal below background in the boundary layer; much uncharred plant matter; disputed
-O0291,RCE,fire,charcoal,,,,,below_background,firedir,"sites.csv (Belcher et al. 2009, PNAS)",repo,,charcoal below background in the boundary layer; much uncharred plant matter; disputed
-O0292,WMC,fire,charcoal,,,,,below_background,firedir,"sites.csv (Belcher et al. 2009, PNAS)",repo,,charcoal below background in the boundary layer; much uncharred plant matter; disputed
-O0293,TEAP,fire,charcoal,,,,,qualitative,woodheat,sites.csv (Belcher et al. 2003),repo,,in situ charcoal in small numbers
-O0294,RICK,fire,charcoal,,,,,qualitative,woodheat,sites.csv (Belcher et al. 2003),repo,,in situ charcoal in small numbers
-O0295,ELROS,fire,charred_wood,,,,,present,firedir,sites.csv (Santa Catharina et al. 2022),repo,,"charred outer bark and cambium on three trunks; Raman 395-1,022 C"
-O0296,TANIS,fire,charred_wood,,,,,qualitative,woodheat,sites.csv (DePalma et al. 2019 SI p.16),repo,,burnt logs; timing uncertain
-O0297,MUSS,fire,charcoal,,,,,present,woodheat,sites.csv,repo,,transported charcoal stems about 10 cm; burning place unknown
-O0298,TANIS,tsunami,deposit_kind,surge deposit with ejecta (seiche),,,,qualitative,woodheat,sites.csv (DePalma et al. 2019),repo,,
-O0299,ELROS,tsunami,deposit_kind,shallow material re-sedimented onto the slope,,,,qualitative,firedir,sites.csv (Santa Catharina et al. 2022),repo,,
+O0247,GORG,ejecta,thickness_cm,2,,,cm,present,renne18,"abstract and text: spherule bed about 20 mm, normally graded",automatic_reader,,"paper text gives 2000-3000 km southwest (read by an automatic reader); the plate model puts it at 151 deg, but Gorgona is an accreted Caribbean-plateau fragment the model may misplace; no shocked quartz reported"
+O0248,NEUQ,tsunami,deposit_thickness_cm,,15,25,cm,present,scasso05,abstract,abstract,,"coarse sandstone with erosive base, rip-up clasts, normal grading, hummocky cross-bedding; K/Pg age from nannofossils"
+O0249,DSDP576,shocked_quartz,max_grain_um,160,,,um,present,ntrs576,abstract,abstract,,"largest grain recovered to date; method differs from Morgan et al. 2006 SEM, so not comparable with their sizes"
+O0250,POTY,tsunami,deposit_kind,tsunami deposit <500 m water depth,,,,qualitative,morgan06,"Table 1 (PANGAEA.723766), description",direct_table,,
+O0251,M0077,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0252,M0077,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0253,ODP738,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0254,ODP738,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0255,ODP1262,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0256,ODP1262,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0257,DSDP605,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0258,MEGH,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0259,CARA,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0260,CARA,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0261,STEV,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0262,STEV,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0263,STEV,fire,cenospheres,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0264,GUBB,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0265,GUBB,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0266,WOOD,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0267,WOOD,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0268,WOOD,fire,cenospheres,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0269,WOOD,fire,fullerenes,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0270,KAWA,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0271,MIMB,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0272,MIMB,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0273,MUDB,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0274,MADR,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0275,CCN,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0276,BERW,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0277,BELO,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0278,CHAN,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0279,FLAX,fire,fullerenes,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0280,BRAZ,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0281,BRAZ,fire,fullerenes,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0282,ELKE,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0283,AGOS,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0284,SUMB,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0285,DSDP465,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0286,RCE,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0287,RCE,fire,cenospheres,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0288,WMC,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0289,WMC,fire,cenospheres,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0290,MADR,fire,charcoal,,,,,below_background,firedir,"sites.csv (Belcher et al. 2009, PNAS)",repo,,charcoal below background in the boundary layer; much uncharred plant matter; disputed
+O0291,BERW,fire,charcoal,,,,,below_background,firedir,"sites.csv (Belcher et al. 2009, PNAS)",repo,,charcoal below background in the boundary layer; much uncharred plant matter; disputed
+O0292,CCN,fire,charcoal,,,,,below_background,firedir,"sites.csv (Belcher et al. 2009, PNAS)",repo,,charcoal below background in the boundary layer; much uncharred plant matter; disputed
+O0293,MUDB,fire,charcoal,,,,,below_background,firedir,"sites.csv (Belcher et al. 2009, PNAS)",repo,,charcoal below background in the boundary layer; much uncharred plant matter; disputed
+O0294,RCE,fire,charcoal,,,,,below_background,firedir,"sites.csv (Belcher et al. 2009, PNAS)",repo,,charcoal below background in the boundary layer; much uncharred plant matter; disputed
+O0295,WMC,fire,charcoal,,,,,below_background,firedir,"sites.csv (Belcher et al. 2009, PNAS)",repo,,charcoal below background in the boundary layer; much uncharred plant matter; disputed
+O0296,TEAP,fire,charcoal,,,,,qualitative,woodheat,sites.csv (Belcher et al. 2003),repo,,in situ charcoal in small numbers
+O0297,RICK,fire,charcoal,,,,,qualitative,woodheat,sites.csv (Belcher et al. 2003),repo,,in situ charcoal in small numbers
+O0298,ELROS,fire,charred_wood,,,,,present,firedir,sites.csv (Santa Catharina et al. 2022),repo,,"charred outer bark and cambium on three trunks; Raman 395-1,022 C"
+O0299,TANIS,fire,charred_wood,,,,,qualitative,woodheat,sites.csv (DePalma et al. 2019 SI p.16),repo,,burnt logs; timing uncertain
+O0300,MUSS,fire,charcoal,,,,,present,woodheat,sites.csv,repo,,transported charcoal stems about 10 cm; burning place unknown
+O0301,TANIS,tsunami,deposit_kind,surge deposit with ejecta (seiche),,,,qualitative,woodheat,sites.csv (DePalma et al. 2019),repo,,
+O0302,ELROS,tsunami,deposit_kind,shallow material re-sedimented onto the slope,,,,qualitative,firedir,sites.csv (Santa Catharina et al. 2022),repo,,

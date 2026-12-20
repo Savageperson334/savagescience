@@ -30,6 +30,12 @@ SOURCES = {
     'pangaea_events': ('PANGAEA event records for DSDP/ODP holes (coordinates only)', '', 'https://www.pangaea.de', 'direct_table'),
     'osm': ('OpenStreetMap Nominatim gazetteer, place-name level (coordinates only)', '', 'https://nominatim.openstreetmap.org', 'gazetteer'),
     'atlas': ('Repo atlas and paleocoordinate site list (coordinates only)', '', '../paleocoordinates/sites.csv', 'repo'),
+    'renne18': ('Renne et al. 2018, Geology 46:547, Gorgonilla Island', '10.1130/G40224.1',
+                'https://escholarship.org/uc/item/6pt8z88k', 'automatic_reader'),
+    'scasso05': ('Scasso et al. 2005, Cretaceous Research 26:283, abstract', '10.1016/j.cretres.2004.12.003',
+                 'http://hdl.handle.net/20.500.12110/paper_01956671_v26_n2_p283_Scasso', 'abstract'),
+    'ntrs576': ('Impact mineralogy and chemistry of the Cretaceous-Tertiary boundary at DSDP Site 576, conference abstract, NASA NTRS 19940007619', '',
+                'https://ntrs.nasa.gov/citations/19940007619', 'abstract'),
 }
 
 # Coordinates: (lat, lon, source, quality). quality: hole (drill hole), outcrop (published section point),
@@ -72,6 +78,7 @@ for sid, (la, lo, q) in {'BOCH': (16.9955, -92.8935, 'place'), 'ALBI': (18.1389,
                          'COXQ': (20.2163, -97.559, 'place'), 'ALVA': (18.2968, -88.653, 'place')}.items():
     at(sid, la, lo, 'osm', q)
 at('RATO', 37.25, -104.75, 'morgan06', 'place')
+at('GORG', 2.9381, -78.2147, 'osm', 'place')      # Isla Gorgonilla
 
 # Sites: id -> (name, region, setting, age_control)
 S = {}
@@ -191,6 +198,8 @@ site('COXQ', 'Coxquihui, Mexico', 'Gulf of Mexico', 'deep water (600-3000 m)', '
 site('ALVA', 'Álvaro Obregón, Quintana Roo', 'Southern Mexico and Cuba', 'terrestrial-shallow', 'ejecta')
 site('REDD', 'Red Deer River, Alberta', 'Western Interior', 'terrestrial', 'ejecta')
 site('SEVB', 'Seven Blackfoot coulee, Montana', 'Western Interior', 'terrestrial', 'ejecta')
+site('GORG', 'Gorgonilla Island, Colombia', 'Pacific margin of South America', 'bathyal', 'ejecta')
+site('NEUQ', 'Jagüel Formation, Neuquén Basin, Argentina (section not located)', 'South Atlantic margin', 'neritic shelf', 'biostratigraphy')
 
 # --- Morgan et al. 2006: shocked quartz, summarised from the PANGAEA tables per site ---
 MORGAN_SITE = {'Petriccio': 'PETR', 'Frontale': 'FRON', 'Agost': 'AGOS', 'Poty Quarry': 'POTY', 'Raton Basin': 'RATO',
@@ -249,6 +258,12 @@ for sid, qty, v, kind, loc in [('COXQ', 'deposit_thickness_cm', 90, 'poorly grad
                                ('DSDP540', 'deposit_thickness_cm', 260, 'melt-clast breccia unit', 'p. 104, 2.6 m'),
                                ('ALVA', 'deposit_thickness_cm', 3000, 'diamictite', 'p. 104, at least 30 m')]:
     obs(sid, 'tsunami', qty, 'present', 'smit99', loc, value=v, units='cm', note=kind)
+obs('GORG', 'ejecta', 'thickness_cm', 'present', 'renne18', 'abstract and text: spherule bed about 20 mm, normally graded', value=2, units='cm',
+    note='paper text gives 2000-3000 km southwest (read by an automatic reader); the plate model puts it at 151 deg, but Gorgona is an accreted Caribbean-plateau fragment the model may misplace; no shocked quartz reported')
+obs('NEUQ', 'tsunami', 'deposit_thickness_cm', 'present', 'scasso05', 'abstract', low=15, high=25, units='cm',
+    note='coarse sandstone with erosive base, rip-up clasts, normal grading, hummocky cross-bedding; K/Pg age from nannofossils')
+obs('DSDP576', 'shocked_quartz', 'max_grain_um', 'present', 'ntrs576', 'abstract', value=160, units='um',
+    note='largest grain recovered to date; method differs from Morgan et al. 2006 SEM, so not comparable with their sizes')
 obs('POTY', 'tsunami', 'deposit_kind', 'qualitative', 'morgan06', 'Table 1 (PANGAEA.723766), description', value='tsunami deposit <500 m water depth')
 
 # --- Fire: Lyons et al. 2020 Figure 1, and the repo's own records ---
@@ -300,7 +315,7 @@ def main():
             if ll: C[sid] = (ll[0], ll[1], 'atlas', 'outcrop')
             else: del C[sid]
     assert set(C) <= set(S), set(C)-set(S)
-    sites = []
+    sites, unplaced = [], []
     for sid, s in sorted(S.items()):
         la, lo, src, q = C.get(sid, ('', '', '', 'missing'))
         row = dict(site_id=sid, name=s['name'], region=s['region'], setting=s['setting'], age_control=s['age_control'],
@@ -313,7 +328,7 @@ def main():
         row.update(plate_id=fr.get('plate_id', ''), paleomap_66ma_lat=(fr.get('paleomap_66ma') or ['', ''])[0],
                    paleomap_66ma_lon=(fr.get('paleomap_66ma') or ['', ''])[1],
                    crater_frame_km=fr.get('crater_frame_km', ''), crater_frame_bearing_deg=fr.get('crater_frame_bearing_deg', ''))
-        if la != '': assert fr, f'{sid}: run site_frames.py after adding coordinates'
+        if la != '' and not fr: unplaced.append(sid)
         sites.append(row)
     for o in OBS:
         assert o['site_id'] in S and o['type'] in TYPES and o['status'] in STATUS and o['source_id'] in SOURCES, o
@@ -330,6 +345,7 @@ def main():
     with open(HERE/'sources.csv', 'w', newline='', encoding='utf-8') as f:
         w = csv.writer(f); w.writerow(['source_id', 'citation', 'doi', 'url', 'transcription'])
         for k, v in SOURCES.items(): w.writerow([k, *v])
+    assert not unplaced, f'run site_frames.py, then build again: no 66 Ma position for {unplaced}'
     # Coordinates that disagree badly with the published paleodistance are flagged for checking.
     flags = []
     for r in sites:

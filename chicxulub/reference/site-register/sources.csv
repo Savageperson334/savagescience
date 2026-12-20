@@ -8,3 +8,6 @@ firedir,"Repo fire-direction sites (Belcher et al. 2003, 2005, 2009; Santa Catha
 pangaea_events,PANGAEA event records for DSDP/ODP holes (coordinates only),,https://www.pangaea.de,direct_table
 osm,"OpenStreetMap Nominatim gazetteer, place-name level (coordinates only)",,https://nominatim.openstreetmap.org,gazetteer
 atlas,Repo atlas and paleocoordinate site list (coordinates only),,../paleocoordinates/sites.csv,repo
+renne18,"Renne et al. 2018, Geology 46:547, Gorgonilla Island",10.1130/G40224.1,https://escholarship.org/uc/item/6pt8z88k,automatic_reader
+scasso05,"Scasso et al. 2005, Cretaceous Research 26:283, abstract",10.1016/j.cretres.2004.12.003,http://hdl.handle.net/20.500.12110/paper_01956671_v26_n2_p283_Scasso,abstract
+ntrs576,"Impact mineralogy and chemistry of the Cretaceous-Tertiary boundary at DSDP Site 576, conference abstract, NASA NTRS 19940007619",,https://ntrs.nasa.gov/citations/19940007619,abstract
