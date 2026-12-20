@@ -1,0 +1,300 @@
+obs_id,site_id,type,quantity,value,low,high,units,status,source_id,locator,transcription,shared_group,note
+O0001,GUAY,ejecta,components,SP SQ NI,,,,present,schulte10,"Table S1, Southern Mexico and Cuba",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0002,GUAY,iridium,max_ppb,0.8,,,ppb,present,schulte10,"Table S1, Southern Mexico and Cuba",automatic_reader,,
+O0003,GUAY,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Southern Mexico and Cuba",automatic_reader,,
+O0004,BOCH,ejecta,components,SP SQ NI,,,,present,schulte10,"Table S1, Southern Mexico and Cuba",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0005,BOCH,iridium,max_ppb,1.5,,,ppb,present,schulte10,"Table S1, Southern Mexico and Cuba",automatic_reader,,
+O0006,BOCH,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Southern Mexico and Cuba",automatic_reader,,
+O0007,ALBI,ejecta,components,SP SQ,,,,present,schulte10,"Table S1, Southern Mexico and Cuba",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0008,ALBI,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Southern Mexico and Cuba",automatic_reader,,
+O0009,MONC,ejecta,components,SP SQ,,,,present,schulte10,"Table S1, Southern Mexico and Cuba",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0010,MONC,iridium,max_ppb,0.5,,,ppb,present,schulte10,"Table S1, Southern Mexico and Cuba",automatic_reader,,
+O0011,MONC,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Southern Mexico and Cuba",automatic_reader,,
+O0012,LCAP,ejecta,components,SP SQ,,,,present,schulte10,"Table S1, Southern Mexico and Cuba",automatic_reader,LCAP+SISA+PENA+CACA+CIDR,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0013,LCAP,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Southern Mexico and Cuba",automatic_reader,LCAP+SISA+PENA+CACA+CIDR,
+O0014,SISA,ejecta,components,SP SQ,,,,present,schulte10,"Table S1, Southern Mexico and Cuba",automatic_reader,LCAP+SISA+PENA+CACA+CIDR,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0015,SISA,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Southern Mexico and Cuba",automatic_reader,LCAP+SISA+PENA+CACA+CIDR,
+O0016,PENA,ejecta,components,SP SQ,,,,present,schulte10,"Table S1, Southern Mexico and Cuba",automatic_reader,LCAP+SISA+PENA+CACA+CIDR,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0017,PENA,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Southern Mexico and Cuba",automatic_reader,LCAP+SISA+PENA+CACA+CIDR,
+O0018,CACA,ejecta,components,SP SQ,,,,present,schulte10,"Table S1, Southern Mexico and Cuba",automatic_reader,LCAP+SISA+PENA+CACA+CIDR,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0019,CACA,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Southern Mexico and Cuba",automatic_reader,LCAP+SISA+PENA+CACA+CIDR,
+O0020,CIDR,ejecta,components,SP SQ,,,,present,schulte10,"Table S1, Southern Mexico and Cuba",automatic_reader,LCAP+SISA+PENA+CACA+CIDR,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0021,CIDR,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Southern Mexico and Cuba",automatic_reader,LCAP+SISA+PENA+CACA+CIDR,
+O0022,BELO,ejecta,components,SP SQ NI,,,,present,schulte10,"Table S1, Gulf of Mexico",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0023,BELO,iridium,max_ppb,28,,,ppb,present,schulte10,"Table S1, Gulf of Mexico",automatic_reader,,
+O0024,BELO,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Gulf of Mexico",automatic_reader,,
+O0025,LCEI,ejecta,components,SP SQ NI,,,,present,schulte10,"Table S1, Gulf of Mexico",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0026,LCEI,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Gulf of Mexico",automatic_reader,,
+O0027,MIMB,ejecta,components,SP SQ NI,,,,present,schulte10,"Table S1, Gulf of Mexico",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0028,MIMB,iridium,max_ppb,0.5,,,ppb,present,schulte10,"Table S1, Gulf of Mexico",automatic_reader,,
+O0029,MIMB,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Gulf of Mexico",automatic_reader,,
+O0030,LAJI,ejecta,components,SP AC,,,,present,schulte10,"Table S1, Gulf of Mexico",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0031,LAJI,iridium,max_ppb,0.25,,,ppb,present,schulte10,"Table S1, Gulf of Mexico",automatic_reader,,
+O0032,MULA,ejecta,components,SP AC,,,,present,schulte10,"Table S1, Gulf of Mexico",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0033,MULA,iridium,max_ppb,1,,,ppb,present,schulte10,"Table S1, Gulf of Mexico",automatic_reader,,
+O0034,PENO,ejecta,components,SP AC,,,,present,schulte10,"Table S1, Gulf of Mexico",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0035,SIER,ejecta,components,SP AC,,,,present,schulte10,"Table S1, Gulf of Mexico",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0036,SIER,iridium,max_ppb,0.3,,,ppb,present,schulte10,"Table S1, Gulf of Mexico",automatic_reader,,
+O0037,POPA,ejecta,components,SP AC,,,,present,schulte10,"Table S1, Gulf of Mexico",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0038,BRAZ,ejecta,components,SP AC,,,,present,schulte10,"Table S1, Gulf of Mexico",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0039,STOD,ejecta,components,SP,,,,present,schulte10,"Table S1, Gulf of Mexico",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0040,MUSS,ejecta,components,SP AC,,,,present,schulte10,"Table S1, Gulf of Mexico",automatic_reader,MUSS+SHEL+ANTI+MILL,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0041,SHEL,ejecta,components,SP AC,,,,present,schulte10,"Table S1, Gulf of Mexico",automatic_reader,MUSS+SHEL+ANTI+MILL,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0042,ANTI,ejecta,components,SP AC,,,,present,schulte10,"Table S1, Gulf of Mexico",automatic_reader,MUSS+SHEL+ANTI+MILL,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0043,MILL,ejecta,components,SP AC,,,,present,schulte10,"Table S1, Gulf of Mexico",automatic_reader,MUSS+SHEL+ANTI+MILL,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0044,ODP999,ejecta,components,SP,,,,present,schulte10,"Table S1, Caribbean Sea",automatic_reader,ODP999+ODP1001,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0045,ODP1001,ejecta,components,SP,,,,present,schulte10,"Table S1, Caribbean Sea",automatic_reader,ODP999+ODP1001,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0046,SUGA,ejecta,components,SP SQ,,,,present,schulte10,"Table S1, Western Interior",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0047,SUGA,iridium,max_ppb,2.7,,,ppb,present,schulte10,"Table S1, Western Interior",automatic_reader,,
+O0048,SUGA,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Western Interior",automatic_reader,,
+O0049,STKS,ejecta,components,SP SQ,,,,present,schulte10,"Table S1, Western Interior",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0050,STKS,iridium,max_ppb,56,,,ppb,present,schulte10,"Table S1, Western Interior",automatic_reader,,
+O0051,STKS,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Western Interior",automatic_reader,,
+O0052,STKN,ejecta,components,SP SQ,,,,present,schulte10,"Table S1, Western Interior",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0053,STKN,iridium,max_ppb,6,,,ppb,present,schulte10,"Table S1, Western Interior",automatic_reader,,
+O0054,STKN,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Western Interior",automatic_reader,,
+O0055,LCAN,ejecta,components,SQ,,,,present,schulte10,"Table S1, Western Interior",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0056,LCAN,iridium,max_ppb,8.2,,,ppb,present,schulte10,"Table S1, Western Interior",automatic_reader,,
+O0057,LCAN,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Western Interior",automatic_reader,,
+O0058,BERW,ejecta,components,SP SQ,,,,present,schulte10,"Table S1, Western Interior",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0059,BERW,iridium,max_ppb,27,,,ppb,present,schulte10,"Table S1, Western Interior",automatic_reader,,
+O0060,BERW,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Western Interior",automatic_reader,,
+O0061,WBIJ,ejecta,components,SQ,,,,present,schulte10,"Table S1, Western Interior",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0062,WBIJ,iridium,max_ppb,0.68,,,ppb,present,schulte10,"Table S1, Western Interior",automatic_reader,,
+O0063,WBIJ,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Western Interior",automatic_reader,,
+O0064,DOGI,ejecta,components,SP SQ,,,,present,schulte10,"Table S1, Western Interior",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0065,DOGI,iridium,max_ppb,20.8,,,ppb,present,schulte10,"Table S1, Western Interior",automatic_reader,,
+O0066,DOGI,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Western Interior",automatic_reader,,
+O0067,TEAP,ejecta,components,SP SQ,,,,present,schulte10,"Table S1, Western Interior",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0068,TEAP,iridium,max_ppb,22,,,ppb,present,schulte10,"Table S1, Western Interior",automatic_reader,,
+O0069,TEAP,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Western Interior",automatic_reader,,
+O0070,SUSS,ejecta,components,SQ,,,,present,schulte10,"Table S1, Western Interior",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0071,SUSS,iridium,max_ppb,26,,,ppb,present,schulte10,"Table S1, Western Interior",automatic_reader,,
+O0072,SUSS,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Western Interior",automatic_reader,,
+O0073,MUDB,ejecta,components,SP SQ,,,,present,schulte10,"Table S1, Western Interior",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0074,MUDB,iridium,max_ppb,1.36,,,ppb,present,schulte10,"Table S1, Western Interior",automatic_reader,,
+O0075,MUDB,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Western Interior",automatic_reader,,
+O0076,BROW,ejecta,components,SP SQ,,,,present,schulte10,"Table S1, Western Interior",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0077,BROW,iridium,max_ppb,1.04,,,ppb,present,schulte10,"Table S1, Western Interior",automatic_reader,,
+O0078,BROW,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Western Interior",automatic_reader,,
+O0079,KNUD,ejecta,components,SQ,,,,present,schulte10,"Table S1, Western Interior",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0080,KNUD,iridium,max_ppb,3.4,,,ppb,present,schulte10,"Table S1, Western Interior",automatic_reader,,
+O0081,KNUD,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Western Interior",automatic_reader,,
+O0082,MORG,ejecta,components,SQ,,,,present,schulte10,"Table S1, Western Interior",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0083,MORG,iridium,max_ppb,3,,,ppb,present,schulte10,"Table S1, Western Interior",automatic_reader,,
+O0084,MORG,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Western Interior",automatic_reader,,
+O0085,FREN,ejecta,components,SP,,,,present,schulte10,"Table S1, Western Interior",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0086,FREN,iridium,max_ppb,1.35,,,ppb,present,schulte10,"Table S1, Western Interior",automatic_reader,,
+O0087,DSDP603,ejecta,components,SP SQ,,,,present,schulte10,"Table S1, Northwest Atlantic",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0088,DSDP603,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Northwest Atlantic",automatic_reader,,
+O0089,ODP1049,ejecta,components,SP SQ,,,,present,schulte10,"Table S1, Northwest Atlantic",automatic_reader,ODP1049+ODP1050+ODP1052,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0090,ODP1049,iridium,max_ppb,1.3,,,ppb,present,schulte10,"Table S1, Northwest Atlantic",automatic_reader,ODP1049+ODP1050+ODP1052,
+O0091,ODP1049,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Northwest Atlantic",automatic_reader,ODP1049+ODP1050+ODP1052,
+O0092,ODP1050,ejecta,components,SP SQ,,,,present,schulte10,"Table S1, Northwest Atlantic",automatic_reader,ODP1049+ODP1050+ODP1052,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0093,ODP1050,iridium,max_ppb,1.3,,,ppb,present,schulte10,"Table S1, Northwest Atlantic",automatic_reader,ODP1049+ODP1050+ODP1052,
+O0094,ODP1050,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Northwest Atlantic",automatic_reader,ODP1049+ODP1050+ODP1052,
+O0095,ODP1052,ejecta,components,SP SQ,,,,present,schulte10,"Table S1, Northwest Atlantic",automatic_reader,ODP1049+ODP1050+ODP1052,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0096,ODP1052,iridium,max_ppb,1.3,,,ppb,present,schulte10,"Table S1, Northwest Atlantic",automatic_reader,ODP1049+ODP1050+ODP1052,
+O0097,ODP1052,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Northwest Atlantic",automatic_reader,ODP1049+ODP1050+ODP1052,
+O0098,BASS,ejecta,components,SP SQ AC,,,,present,schulte10,"Table S1, Northwest Atlantic",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0099,BASS,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Northwest Atlantic",automatic_reader,,
+O0100,ODP1258,ejecta,components,SP SQ AC,,,,present,schulte10,"Table S1, Northwest Atlantic",automatic_reader,ODP1258+ODP1259+ODP1260,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0101,ODP1258,iridium,max_ppb,1.5,,,ppb,present,schulte10,"Table S1, Northwest Atlantic",automatic_reader,ODP1258+ODP1259+ODP1260,
+O0102,ODP1258,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Northwest Atlantic",automatic_reader,ODP1258+ODP1259+ODP1260,
+O0103,ODP1259,ejecta,components,SP SQ AC,,,,present,schulte10,"Table S1, Northwest Atlantic",automatic_reader,ODP1258+ODP1259+ODP1260,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0104,ODP1259,iridium,max_ppb,1.5,,,ppb,present,schulte10,"Table S1, Northwest Atlantic",automatic_reader,ODP1258+ODP1259+ODP1260,
+O0105,ODP1259,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Northwest Atlantic",automatic_reader,ODP1258+ODP1259+ODP1260,
+O0106,ODP1260,ejecta,components,SP SQ AC,,,,present,schulte10,"Table S1, Northwest Atlantic",automatic_reader,ODP1258+ODP1259+ODP1260,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0107,ODP1260,iridium,max_ppb,1.5,,,ppb,present,schulte10,"Table S1, Northwest Atlantic",automatic_reader,ODP1258+ODP1259+ODP1260,
+O0108,ODP1260,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Northwest Atlantic",automatic_reader,ODP1258+ODP1259+ODP1260,
+O0109,DSDP524,ejecta,components,,,,,qualitative,schulte10,"Table S1, South Atlantic",automatic_reader,,Table S1 gives no ejecta components (n.a. or dash)
+O0110,DSDP524,iridium,max_ppb,3,,,ppb,present,schulte10,"Table S1, South Atlantic",automatic_reader,,
+O0111,ODP690,ejecta,components,,,,,qualitative,schulte10,"Table S1, South Atlantic",automatic_reader,,Table S1 gives no ejecta components (n.a. or dash)
+O0112,ODP690,iridium,max_ppb,1.5,,,ppb,present,schulte10,"Table S1, South Atlantic",automatic_reader,,
+O0113,ODP1262,ejecta,components,SP SQ,,,,present,schulte10,"Table S1, South Atlantic",automatic_reader,ODP1262+ODP1267,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0114,ODP1262,shocked_quartz,presence,,,,,present,schulte10,"Table S1, South Atlantic",automatic_reader,ODP1262+ODP1267,
+O0115,ODP1267,ejecta,components,SP SQ,,,,present,schulte10,"Table S1, South Atlantic",automatic_reader,ODP1262+ODP1267,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0116,ODP1267,shocked_quartz,presence,,,,,present,schulte10,"Table S1, South Atlantic",automatic_reader,ODP1262+ODP1267,
+O0117,GUBB,ejecta,components,SP SQ NI,,,,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,GUBB+PETR,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0118,GUBB,iridium,max_ppb,8,,,ppb,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,GUBB+PETR,
+O0119,GUBB,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,GUBB+PETR,
+O0120,PETR,ejecta,components,SP SQ NI,,,,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,GUBB+PETR,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0121,PETR,iridium,max_ppb,8,,,ppb,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,GUBB+PETR,
+O0122,PETR,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,GUBB+PETR,
+O0123,STEV,ejecta,components,SP SQ NI,,,,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,STEV+NYEK,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0124,STEV,iridium,max_ppb,48,,,ppb,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,STEV+NYEK,
+O0125,STEV,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,STEV+NYEK,
+O0126,NYEK,ejecta,components,SP SQ NI,,,,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,STEV+NYEK,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0127,NYEK,iridium,max_ppb,48,,,ppb,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,STEV+NYEK,
+O0128,NYEK,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,STEV+NYEK,
+O0129,BIDA,ejecta,components,NI,,,,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0130,BIDA,iridium,max_ppb,6,,,ppb,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,,
+O0131,CARA,ejecta,components,SP SQ NI,,,,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0132,CARA,iridium,max_ppb,56,,,ppb,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,,
+O0133,CARA,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,,
+O0134,AGOS,ejecta,components,SP SQ NI,,,,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0135,AGOS,iridium,max_ppb,24.4,,,ppb,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,,
+O0136,AGOS,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,,
+O0137,BJAL,ejecta,components,SP SQ NI,,,,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0138,BJAL,iridium,max_ppb,6.1,,,ppb,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,,
+O0139,BJAL,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,,
+O0140,ELKE,ejecta,components,SP NI,,,,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,ELKE+ELLE,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0141,ELKE,iridium,max_ppb,18,,,ppb,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,ELKE+ELLE,
+O0142,ELLE,ejecta,components,SP NI,,,,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,ELKE+ELLE,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0143,ELLE,iridium,max_ppb,18,,,ppb,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,ELKE+ELLE,
+O0144,AINS,ejecta,components,SP SQ NI,,,,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0145,AINS,iridium,max_ppb,11,,,ppb,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,,
+O0146,AINS,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Europe, Africa, Asia",automatic_reader,,
+O0147,LL44,ejecta,components,SP SQ NI,,,,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0148,LL44,iridium,max_ppb,12,,,ppb,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,,
+O0149,LL44,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,,
+O0150,DSDP465,ejecta,components,SP SQ NI,,,,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0151,DSDP465,iridium,max_ppb,54,,,ppb,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,,
+O0152,DSDP465,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,,
+O0153,DSDP576,ejecta,components,SP SQ NI,,,,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,DSDP576+DSDP577,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0154,DSDP576,iridium,max_ppb,13.4,,,ppb,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,DSDP576+DSDP577,
+O0155,DSDP576,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,DSDP576+DSDP577,
+O0156,DSDP577,ejecta,components,SP SQ NI,,,,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,DSDP576+DSDP577,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0157,DSDP577,iridium,max_ppb,13.4,,,ppb,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,DSDP576+DSDP577,
+O0158,DSDP577,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,DSDP576+DSDP577,
+O0159,DSDP596,ejecta,components,SP SQ NI,,,,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0160,DSDP596,iridium,max_ppb,10.8,,,ppb,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,,
+O0161,DSDP596,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,,
+O0162,ODP738,ejecta,components,,,,,qualitative,schulte10,"Table S1, Pacific Ocean",automatic_reader,,Table S1 gives no ejecta components (n.a. or dash)
+O0163,ODP738,iridium,max_ppb,18,,,ppb,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,,
+O0164,ODP803,ejecta,components,SP SQ NI,,,,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,ODP803+ODP807,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0165,ODP803,iridium,max_ppb,10.8,,,ppb,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,ODP803+ODP807,
+O0166,ODP803,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,ODP803+ODP807,
+O0167,ODP807,ejecta,components,SP SQ NI,,,,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,ODP803+ODP807,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0168,ODP807,iridium,max_ppb,10.8,,,ppb,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,ODP803+ODP807,
+O0169,ODP807,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,ODP803+ODP807,
+O0170,ODP886,ejecta,components,SP SQ NI,,,,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0171,ODP886,iridium,max_ppb,3.6,,,ppb,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,,
+O0172,ODP886,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,,
+O0173,ODP1209,ejecta,components,,,,,qualitative,schulte10,"Table S1, Pacific Ocean",automatic_reader,ODP1209+ODP1210+ODP1211+ODP1212,Table S1 gives no ejecta components (n.a. or dash)
+O0174,ODP1210,ejecta,components,,,,,qualitative,schulte10,"Table S1, Pacific Ocean",automatic_reader,ODP1209+ODP1210+ODP1211+ODP1212,Table S1 gives no ejecta components (n.a. or dash)
+O0175,ODP1211,ejecta,components,,,,,qualitative,schulte10,"Table S1, Pacific Ocean",automatic_reader,ODP1209+ODP1210+ODP1211+ODP1212,Table S1 gives no ejecta components (n.a. or dash)
+O0176,ODP1212,ejecta,components,,,,,qualitative,schulte10,"Table S1, Pacific Ocean",automatic_reader,ODP1209+ODP1210+ODP1211+ODP1212,Table S1 gives no ejecta components (n.a. or dash)
+O0177,WOOD,ejecta,components,SP SQ NI,,,,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0178,WOOD,iridium,max_ppb,70,,,ppb,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,,
+O0179,WOOD,shocked_quartz,presence,,,,,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,,
+O0180,MWAI,ejecta,components,SP,,,,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0181,MWAI,iridium,max_ppb,0.49,,,ppb,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,,
+O0182,FLAX,ejecta,components,SP,,,,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0183,FLAX,iridium,max_ppb,21,,,ppb,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,,
+O0184,MOOD,ejecta,components,SP,,,,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,,"SP spherules, SQ shocked quartz, NI Ni-rich spinel, AC accretionary carbonate clasts"
+O0185,MOOD,iridium,max_ppb,4.1,,,ppb,present,schulte10,"Table S1, Pacific Ocean",automatic_reader,,
+O0186,AGOS,shocked_quartz,max_grain_um,160.0,,,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,largest of 5 samples (optical and SEM)
+O0187,AGOS,shocked_quartz,mean_grain_um,92.0,50.0,120.0,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,range of sample means
+O0188,AGOS,shocked_quartz,count_per_50g,6,4,6,grains per 50 g,present,morgan06,"Table 2 (PANGAEA.723770), >60 um fraction",direct_table,,Western Interior values are fireball-layer estimates; other samples were counted
+O0189,BERW,shocked_quartz,max_grain_um,450.0,,,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,largest of 4 samples (optical and SEM)
+O0190,BERW,shocked_quartz,mean_grain_um,96.2,75.0,150.0,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,range of sample means
+O0191,BERW,shocked_quartz,count_per_50g,4000,12,4000,grains per 50 g,present,morgan06,"Table 2 (PANGAEA.723770), >60 um fraction",direct_table,,Western Interior values are fireball-layer estimates; other samples were counted
+O0192,CARA,shocked_quartz,max_grain_um,120.0,,,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,largest of 11 samples (optical and SEM)
+O0193,CARA,shocked_quartz,mean_grain_um,63.4,40.0,100.0,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,range of sample means
+O0194,CARA,shocked_quartz,count_per_50g,7,5,7,grains per 50 g,present,morgan06,"Table 2 (PANGAEA.723770), >60 um fraction",direct_table,,Western Interior values are fireball-layer estimates; other samples were counted
+O0195,FRON,shocked_quartz,max_grain_um,180.0,,,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,largest of 6 samples (optical and SEM)
+O0196,FRON,shocked_quartz,mean_grain_um,86.7,50.0,120.0,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,range of sample means
+O0197,FRON,shocked_quartz,count_per_50g,12,8,12,grains per 50 g,present,morgan06,"Table 2 (PANGAEA.723770), >60 um fraction",direct_table,,Western Interior values are fireball-layer estimates; other samples were counted
+O0198,MADR,shocked_quartz,max_grain_um,300.0,,,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,largest of 3 samples (optical and SEM)
+O0199,MADR,shocked_quartz,mean_grain_um,76.7,60.0,100.0,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,range of sample means
+O0200,MADR,shocked_quartz,count_per_50g,5000,16,5000,grains per 50 g,present,morgan06,"Table 2 (PANGAEA.723770), >60 um fraction",direct_table,,Western Interior values are fireball-layer estimates; other samples were counted
+O0201,ODP1209,shocked_quartz,max_grain_um,40.0,,,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,largest of 3 samples (optical and SEM)
+O0202,ODP1209,shocked_quartz,mean_grain_um,20.0,20.0,20.0,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,range of sample means
+O0203,ODP1258,shocked_quartz,max_grain_um,90.0,,,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,largest of 3 samples (optical and SEM)
+O0204,ODP1258,shocked_quartz,mean_grain_um,43.3,40.0,50.0,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,range of sample means
+O0205,ODP1262,shocked_quartz,max_grain_um,80.0,,,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,largest of 2 samples (optical and SEM)
+O0206,ODP1262,shocked_quartz,mean_grain_um,50.0,50.0,50.0,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,range of sample means
+O0207,ODP803,shocked_quartz,max_grain_um,70.0,,,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,largest of 2 samples (optical and SEM)
+O0208,ODP803,shocked_quartz,mean_grain_um,40.0,40.0,40.0,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,range of sample means
+O0209,PETR,shocked_quartz,max_grain_um,160.0,,,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,largest of 8 samples (optical and SEM)
+O0210,PETR,shocked_quartz,mean_grain_um,78.8,40.0,130.0,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,range of sample means
+O0211,PETR,shocked_quartz,count_per_50g,12,9,12,grains per 50 g,present,morgan06,"Table 2 (PANGAEA.723770), >60 um fraction",direct_table,,Western Interior values are fireball-layer estimates; other samples were counted
+O0212,POTY,shocked_quartz,count,0,,,grains,absent,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,none found in 11 samples
+O0213,RATO,shocked_quartz,max_grain_um,500.0,,,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,largest of 2 samples (optical and SEM)
+O0214,RATO,shocked_quartz,mean_grain_um,140.0,80.0,200.0,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,range of sample means
+O0215,RATO,shocked_quartz,count_per_50g,5000,14,5000,grains per 50 g,present,morgan06,"Table 2 (PANGAEA.723770), >60 um fraction",direct_table,,Western Interior values are fireball-layer estimates; other samples were counted
+O0216,RCE,shocked_quartz,max_grain_um,200.0,,,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,largest of 5 samples (optical and SEM)
+O0217,RCE,shocked_quartz,mean_grain_um,78.0,60.0,100.0,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,range of sample means
+O0218,RCE,shocked_quartz,count_per_50g,4000,20,4000,grains per 50 g,present,morgan06,"Table 2 (PANGAEA.723770), >60 um fraction",direct_table,,Western Interior values are fireball-layer estimates; other samples were counted
+O0219,STEV,shocked_quartz,max_grain_um,180.0,,,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,largest of 14 samples (optical and SEM)
+O0220,STEV,shocked_quartz,mean_grain_um,88.8,50.0,150.0,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,range of sample means
+O0221,STEV,shocked_quartz,count_per_50g,9,4,9,grains per 50 g,present,morgan06,"Table 2 (PANGAEA.723770), >60 um fraction",direct_table,,Western Interior values are fireball-layer estimates; other samples were counted
+O0222,WMC,shocked_quartz,max_grain_um,200.0,,,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,largest of 2 samples (optical and SEM)
+O0223,WMC,shocked_quartz,mean_grain_um,72.5,65.0,80.0,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,range of sample means
+O0224,WMC,shocked_quartz,count_per_50g,4000,4000,4000,grains per 50 g,present,morgan06,"Table 2 (PANGAEA.723770), >60 um fraction",direct_table,,Western Interior values are fireball-layer estimates; other samples were counted
+O0225,WOOD,shocked_quartz,max_grain_um,100.0,,,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,largest of 10 samples (optical and SEM)
+O0226,WOOD,shocked_quartz,mean_grain_um,40.6,25.0,75.0,um,present,morgan06,"Tables 2-3 (PANGAEA.723770, 723771, 723775)",direct_table,,range of sample means
+O0227,WOOD,shocked_quartz,count_per_50g,0,0,0,grains per 50 g,absent,morgan06,"Table 2 (PANGAEA.723770), >60 um fraction",direct_table,,Western Interior values are fireball-layer estimates; other samples were counted
+O0228,DOGI,ejecta,thickness_cm,2,,,cm,present,smit99,"p. 90, about 2 cm",automatic_reader,,
+O0229,RATO,ejecta,thickness_cm,2,,,cm,present,smit99,"p. 90, Raton Basin about 2 cm",automatic_reader,,
+O0230,REDD,ejecta,thickness_cm,2,,,cm,present,smit99,"p. 90, about 2 cm",automatic_reader,,
+O0231,SEVB,ejecta,thickness_cm,0.5,,,cm,present,smit99,"p. 90, about 0.5 cm",automatic_reader,,
+O0232,FREN,ejecta,thickness_cm,0.5,,,cm,present,smit99,"p. 90, about 0.5 cm",automatic_reader,,
+O0233,ODP1049,ejecta,thickness_cm,,3,17,cm,present,smit99,"p. 91, single graded layer 3-17 cm",automatic_reader,,
+O0234,BELO,ejecta,thickness_cm,,12,70,cm,present,smit99,"p. 103, 12 to more than 70 cm",automatic_reader,,
+O0235,ELKE,ejecta,thickness_cm,0.2,,,cm,present,smit99,"p. 79, about 2 mm",automatic_reader,,
+O0236,ALAM,ejecta,thickness_cm,,0.2,0.5,cm,present,smit99,"p. 87, a few mm",automatic_reader,,
+O0237,WOOD,ejecta,thickness_cm,,0.2,0.5,cm,present,smit99,"p. 87, a few mm",automatic_reader,,
+O0238,ALVA,ejecta,thickness_cm,100,,,cm,present,smit99,"p. 104, basal spheroid bed about 1 m",automatic_reader,,
+O0239,DOGI,ejecta,spherule_size_mm,0.95,,,mm,present,smit99,"p. 94, mean spherule size",automatic_reader,,
+O0240,BASS,ejecta,spherule_size_mm,1.1,,,mm,present,smit99,"p. 94, about 1.1 mm",automatic_reader,,
+O0241,DSDP603,ejecta,spherule_size_mm,1.1,,,mm,present,smit99,"p. 94, about 1.1 mm",automatic_reader,,
+O0242,ODP1049,ejecta,spherule_size_mm,,,2.3,mm,present,smit99,"p. 94, green spherules up to 2.3 mm",automatic_reader,,
+O0243,COXQ,tsunami,deposit_thickness_cm,90,,,cm,present,smit99,p. 99,automatic_reader,,poorly graded sandstone bed
+O0244,BOCH,tsunami,deposit_thickness_cm,7000,,,cm,present,smit99,"p. 98, 70 m",automatic_reader,,graded mass flow
+O0245,DSDP540,tsunami,deposit_thickness_cm,260,,,cm,present,smit99,"p. 104, 2.6 m",automatic_reader,,melt-clast breccia unit
+O0246,ALVA,tsunami,deposit_thickness_cm,3000,,,cm,present,smit99,"p. 104, at least 30 m",automatic_reader,,diamictite
+O0247,POTY,tsunami,deposit_kind,tsunami deposit <500 m water depth,,,,qualitative,morgan06,"Table 1 (PANGAEA.723766), description",direct_table,,
+O0248,M0077,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0249,M0077,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0250,ODP738,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0251,ODP738,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0252,ODP1262,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0253,ODP1262,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0254,DSDP605,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0255,MEGH,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0256,CARA,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0257,CARA,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0258,STEV,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0259,STEV,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0260,STEV,fire,cenospheres,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0261,GUBB,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0262,GUBB,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0263,WOOD,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0264,WOOD,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0265,WOOD,fire,cenospheres,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0266,WOOD,fire,fullerenes,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0267,KAWA,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0268,MIMB,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0269,MIMB,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0270,MUDB,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0271,MADR,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0272,CCN,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0273,BERW,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0274,BELO,fire,pah,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0275,CHAN,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0276,FLAX,fire,fullerenes,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0277,BRAZ,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0278,BRAZ,fire,fullerenes,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0279,ELKE,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0280,AGOS,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0281,SUMB,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0282,DSDP465,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0283,RCE,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0284,RCE,fire,cenospheres,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0285,WMC,fire,soot_charcoal,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0286,WMC,fire,cenospheres,,,,,present,lyons20,Figure 1 and caption,automatic_reader,,"marker reported; soot may come from the target rock, not local fire"
+O0287,MADR,fire,charcoal,,,,,below_background,firedir,"sites.csv (Belcher et al. 2009, PNAS)",repo,,charcoal below background in the boundary layer; much uncharred plant matter; disputed
+O0288,BERW,fire,charcoal,,,,,below_background,firedir,"sites.csv (Belcher et al. 2009, PNAS)",repo,,charcoal below background in the boundary layer; much uncharred plant matter; disputed
+O0289,CCN,fire,charcoal,,,,,below_background,firedir,"sites.csv (Belcher et al. 2009, PNAS)",repo,,charcoal below background in the boundary layer; much uncharred plant matter; disputed
+O0290,MUDB,fire,charcoal,,,,,below_background,firedir,"sites.csv (Belcher et al. 2009, PNAS)",repo,,charcoal below background in the boundary layer; much uncharred plant matter; disputed
+O0291,RCE,fire,charcoal,,,,,below_background,firedir,"sites.csv (Belcher et al. 2009, PNAS)",repo,,charcoal below background in the boundary layer; much uncharred plant matter; disputed
+O0292,WMC,fire,charcoal,,,,,below_background,firedir,"sites.csv (Belcher et al. 2009, PNAS)",repo,,charcoal below background in the boundary layer; much uncharred plant matter; disputed
+O0293,TEAP,fire,charcoal,,,,,qualitative,woodheat,sites.csv (Belcher et al. 2003),repo,,in situ charcoal in small numbers
+O0294,RICK,fire,charcoal,,,,,qualitative,woodheat,sites.csv (Belcher et al. 2003),repo,,in situ charcoal in small numbers
+O0295,ELROS,fire,charred_wood,,,,,present,firedir,sites.csv (Santa Catharina et al. 2022),repo,,"charred outer bark and cambium on three trunks; Raman 395-1,022 C"
+O0296,TANIS,fire,charred_wood,,,,,qualitative,woodheat,sites.csv (DePalma et al. 2019 SI p.16),repo,,burnt logs; timing uncertain
+O0297,MUSS,fire,charcoal,,,,,present,woodheat,sites.csv,repo,,transported charcoal stems about 10 cm; burning place unknown
+O0298,TANIS,tsunami,deposit_kind,surge deposit with ejecta (seiche),,,,qualitative,woodheat,sites.csv (DePalma et al. 2019),repo,,
+O0299,ELROS,tsunami,deposit_kind,shallow material re-sedimented onto the slope,,,,qualitative,firedir,sites.csv (Santa Catharina et al. 2022),repo,,
