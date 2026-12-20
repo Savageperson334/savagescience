@@ -14,7 +14,7 @@ An **observation** is one measured or reported quantity, at one site, from one s
 | `value`, `low`, `high`, `units` | The number and its reported range. Blank where the source gives only presence or absence. |
 | `status` | `present`, `absent`, `below_background` or `qualitative`. Absence is data: a site that was searched and had nothing is as useful as one that had something. |
 | `source_id`, `locator` | The paper or data set, and where in it (table, page, figure). |
-| `transcription` | How it reached the register: `direct_table` (copied from a machine-readable table and checked byte for byte), `automatic_reader` (read out of a PDF by an automatic reader; needs checking against the paper), or `repo` (from an earlier repo catalogue with its own sources). |
+| `transcription` | How it reached the register: `direct_table` (copied from a machine-readable table and checked byte for byte), `automatic_reader` (read out of a PDF by an automatic reader; needs checking against the paper), `repo` (from an earlier repo catalogue with its own sources), or `abstract` (a value stated in a paper's abstract or a conference abstract; the paper itself not read). |
 | `shared_group` | Set when the source gives one value for several sites together. Such rows are not independent. |
 
 Every site also carries its **distance and bearing from the crater**. Three are kept apart, because they answer different questions:
