@@ -1,0 +1,366 @@
+{
+ "quartz": {
+  "quantity": "shocked quartz grain size by SEM (Morgan et al. 2006 Table 3)",
+  "sites": [
+   {
+    "site_id": "BERW",
+    "name": "Berwind Canyon, Raton Basin, Colorado",
+    "km": 2313.5,
+    "bearing": 321.9,
+    "cluster": "Raton Basin",
+    "samples": 1,
+    "grains": 794,
+    "max_um": 200.0,
+    "mean_um": 75.0
+   },
+   {
+    "site_id": "CARA",
+    "name": "Caravaca, Spain",
+    "km": 6583.6,
+    "bearing": 55.2,
+    "cluster": "CARA",
+    "samples": 3,
+    "grains": 103,
+    "max_um": 110.0,
+    "mean_um": 43.333333333333336
+   },
+   {
+    "site_id": "FRON",
+    "name": "Frontale, Italy",
+    "km": 7908.2,
+    "bearing": 49.6,
+    "cluster": "Umbria-Marche",
+    "samples": 1,
+    "grains": 39,
+    "max_um": 110.0,
+    "mean_um": 50.0
+   },
+   {
+    "site_id": "MADR",
+    "name": "Madrid East South, Raton Basin, Colorado",
+    "km": 2299.6,
+    "bearing": 321.5,
+    "cluster": "Raton Basin",
+    "samples": 1,
+    "grains": 840,
+    "max_um": 120.0,
+    "mean_um": 60.0
+   },
+   {
+    "site_id": "ODP1209",
+    "name": "ODP Site 1209",
+    "km": 9657.4,
+    "bearing": 278.8,
+    "cluster": "ODP1209",
+    "samples": 3,
+    "grains": 20,
+    "max_um": 40.0,
+    "mean_um": 20.0
+   },
+   {
+    "site_id": "ODP1258",
+    "name": "ODP Site 1258 (Demerara Rise)",
+    "km": 3912.1,
+    "bearing": 105.1,
+    "cluster": "ODP1258",
+    "samples": 3,
+    "grains": 154,
+    "max_um": 90.0,
+    "mean_um": 43.333333333333336
+   },
+   {
+    "site_id": "ODP1262",
+    "name": "ODP Site 1262 (Walvis Ridge)",
+    "km": 9141.3,
+    "bearing": 122.4,
+    "cluster": "ODP1262",
+    "samples": 2,
+    "grains": 34,
+    "max_um": 80.0,
+    "mean_um": 50.0
+   },
+   {
+    "site_id": "ODP803",
+    "name": "ODP Site 803",
+    "km": 11227.9,
+    "bearing": 251.9,
+    "cluster": "ODP803",
+    "samples": 2,
+    "grains": 16,
+    "max_um": 70.0,
+    "mean_um": 40.0
+   },
+   {
+    "site_id": "PETR",
+    "name": "Petriccio, Italy",
+    "km": 7867.6,
+    "bearing": 49.3,
+    "cluster": "Umbria-Marche",
+    "samples": 3,
+    "grains": 138,
+    "max_um": 100.0,
+    "mean_um": 46.666666666666664
+   },
+   {
+    "site_id": "RCE",
+    "name": "Rock Creek East, Saskatchewan",
+    "km": 3530.5,
+    "bearing": 337.3,
+    "cluster": "Saskatchewan",
+    "samples": 2,
+    "grains": 1360,
+    "max_um": 200.0,
+    "mean_um": 75.0
+   },
+   {
+    "site_id": "STEV",
+    "name": "Stevns Klint, Denmark",
+    "km": 7262.4,
+    "bearing": 33.7,
+    "cluster": "STEV",
+    "samples": 3,
+    "grains": 68,
+    "max_um": 90.0,
+    "mean_um": 60.0
+   },
+   {
+    "site_id": "WMC",
+    "name": "Wood Mountain Creek, Saskatchewan",
+    "km": 3460.8,
+    "bearing": 337.4,
+    "cluster": "Saskatchewan",
+    "samples": 1,
+    "grains": 760,
+    "max_um": 200.0,
+    "mean_um": 65.0
+   },
+   {
+    "site_id": "WOOD",
+    "name": "Woodside Creek, New Zealand",
+    "km": 12974.4,
+    "bearing": 202.3,
+    "cluster": "WOOD",
+    "samples": 4,
+    "grains": 40,
+    "max_um": 50.0,
+    "mean_um": 31.25
+   }
+  ],
+  "tests": {
+   "sites, mean grain size": {
+    "n": 13,
+    "downrange_deg": 38,
+    "distance_slope": -0.357,
+    "amplitude_log10": 0.0803,
+    "downrange_over_uprange": 1.45,
+    "variance_explained_by_direction": 0.199,
+    "permutation_p": 0.3801,
+    "delta_aic": 1.11,
+    "theta_band_deg": [
+     0,
+     359
+    ],
+    "theta_band_wraps": true,
+    "leave_one_out_theta": [
+     18,
+     34,
+     37,
+     38,
+     39,
+     40,
+     41,
+     46,
+     47,
+     104,
+     352
+    ]
+   },
+   "localities, mean grain size": {
+    "n": 10,
+    "downrange_deg": 44,
+    "distance_slope": -0.33,
+    "amplitude_log10": 0.0807,
+    "downrange_over_uprange": 1.45,
+    "variance_explained_by_direction": 0.194,
+    "permutation_p": 0.5323,
+    "delta_aic": 1.84,
+    "theta_band_deg": [
+     0,
+     359
+    ],
+    "theta_band_wraps": true,
+    "leave_one_out_theta": [
+     22,
+     40,
+     44,
+     47,
+     53,
+     58,
+     63,
+     110,
+     355
+    ]
+   },
+   "sites, largest grain": {
+    "n": 13,
+    "downrange_deg": 19,
+    "distance_slope": -0.503,
+    "amplitude_log10": 0.13,
+    "downrange_over_uprange": 1.82,
+    "variance_explained_by_direction": 0.285,
+    "permutation_p": 0.2312,
+    "delta_aic": -0.36,
+    "theta_band_deg": [
+     0,
+     359
+    ],
+    "theta_band_wraps": true,
+    "leave_one_out_theta": [
+     11,
+     13,
+     18,
+     19,
+     21,
+     25,
+     27,
+     60,
+     354
+    ]
+   },
+   "localities, largest grain": {
+    "n": 10,
+    "downrange_deg": 18,
+    "distance_slope": -0.606,
+    "amplitude_log10": 0.1063,
+    "downrange_over_uprange": 1.63,
+    "variance_explained_by_direction": 0.233,
+    "permutation_p": 0.4601,
+    "delta_aic": 1.35,
+    "theta_band_deg": [
+     0,
+     359
+    ],
+    "theta_band_wraps": true,
+    "leave_one_out_theta": [
+     8,
+     15,
+     17,
+     18,
+     21,
+     29,
+     30,
+     95,
+     348
+    ]
+   }
+  }
+ },
+ "fire": {
+  "fire_rows": 50,
+  "local_fire_rows": 11,
+  "soot_pah_and_other_rows": 39,
+  "usable": [
+   {
+    "site": "MADR",
+    "marker": "charcoal",
+    "status": "below_background",
+    "km": 2299.6,
+    "bearing": 321.5
+   },
+   {
+    "site": "BERW",
+    "marker": "charcoal",
+    "status": "below_background",
+    "km": 2313.5,
+    "bearing": 321.9
+   },
+   {
+    "site": "CCN",
+    "marker": "charcoal",
+    "status": "below_background",
+    "km": 2551.1,
+    "bearing": 318.5
+   },
+   {
+    "site": "MUDB",
+    "marker": "charcoal",
+    "status": "below_background",
+    "km": 3030.8,
+    "bearing": 336.5
+   },
+   {
+    "site": "RCE",
+    "marker": "charcoal",
+    "status": "below_background",
+    "km": 3530.5,
+    "bearing": 337.3
+   },
+   {
+    "site": "WMC",
+    "marker": "charcoal",
+    "status": "below_background",
+    "km": 3460.8,
+    "bearing": 337.4
+   },
+   {
+    "site": "ELROS",
+    "marker": "charred_wood",
+    "status": "present",
+    "km": 2428.5,
+    "bearing": 289.1
+   }
+  ],
+  "unusable": [
+   {
+    "site": "TEAP",
+    "marker": "charcoal",
+    "status": "qualitative",
+    "km": 2895.7,
+    "bearing": 329.6
+   },
+   {
+    "site": "RICK",
+    "marker": "charcoal",
+    "status": "qualitative",
+    "km": 3305.1,
+    "bearing": 334.4
+   },
+   {
+    "site": "TANIS",
+    "marker": "charred_wood",
+    "status": "qualitative",
+    "km": 3027.9,
+    "bearing": 336.1
+   },
+   {
+    "site": "MUSS",
+    "marker": "charcoal",
+    "status": "present",
+    "km": 1160.4,
+    "bearing": 9.2
+   }
+  ],
+  "usable_bearing_range_deg": [
+   289.1,
+   337.4
+  ],
+  "soot_charcoal_lumped_sites": [
+   "AGOS",
+   "BRAZ",
+   "CARA",
+   "CHAN",
+   "DSDP465",
+   "ELKE",
+   "GUBB",
+   "M0077",
+   "MIMB",
+   "ODP1262",
+   "ODP738",
+   "RCE",
+   "STEV",
+   "SUMB",
+   "WMC",
+   "WOOD"
+  ]
+ }
+}
