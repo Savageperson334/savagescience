@@ -70,6 +70,17 @@ Rebuild the tables with `python prepare_evidence.py > evidence.json` (NumPy);
 `python scene_frame.py <plate-cache> > scene-frame.json` needs pyGPlates and
 the pinned plate files of `../reference/paleocoordinates`.
 
+## Site register on the globe
+
+Collections **14a–14e** show the [K–Pg site register](../reference/site-register/README.md): one small marker per site and evidence type, at the site's PALEOMAP 66 Ma position. The types are ejecta layer, shocked quartz, fire evidence, tsunami and surge beds, and iridium, which is hidden by default.
+
+- **Colour.** Markers glow in their type's colour where the evidence is reported, and dark red where it was searched for and not found. Dark red is shocked quartz at Poty Quarry, and charcoal below background at the six inland fire sites.
+- **Stacking.** The types sit at slightly different heights, so a site with several types shows a short stack.
+- **Custom properties.** Each marker holds its observations (quantity, value, status, source and locator), its 66 Ma crater-frame distance and bearing, and how good its coordinates are.
+- **Positions.** They come from `site-frames.json` and agree with the atlas markers; Tanis is within 0.04 km of its atlas marker.
+- **Missing sites.** The 11 register sites without coordinates are not shown.
+- **Plate model.** The register is placed only with PALEOMAP, so the markers appear only when `plate_model` is `scotese2016_m15g60_v2d3`, the default.
+
 ## Edit and rebuild
 
 - Live custom properties: radial relief, heat fraction/duration/speed/delay,

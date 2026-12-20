@@ -17,6 +17,7 @@ def options():
     p.add_argument('--config',type=Path,default=HERE/'scenario.json')
     p.add_argument('--data',type=Path,default=HERE/'data.json.gz')
     p.add_argument('--evidence',type=Path,default=HERE/'evidence.json')
+    p.add_argument('--register',type=Path,default=HERE.parent/'reference'/'site-register')
     p.add_argument('--output',type=Path,default=HERE/'Chicxulub.blend')
     return p.parse_args(sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else [])
 
@@ -172,6 +173,36 @@ def path_mat(ctrl,k,name):
     d=socket.driver_add('default_value').driver;d.type='SCRIPTED'
     v=d.variables.new();v.name='d';v.type='SINGLE_PROP';v.targets[0].id=ctrl;v.targets[0].data_path='["travel_direction"]'
     d.expression=f'6.0 if abs(d-{k})<0.5 else 0.15';return m
+
+REGISTER_TYPES=[('ejecta','14a · Register: ejecta layer',(.62,.36,.9)),('shocked_quartz','14b · Register: shocked quartz',(.95,.95,.95)),
+                ('fire','14c · Register: fire evidence',(1.,.45,.08)),('tsunami','14d · Register: tsunami and surge beds',(.15,.55,1.)),
+                ('iridium','14e · Register: iridium',(.85,.8,.2))]
+
+def add_register(scene,folder,plate_model,Rb):
+    """Markers for the K-Pg site register: filled colour where the type is reported, dark red where it was searched
+    and not found (or charcoal below background). Each type is its own collection, so they can be shown one at a time."""
+    import csv
+    if plate_model!='scotese2016_m15g60_v2d3' or not (folder/'sites.csv').exists():return 0
+    sites={r['site_id']:r for r in csv.DictReader(open(folder/'sites.csv',encoding='utf-8'))}
+    obs=list(csv.DictReader(open(folder/'observations.csv',encoding='utf-8')))
+    absent=material('Register | searched, none found',(.55,.03,.03),1.2);n=0
+    for k,(typ,name,col) in enumerate(REGISTER_TYPES):
+        c=coll(scene,name)
+        if typ=='iridium':c.hide_viewport=True;c.hide_render=True
+        found=material(f'Register | {typ}',col,1.0);by={}
+        for o in obs:
+            if o['type']==typ:by.setdefault(o['site_id'],[]).append(o)
+        for sid,rows in sorted(by.items()):
+            s=sites[sid]
+            if not s['paleomap_66ma_lat']:continue
+            neg=all(r['status'] in ('absent','below_background') for r in rows) or (typ=='fire' and any(r['status']=='below_background' for r in rows) and not any(r['quantity'] in ('charcoal','charred_wood') and r['status']=='present' for r in rows))
+            u=model.unit(float(s['paleomap_66ma_lat']),float(s['paleomap_66ma_lon']))
+            m=sphere(f'{s["name"]} · {typ}',u*(Rb+.17+.04*k),.055,absent if neg else found,c)
+            m['site_id']=sid;m['name_full']=s['name'];m['evidence_type']=typ
+            m['crater_frame_km']=s['crater_frame_km'];m['crater_frame_bearing_deg']=s['crater_frame_bearing_deg'];m['coordinate_quality']=s['coord_quality']
+            m['observations']='\n'.join(f"{r['quantity']}: {r['value'] or ''}{(' ('+r['low']+'-'+r['high']+')') if r['low'] else ''} {r['units']} [{r['status']}] {r['source_id']}, {r['locator']}".replace('  ',' ') for r in rows)
+            n+=1
+    return n
 
 def timeline_text(rows,site):
     fmt=lambda r:(f"{r['start_min']:g}" if r['start_min'] is not None else '?')+('' if r['end_min'] is None else f"-{r['end_min']:g}")
@@ -330,6 +361,9 @@ def build(args):
         o['heat_known_here']=bool(here['heat_known'][0])
         for name in DIRECTIONS:o[f'peak_heat_kW_m2_{name}']=[round(float(here[f'peak_kW_m2_{name}_{c}'][0]),1) for c in ('low','high')]
         scene[f'{site.lower()}_crater_frame_km']=float(here['crater_frame_distance_km'][0])
+    # Site register (../reference/site-register): one marker per site and evidence type, at the site's PALEOMAP 66 Ma position.
+    reg_count=add_register(scene,args.register,cfg['plate_model'],Rb)
+    scene['register_markers']=reg_count
     # Separate native field globe for Range. No site alignment or simultaneity claimed.
     c=coll(scene,'10 · Range tsunami native grid — solo view');c.hide_render=True;c.hide_viewport=True
     vs=[];fs=[];cs=[]

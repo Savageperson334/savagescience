@@ -44,4 +44,10 @@ for k in range(3):
     lit=[o for o in paths if o.active_material.node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value>1]
     assert len(lit)==1 and lit[0]['travel_direction_index']==k
 control['travel_direction']=original
+# Site register markers: one collection per evidence type, each marker with its observations.
+reg=[o for o in scene.objects if 'evidence_type' in o.keys()]
+assert scene['register_markers']==len(reg)>100,len(reg)
+assert {o['evidence_type'] for o in reg}>={'ejecta','shocked_quartz','fire','tsunami'}
+poty=[o for o in reg if o['site_id']=='POTY' and o['evidence_type']=='shocked_quartz']
+assert poty and poty[0].active_material.name.startswith('Register | searched')
 print('Blender file reopened; named attributes, live geometry driver, timeline, diagnostics and the heat from the reports verified.')
