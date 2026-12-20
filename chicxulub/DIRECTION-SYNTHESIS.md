@@ -28,6 +28,7 @@ The answer hangs on one disputed reading: whether the inland charcoal means the 
 | **Litter ignition** (all sites) | Dry litter needs a 15–42 kW/m² peak, not 8 ([Report 14](experiments/ignition/README.md)) | unburned interior fits 193–239° | needs burned interior | El Rosario unlit | fitted to pine needles only; heat behind the impact |
 | **Heat behind the impact** | Not negligible near the crater: Colorado gets 11–30 kW/m² on a straight-southwest path ([Report 12](experiments/heat-pulse/UPRANGE.md)) | narrows the fit toward south-southwest | — | — | no published curve past 90°; two estimates |
 | **Tanis** (North Dakota) | No independent heat or fire record used yet | 3–17 kW/m², litter unlit | 44–55 kW/m², litter lit | 38 kW/m², litter lit | Tanis's own charcoal or burn evidence not yet tested |
+| **Shocked-quartz size** (13 sites, SEM) | Grains shrink with distance; larger toward 18–44° at a given distance ([Report 16](experiments/site-direction/README.md)) | no better than no direction | no better than no direction | weak lean (p 0.23–0.53, not significant) | sites cannot separate distance from direction; no southwest sites at 3,000–8,000 km |
 | **Site geometry** | Two plate models in the crater's frame move arcs by at most 6° ([Report 15](experiments/plate-frames/README.md)) | holds | holds | holds | two models only |
 
 ## How the answer has moved
