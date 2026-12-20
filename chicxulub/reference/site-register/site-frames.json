@@ -237,6 +237,19 @@
    "crater_frame_km": 12969.8,
    "crater_frame_bearing_deg": 202.4
   },
+  "CIDR": {
+   "plate_id": 206,
+   "paleomap_66ma": [
+    22.652,
+    -65.565
+   ],
+   "crater_frame": [
+    19.769,
+    -83.597
+   ],
+   "crater_frame_km": 637.7,
+   "crater_frame_bearing_deg": 104.4
+  },
   "COXQ": {
    "plate_id": 135,
    "paleomap_66ma": [
@@ -445,6 +458,19 @@
    "crater_frame_km": 7866.3,
    "crater_frame_bearing_deg": 49.6
   },
+  "KAWA": {
+   "plate_id": 609,
+   "paleomap_66ma": [
+    47.462,
+    132.581
+   ],
+   "crater_frame": [
+    44.457,
+    132.024
+   ],
+   "crater_frame_km": 11574.4,
+   "crater_frame_bearing_deg": 330.8
+  },
   "KNUD": {
    "plate_id": 101,
    "paleomap_66ma": [
@@ -470,6 +496,19 @@
    ],
    "crater_frame_km": 1241.0,
    "crater_frame_bearing_deg": 298.9
+  },
+  "LCAP": {
+   "plate_id": 206,
+   "paleomap_66ma": [
+    21.735,
+    -64.218
+   ],
+   "crater_frame": [
+    19.16,
+    -82.088
+   ],
+   "crater_frame_km": 809.0,
+   "crater_frame_bearing_deg": 105.8
   },
   "LCEI": {
    "plate_id": 135,
@@ -991,6 +1030,19 @@
    "crater_frame_km": 3305.1,
    "crater_frame_bearing_deg": 334.4
   },
+  "SEVB": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    54.141,
+    -82.136
+   ],
+   "crater_frame": [
+    47.089,
+    -108.202
+   ],
+   "crater_frame_km": 3324.6,
+   "crater_frame_bearing_deg": 334.0
+  },
   "SHEL": {
    "plate_id": 101,
    "paleomap_66ma": [
@@ -1028,6 +1080,19 @@
     -105.311
    ],
    "crater_frame_km": 2292.4,
+   "crater_frame_bearing_deg": 321.6
+  },
+  "STKS": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    43.524,
+    -83.115
+   ],
+   "crater_frame": [
+    36.67,
+    -105.316
+   ],
+   "crater_frame_km": 2292.7,
    "crater_frame_bearing_deg": 321.6
   },
   "STOD": {
