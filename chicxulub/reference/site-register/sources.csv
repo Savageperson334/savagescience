@@ -1,0 +1,10 @@
+source_id,citation,doi,url,transcription
+schulte10,"Schulte et al. 2010, Science 327:1214, supporting Table S1",10.1126/science.1177265,https://lirias.kuleuven.be/retrieve/106539,automatic_reader
+morgan06,"Morgan et al. 2006, EPSL 251:264, Tables 1-3 via PANGAEA",10.1016/j.epsl.2006.09.009,https://doi.org/10.1594/PANGAEA.723777,direct_table
+smit99,"Smit 1999, Annu. Rev. Earth Planet. Sci. 27:75, text",10.1146/annurev.earth.27.1.75,https://geo.vu.nl/~smit/georeis_USA_2025/files/smit1999AnnRev.pdf,automatic_reader
+lyons20,"Lyons et al. 2020, PNAS 117:25327, Figure 1 compilation of burn markers",10.1073/pnas.2004596117,https://pmc.ncbi.nlm.nih.gov/articles/PMC7568312,automatic_reader
+woodheat,Repo wood-heat catalogue (its own primary sources),,../wood-heat/README.md,repo
+firedir,"Repo fire-direction sites (Belcher et al. 2003, 2005, 2009; Santa Catharina et al. 2022)",,../../experiments/fire-direction/sites.csv,repo
+pangaea_events,PANGAEA event records for DSDP/ODP holes (coordinates only),,https://www.pangaea.de,direct_table
+osm,"OpenStreetMap Nominatim gazetteer, place-name level (coordinates only)",,https://nominatim.openstreetmap.org,gazetteer
+atlas,Repo atlas and paleocoordinate site list (coordinates only),,../paleocoordinates/sites.csv,repo

@@ -1,0 +1,22 @@
+Event	Area	Latitude	Longitude	Sample mass [g]	Sample position	Quartz grains (estimated)	Shocked quartz counted [#]	Shocked quartz max size [um]	Shocked quartz average size [um]	PDF 1 set [%]	PDF 2 sets [%]	PDF 3 sets [%]
+Caravaca_outcrop	Caravaca 1	38.10	-1.80	1.0	bottom cm	500-1000	35	70	40	23.0	69.0	7.7
+Caravaca_outcrop	Caravaca 2	38.10	-1.80	1.0	bottom cm	500-1000	52	110	45	40.0	51.4	8.6
+Caravaca_outcrop	Caravaca 3	38.10	-1.80	1.0	top cm	500-1000	16	110	45			
+Stevns-Klint	Stevns Klint 1	55.19	12.28	1.0	bottom cm	2000-3000	29	90	60	17.3	82.7	0.0
+Stevns-Klint	Stevns Klint 2	55.19	12.28	1.0	bottom cm	2000-3000	33	80	60	27.7	39.6	3.0
+Stevns-Klint	Stevns Klint 3	55.19	12.28	1.0	top cm	2000-3000	0	0	0			
+Stevns-Klint	Stevns Klint 4	55.19	12.28	1.0	top cm	2000-3000	6	90	60			
+Woodside_Creek	Zealand Woodside Creek 1	-40.98	144.63	2.0	bottom cm	2000-3000	11	50	40	54.0	36.0	0.0
+Woodside_Creek	Zealand Woodside Creek 2	-40.98	144.63	2.0	bottom cm	2000-3000	8	30	25	25.0	75.0	0.0
+Woodside_Creek	Zealand Woodside Creek 3	-40.98	144.63	2.0	bottom cm	2000-3000	5	40	30	20.0	60.0	20.0
+Woodside_Creek	Zealand Woodside Creek 4	-40.98	144.63	2.0	bottom cm	2000-3000	16	40	30	18.8	37.5	43.7
+	Petriccio 1	43.60	12.60	1.0	bottom cm	50-100	74	80	40	32.4	50.0	17.6
+	Petriccio 2	43.60	12.60	1.0	bottom cm	500-1000	52	80	50	11.5	67.3	21.2
+	Petriccio 3	43.60	12.60	1.0	top cm	500-1000	12	100	50			
+	Frontale 1	43.30	13.50	1.0	bottom cm	500-1000	39	110	50	20.5	51.0	28.2
+	Clear Creek East	30.70	-87.00	0.5	0.3 cm	>1000	800	200	80	31.0	55.0	14.0
+	Berwind Canion	37.17	-104.50	0.5	0.3 cm	>1000	794	200	75	38.0	48.0	14.0
+	Madrid East South	37.10	-104.00	0.5	0.3 cm	>1000	840	120	60	34.0	62.0	4.0
+	Rock Creek East	49.05	-118.98	0.5	0.3 cm	>1000	640	150	80	32.0	64.0	4.0
+	Rock Creek East	49.05	-118.98	0.5	0.3 cm	>1000	720	200	70	44.0	51.0	5.0
+	Wood Mountain Creek	49.48	-106.35	0.5	0.3 cm	>1000	760	200	65	44.0	50.0	6.0

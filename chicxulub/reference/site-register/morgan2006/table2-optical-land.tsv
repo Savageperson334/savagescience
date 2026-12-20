@@ -1,0 +1,62 @@
+Event	Area	Latitude	Longitude	Sample label	Size fraction [um]	Sample mass [g]	Quartz grains (estimated)	Shocked quartz counted [#]	Shocked quartz max size [um]	Shocked quartz average size [um]
+	Petriccio	43.60	12.60	PTC-1-30-11-2004	>60	50	200-300	11	120	95
+	Petriccio	43.60	12.60	PTC-2-07-03-2005	>60	50	200-300	12	140	95
+	Petriccio	43.60	12.60	PTC-3-07-03-2005	>60	50	300-400	9	160	110
+	Petriccio	43.60	12.60	PTC-4-08-03-2005	>60	50	300-400	10	160	130
+	Petriccio	43.60	12.60	PTC-5-7-06-2005	<100	50	300-400	19	90	60
+	Frontale	43.30	13.50	FRO-1-30-1-2004	>60	50	200-300	8	160	120
+	Frontale	43.30	13.50	FRO-2-07-03-2005	>60	50	200-300	12	180	120
+	Frontale	43.30	13.50	FRO-3-07-03-2005	>60	50	100-200	11	170	120
+	Frontale	43.30	13.50	FOR-07-06-2005	<100	50	300-400	18	90	60
+	Frontale	43.30	13.50	FOR-07-06-2005	<100	50	500-600	20	70	50
+	Agost	38.40	-0.60	AG-2-10-03-2005	>60	50	<1000	4	140	120
+	Agost	38.40	-0.60	AG-3-10-03-2005	>60	50	<1000	6	160	110
+	Agost	38.40	-0.60	AG-1-10-03-2005	<100	50	<1000	12	100	90
+	Agost	38.40	-0.60	AG-4-10-03-2005	<100	50	<2000	11	100	90
+	Agost	38.40	-0.60	AG-5-10-03-2005	<100	50	<2000	16	80	50
+	Poty Quarry	-7.90	-34.85	PT-1-Layer D-12-12-2004	>60	50	>5000	0	0	0
+	Poty Quarry	-7.90	-34.85	PT-2-Layer D-21-01-2005	>60	50	>5000	0	0	0
+	Poty Quarry	-7.90	-34.85	PT-3-Layer D-25-12-2004	>60	50	>5000	0	0	0
+	Poty Quarry	-7.90	-34.85	PT-4-Layer D-29-12-2004	>60	50	>5000	0	0	0
+	Poty Quarry	-7.90	-34.85	PT-5-Layer D-03-02-2005	>60	50	>5000	0	0	0
+	Poty Quarry	-7.90	-34.85	PT-5-Layer D-25-12-2004	>60	50	>5000	0	0	0
+	Poty Quarry	-7.90	-34.85	PT-5-Layer E-25-12-2004	>60	50	>5000	0	0	0
+	Poty Quarry	-7.90	-34.85	PT-5-Layer F-21-01-2005	>60	50	>5000	0	0	0
+	Poty Quarry	-7.90	-34.85	PT-5-Layer G-21-01-2005	>60	50	>5000	0	0	0
+	Poty Quarry	-7.90	-34.85	PT-5-Layer H-03-02-2005	>60	50	>5000	0	0	0
+	Poty Quarry	-7.90	-34.85	PT-5-Layer I-03-02-2005	>60	50	>5000	0	0	0
+	Raton Basin	37.25	-104.75	RAT-7-12-04-2004 / Fireball layer	>60	50	4000-6000	5000	500	200
+	Raton Basin	37.25	-104.75	RAT-8-12-04-2004 / Boundary Claystone	>60	50	100-200	14	80	80
+	Berwind Canyon	37.17	-104.50	BC-9-04-2005 / Fireball layer	>60	50	4000-6000	4000	450	150
+	Berwind Canyon	37.17	-104.50	BC-12-04-2005 / Boundary Claystone	>60	50	100-200	12	90	80
+	Berwind Canyon	37.17	-104.50	BC-11-04-2005 / Boundary Claystone	>60	50	100-200	12	80	80
+	Madrid East South	37.10	-104.00	MES 7-12-04-2005 / Boundary Claystone	>60	50	100-200	16	70	70
+	Madrid East South	37.10	-104.00	MES 6-12-04-2005 / Fireball layer	>60	50	4000-6000	5000	300	100
+	Rock Creek East	49.05	-118.98	RCE8-12-04-2005 / Boundary Claystone	>60	50	400	20	80	60
+	Rock Creek East	49.05	-118.98	RCE6-12-04-2005 / Fireball layer	>60	50	4000-6000	4000	200	100
+	Rock Creek East	49.05	-118.98	RCE7-12-04-2005 / Boundary Claystone	>60	50	400	20	80	80
+	Wood Mountain Creek	49.48	-106.35	WMC-12-04-2005 / Fireball layer	>60	50	4000-6000	4000	200	80
+Caravaca_outcrop	Caravaca	38.10	-1.80	Cara-1-11-03-2005	>60	50	<1000	5	120	100
+Caravaca_outcrop	Caravaca	38.10	-1.80	Cara-2-11-03-2005	>60	50	1000-1500	5	100	77
+Caravaca_outcrop	Caravaca	38.10	-1.80	Cara-3-11-03-2005	>60	50	1000	6	110	90
+Caravaca_outcrop	Caravaca	38.10	-1.80	Cara-4-11-03-2005	>60	50	<1000	7	120	80
+Caravaca_outcrop	Caravaca	38.10	-1.80	Cara-6-11-03-2005	<100	50	1000-2000	11	50	40
+Caravaca_outcrop	Caravaca	38.10	-1.80	Cara-7-07-06-2005	<100	50	1000-2000	11	80	50
+Caravaca_outcrop	Caravaca	38.10	-1.80	Cara-1-11-03-2005	<100	50	1000-2000	20	90	50
+Caravaca_outcrop	Caravaca	38.10	-1.80	Cara-5-11-03-2005	<100	50	<1000	6	90	80
+Stevns-Klint	Stevns Klint	55.19	12.28	Quarry-1-09-03-2005	>60	50	1000-2000	8	180	150
+Stevns-Klint	Stevns Klint	55.19	12.28	Quarry-2-09-03-2005	>60	50	1000-2000	7	160	110
+Stevns-Klint	Stevns Klint	55.19	12.28	Quarry-3-09-03-2005	>60	50	2000-3000	5	160	120
+Stevns-Klint	Stevns Klint	55.19	12.28	Quarry-4-09-03-2005	>60	50	2000-3000	7	140	110
+Stevns-Klint	Stevns Klint	55.19	12.28	Quarry-5-09-03-2005	>60	50	2000-3000	7	150	115
+Stevns-Klint	Stevns Klint	55.19	12.28	DNSIQ-1-09-03-2005	>60	50	1000-2000	4	140	90
+Stevns-Klint	Stevns Klint	55.19	12.28	DNSIQ-2-09-03-2005	>60	50	2000-3000	8	160	90
+Stevns-Klint	Stevns Klint	55.19	12.28	DNSIQ-3-09-03-2005	>60	50	2000-3000	9	140	90
+Stevns-Klint	Stevns Klint	55.19	12.28	DNSIQ-4-09-03-2005	<100	50	2000-3000	19	90	50
+Stevns-Klint	Stevns Klint	55.19	12.28	DNSIQ-5-10-03-2005	<100	50	2000-3000	20	90	50
+Woodside_Creek	Woodside Creek	-40.98	144.63	NZ-1-12-10-2004	>60	50	>5000	0	0	0
+Woodside_Creek	Woodside Creek	-40.98	144.63	NZ-2-22-10-2004	>60	50	>5000	0	0	0
+Woodside_Creek	Woodside Creek	-40.98	144.63	NZ-1-10-03-2004	<100	50	>3000	2	50	45
+Woodside_Creek	Woodside Creek	-40.98	144.63	NZ-2-10-03-2004	<100	50	>3000	3	40	35
+Woodside_Creek	Woodside Creek	-40.98	144.63	NZ-3-10-03-2004	<100	50	>3000	2	50	45
+Woodside_Creek	Woodside Creek	-40.98	144.63	NZ-4-10-03-2004	<100	50	>3000	4	100	75

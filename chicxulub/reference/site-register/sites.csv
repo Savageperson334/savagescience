@@ -1,0 +1,102 @@
+site_id,name,region,setting,age_control,fern_spike,modern_lat,modern_lon,coord_source,coord_quality,paleodistance_km_published,paleodistance_source,modern_distance_km,modern_bearing_deg,plate_id,paleomap_66ma_lat,paleomap_66ma_lon,crater_frame_km,crater_frame_bearing_deg
+AGOS,"Agost, Spain","Europe, Africa, Asia",upper-middle bathyal,ejecta,,38.4369,-0.6397,osm,place,8300,schulte10,8461,53.8,304,30.796,-2.104,6687.1,54.7
+AINS,"Aïn Settara, Tunisia","Europe, Africa, Asia",outer neritic-upper bathyal,ejecta,,,,,missing,9100,schulte10,,,,,,,
+ALAM,"Alamedilla, Spain","Europe, Africa, Asia",marine,ejecta,,37.5808,-3.2337,osm,place,7000,smit99,8268,55.2,304,30.218,-4.587,6470.2,55.9
+ALBI,"Albion Island, Belize",Southern Mexico and Cuba,terrestrial,ejecta,,18.1389,-88.6816,osm,place,300,schulte10,362,166.2,205,22.138,-71.029,361.8,166.2
+ALVA,"Álvaro Obregón, Quintana Roo",Southern Mexico and Cuba,terrestrial-shallow,ejecta,,18.2968,-88.653,osm,place,,,345,165.0,205,22.286,-70.963,345.5,165.0
+ANTI,"Antioch Church core, Alabama",Gulf of Mexico,neritic,ejecta,,32.0082,-87.063,osm,place,900,schulte10,1215,11.0,109,35.09,-66.656,1158.9,7.5
+BASS,"Bass River core, New Jersey",Northwest Atlantic,neritic,ejecta,,39.5843,-74.441,osm,place,2500,schulte10,2486,31.8,109,39.752,-51.734,2406.2,30.7
+BELO,"Beloc, Haiti",Gulf of Mexico,bathyal,ejecta,,18.3778,-72.5875,osm,place,500,schulte10,1798,97.4,252,18.15,-67.643,879.9,142.6
+BERW,"Berwind Canyon, Raton Basin, Colorado",Western Interior,terrestrial,ejecta,yes,37.31504628,-104.6088131,atlas,outcrop,2250,schulte10,2299,324.1,101,43.734,-83.141,2313.5,321.9
+BIDA,"Bidart, France","Europe, Africa, Asia",upper-middle bathyal,ejecta,,43.4392,-1.5899,osm,place,9500,schulte10,8236,49.0,304,35.849,-2.149,6565.7,48.9
+BJAL,"Bjala, Bulgaria","Europe, Africa, Asia",bathyal,ejecta,,42.8766,27.8845,osm,place,9500,schulte10,10434,40.7,511,35.694,23.211,8755.6,42.7
+BOCH,"Bochil, Chiapas",Southern Mexico and Cuba,bathyal,ejecta,,16.9955,-92.8935,osm,place,300,schulte10,597,217.2,205,21.891,-75.524,596.7,217.2
+BRAZ,"Brazos River, Texas",Gulf of Mexico,neritic,ejecta,,31.0175,-96.7272,osm,place,900,schulte10,1298,327.8,101,36.09,-76.787,1307.9,323.8
+BROW,"Brownie Butte, Hell Creek area, Montana",Western Interior,terrestrial,ejecta,yes,47.6625,-106.5698,osm,place,3100,schulte10,3306,336.5,101,54.102,-81.175,3299.6,335.1
+CACA,"Cacarajícara, Cuba",Southern Mexico and Cuba,bathyal,ejecta,,22.8264,-83.2566,osm,place,400,schulte10,665,74.1,206,23.007,-67.241,471.3,110.5
+CARA,"Caravaca, Spain","Europe, Africa, Asia",bathyal,ejecta,,38.076775,-1.878181,atlas,outcrop,8200,schulte10,8368,54.4,304,30.566,-3.28,6583.6,55.2
+CCN,"Clear Creek North, Colorado",Western Interior,terrestrial,as_reported,,37.84030045,-107.1437421,atlas,outcrop,,,2500,321.2,133,44.756,-86.314,2551.1,318.5
+CHAN,"Chancet Rocks, New Zealand",Pacific Ocean,marine,as_reported,,-41.8379,174.1977,osm,place,,,12073,231.4,806,-58.306,-171.22,12969.8,202.4
+CIDR,"Cidra, Cuba",Southern Mexico and Cuba,bathyal,ejecta,,,,,missing,400,schulte10,,,,,,,
+COXQ,"Coxquihui, Mexico",Gulf of Mexico,deep water (600-3000 m),as_reported,,20.2163,-97.559,osm,place,,,846,263.3,135,25.708,-80.377,932.9,261.2
+DOGI,"Dogie Creek, Powder River Basin, Wyoming",Western Interior,terrestrial,ejecta,yes,,,,missing,2500,schulte10,,,,,,,
+DSDP465,DSDP Site 465 (Hess Rise),Pacific Ocean,lower bathyal,ejecta,,33.8205,178.919,pangaea_events,hole,7900,schulte10,8849,302.4,901,20.987,-149.488,7911.4,271.9
+DSDP524,DSDP Site 524,South Atlantic,abyssal,iridium,,,,,missing,9600,schulte10,,,,,,,
+DSDP540,DSDP Site 540,Gulf of Mexico,bathyal,as_reported,,23.8288,-84.3708,pangaea_events,hole,530,smit99,597,60.9,206,24.258,-68.002,335.5,98.5
+DSDP576,DSDP Site 576,Pacific Ocean,abyssal,ejecta,,32.356,164.2757,pangaea_events,hole,9300,schulte10,10170,305.8,901,20.218,-162.654,9209.5,276.1
+DSDP577,DSDP Site 577 (Shatsky Rise),Pacific Ocean,abyssal,ejecta,,32.4418,157.7233,pangaea_events,hole,9300,schulte10,10707,308.5,901,20.846,-168.524,9731.9,279.0
+DSDP596,DSDP Site 596,Pacific Ocean,abyssal,ejecta,,-23.8533,-165.6545,pangaea_events,hole,9700,schulte10,9644,242.8,901,-36.577,-133.501,9494.9,212.6
+DSDP603,DSDP Site 603,Northwest Atlantic,bathyal,ejecta,,35.4943,-70.0283,pangaea_events,hole,2600,schulte10,2465,46.0,101,34.882,-48.855,2376.3,45.4
+DSDP605,DSDP Site 605,Northwest Atlantic,bathyal,as_reported,,38.7422,-72.6092,pangaea_events,hole,,,2522,36.0,101,38.557,-50.265,2439.2,35.1
+ELKE,"El Kef, Tunisia","Europe, Africa, Asia",outer neritic-upper bathyal,ejecta,,36.153667,8.648556,atlas,outcrop,9100,schulte10,9320,53.5,714,25.711,6.518,7655.8,57.7
+ELLE,"Ellès, Tunisia","Europe, Africa, Asia",outer neritic-upper bathyal,ejecta,,35.9486,9.0977,osm,place,9100,schulte10,9366,53.6,714,25.445,6.874,7699.3,57.9
+ELROS,"El Rosario, Baja California",Pacific margin of Mexico,continental slope,radiometric,,30.06,-115.73,atlas,outcrop,,,2795,295.8,105,35.193,-93.781,2428.5,289.1
+FLAX,"Flaxbourne River, New Zealand",Pacific Ocean,upper-middle bathyal,ejecta,,-41.7992,174.0516,osm,place,10500,schulte10,12084,231.4,806,-58.325,-171.437,12982.6,202.4
+FREN,"Frenchman River, Saskatchewan",Western Interior,terrestrial,ejecta,,49.3941,-108.0428,osm,uncertain,3400,schulte10,3526,336.8,101,56.041,-81.936,3519.3,335.5
+FRON,"Frontale, Italy","Europe, Africa, Asia",marine,as_reported,,43.35,13.103,osm,place,,,9360,45.5,307,32.215,11.778,7908.2,49.6
+GUAY,"Guayal, Tabasco",Southern Mexico and Cuba,bathyal,ejecta,,,,,missing,300,schulte10,,,,,,,
+GUBB,"Gubbio, Italy","Europe, Africa, Asia",bathyal,ejecta,,43.365383,12.582633,atlas,outcrop,9200,schulte10,9320,45.6,307,32.297,11.341,7866.3,49.6
+KAWA,"Kawaruppu, Hokkaido, Japan",Pacific margin of Asia,marine,as_reported,,,,,missing,,,,,,,,,
+KNUD,"Knudsen's Farm, Alberta",Western Interior,terrestrial,ejecta,yes,51.9,-113.1,atlas,outcrop,3400,schulte10,3963,334.9,101,59.379,-86.297,3959.3,333.8
+LAJI,"La Lajilla, Mexico",Gulf of Mexico,lower bathyal,ejecta,,26.7686,-99.6206,osm,uncertain,750,schulte10,1193,302.6,135,32.511,-80.921,1241.0,298.9
+LCAN,"Long Canyon, Raton Basin, Colorado",Western Interior,terrestrial,ejecta,yes,,,,missing,2250,schulte10,,,,,,,
+LCAP,"Loma Capiro, Cuba",Southern Mexico and Cuba,bathyal,ejecta,,,,,missing,400,schulte10,,,,,,,
+LCEI,"La Ceiba, Mexico",Gulf of Mexico,lower bathyal,ejecta,,20.8037,-97.6019,osm,uncertain,700,schulte10,842,267.7,135,26.291,-80.287,926.3,265.2
+LL44,"LL44-GPC3 core, North Pacific",Pacific Ocean,abyssal,ejecta,,30.3317,-157.8317,morgan06,hole,7200,schulte10,6815,293.9,901,17.925,-128.551,5953.7,261.2
+M0077,"IODP M0077, Chicxulub peak ring",Chicxulub crater,marine (crater),iridium,,21.45015,-89.949367,atlas,outcrop,,,49,289.8,205,25.631,-71.497,49.4,289.8
+MADR,"Madrid East South, Raton Basin, Colorado",Western Interior,terrestrial,ejecta,,37.12282548,-104.6243658,atlas,outcrop,,,2285,323.7,101,43.55,-83.22,2299.6,321.5
+MEGH,"Meghalaya, India","Europe, Africa, Asia",marine,as_reported,,,,,missing,,,,,,,,,
+MILL,"Millers Ferry, Alabama",Gulf of Mexico,neritic,ejecta,,32.0996,-87.3675,osm,place,900,schulte10,1219,9.5,101,35.242,-66.934,1165.1,6.0
+MIMB,"El Mimbral, Mexico",Gulf of Mexico,lower bathyal,ejecta,,23.21,-98.6667,atlas,outcrop,700,schulte10,967,284.4,135,28.85,-80.813,1036.5,281.0
+MONC,"Moncada, Cuba",Southern Mexico and Cuba,bathyal,ejecta,,22.4108,-83.7028,osm,uncertain,400,schulte10,611,77.3,206,22.724,-67.797,446.4,118.0
+MOOD,"Moody Creek Mine, New Zealand",Pacific Ocean,terrestrial,ejecta,yes,-42.388333,171.277778,atlas,outcrop,10500,schulte10,12321,231.3,806,-59.828,-174.405,13163.3,200.8
+MORG,"Morgan Creek, Saskatchewan",Western Interior,terrestrial,ejecta,yes,49.0017,-106.6457,osm,place,3400,schulte10,3434,337.9,101,55.399,-80.59,3425.4,336.5
+MUDB,"Mud Buttes, Williston Basin, North Dakota",Western Interior,terrestrial,ejecta,yes,46.02671193,-103.7787052,atlas,outcrop,2700,schulte10,3040,338.1,101,51.995,-78.895,3030.8,336.5
+MULA,"El Mulato, Mexico",Gulf of Mexico,lower bathyal,ejecta,,24.8944,-98.9532,osm,place,780,schulte10,1046,294.3,135,30.551,-80.701,1104.4,290.5
+MUSS,"Mussel Creek, Alabama",Gulf of Mexico,neritic,ejecta,,31.97176,-86.70414,atlas,outcrop,900,schulte10,1219,12.6,109,34.98,-66.306,1160.4,9.2
+MWAI,"Mid-Waipara, New Zealand",Pacific Ocean,neritic,ejecta,yes,-43.0687,172.6996,osm,uncertain,10500,schulte10,12221,230.3,807,-55.885,-155.772,12003.0,203.0
+NYEK,"Nye Kløv, Denmark","Europe, Africa, Asia",neritic,ejecta,,,,,missing,10200,schulte10,,,,,,,
+ODP1001,ODP Site 1001,Caribbean Sea,bathyal,ejecta,,15.75705,-74.91045,pangaea_events,hole,600,schulte10,1656,109.4,223,15.868,-70.328,1061.8,162.7
+ODP1049,ODP Site 1049 (Blake Nose),Northwest Atlantic,lower bathyal,ejecta,,30.14227,-76.11211,pangaea_events,hole,2400,schulte10,1661,51.0,101,30.982,-56.351,1570.2,50.4
+ODP1050,ODP Site 1050 (Blake Nose),Northwest Atlantic,lower bathyal,ejecta,,30.099944,-76.234972,pangaea_events,hole,2400,schulte10,1648,50.9,101,30.967,-56.483,1557.8,50.3
+ODP1052,ODP Site 1052 (Blake Nose),Northwest Atlantic,lower bathyal,ejecta,,29.951333,-76.626778,pangaea_events,hole,2400,schulte10,1608,50.6,101,30.906,-56.909,1517.3,50.0
+ODP1209,ODP Site 1209,Pacific Ocean,abyssal,as_reported,,32.6517,158.505983,pangaea_events,hole,11400,schulte10,10632,308.3,901,20.983,-167.797,9657.4,278.8
+ODP1210,ODP Site 1210,Pacific Ocean,abyssal,as_reported,,32.22353,158.25936,pangaea_events,hole,11400,schulte10,10675,308.1,901,20.58,-168.068,9702.4,278.6
+ODP1211,ODP Site 1211,Pacific Ocean,abyssal,as_reported,,32.002183,157.85,pangaea_events,hole,11400,schulte10,10721,308.0,901,20.397,-168.462,9748.2,278.6
+ODP1212,ODP Site 1212 (Shatsky Rise),Pacific Ocean,abyssal,as_reported,,32.448383,157.711683,pangaea_events,hole,11400,schulte10,10707,308.5,901,20.854,-168.534,9732.4,279.0
+ODP1258,ODP Site 1258 (Demerara Rise),Northwest Atlantic,bathyal,ejecta,,9.43333,-54.73331,pangaea_events,hole,4500,schulte10,3943,104.1,201,6.077,-40.321,3912.1,105.1
+ODP1259,ODP Site 1259 (Demerara Rise),Northwest Atlantic,bathyal,ejecta,,9.3004,-54.199517,pangaea_events,hole,4500,schulte10,4002,104.0,201,5.919,-39.798,3969.0,104.8
+ODP1260,ODP Site 1260 (Demerara Rise),Northwest Atlantic,bathyal,ejecta,,9.265667,-54.544033,pangaea_events,hole,4500,schulte10,3969,104.3,201,5.901,-40.141,3939.8,105.1
+ODP1262,ODP Site 1262 (Walvis Ridge),South Atlantic,abyssal,ejecta,,-27.185833,1.577,pangaea_events,hole,9400,schulte10,11171,115.3,701,-35.387,-12.495,9141.3,122.4
+ODP1267,ODP Site 1267 (Walvis Ridge),South Atlantic,abyssal,ejecta,,-28.098083,1.710967,pangaea_events,hole,9400,schulte10,11215,116.1,701,-36.303,-12.602,9197.9,123.2
+ODP690,ODP Site 690 (Maud Rise),South Atlantic,abyssal,iridium,,-65.16,1.2048,pangaea_events,hole,11000,schulte10,12180,153.5,802,-66.117,-9.973,11390.5,145.8
+ODP738,ODP Site 738 (Kerguelen Plateau),Pacific Ocean (as grouped in Table S1; the site is in the Indian Ocean),abyssal,iridium,,-62.709,82.7878,pangaea_events,hole,10500,schulte10,15374,174.7,992,-64.525,76.999,15100.5,148.0
+ODP803,ODP Site 803,Pacific Ocean,abyssal,ejecta,,2.433,160.541,pangaea_events,hole,11000,schulte10,11964,279.9,901,-9.277,-168.9,11227.9,251.9
+ODP807,ODP Site 807 (Ontong Java Plateau),Pacific Ocean,abyssal,ejecta,,3.606,156.625,pangaea_events,hole,11000,schulte10,12309,282.7,901,-7.713,-172.713,11538.6,254.9
+ODP886,ODP Site 886,Pacific Ocean,abyssal,ejecta,,44.6897,-168.24,pangaea_events,hole,6450,schulte10,7491,310.9,901,31.853,-138.408,6507.8,280.3
+ODP999,ODP Site 999,Caribbean Sea,bathyal,ejecta,,12.7433,-78.7403,pangaea_events,hole,600,schulte10,1487,128.1,224,13.399,-74.56,1382.2,183.0
+PENA,"Peñalver, Cuba",Southern Mexico and Cuba,bathyal,ejecta,,23.0922,-82.2263,osm,place,400,schulte10,775,73.7,206,22.994,-66.171,565.0,104.2
+PENO,"El Peñón, Mexico",Gulf of Mexico,middle bathyal,ejecta,,26.3026,-100.0556,osm,uncertain,800,schulte10,1209,299.4,135,32.138,-81.488,1260.4,296.0
+PETR,"Petriccio, Italy","Europe, Africa, Asia",bathyal,ejecta,,43.6138,12.6486,osm,place,9200,schulte10,9314,45.4,307,32.533,11.448,7867.6,49.3
+POPA,"La Popa Basin, Mexico",Gulf of Mexico,inner neritic,ejecta,,26.1846,-100.7955,osm,place,800,schulte10,1271,297.5,101,32.164,-82.284,1324.9,294.3
+POTY,"Poty Quarry, Brazil",South Atlantic margin,shallow marine,as_reported,,-7.934,-34.8684,osm,place,,,6789,112.6,201,-12.008,-21.081,6826.9,108.5
+RATO,Raton Basin (general sample),Western Interior,terrestrial,ejecta,,37.25,-104.75,morgan06,place,2200,smit99,2303,323.7,101,43.698,-83.313,2317.5,321.5
+RCE,"Rock Creek East, Saskatchewan",Western Interior,terrestrial,ejecta,,50.03366055,-106.8859008,atlas,outcrop,,,3540,338.7,101,56.431,-80.31,3530.5,337.3
+REDD,"Red Deer River, Alberta",Western Interior,terrestrial,ejecta,,,,,missing,,,,,,,,,
+RICK,"Rick's Place, Montana",Western Interior,terrestrial,as_reported,,47.5167,-107.0,atlas,outcrop,,,3311,335.9,101,54.044,-81.719,3305.1,334.4
+SEVB,"Seven Blackfoot coulee, Montana",Western Interior,terrestrial,ejecta,,,,,missing,,,,,,,,,
+SHEL,"Shell Creek, Alabama",Gulf of Mexico,neritic,ejecta,,32.1154,-87.4064,osm,place,900,schulte10,1220,9.4,101,35.265,-66.969,1166.4,5.8
+SIER,"La Sierrita, Mexico",Gulf of Mexico,middle bathyal,ejecta,,,,,missing,800,schulte10,,,,,,,
+SISA,"Santa Isabel, Cuba",Southern Mexico and Cuba,bathyal,ejecta,,,,,missing,400,schulte10,,,,,,,
+STEV,"Stevns Klint, Denmark","Europe, Africa, Asia",neritic,ejecta,,55.2787,12.4461,osm,place,10200,schulte10,8798,34.6,301,47.967,9.481,7262.4,33.7
+STKN,"Starkville North, Raton Basin, Colorado",Western Interior,terrestrial,ejecta,yes,37.11588193,-104.5199244,atlas,outcrop,2250,schulte10,2278,323.8,101,43.524,-83.11,2292.4,321.6
+STKS,"Starkville South, Raton Basin, Colorado",Western Interior,terrestrial,ejecta,yes,,,,missing,2250,schulte10,,,,,,,
+STOD,"Stoddard County, Missouri",Gulf of Mexico,neritic,ejecta,,36.8557,-89.9452,osm,place,900,schulte10,1730,358.7,101,40.379,-68.024,1690.5,356.0
+SUGA,"Sugarite, Raton Basin, New Mexico",Western Interior,terrestrial,ejecta,yes,36.94782887,-104.3824263,atlas,outcrop,2100,schulte10,2256,323.7,101,43.335,-83.018,2270.7,321.5
+SUMB,"Sumbar, Turkmenistan","Europe, Africa, Asia",marine,as_reported,,38.4143,56.1379,osm,uncertain,,,12470,28.5,513,32.676,49.377,10992.4,34.3
+SUSS,"Sussex, Powder River Basin, Wyoming",Western Interior,terrestrial,ejecta,yes,43.6983,-106.295,osm,place,2500,schulte10,2934,332.0,101,50.235,-82.635,2935.0,330.3
+TANIS,"Tanis, North Dakota",Western Interior,terrestrial,ejecta,,45.9,-104.0,atlas,outcrop,,,3036,337.7,101,51.916,-79.193,3027.9,336.1
+TEAP,"Teapot Dome, Powder River Basin, Wyoming",Western Interior,terrestrial,ejecta,yes,43.23028939,-106.3118994,atlas,outcrop,2500,schulte10,2894,331.3,101,49.787,-82.842,2895.7,329.6
+WBIJ,"West Bijou Site, Denver Basin, Colorado",Western Interior,terrestrial,ejecta,yes,39.4441,-104.2887,osm,place,2250,schulte10,2459,328.4,101,45.74,-82.075,2465.9,326.4
+WMC,"Wood Mountain Creek, Saskatchewan",Western Interior,terrestrial,ejecta,,49.51282664,-106.3467431,atlas,outcrop,,,3471,338.7,101,55.83,-79.993,3460.8,337.4
+WOOD,"Woodside Creek, New Zealand",Pacific Ocean,bathyal,ejecta,yes,-41.9303,174.084,osm,place,10500,schulte10,12084,231.3,806,-58.428,-171.275,12974.4,202.3

@@ -1,0 +1,1138 @@
+{
+ "age_ma": 66.0,
+ "model": "scotese2016_m15g60_v2d3 (PALEOMAP)",
+ "crater_plate_id": 205,
+ "pygplates": "1.1.0",
+ "assets": {
+  "PALEOMAP_PlateModel.rot": {
+   "bytes": 80411,
+   "git_blob_sha1": "3516689abb5e0e950542de12fc03cff3de31bf3b",
+   "sha256": "e9f86ee5a64917fb01695d3461fc19fde20437f3b5c4520a696f72c42d36c2b8"
+  },
+  "PALEOMAP_PlatePolygons.gpml": {
+   "bytes": 5398873,
+   "git_blob_sha1": "869702f051cf88f1537f935ef48c70ef69b9bc55",
+   "sha256": "5f5656c3a8be580bbb28af00b60248126b24438f099835b62f6c4ddd130137a3"
+  }
+ },
+ "sites": {
+  "AGOS": {
+   "plate_id": 304,
+   "paleomap_66ma": [
+    30.796,
+    -2.104
+   ],
+   "crater_frame": [
+    40.416,
+    -21.21
+   ],
+   "crater_frame_km": 6687.1,
+   "crater_frame_bearing_deg": 54.7
+  },
+  "ALAM": {
+   "plate_id": 304,
+   "paleomap_66ma": [
+    30.218,
+    -4.587
+   ],
+   "crater_frame": [
+    39.468,
+    -23.823
+   ],
+   "crater_frame_km": 6470.2,
+   "crater_frame_bearing_deg": 55.9
+  },
+  "ALBI": {
+   "plate_id": 205,
+   "paleomap_66ma": [
+    22.138,
+    -71.029
+   ],
+   "crater_frame": [
+    18.139,
+    -88.682
+   ],
+   "crater_frame_km": 361.8,
+   "crater_frame_bearing_deg": 166.2
+  },
+  "ALVA": {
+   "plate_id": 205,
+   "paleomap_66ma": [
+    22.286,
+    -70.963
+   ],
+   "crater_frame": [
+    18.297,
+    -88.653
+   ],
+   "crater_frame_km": 345.5,
+   "crater_frame_bearing_deg": 165.0
+  },
+  "ANTI": {
+   "plate_id": 109,
+   "paleomap_66ma": [
+    35.09,
+    -66.656
+   ],
+   "crater_frame": [
+    31.625,
+    -87.915
+   ],
+   "crater_frame_km": 1158.9,
+   "crater_frame_bearing_deg": 7.5
+  },
+  "BASS": {
+   "plate_id": 109,
+   "paleomap_66ma": [
+    39.752,
+    -51.734
+   ],
+   "crater_frame": [
+    39.269,
+    -75.41
+   ],
+   "crater_frame_km": 2406.2,
+   "crater_frame_bearing_deg": 30.7
+  },
+  "BELO": {
+   "plate_id": 252,
+   "paleomap_66ma": [
+    18.15,
+    -67.643
+   ],
+   "crater_frame": [
+    14.947,
+    -84.533
+   ],
+   "crater_frame_km": 879.9,
+   "crater_frame_bearing_deg": 142.6
+  },
+  "BERW": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    43.734,
+    -83.141
+   ],
+   "crater_frame": [
+    36.869,
+    -105.401
+   ],
+   "crater_frame_km": 2313.5,
+   "crater_frame_bearing_deg": 321.9
+  },
+  "BIDA": {
+   "plate_id": 304,
+   "paleomap_66ma": [
+    35.849,
+    -2.149
+   ],
+   "crater_frame": [
+    45.379,
+    -22.507
+   ],
+   "crater_frame_km": 6565.7,
+   "crater_frame_bearing_deg": 48.9
+  },
+  "BJAL": {
+   "plate_id": 511,
+   "paleomap_66ma": [
+    35.694,
+    23.211
+   ],
+   "crater_frame": [
+    47.931,
+    7.345
+   ],
+   "crater_frame_km": 8755.6,
+   "crater_frame_bearing_deg": 42.7
+  },
+  "BOCH": {
+   "plate_id": 205,
+   "paleomap_66ma": [
+    21.891,
+    -75.524
+   ],
+   "crater_frame": [
+    16.995,
+    -92.894
+   ],
+   "crater_frame_km": 596.7,
+   "crater_frame_bearing_deg": 217.2
+  },
+  "BRAZ": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    36.09,
+    -76.787
+   ],
+   "crater_frame": [
+    30.595,
+    -97.532
+   ],
+   "crater_frame_km": 1307.9,
+   "crater_frame_bearing_deg": 323.8
+  },
+  "BROW": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    54.102,
+    -81.175
+   ],
+   "crater_frame": [
+    47.212,
+    -107.392
+   ],
+   "crater_frame_km": 3299.6,
+   "crater_frame_bearing_deg": 335.1
+  },
+  "CACA": {
+   "plate_id": 206,
+   "paleomap_66ma": [
+    23.007,
+    -67.241
+   ],
+   "crater_frame": [
+    19.765,
+    -85.281
+   ],
+   "crater_frame_km": 471.3,
+   "crater_frame_bearing_deg": 110.5
+  },
+  "CARA": {
+   "plate_id": 304,
+   "paleomap_66ma": [
+    30.566,
+    -3.28
+   ],
+   "crater_frame": [
+    40.012,
+    -22.461
+   ],
+   "crater_frame_km": 6583.6,
+   "crater_frame_bearing_deg": 55.2
+  },
+  "CCN": {
+   "plate_id": 133,
+   "paleomap_66ma": [
+    44.756,
+    -86.314
+   ],
+   "crater_frame": [
+    37.324,
+    -108.472
+   ],
+   "crater_frame_km": 2551.1,
+   "crater_frame_bearing_deg": 318.5
+  },
+  "CHAN": {
+   "plate_id": 806,
+   "paleomap_66ma": [
+    -58.306,
+    -171.22
+   ],
+   "crater_frame": [
+    -68.88,
+    161.456
+   ],
+   "crater_frame_km": 12969.8,
+   "crater_frame_bearing_deg": 202.4
+  },
+  "COXQ": {
+   "plate_id": 135,
+   "paleomap_66ma": [
+    25.708,
+    -80.377
+   ],
+   "crater_frame": [
+    19.791,
+    -98.315
+   ],
+   "crater_frame_km": 932.9,
+   "crater_frame_bearing_deg": 261.2
+  },
+  "DSDP465": {
+   "plate_id": 901,
+   "paleomap_66ma": [
+    20.987,
+    -149.488
+   ],
+   "crater_frame": [
+    8.457,
+    -162.484
+   ],
+   "crater_frame_km": 7911.4,
+   "crater_frame_bearing_deg": 271.9
+  },
+  "DSDP540": {
+   "plate_id": 206,
+   "paleomap_66ma": [
+    24.258,
+    -68.002
+   ],
+   "crater_frame": [
+    20.826,
+    -86.307
+   ],
+   "crater_frame_km": 335.5,
+   "crater_frame_bearing_deg": 98.5
+  },
+  "DSDP576": {
+   "plate_id": 901,
+   "paleomap_66ma": [
+    20.218,
+    -162.654
+   ],
+   "crater_frame": [
+    8.22,
+    -174.959
+   ],
+   "crater_frame_km": 9209.5,
+   "crater_frame_bearing_deg": 276.1
+  },
+  "DSDP577": {
+   "plate_id": 901,
+   "paleomap_66ma": [
+    20.846,
+    -168.524
+   ],
+   "crater_frame": [
+    9.276,
+    179.547
+   ],
+   "crater_frame_km": 9731.9,
+   "crater_frame_bearing_deg": 279.0
+  },
+  "DSDP596": {
+   "plate_id": 901,
+   "paleomap_66ma": [
+    -36.577,
+    -133.501
+   ],
+   "crater_frame": [
+    -48.853,
+    -144.238
+   ],
+   "crater_frame_km": 9494.9,
+   "crater_frame_bearing_deg": 212.6
+  },
+  "DSDP603": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    34.882,
+    -48.855
+   ],
+   "crater_frame": [
+    35.207,
+    -70.975
+   ],
+   "crater_frame_km": 2376.3,
+   "crater_frame_bearing_deg": 45.4
+  },
+  "DSDP605": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    38.557,
+    -50.265
+   ],
+   "crater_frame": [
+    38.438,
+    -73.578
+   ],
+   "crater_frame_km": 2439.2,
+   "crater_frame_bearing_deg": 35.1
+  },
+  "ELKE": {
+   "plate_id": 714,
+   "paleomap_66ma": [
+    25.711,
+    6.518
+   ],
+   "crater_frame": [
+    36.54,
+    -10.632
+   ],
+   "crater_frame_km": 7655.8,
+   "crater_frame_bearing_deg": 57.7
+  },
+  "ELLE": {
+   "plate_id": 714,
+   "paleomap_66ma": [
+    25.445,
+    6.874
+   ],
+   "crater_frame": [
+    36.318,
+    -10.194
+   ],
+   "crater_frame_km": 7699.3,
+   "crater_frame_bearing_deg": 57.9
+  },
+  "ELROS": {
+   "plate_id": 105,
+   "paleomap_66ma": [
+    35.193,
+    -93.781
+   ],
+   "crater_frame": [
+    26.778,
+    -112.691
+   ],
+   "crater_frame_km": 2428.5,
+   "crater_frame_bearing_deg": 289.1
+  },
+  "FLAX": {
+   "plate_id": 806,
+   "paleomap_66ma": [
+    -58.325,
+    -171.437
+   ],
+   "crater_frame": [
+    -68.868,
+    161.138
+   ],
+   "crater_frame_km": 12982.6,
+   "crater_frame_bearing_deg": 202.4
+  },
+  "FREN": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    56.041,
+    -81.936
+   ],
+   "crater_frame": [
+    48.94,
+    -108.86
+   ],
+   "crater_frame_km": 3519.3,
+   "crater_frame_bearing_deg": 335.5
+  },
+  "FRON": {
+   "plate_id": 307,
+   "paleomap_66ma": [
+    32.215,
+    11.778
+   ],
+   "crater_frame": [
+    43.569,
+    -5.727
+   ],
+   "crater_frame_km": 7908.2,
+   "crater_frame_bearing_deg": 49.6
+  },
+  "GUBB": {
+   "plate_id": 307,
+   "paleomap_66ma": [
+    32.297,
+    11.341
+   ],
+   "crater_frame": [
+    43.605,
+    -6.248
+   ],
+   "crater_frame_km": 7866.3,
+   "crater_frame_bearing_deg": 49.6
+  },
+  "KNUD": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    59.379,
+    -86.297
+   ],
+   "crater_frame": [
+    51.438,
+    -113.878
+   ],
+   "crater_frame_km": 3959.3,
+   "crater_frame_bearing_deg": 333.8
+  },
+  "LAJI": {
+   "plate_id": 135,
+   "paleomap_66ma": [
+    32.511,
+    -80.921
+   ],
+   "crater_frame": [
+    26.337,
+    -100.395
+   ],
+   "crater_frame_km": 1241.0,
+   "crater_frame_bearing_deg": 298.9
+  },
+  "LCEI": {
+   "plate_id": 135,
+   "paleomap_66ma": [
+    26.291,
+    -80.287
+   ],
+   "crater_frame": [
+    20.378,
+    -98.36
+   ],
+   "crater_frame_km": 926.3,
+   "crater_frame_bearing_deg": 265.2
+  },
+  "LL44": {
+   "plate_id": 901,
+   "paleomap_66ma": [
+    17.925,
+    -128.551
+   ],
+   "crater_frame": [
+    5.829,
+    -142.537
+   ],
+   "crater_frame_km": 5953.7,
+   "crater_frame_bearing_deg": 261.2
+  },
+  "M0077": {
+   "plate_id": 205,
+   "paleomap_66ma": [
+    25.631,
+    -71.497
+   ],
+   "crater_frame": [
+    21.45,
+    -89.949
+   ],
+   "crater_frame_km": 49.4,
+   "crater_frame_bearing_deg": 289.8
+  },
+  "MADR": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    43.55,
+    -83.22
+   ],
+   "crater_frame": [
+    36.677,
+    -105.415
+   ],
+   "crater_frame_km": 2299.6,
+   "crater_frame_bearing_deg": 321.5
+  },
+  "MILL": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    35.242,
+    -66.934
+   ],
+   "crater_frame": [
+    31.715,
+    -88.219
+   ],
+   "crater_frame_km": 1165.1,
+   "crater_frame_bearing_deg": 6.0
+  },
+  "MIMB": {
+   "plate_id": 135,
+   "paleomap_66ma": [
+    28.85,
+    -80.813
+   ],
+   "crater_frame": [
+    22.781,
+    -99.431
+   ],
+   "crater_frame_km": 1036.5,
+   "crater_frame_bearing_deg": 281.0
+  },
+  "MONC": {
+   "plate_id": 206,
+   "paleomap_66ma": [
+    22.724,
+    -67.797
+   ],
+   "crater_frame": [
+    19.374,
+    -85.743
+   ],
+   "crater_frame_km": 446.4,
+   "crater_frame_bearing_deg": 118.0
+  },
+  "MOOD": {
+   "plate_id": 806,
+   "paleomap_66ma": [
+    -59.828,
+    -174.405
+   ],
+   "crater_frame": [
+    -69.86,
+    155.753
+   ],
+   "crater_frame_km": 13163.3,
+   "crater_frame_bearing_deg": 200.8
+  },
+  "MORG": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    55.399,
+    -80.59
+   ],
+   "crater_frame": [
+    48.551,
+    -107.474
+   ],
+   "crater_frame_km": 3425.4,
+   "crater_frame_bearing_deg": 336.5
+  },
+  "MUDB": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    51.995,
+    -78.895
+   ],
+   "crater_frame": [
+    45.583,
+    -104.615
+   ],
+   "crater_frame_km": 3030.8,
+   "crater_frame_bearing_deg": 336.5
+  },
+  "MULA": {
+   "plate_id": 135,
+   "paleomap_66ma": [
+    30.551,
+    -80.701
+   ],
+   "crater_frame": [
+    24.465,
+    -99.723
+   ],
+   "crater_frame_km": 1104.4,
+   "crater_frame_bearing_deg": 290.5
+  },
+  "MUSS": {
+   "plate_id": 109,
+   "paleomap_66ma": [
+    34.98,
+    -66.306
+   ],
+   "crater_frame": [
+    31.591,
+    -87.557
+   ],
+   "crater_frame_km": 1160.4,
+   "crater_frame_bearing_deg": 9.2
+  },
+  "MWAI": {
+   "plate_id": 807,
+   "paleomap_66ma": [
+    -55.885,
+    -155.772
+   ],
+   "crater_frame": [
+    -68.107,
+    -174.721
+   ],
+   "crater_frame_km": 12003.0,
+   "crater_frame_bearing_deg": 203.0
+  },
+  "ODP1001": {
+   "plate_id": 223,
+   "paleomap_66ma": [
+    15.868,
+    -70.328
+   ],
+   "crater_frame": [
+    12.162,
+    -86.602
+   ],
+   "crater_frame_km": 1061.8,
+   "crater_frame_bearing_deg": 162.7
+  },
+  "ODP1049": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    30.982,
+    -56.351
+   ],
+   "crater_frame": [
+    29.818,
+    -76.991
+   ],
+   "crater_frame_km": 1570.2,
+   "crater_frame_bearing_deg": 50.4
+  },
+  "ODP1050": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    30.967,
+    -56.483
+   ],
+   "crater_frame": [
+    29.775,
+    -77.113
+   ],
+   "crater_frame_km": 1557.8,
+   "crater_frame_bearing_deg": 50.3
+  },
+  "ODP1052": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    30.906,
+    -56.909
+   ],
+   "crater_frame": [
+    29.624,
+    -77.503
+   ],
+   "crater_frame_km": 1517.3,
+   "crater_frame_bearing_deg": 50.0
+  },
+  "ODP1209": {
+   "plate_id": 901,
+   "paleomap_66ma": [
+    20.983,
+    -167.797
+   ],
+   "crater_frame": [
+    9.353,
+    -179.756
+   ],
+   "crater_frame_km": 9657.4,
+   "crater_frame_bearing_deg": 278.8
+  },
+  "ODP1210": {
+   "plate_id": 901,
+   "paleomap_66ma": [
+    20.58,
+    -168.068
+   ],
+   "crater_frame": [
+    8.973,
+    179.953
+   ],
+   "crater_frame_km": 9702.4,
+   "crater_frame_bearing_deg": 278.6
+  },
+  "ODP1211": {
+   "plate_id": 901,
+   "paleomap_66ma": [
+    20.397,
+    -168.462
+   ],
+   "crater_frame": [
+    8.824,
+    179.565
+   ],
+   "crater_frame_km": 9748.2,
+   "crater_frame_bearing_deg": 278.6
+  },
+  "ODP1212": {
+   "plate_id": 901,
+   "paleomap_66ma": [
+    20.854,
+    -168.534
+   ],
+   "crater_frame": [
+    9.285,
+    179.538
+   ],
+   "crater_frame_km": 9732.4,
+   "crater_frame_bearing_deg": 279.0
+  },
+  "ODP1258": {
+   "plate_id": 201,
+   "paleomap_66ma": [
+    6.077,
+    -40.321
+   ],
+   "crater_frame": [
+    9.049,
+    -55.211
+   ],
+   "crater_frame_km": 3912.1,
+   "crater_frame_bearing_deg": 105.1
+  },
+  "ODP1259": {
+   "plate_id": 201,
+   "paleomap_66ma": [
+    5.919,
+    -39.798
+   ],
+   "crater_frame": [
+    9.005,
+    -54.663
+   ],
+   "crater_frame_km": 3969.0,
+   "crater_frame_bearing_deg": 104.8
+  },
+  "ODP1260": {
+   "plate_id": 201,
+   "paleomap_66ma": [
+    5.901,
+    -40.141
+   ],
+   "crater_frame": [
+    8.915,
+    -54.996
+   ],
+   "crater_frame_km": 3939.8,
+   "crater_frame_bearing_deg": 105.1
+  },
+  "ODP1262": {
+   "plate_id": 701,
+   "paleomap_66ma": [
+    -35.387,
+    -12.495
+   ],
+   "crater_frame": [
+    -26.481,
+    -20.401
+   ],
+   "crater_frame_km": 9141.3,
+   "crater_frame_bearing_deg": 122.4
+  },
+  "ODP1267": {
+   "plate_id": 701,
+   "paleomap_66ma": [
+    -36.303,
+    -12.602
+   ],
+   "crater_frame": [
+    -27.397,
+    -20.311
+   ],
+   "crater_frame_km": 9197.9,
+   "crater_frame_bearing_deg": 123.2
+  },
+  "ODP690": {
+   "plate_id": 802,
+   "paleomap_66ma": [
+    -66.117,
+    -9.973
+   ],
+   "crater_frame": [
+    -56.138,
+    -9.066
+   ],
+   "crater_frame_km": 11390.5,
+   "crater_frame_bearing_deg": 145.8
+  },
+  "ODP738": {
+   "plate_id": 992,
+   "paleomap_66ma": [
+    -64.525,
+    76.999
+   ],
+   "crater_frame": [
+    -54.223,
+    51.32
+   ],
+   "crater_frame_km": 15100.5,
+   "crater_frame_bearing_deg": 148.0
+  },
+  "ODP803": {
+   "plate_id": 901,
+   "paleomap_66ma": [
+    -9.277,
+    -168.9
+   ],
+   "crater_frame": [
+    -20.692,
+    176.419
+   ],
+   "crater_frame_km": 11227.9,
+   "crater_frame_bearing_deg": 251.9
+  },
+  "ODP807": {
+   "plate_id": 901,
+   "paleomap_66ma": [
+    -7.713,
+    -172.713
+   ],
+   "crater_frame": [
+    -18.753,
+    172.601
+   ],
+   "crater_frame_km": 11538.6,
+   "crater_frame_bearing_deg": 254.9
+  },
+  "ODP886": {
+   "plate_id": 901,
+   "paleomap_66ma": [
+    31.853,
+    -138.408
+   ],
+   "crater_frame": [
+    19.352,
+    -152.305
+   ],
+   "crater_frame_km": 6507.8,
+   "crater_frame_bearing_deg": 280.3
+  },
+  "ODP999": {
+   "plate_id": 224,
+   "paleomap_66ma": [
+    13.399,
+    -74.56
+   ],
+   "crater_frame": [
+    8.885,
+    -90.143
+   ],
+   "crater_frame_km": 1382.2,
+   "crater_frame_bearing_deg": 183.0
+  },
+  "PENA": {
+   "plate_id": 206,
+   "paleomap_66ma": [
+    22.994,
+    -66.171
+   ],
+   "crater_frame": [
+    19.976,
+    -84.258
+   ],
+   "crater_frame_km": 565.0,
+   "crater_frame_bearing_deg": 104.2
+  },
+  "PENO": {
+   "plate_id": 135,
+   "paleomap_66ma": [
+    32.138,
+    -81.488
+   ],
+   "crater_frame": [
+    25.869,
+    -100.827
+   ],
+   "crater_frame_km": 1260.4,
+   "crater_frame_bearing_deg": 296.0
+  },
+  "PETR": {
+   "plate_id": 307,
+   "paleomap_66ma": [
+    32.533,
+    11.448
+   ],
+   "crater_frame": [
+    43.85,
+    -6.162
+   ],
+   "crater_frame_km": 7867.6,
+   "crater_frame_bearing_deg": 49.3
+  },
+  "POPA": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    32.164,
+    -82.284
+   ],
+   "crater_frame": [
+    25.749,
+    -101.564
+   ],
+   "crater_frame_km": 1324.9,
+   "crater_frame_bearing_deg": 294.3
+  },
+  "POTY": {
+   "plate_id": 201,
+   "paleomap_66ma": [
+    -12.008,
+    -21.081
+   ],
+   "crater_frame": [
+    -4.878,
+    -32.798
+   ],
+   "crater_frame_km": 6826.9,
+   "crater_frame_bearing_deg": 108.5
+  },
+  "RATO": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    43.698,
+    -83.313
+   ],
+   "crater_frame": [
+    36.804,
+    -105.541
+   ],
+   "crater_frame_km": 2317.5,
+   "crater_frame_bearing_deg": 321.5
+  },
+  "RCE": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    56.431,
+    -80.31
+   ],
+   "crater_frame": [
+    49.582,
+    -107.717
+   ],
+   "crater_frame_km": 3530.5,
+   "crater_frame_bearing_deg": 337.3
+  },
+  "RICK": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    54.044,
+    -81.719
+   ],
+   "crater_frame": [
+    47.065,
+    -107.818
+   ],
+   "crater_frame_km": 3305.1,
+   "crater_frame_bearing_deg": 334.4
+  },
+  "SHEL": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    35.265,
+    -66.969
+   ],
+   "crater_frame": [
+    31.731,
+    -88.257
+   ],
+   "crater_frame_km": 1166.4,
+   "crater_frame_bearing_deg": 5.8
+  },
+  "STEV": {
+   "plate_id": 301,
+   "paleomap_66ma": [
+    47.967,
+    9.481
+   ],
+   "crater_frame": [
+    58.892,
+    -12.301
+   ],
+   "crater_frame_km": 7262.4,
+   "crater_frame_bearing_deg": 33.7
+  },
+  "STKN": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    43.524,
+    -83.11
+   ],
+   "crater_frame": [
+    36.67,
+    -105.311
+   ],
+   "crater_frame_km": 2292.4,
+   "crater_frame_bearing_deg": 321.6
+  },
+  "STOD": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    40.379,
+    -68.024
+   ],
+   "crater_frame": [
+    36.46,
+    -90.816
+   ],
+   "crater_frame_km": 1690.5,
+   "crater_frame_bearing_deg": 356.0
+  },
+  "SUGA": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    43.335,
+    -83.018
+   ],
+   "crater_frame": [
+    36.502,
+    -105.174
+   ],
+   "crater_frame_km": 2270.7,
+   "crater_frame_bearing_deg": 321.5
+  },
+  "SUMB": {
+   "plate_id": 513,
+   "paleomap_66ma": [
+    32.676,
+    49.377
+   ],
+   "crater_frame": [
+    44.797,
+    38.818
+   ],
+   "crater_frame_km": 10992.4,
+   "crater_frame_bearing_deg": 34.3
+  },
+  "SUSS": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    50.235,
+    -82.635
+   ],
+   "crater_frame": [
+    43.248,
+    -107.101
+   ],
+   "crater_frame_km": 2935.0,
+   "crater_frame_bearing_deg": 330.3
+  },
+  "TANIS": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    51.916,
+    -79.193
+   ],
+   "crater_frame": [
+    45.456,
+    -104.834
+   ],
+   "crater_frame_km": 3027.9,
+   "crater_frame_bearing_deg": 336.1
+  },
+  "TEAP": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    49.787,
+    -82.842
+   ],
+   "crater_frame": [
+    42.78,
+    -107.116
+   ],
+   "crater_frame_km": 2895.7,
+   "crater_frame_bearing_deg": 329.6
+  },
+  "WBIJ": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    45.74,
+    -82.075
+   ],
+   "crater_frame": [
+    38.999,
+    -105.091
+   ],
+   "crater_frame_km": 2465.9,
+   "crater_frame_bearing_deg": 326.4
+  },
+  "WMC": {
+   "plate_id": 101,
+   "paleomap_66ma": [
+    55.83,
+    -79.993
+   ],
+   "crater_frame": [
+    49.063,
+    -107.18
+   ],
+   "crater_frame_km": 3460.8,
+   "crater_frame_bearing_deg": 337.4
+  },
+  "WOOD": {
+   "plate_id": 806,
+   "paleomap_66ma": [
+    -58.428,
+    -171.275
+   ],
+   "crater_frame": [
+    -68.99,
+    161.287
+   ],
+   "crater_frame_km": 12974.4,
+   "crater_frame_bearing_deg": 202.3
+  }
+ }
+}

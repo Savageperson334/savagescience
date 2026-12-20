@@ -1,0 +1,51 @@
+{
+ "sites": 101,
+ "observations": 299,
+ "observations_by_type": {
+  "ejecta": 94,
+  "fire": 50,
+  "iridium": 54,
+  "shocked_quartz": 94,
+  "tsunami": 7
+ },
+ "sites_by_type": {
+  "ejecta": 84,
+  "fire": 30,
+  "iridium": 54,
+  "shocked_quartz": 59,
+  "tsunami": 7
+ },
+ "sites_with_coordinates": 86,
+ "coord_quality": {
+  "place": 32,
+  "missing": 15,
+  "outcrop": 20,
+  "hole": 27,
+  "uncertain": 7
+ },
+ "transcription": {
+  "automatic_reader": 243,
+  "direct_table": 43,
+  "repo": 13
+ },
+ "shared_group_rows": 70,
+ "absence_rows": 8,
+ "sites_with_crater_frame": 86,
+ "distance_flags": [
+  {
+   "site": "BELO",
+   "modern_km": 1798,
+   "published_km": 500
+  },
+  {
+   "site": "ODP1001",
+   "modern_km": 1656,
+   "published_km": 600
+  },
+  {
+   "site": "ODP738",
+   "modern_km": 15374,
+   "published_km": 10500
+  }
+ ]
+}

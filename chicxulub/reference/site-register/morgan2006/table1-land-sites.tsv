@@ -1,0 +1,11 @@
+Event	Area	Latitude	Longitude	Distance [km]	Comment	Azim [deg]	Description	Reference	Minerals
+	Clear Creek East, USA	30.70	-87.00	2500	1000-1500	315	Coal-swamp deposits <20 m water depth	Izett, 1990	Shocked quartz
+	Berwind Canyon, USA	37.17	-104.50	2500	1000-1500	315	Coal-swamp deposits <20 m water depth	Izett, 1990	Shocked zircon
+	Madrid East South, USA	37.10	-104.00	2500	1000-1500	315	Coal-swamp deposits <20 m water depth	Izett, 1990	
+	Rock Creek East, Canada	49.05	-118.98	3800	2500-3000	335	Coal-swamp deposits <20 m water depth	Izett, 1990	Shocked quartz
+	Wood Mountain Creek, Canada	49.48	-106.35	3800	2500-3000	335	Coal-swamp deposits <20 m water depth	Izett, 1990	Shocked quartz
+	Poty Quarry, Brazil	-7.90	-34.85	7100	6000-6500	120	Tsunami deposit <500 m water depth	Albertao et al., 1994; Koutsoukos, 1998	
+	Petriccio 1, Italy	43.60	12.60	9200	7000-7500	80	Marine <1000 m water depth	Smit, 1999	Shocked quartz, Shocked zircon, Ni-rich spinel
+Stevns-Klint	Stevns Klint, Denmark	55.19	12.28	10200	7500-8000	65	Shallow marine <100 m water depth	Smit, 1999	Shocked quartz, Ni-rich spinel
+Caravaca_outcrop	Caravaca 1, Spain	38.10	-1.80	8200	6500-7000	75	Shallow marine <500 m water depth	Smit, 1999	Shocked quartz, Shocked zircon, Ni-rich spinel
+Woodside_Creek	Woodside Creek, New Zealand	-40.98	144.63	10500	10500-11000	195	Shallow marine <500 m water depth		Shocked quartz, Ni-rich spinel
