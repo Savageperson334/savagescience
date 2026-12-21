@@ -49,6 +49,8 @@ JOBS = [  # command, script, committed results (None: rely on the script's own a
     (NODE, 'experiments/ocean-chemistry/carbonate-box.js', 'experiments/ocean-chemistry/carbonate-box-results.json'),
     (PY, 'experiments/ocean-chemistry/transient-box.py', 'experiments/ocean-chemistry/transient-results.json'),
     (PY, 'experiments/ocean-chemistry/verify-pyco2sys.py', 'experiments/ocean-chemistry/verify-pyco2sys-results.json'),
+    (PY, 'experiments/sulfur-delivery/model.py', 'experiments/sulfur-delivery/results.json'),
+    (PY, 'experiments/sulfur-delivery/scavenging.py', 'experiments/sulfur-delivery/scavenging-results.json'),
     (PY, 'experiments/heat-pulse/heat-pulse.py', 'experiments/heat-pulse/heat-pulse-results.json'),
     (PY, 'experiments/heat-pulse/direction.py', 'experiments/heat-pulse/direction-results.json'),
     (PY, 'experiments/heat-pulse/full-curves.py', 'experiments/heat-pulse/full-curves-results.json'),
