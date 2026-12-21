@@ -6,6 +6,7 @@ The primary SavageScience project reconstructs the 66 Ma impact, immediate globa
 
 | Research record | Location |
 |---|---|
+| Project review | [20 December 2026 review](REVIEW-2026-12-20.md) · evidence coverage, angular audit, sulfur delivery and next tests |
 | Physical inputs and published scenarios | [Integrated reference](reference/README.md) · [physical anchors and coupling](reference/physical-anchors.md) |
 | Coverage, gaps and data | [Facet inventory](facet-inventory.csv) · [acquisition](data-acquisition/README.md) · [evidence catalogue](evidence/README.md) |
 | Independent comparisons and contradictions | [Evidence convergence](EVIDENCE-CONVERGENCE.md) |
