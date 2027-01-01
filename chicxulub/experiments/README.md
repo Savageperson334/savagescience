@@ -21,6 +21,8 @@ Reduced, scenario-conditional models, each with a script, committed results and 
 | [15](plate-frames/README.md) | GEX18 | The southwest result survives two plate models |
 | [16](site-direction/README.md) | GEX19 | Site register against direction: shocked quartz and fire |
 
+**[Rotating Earth ejecta simulation](../simulation/README.md)** extends the ballistic checks with atmospheric drag, time-resolved trajectory export and a conditional Tanis crossing at 20 km altitude.
+
 Other experiment folders: [El Rosario regional heating](el-rosario/README.md) and [mechanical reference](mechanical/README.md) (both GPT), [ocean chemistry](ocean-chemistry/TRANSIENT.md).
 
 ## Original v0.1 experiments (GEX01–04)
