@@ -42,6 +42,7 @@ JOBS = [  # command, script, committed results (None: rely on the script's own a
     (PY, 'modern-model/gravity-attribution.py', 'modern-model/gravity-attribution-results.json'),
     (NODE, 'modern-model/regional-crust.js', 'modern-model/regional-crust-results.json'),
     (NODE, 'experiments/general-tests.js', 'experiments/general-results.json'),
+    (PY, 'simulation/test_ejecta.py', None),
     (PY, 'experiments/ejecta-arrival.py', 'experiments/ejecta-arrival-results.json'),
     (PY, 'experiments/tanis-order.py', 'experiments/tanis-order-results.json'),
     (PY, 'experiments/soil-heating.py', 'experiments/soil-heating-results.json'),
