@@ -6,7 +6,7 @@
 
 | Type | Sites | Observations | What is recorded |
 |---|---:|---:|---|
-| Ejecta layer | 85 | 95 | components (spherules, shocked quartz, Ni-spinel, accretionary clasts); thickness and spherule size at 14 sites |
+| Ejecta layer | 85 | 95 | components (spherules, shocked quartz, Ni-spinel, accretionary clasts); thickness or spherule size at 14 sites, both at two |
 | Shocked quartz | 59 | 95 | presence at 52 sites (Schulte et al. 2010); grain size and counts at 15 sites (Morgan et al. 2006), plus one largest grain by another method (DSDP 576); none found at Poty Quarry |
 | Fire | 30 | 50 | charcoal, soot, PAH, cenospheres, fullerenes, charred wood; charcoal below background at 6 inland sites |
 | Tsunami and surge | 8 | 8 | event-bed thickness or kind |
@@ -54,7 +54,7 @@ Coordinates come from, in order: the repo atlas (20 sites); PANGAEA event record
 
 ## Gaps and next steps
 
-- **Tsunami beds are thin (7 sites).** The best source, the 120 sections in [Range et al. 2022](https://doi.org/10.1029/2021AV000627) Tables S5–S6, is in supporting files that were not reachable from here.
-- **Thickness is measured at only 13 sites.** Claeys et al. (2002, GSA Special Paper 356) compiled ejecta at about 345 sites, but it is not open.
+- **Tsunami and surge records cover eight sites, five with thickness measurements.** The best source, the 120 sections in [Range et al. 2022](https://doi.org/10.1029/2021AV000627) Tables S5–S6, is in supporting files that were not reachable from here.
+- **Ejecta thickness is recorded at 12 sites.** Claeys et al. (2002, GSA Special Paper 356) compiled ejecta at about 345 sites, but it is not open.
 - **Fire values are presence only.** Soot amounts (for example Wolbach et al. 1988) are not yet entered.
 - **Model predictions per type** (thickness, quartz size, heat, wave height at each site and each direction) are the next step. They will turn this register into a test.
